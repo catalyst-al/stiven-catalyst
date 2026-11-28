@@ -117,6 +117,7 @@ address answering. Each look is written here with its time; a look that was not 
 | Time (UTC) | Requests since 16:03 on the new version | Errors | The address |
 | --- | --- | --- | --- |
 | 28 Nov 16:05 | 26 | 0 | answers |
+| 28 Nov 20:06 | 52 (all "success"; the smoke tests and the browser check of 16:04 are most of them) | 0 | answers; the live version is still `eb696f36` |
 
 ## Gate 3 · #418, then #424 (waits for the author's authorization)
 
