@@ -109,7 +109,7 @@ What is left on the server by these tests: three `closed` records (the hash of a
 number each), which go by themselves after 180 days; and the counters of new spaces, which empty after their hour
 and day.
 
-## Gate 2 · Observation (began 28 November 2026, 16:05 UTC; ends 29 November 2026, 16:05 UTC)
+## Gate 2 · Observation (done: 28 November 2026, 16:05 UTC to 29 November 2026, 16:10 UTC)
 
 What is looked at: the Worker's requests by status and its errors (`workers/sync/signals.sh <since>`), and the live
 address answering. Each look is written here with its time; a look that was not made is not written.
@@ -119,6 +119,13 @@ address answering. Each look is written here with its time; a look that was not 
 | 28 Nov 16:05 | 26 | 0 | answers |
 | 28 Nov 20:06 | 52 (all "success"; the smoke tests and the browser check of 16:04 are most of them) | 0 | answers; the live version is still `eb696f36` |
 | 29 Nov 06:05 | 54 (two since the look before: little use of team sync overnight) | 0 | answers; the live version is still `eb696f36` |
+| 29 Nov 16:10 | 55 | 0 | answers; the live version is still `eb696f36`; `cc107fc4` is still listed as the way back |
+
+The observation ended on 29 November 2026 at 16:10 UTC: four looks, no error, no rollback. **What it does and does
+not show**: of the 55 requests on the new version about 52 are this release's own smoke tests and browser check of
+28 November, 16:04; about three came from elsewhere in the 24 hours. The Worker ran without an error, but team sync
+was hardly used in that time, so the limits on new spaces and the behaviour under real load were not exercised.
+`main` is still `198b83b4`; #424 is open at `140cd875`, 0 commits behind `main`, CI green on that commit.
 
 ## Gate 3 · #418, then #424 (waits for the author's authorization)
 
