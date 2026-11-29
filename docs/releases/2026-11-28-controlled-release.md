@@ -203,12 +203,35 @@ Way back, if ever needed: a pull request that carries `git revert -m 1 dc7da93d`
 merged after CI; Pages publishes the site of before within minutes. The Worker stays as it is: the site of before
 works on it (gate 1).
 
-## Gate 4 · #414 (waits for the author's authorization)
+## Gate 4 · #414 released, #415 closed (done, 29 November 2026; authorized by the author)
 
-`main` merged into #414; the three translation files merged by key, its Albanian texts in the "ti" form; its
-review text aligned with the approved rule (a device that has never synced a board takes the team's version; its
-own is in the restore point); the consent, sync and privacy tests; CI; presented for approval. #415 closed only
-after #414 is confirmed.
+| Step | Evidence |
+|---|---|
+| Release log (#426) | one file, CI green on `766f2aaf`, merged as `91052ff6`; run 964 on `main` success |
+| #414 brought up to `main` | merge commit `ca0e1a2b` on its branch (no rebase, no force push); the three translation files merged by key, no key changed on both sides |
+| Wording | the Albanian texts of the review say "ti"; the join text in the three languages states the approved rule (records of both are kept; of a board or setting both hold, the team's version is kept; a restore point is made first) instead of "combined" |
+| New browser journeys | `tests/browser/team-consent.spec.mjs`: nothing sent before Confirm, Cancel leaves the storage identical, only a ticked tool travels; the review in German and Albanian |
+| Verification of `c334a6b4` | clean install and build; 1 555 of 1 555 unit tests; 324 of 324 Chromium journeys; Firefox 157: 13 of 13 consent and team sync journeys; Playwright's WebKit 27.2: the consent journeys 3 of 3 against a local sync server with real CORS; SEO audit 0 errors; coaching check passed; CI run 965 green on that commit |
+| #414 merged | merge commit `34b152c149ab62d14db33521989b2302db48173f`, 22:53 UTC; run 966 on `main`: build and deploy success, 23:13 UTC |
+| Live consent journey | through the real box against the deployed Worker, a made-up team deleted at the end: 8 of 8 in Chromium, 8 of 8 in Playwright's WebKit (Start: every tool unticked, no request, nothing stored; Cancel: storage identical; Confirm: only the ticked tool; Join on the Albanian page: only reads before Confirm; the complaints of both devices stayed local) |
+| Live checks, general | 60 of 60 again |
+| Dates | `scripts/online-dates.mjs` from `main` at `34b152c1`: no change |
+| Worker | version `eb696f36-…` unchanged since 28 November, 170 requests, 0 errors (the requests are the release checks) |
+| #415 | closed without merging: #414 is the chosen implementation |
+
+Known limit of the test harness: Playwright's WebKit does not hand the CORS preflight of a cross-origin request to a
+route, so the two journeys that fake the sync server by a route (`audit-journeys`, `team-consent`) cannot run in it;
+CI runs Chromium. In WebKit the consent journey was run against a local server and against production instead.
+
+**Still not verified**: Safari on a Mac or iPhone and any physical device (the list below); a screen reader; the
+Worker under real load. Teams made before the review keep their earlier ticks by design.
+
+Way back for the consent step alone: a pull request with `git revert -m 1 34b152c1`, merged after CI. Devices that
+joined through the review keep `consent: true` in their state; the site of before ignores it and treats their saved
+choices as before.
+
+The platform audit of 28 November 2026 is closed with this gate. What it left open is in
+`docs/audits/technical-debt.md`.
 
 ## Safari, by hand (no preview address exists)
 
