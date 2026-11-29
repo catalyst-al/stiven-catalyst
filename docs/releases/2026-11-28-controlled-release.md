@@ -127,14 +127,43 @@ not show**: of the 55 requests on the new version about 52 are this release's ow
 was hardly used in that time, so the limits on new spaces and the behaviour under real load were not exercised.
 `main` is still `198b83b4`; #424 is open at `140cd875`, 0 commits behind `main`, CI green on that commit.
 
-## Gate 3 · #418, then #424 (waits for the author's authorization)
+## Gate 3, first stage · #418, and #424 against the new `main` (done, 29 November 2026; authorized by the author)
 
-1. #418 merged (test only). 2. `main` merged into #424; the tests again; CI on the exact new head. 3. #424 merged
-with a merge commit. 4. The Pages deployment and the live checks (the list of section 7.5, and `docs/RELEASE.md`,
-section 4). 5. `node scripts/online-dates.mjs` from `main`'s full history, as `docs/RELEASE.md` section 3 asks.
+| Step | What happened |
+| --- | --- |
+| The Worker, looked at again (16:47 UTC) | version `eb696f36` live, the address answers, 0 errors since the deployment (56 requests), `cc107fc4` still listed as the way back |
+| #418 reviewed | one file, `tests/browser/a11y-pages.spec.mjs` (+52 −12); the assertion `gap >= 0` is kept and one is added (the positions are read at the end of the page); no skip, no longer timeout, no retry |
+| #418 updated | `main` merged into its branch on GitHub (head `22597a92`); still one file different from `main` |
+| #418 ready and checked | marked ready for review; CI on `22597a92`: `build` success |
+| #418 merged | with a merge commit, **`f92ca475`**, now `main`. The push to `main` published the site again (run 957, success, 17:21 UTC): the pages are those of before, since only a test changed; the live site answers and its sitemap has its 894 addresses |
+| #424 updated | `main` merged into the branch (no rebase, no force push), without a conflict: commit **`a7fed457`** |
+| CI on `a7fed457` | `build` success, `deploy` skipped |
+
+The release candidate, verified at `a7fed457` from a clean install and an empty `_site`:
+
+| Check | Result |
+| --- | --- |
+| `npm ci` | passes |
+| `npm run build` | passes |
+| `npm test` | 1 546 tests, 1 546 pass, 0 fail, 0 skipped (the audit's regression tests among them: team sync integrity, the Worker, compatibility, the tools, the journeys) |
+| `node scripts/check-coaching-build.mjs` | 54 pages, 9 journeys pass |
+| `node scripts/seo-audit.mjs` | 911 pages, 894 indexable, 894 in the sitemap, 0 errors, 0 warnings |
+| `npm run test:browser` (Chromium) | 321 passed, 0 failed, with the corrected footer test of #418 |
+| `workers/sync/local-check.mjs` | 25 of 25 |
+| The Worker file | SHA-256 `de647fcb…ae0e`, unchanged; the script read back from Cloudflare equals it. No new deployment of the Worker is needed for the site's release. |
+| The diff against `main` | 97 files: 68 under `src`, 16 tests, 5 documents, 5 under `workers`, the workflow, `.gitignore`, `eleventy.config.js`; no debugging left in the site's code |
+
+Not confirmed from this session: the branch rule of `main` and the `github-pages` environment's branch rule (the
+author's manual check, gate 0).
+
+## Gate 3, second stage · #424 (waits for the author's final authorization)
+
+1. #424 merged with a merge commit. 2. The Pages deployment (the run on `main`) and the live checks: the list of
+`docs/SYNC-WORKER-MIGRATION.md` section 7.5, `docs/RELEASE.md` section 4, and the Safari list below. 3. `node
+scripts/online-dates.mjs` from `main`'s full history, as `docs/RELEASE.md` section 3 asks (one more commit on `main`).
 
 Way back: `git revert -m 1 <the merge commit of #424>` on `main` (and the dates commit), pushed; Pages publishes the
-site of before within minutes.
+site of before within minutes. The Worker stays as it is: the site of before works on it (gate 1).
 
 ## Gate 4 · #414 (waits for the author's authorization)
 
