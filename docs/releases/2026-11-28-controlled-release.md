@@ -156,14 +156,52 @@ The release candidate, verified at `a7fed457` from a clean install and an empty 
 Not confirmed from this session: the branch rule of `main` and the `github-pages` environment's branch rule (the
 author's manual check, gate 0).
 
-## Gate 3, second stage · #424 (waits for the author's final authorization)
+## Gate 3, second stage · #424 released (done, 29 November 2026; authorized by the author)
 
-1. #424 merged with a merge commit. 2. The Pages deployment (the run on `main`) and the live checks: the list of
-`docs/SYNC-WORKER-MIGRATION.md` section 7.5, `docs/RELEASE.md` section 4, and the Safari list below. 3. `node
-scripts/online-dates.mjs` from `main`'s full history, as `docs/RELEASE.md` section 3 asks (one more commit on `main`).
+Before the merge: `main` at `f92ca475`, #424 at `77bb0886` with CI green on that head, the Worker on version
+`eb696f36-…` with no error. The author confirmed that the `github-pages` environment deploys from `main` only (the
+settings API is not reachable from the release session, so this was asked, not read).
 
-Way back: `git revert -m 1 <the merge commit of #424>` on `main` (and the dates commit), pushed; Pages publishes the
-site of before within minutes. The Worker stays as it is: the site of before works on it (gate 1).
+| Step | Evidence |
+|---|---|
+| #424 merged, merge commit | `dc7da93dcbaefc1e679ac69545481df354bcf288`, 17:52 UTC |
+| Build and deploy on `main` | run 960 on `dc7da93d`: build (unit tests, coaching check, SEO audit, browser journeys) success; deploy to Pages success at 18:09 UTC |
+| Live checks, first pass | 60 of 60 (below), 18:10 UTC |
+| Dates | `node scripts/online-dates.mjs` in a full clone of `main` at `dc7da93d`: 69 essays and reflections to 2026-11-09, one publication's `modified` to 2026-11-23 (earlier merges not written back; the audit changed no essay) |
+| Dates pull request | #425, two files only, CI green on `c771ed8c`, merged with a merge commit `b14b4b0437bf8fba28fb4fdce800186ec60319a9`, 18:17 UTC |
+| Build and deploy on `main` | run 962 on `b14b4b04`: success, finished 18:36 UTC |
+| Live checks, second pass | 60 of 60, after 18:36 UTC |
+
+No direct push to `main`, no force push, no change to the Worker, #414 and #415 untouched.
+
+**The live checks** (https://stivencatalyst.com, Chromium, synthetic records only):
+
+- 26 addresses in the three languages answer 200 with no script or console error; an unknown address answers 404.
+- CX Control Tower: Root causes opens in English, German and Albanian with no error (before the release:
+  `TK is not defined`), the hand-off to the Action Tracker is there, the example speaks the page's language.
+- Action Tracker: an action is added once, its duplicate refused with words, kept through a reload; the CSV download
+  holds the row.
+- Damage Control: a double submit logs one entry. Lost & Found: the same paste imported twice adds its rows once.
+  Guest Complaints: logged at the minute of entry.
+- Shift Handover: sealed on the German page, opened on the English one with shift and priority; the Albanian guide
+  says "ti".
+- PIN lock: the work leaves plain storage, the tab keeps no key, a wrong PIN is refused, the right one restores.
+- Team sync against the live Worker, two browser contexts, a made-up team: a correction stays, two rooms changed on
+  two devices both stay with both events; deleted, sent again, taken with no false "gone". The made-up copy was
+  deleted at the end.
+- Work saved in the shapes of the site of before (actions, a floor log, found items, a team state) is read unchanged.
+- 12 pages at 390 px: no sideways scroll; layout shift of the homepage on a slowed phone 0.000 (laboratory).
+- Sitemap 894 addresses, robots.txt, canonical and hreflang on three pages.
+- Playwright's WebKit 27.2 (not Safari): no script error on the homepage, the CX Control Tower, the Albanian Shift
+  Handover and the Action Tracker.
+
+**Not verified**: Safari on a Mac or iPhone and any physical device (the list below stays open); Firefox against the
+live site (the release session's proxy certificate is refused by it; Firefox 157 passed on the local build in the
+audit); a screen reader; the Worker under real load.
+
+Way back, if ever needed: a pull request that carries `git revert -m 1 dc7da93d` (and of `b14b4b04` for the dates),
+merged after CI; Pages publishes the site of before within minutes. The Worker stays as it is: the site of before
+works on it (gate 1).
 
 ## Gate 4 · #414 (waits for the author's authorization)
 
