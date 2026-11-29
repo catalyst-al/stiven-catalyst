@@ -26,7 +26,11 @@ On the homepage the mark appears twice more. The full stop of the headline is th
 
 Where the site marks a place with something small, it is the point of the mark: a square, quiet at rest and in the accent where you are. The items of the menu carry it, and so do the essays button and the three cards of the homepage hero, each card's point in its own colour.
 
-The earlier mark was a hanging light bulb on a red-to-blue gradient. It is still on the About page (the poster and the paragraph that explains it), and its small light still marks the chosen topic of a list, the steps of Start here and the essays read in a series. These are replaced in the steps that follow, and nothing new is drawn with it. The light of Lumen is that planet's own and stays.
+Beside the heading of every page, beside the title of every reflection and on the poster of the About page, the mark stands at the centre of a small system: three thin orbits and the four families as small planets in their own colours. Beside the headings and the reflections it is one picture (`src/media/stiven-catalyst-mark-hero.jpg`, made by `scripts/mark-hero.py`); on the poster it is drawn in the page itself, the ring is drawn round the point as the poster comes into view and the planets turn. In both the mark stays flat, and the soft light begins outside the ring.
+
+The pictures a reader takes away carry the mark too. The card of a field note (`src/media/notes/`, `scripts/note-cards.mjs`) has it in the banner at its foot, at the centre of its system with the name beside it. The link previews (`src/media/social/`) have it beside the name on the cards of the tools and the roles, at the centre of the Tools card and of the homepage card (`scripts/social-cards.mjs`), and in the corner of the cards of the essays, the reflections and the writing pages (`scripts/page-cards.mjs`, from `src/favicon.svg`). `src/social.png` is the card of the site itself, the mark with the name and the motto (`scripts/social-default.mjs`).
+
+The earlier mark was a hanging light bulb on a red-to-blue gradient, with the name "Stiven Catalyst Coaching". Nothing new is drawn with it. Where its small light used to mark things, the point does now: the chosen topic of a list, a project's tag and "Read" beside an essay carry the small square; the numbers of Start here stand in a ring that fills with the accent as the step is reached; a series is a row of small rings, an essay read has its point set inside, and the essay open now is the mark itself, the point with its ring drawn by hand. The covers of the publications carry the mark as well: the picture on the cover and the back of the Management Review, the monthly issues, the Operational Treatise and From the Floor is the mark in its system in a column of cool light (`src/media/magazine/management-review-2026-09/art/mark.jpg`, made by `scripts/cover-art.py`, which also lays it into the PDFs already printed), and the artwork of the podcast draws it in place of the hanging light (`scripts/podcast-art.mjs`). The masthead keeps its second word in red: that is the design of the cover, not the mark. The light of Lumen is that planet's own and stays.
 
 ## Four pillars
 1. **Clarity**: Understand before reacting.
@@ -42,8 +46,8 @@ One accent, used sparingly. Hierarchy comes from typography, space and thin line
 | Deep black / charcoal, with a hint of blue | `--paper`, `--paper-2` | Backgrounds. Discipline, seriousness, authority. |
 | White and soft grey | `--ink`, `--muted`, `--line` | Text, borders, dividers. Clarity and breathing space. |
 | **Electric blue: the one accent** | `--blue`, `--blue-soft` | Links, eyebrows, numbers, the selected filter or tab, focus, progress, the main button. Clarity and analysis. |
-| Red: the signature | `--red` | Only the poster of the earlier mark and a single word in the manifesto. Not in the mark. Never a button, a bar, a glow or a chart. |
-| Gold | `--gold` | The Reflections, and the small lights that are left from the earlier mark (lists, Start here, a series) until they are replaced. Not in the mark. |
+| Red: the signature | `--red` | Only a single word in the manifesto. Not in the mark. Never a button, a bar, a glow or a chart. |
+| Gold | `--gold` | The Reflections, and Lumen's own light. Not in the mark. |
 | State colours | `--ok`, `--warn`, `--danger` | Only inside tools, to report a result: right or wrong, better or worse, a check passed, a warning, an error. Never decoration. |
 
 Rules:
