@@ -44,7 +44,7 @@ accessibility, privacy or maintainability fault; P3 minor.
 | WL-01 | P2 | **Unlock deleted the encrypted record even when the photos or the restore points could not be written back** (a full device): "unlocked", and both were lost for good. | **fixed**: restore points and photos are written first; if one fails the tools stay locked and the record keeps everything. Proof: `scratch e6` (before: photos 0, record 0; after: "failed", record kept). The existing lock tests pass (19). |
 | TS-06 | P3 | **The team copy never settled**: two devices with the same rows in another order, or another setting of a log, each uploaded "their" version at every sync, for ever. | **fixed**: a log this device has not changed since its last sync takes the team's as it is. `tests/team-sync-integrity.test.cjs`. Two existing tests asserted the row order of the device; they now compare the rows. |
 | TS-07 | P3 | A move from the old address whose upload answer is lost leaves the old copy on the server (up to 180 days, at the address a guesser can test with one hash). | **open**. The obvious fix (delete the old address at a later sync) contradicts three existing tests that say a device that finds the copy at the new address makes no request to the old one. Needs the author's decision. |
-| TS-08 | — | On `main`, "Start a team" and "Join" still sync at once, before the list of tools is shown. | **open, already in review**: #414 / #415. Not duplicated here. |
+| TS-08 | — | On `main`, "Start a team" and "Join" still sync at once, before the list of tools is shown. | **fixed by #414** (merged as `34b152c1` on 29 November 2026; #415 closed without merging): a review with every tool unticked, nothing sent before Confirm. Earlier state: open, in review as #414 / #415. Not duplicated here. |
 
 Verified as working (by test or by a script against the real Worker code): a wrong token gets 403, a read-only code
 cannot write to an existing space, a stale revision gets 409, the rate limit comes after the token check; offline,
@@ -332,3 +332,11 @@ Earlier failures and timeouts, and where they stand:
 What is still not verified: section 5.5 (Safari itself, a phone, photos in Safari, the share button over a focused
 field in Safari), the Worker on Cloudflare itself, a screen reader by ear, and field performance
 (`docs/audits/technical-debt.md`, TD-07).
+
+## 6. Closed (29 November 2026)
+
+The audit is closed. Its fixes are on `main` and live: #424 (`dc7da93d`), the dates (#425, `b14b4b04`), the consent
+step of the team sync (#414, `34b152c1`); the Worker runs version `eb696f36-…` since 28 November with no error. The
+evidence of each gate, the live checks and the ways back are in `docs/releases/2026-11-28-controlled-release.md`.
+What stays open is in `docs/audits/technical-debt.md`; first of all Safari and physical devices, which no check of
+this audit could reach (TD-07, TD-09).
