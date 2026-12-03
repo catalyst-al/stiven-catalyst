@@ -1,0 +1,3276 @@
+{
+ "slug": "njeriu-i-urte",
+ "language": "sq",
+ "title": "Njeriu i Urtë",
+ "subtitle": "Anatomia e thyerjes së përditshme",
+ "author": "Stiven Janaqi",
+ "edition": "2026",
+ "pdf": "/media/books/njeriu-i-urte/njeriu-i-urte.pdf",
+ "social": "/media/books/njeriu-i-urte/social.jpg",
+ "pageCount": 84,
+ "pages": [
+  {
+   "number": 1,
+   "image": "/media/books/njeriu-i-urte/page-01.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-01-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 2,
+   "image": "/media/books/njeriu-i-urte/page-02.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-02-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 3,
+   "image": "/media/books/njeriu-i-urte/page-03.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-03-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 4,
+   "image": "/media/books/njeriu-i-urte/page-04.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-04-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 5,
+   "image": "/media/books/njeriu-i-urte/page-05.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-05-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 6,
+   "image": "/media/books/njeriu-i-urte/page-06.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-06-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 7,
+   "image": "/media/books/njeriu-i-urte/page-07.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-07-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 8,
+   "image": "/media/books/njeriu-i-urte/page-08.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-08-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 9,
+   "image": "/media/books/njeriu-i-urte/page-09.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-09-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 10,
+   "image": "/media/books/njeriu-i-urte/page-10.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-10-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 11,
+   "image": "/media/books/njeriu-i-urte/page-11.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-11-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 12,
+   "image": "/media/books/njeriu-i-urte/page-12.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-12-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 13,
+   "image": "/media/books/njeriu-i-urte/page-13.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-13-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 14,
+   "image": "/media/books/njeriu-i-urte/page-14.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-14-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 15,
+   "image": "/media/books/njeriu-i-urte/page-15.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-15-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 16,
+   "image": "/media/books/njeriu-i-urte/page-16.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-16-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 17,
+   "image": "/media/books/njeriu-i-urte/page-17.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-17-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 18,
+   "image": "/media/books/njeriu-i-urte/page-18.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-18-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 19,
+   "image": "/media/books/njeriu-i-urte/page-19.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-19-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 20,
+   "image": "/media/books/njeriu-i-urte/page-20.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-20-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 21,
+   "image": "/media/books/njeriu-i-urte/page-21.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-21-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 22,
+   "image": "/media/books/njeriu-i-urte/page-22.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-22-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 23,
+   "image": "/media/books/njeriu-i-urte/page-23.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-23-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 24,
+   "image": "/media/books/njeriu-i-urte/page-24.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-24-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 25,
+   "image": "/media/books/njeriu-i-urte/page-25.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-25-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 26,
+   "image": "/media/books/njeriu-i-urte/page-26.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-26-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 27,
+   "image": "/media/books/njeriu-i-urte/page-27.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-27-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 28,
+   "image": "/media/books/njeriu-i-urte/page-28.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-28-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 29,
+   "image": "/media/books/njeriu-i-urte/page-29.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-29-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 30,
+   "image": "/media/books/njeriu-i-urte/page-30.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-30-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 31,
+   "image": "/media/books/njeriu-i-urte/page-31.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-31-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 32,
+   "image": "/media/books/njeriu-i-urte/page-32.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-32-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 33,
+   "image": "/media/books/njeriu-i-urte/page-33.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-33-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 34,
+   "image": "/media/books/njeriu-i-urte/page-34.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-34-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 35,
+   "image": "/media/books/njeriu-i-urte/page-35.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-35-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 36,
+   "image": "/media/books/njeriu-i-urte/page-36.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-36-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 37,
+   "image": "/media/books/njeriu-i-urte/page-37.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-37-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 38,
+   "image": "/media/books/njeriu-i-urte/page-38.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-38-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 39,
+   "image": "/media/books/njeriu-i-urte/page-39.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-39-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 40,
+   "image": "/media/books/njeriu-i-urte/page-40.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-40-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 41,
+   "image": "/media/books/njeriu-i-urte/page-41.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-41-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 42,
+   "image": "/media/books/njeriu-i-urte/page-42.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-42-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 43,
+   "image": "/media/books/njeriu-i-urte/page-43.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-43-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 44,
+   "image": "/media/books/njeriu-i-urte/page-44.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-44-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 45,
+   "image": "/media/books/njeriu-i-urte/page-45.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-45-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 46,
+   "image": "/media/books/njeriu-i-urte/page-46.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-46-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 47,
+   "image": "/media/books/njeriu-i-urte/page-47.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-47-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 48,
+   "image": "/media/books/njeriu-i-urte/page-48.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-48-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 49,
+   "image": "/media/books/njeriu-i-urte/page-49.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-49-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 50,
+   "image": "/media/books/njeriu-i-urte/page-50.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-50-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 51,
+   "image": "/media/books/njeriu-i-urte/page-51.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-51-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 52,
+   "image": "/media/books/njeriu-i-urte/page-52.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-52-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 53,
+   "image": "/media/books/njeriu-i-urte/page-53.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-53-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 54,
+   "image": "/media/books/njeriu-i-urte/page-54.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-54-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 55,
+   "image": "/media/books/njeriu-i-urte/page-55.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-55-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 56,
+   "image": "/media/books/njeriu-i-urte/page-56.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-56-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 57,
+   "image": "/media/books/njeriu-i-urte/page-57.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-57-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 58,
+   "image": "/media/books/njeriu-i-urte/page-58.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-58-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 59,
+   "image": "/media/books/njeriu-i-urte/page-59.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-59-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 60,
+   "image": "/media/books/njeriu-i-urte/page-60.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-60-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 61,
+   "image": "/media/books/njeriu-i-urte/page-61.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-61-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 62,
+   "image": "/media/books/njeriu-i-urte/page-62.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-62-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 63,
+   "image": "/media/books/njeriu-i-urte/page-63.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-63-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 64,
+   "image": "/media/books/njeriu-i-urte/page-64.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-64-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 65,
+   "image": "/media/books/njeriu-i-urte/page-65.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-65-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 66,
+   "image": "/media/books/njeriu-i-urte/page-66.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-66-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 67,
+   "image": "/media/books/njeriu-i-urte/page-67.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-67-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 68,
+   "image": "/media/books/njeriu-i-urte/page-68.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-68-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 69,
+   "image": "/media/books/njeriu-i-urte/page-69.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-69-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 70,
+   "image": "/media/books/njeriu-i-urte/page-70.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-70-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 71,
+   "image": "/media/books/njeriu-i-urte/page-71.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-71-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 72,
+   "image": "/media/books/njeriu-i-urte/page-72.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-72-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 73,
+   "image": "/media/books/njeriu-i-urte/page-73.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-73-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 74,
+   "image": "/media/books/njeriu-i-urte/page-74.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-74-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 75,
+   "image": "/media/books/njeriu-i-urte/page-75.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-75-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 76,
+   "image": "/media/books/njeriu-i-urte/page-76.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-76-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 77,
+   "image": "/media/books/njeriu-i-urte/page-77.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-77-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 78,
+   "image": "/media/books/njeriu-i-urte/page-78.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-78-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 79,
+   "image": "/media/books/njeriu-i-urte/page-79.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-79-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 80,
+   "image": "/media/books/njeriu-i-urte/page-80.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-80-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 81,
+   "image": "/media/books/njeriu-i-urte/page-81.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-81-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 82,
+   "image": "/media/books/njeriu-i-urte/page-82.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-82-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 83,
+   "image": "/media/books/njeriu-i-urte/page-83.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-83-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 84,
+   "image": "/media/books/njeriu-i-urte/page-84.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/page-84-2000.webp",
+   "largeWidth": 2000
+  }
+ ],
+ "chapters": [
+  {
+   "label": "I",
+   "title": "Fjala më e rrezikshme në gjuhën shqipe",
+   "page": 12
+  },
+  {
+   "label": "II",
+   "title": "Edukata e frikës: nga tryeza e shtëpisë te banka e auditorit",
+   "page": 18
+  },
+  {
+   "label": "III",
+   "title": "Korridori i spitalit dhe qelia e ulët",
+   "page": 25
+  },
+  {
+   "label": "IV",
+   "title": "Ligjet e bukura dhe zarfi poshtë tavolinës",
+   "page": 32
+  },
+  {
+   "label": "V",
+   "title": "Çmimi i karriges dhe lista e pallatit",
+   "page": 37
+  },
+  {
+   "label": "VI",
+   "title": "Fisi me kostum modern",
+   "page": 43
+  },
+  {
+   "label": "VII",
+   "title": "Moralistët e ekranit dhe tregu i pëlqimeve",
+   "page": 50
+  },
+  {
+   "label": "VIII",
+   "title": "Gjykatësit pa faj dhe rrëfimi i autorit",
+   "page": 55
+  },
+  {
+   "label": "IX",
+   "title": "Fjalori i përmbysur",
+   "page": 62
+  },
+  {
+   "label": "X",
+   "title": "Uria që nuk ngopet kurrë",
+   "page": 68
+  },
+  {
+   "label": "XI",
+   "title": "Perëndimi pa iluzione dhe vetmia e njeriut që rri drejt",
+   "page": 73
+  },
+  {
+   "label": "XII",
+   "title": "Pasqyra e mëngjesit",
+   "page": 78
+  }
+ ],
+ "lede": {
+  "sq": "Një libër për fjalën më të rrezikshme të gjuhës sonë: i urtë. Për zarfin mbi tavolinë në datën pesë, fletën e pallatit para zgjedhjeve, korridorin e spitalit, dhe një familje ku askush nuk është i keq.",
+  "en": "A book about the most dangerous word in Albanian: i urtë, the quiet, sensible one. About the envelope on the desk on the fifth of the month, the list of voters in the building, the hospital corridor, and a family in which no one is bad.",
+  "de": "Ein Buch über das gefährlichste Wort im Albanischen: i urtë, der Ruhige, Vernünftige. Über den Umschlag auf dem Tisch am Fünften des Monats, die Wählerliste im Wohnblock, den Krankenhausflur und eine Familie, in der niemand böse ist."
+ },
+ "line": {
+  "sq": "Dymbëdhjetë kapituj për fjalën \"i urtë\", për zarfin, listën e pallatit dhe çmimin e të ndenjurit drejt. Shfletoje faqe pas faqeje.",
+  "en": "Twelve chapters on the word \"i urtë\", the envelope, the list of the building and the price of standing straight. Leaf through it page by page.",
+  "de": "Zwölf Kapitel über das Wort \"i urtë\", den Umschlag, die Liste im Wohnblock und den Preis des aufrechten Gangs. Seite für Seite zum Blättern."
+ },
+ "blurb": [
+  "Në Shqipëri ekziston një fjalë që thuhet si kompliment dhe funksionon si certifikatë dorëzimi: njeriu i urtë. Këtu njeriu nuk thyhet me pranga. Limohet çdo ditë, me durim dhe me dashuri, nga tryeza e shtëpisë te kioska përballë fakultetit, nga korridori i spitalit te zarfi mbi xhamin e zi të tavolinës, nga fleta e pallatit te karrigia e shtetit që kushton pesë mijë euro.",
+  "Andi është njëzet e tre vjeç dhe sapo ka nisur punë. Babai i tij e do dhe i thotë të jetë i urtë. Nëna e tij nuk thotë asgjë, sepse e di sa kushton e kundërta.",
+  "Duke ndërthurur një histori familjare me esenë filozofike, në dialog me Kamynë, Kadarenë, Kafkën, Tolstoin dhe Mark Aurelin, Stiven Janaqi shkruan një libër që nuk akuzon nga ballkoni. Ai rrëfen nga brenda qelisë së ulët, pa iluzione as për atdheun, as për Perëndimin, mbi koston reale të të qëndruarit drejt."
+ ],
+ "quote": "Është një libër që nuk kërkon duartrokitje. Kërkon dy minuta para pasqyrës.",
+ "authorNote": "Stiven Janaqi është shkrimtar dhe eseist me bazë në Frankfurt am Main, Gjermani. Me rrënjë në Durrës dhe përvojë të gjatë në strukturimin dhe drejtimin e sistemeve europiane të punës, shkrimet e tij eksplorojnë përplasjen mes dinjitetit individual, psikologjisë së pushtetit, gjuhës dhe hipokrizisë shoqërore. Autor i librit \"Mall për Durrësin\" dhe kurator i platformës letrare stivencatalyst.com.",
+ "text": [
+  {
+   "kind": "quote",
+   "text": "Për ata që nuk pranuan të bëhen mobilje zyre.",
+   "page": 5
+  },
+  {
+   "kind": "quote",
+   "text": "Për nënat që nuk e vunë firmën, dhe për baballarët që paguan qiranë pas saj.",
+   "page": 5
+  },
+  {
+   "kind": "section",
+   "text": "EPIGRAFË",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"Ideja më e natyrshme e njeriut, ajo që i vjen në mënyrë naive, si e ngulitur thellë në natyrën e tij, është ideja e pafajësisë. Secili kërkon të jetë i pafajshëm, me çdo kusht, edhe nëse, për këtë, duhet akuzuar lloji njerëzor dhe qielli.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "Alber Kamy, Rënia",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"Pushteti nuk është mjet, është qëllim. Askush nuk e merr pushtetin me synimin për ta lëshuar. Objekti i pushtetit është vetë pushteti.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "George Orwell, 1984",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"Kur Gregor Zamza u zgjua një mëngjes nga ëndrra të trazuara, e gjeti veten në shtratin e tij të shndërruar në një kandërr të përbindshme.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "Franz Kafka, Metamorfoza",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"Mos e humb më kohën duke debatuar se si duhet të jetë njeriu i mirë. Bëhu i tillë.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "Mark Aureli, Meditimet",
+   "page": 6
+  },
+  {
+   "kind": "section",
+   "text": "SHËNIMI I AUTORIT",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Këtë fjalë e kam dëgjuar gjithë jetën, dhe gjithmonë nga njerëz që më donin. Kjo është arsyeja pse më është dashur kaq shumë kohë ta kuptoj.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Bëhu i urtë. Nuk ta thotë armiku. Ta thotë dikush që të ka mbajtur për dore kur kaloje rrugën, dikush që të ka pritur zgjuar natën kur vonoheshe, dikush që e njeh mirë çmimin e gjërave sepse e ka paguar vetë. Dhe pikërisht për këtë, fjala nuk të lëndon. Të qetëson. Hyn brenda si një ilaç i ëmbël dhe vetëm pas shumë vitesh kupton se nuk ishte ilaç për dhimbjen, por për zërin.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Ky libër nuk është shkruar nga ballkoni. Nuk kam asnjë të drejtë ta shkruaj nga atje. E kam njohur nga brenda atë ndjesi të vogël në stomak që të këshillon të mos flasësh sot, se nuk është beteja jote, se do të flasësh herën tjetër. Kam tundur kokën në biseda ku duhej ta kisha ngritur. Kam heshtur në dhoma ku heshtja ime dukej si mirësjellje dhe nuk ishte. Nëse në këto faqe ka ashpërsi, një pjesë e saj është drejtuar te njeriu që i shkroi.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Kam jetuar mjaftueshëm kohë mes dy botëve për të mos pasur iluzione për asnjërën. Në Gjermani nuk të zgjatin zarf poshtë tavolinës, por edhe atje njerëzit heshtin në mbledhje për të mos humbur bonusin, edhe atje ka email-e kaq të sjellshme sa nuk të lënë asnjë vend ku të kapesh. Konformizmi nuk ka pasaportë. Ndryshimi është te sa shtrenjt e paguan njeriu kur nuk pranon. Në vendin tonë e paguan me bukën, me nënën në spital, me karrigen e fëmijës në shkollë. Kjo e bën thyerjen tonë më të zhveshur, dhe njeriun e urtë më të kuptueshëm nga ç'do të doja.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Në libër do të gjeni një familje: një djalë që sapo ka nisur punë, një baba që e do, një nënë që di më shumë nga ç'thotë. Ata nuk ekzistojnë me këta emra. Por asnjë gjë që u ndodh atyre nuk është shpikur. E kam parë, e kam dëgjuar, ose e kam bërë.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Nuk ka emra politikanësh, pronarësh apo institucionesh, sepse fytyrat ndërrohen çdo katër vjet dhe mekanizmi rri në vend. Është vetëm një pasqyrë. Secili vendos vetë nëse do ta shohë fytyrën e tij aty, apo do të kthehet sërish nga dritarja për të fajësuar motin.",
+   "page": 8
+  },
+  {
+   "kind": "quote",
+   "text": "Stiven Janaqi Frankfurt am Main, 2026",
+   "page": 8
+  },
+  {
+   "kind": "kicker",
+   "text": "Pjesa e parë",
+   "page": 11
+  },
+  {
+   "kind": "chapter",
+   "text": "SHKOLLA E ZBUTJES",
+   "page": 11
+  },
+  {
+   "kind": "quote",
+   "text": "Mbi artin e vjetër për ta kthyer fëmijën në të bindur, qytetarin në spektator dhe njeriun e lirë në një qenie të parashikueshme.",
+   "page": 11
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli I",
+   "page": 12
+  },
+  {
+   "kind": "chapter",
+   "text": "Fjala më e rrezikshme në gjuhën shqipe",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"Njeriu nuk lind i përkulur. E mësojnë me durim, me dashuri dhe me shumë kafe, derisa harron si ishte të rrije drejt.\"",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "Ishte një e diel tetori dhe në dhomën e ndenjes era e kafesë së sapozier përzihej me avullin e fasules që ziente ngadalë në kuzhinë. Televizori ishte ndezur pa zë. Në ekran dy burra me kravatë hapnin gojën njëri përballë tjetrit, njëri ngrinte një dosje, tjetri qeshte me kokën mbrapa, dhe askush në dhomë nuk i shikonte.",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "Andi ishte njëzet e tre vjeç dhe kishte dy muaj që punonte si kontabilist i ri në një firmë importi. Po tregonte, më shumë i habitur sesa i zemëruar, për faturën që përgjegjësi ia kishte lënë të premten mbi tavolinë. Shërbime konsulence. Një firmë që ai nuk e kishte dëgjuar kurrë. E kishte kërkuar në regjistër gjatë pushimit të drekës, me telefonin nën tavolinë si nxënës që kopjon: ishte hapur në mars dhe ishte mbyllur në gusht. Pesë muaj jetë, dhe në atë jetë të shkurtër i kishte shitur firmës së tyre \"konsulencë\" për një shumë me katër zero.",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"Ma dha dhe më tha ta fus në arkiv. Pa pyetje, tha. Ashtu, me shaka. Pa pyetje.\"",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "I ati e la filxhanin mbi tavolinë. Me majën e gishtit të madh fshiu rrethin e kafesë që kishte mbetur në mbulesë. Një herë. Pastaj edhe një herë, edhe pse njolla nuk ikte më, ishte bërë pjesë e pëlhurës që prej vitesh, si gjithë njollat e tjera të asaj mbulese që Vera e lante çdo të shtunë dhe e shtronte përsëri çdo të diel.",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"Dhe ti?\"",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"Unë e fusa. Ç'të bëja? Por e fotografova më parë.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Gishti i babait ndaloi.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"E fshive?\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"Jo.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"Fshije.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Andi qeshi pak, ashtu siç qeshet kur nuk e di nëse të tjerët po bëjnë shaka. Babai nuk qeshi. E ngriti kokën më në fund dhe e shikoi me ata sy të përlotur pak që i kishte gjithmonë pas pesëdhjetës, jo nga mallëngjimi, por nga kripa e portit.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"Dëgjo këtu. Ti nuk ke shkuar atje të bësh prokurorin. Bëhu i urtë. Merr rrogën, mbyll gojën dhe eja në shtëpi shëndoshë.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Xhaxhai, që kishte ardhur vetëm për kafe dhe kishte ndenjur për drekë, tundi kokën me atë miratimin e njeriut që e ka dëgjuar këtë fjali shumë herë dhe e ka thënë edhe më shumë. \"Kështu ia dalin të mençurit, o bir.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Andi deshi të thoshte diçka. Kishte një fjali gati, diçka për babanë vetë, për atë që babai thoshte çdo mbrëmje përpara lajmeve, se ky vend nuk bëhet sepse të gjithë heshtin. Fjalia i erdhi deri te dhëmbët dhe u kthye mbrapsht. Nuk ishte frikë. Ishte diçka më e butë dhe më e vështirë për t'u mposhtur. Ishte fytyra e babait, e lodhur, që po e lutej pa e thënë.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "E ëma ishte te dera e kuzhinës. Fshinte duart me përparësen, ngadalë, gisht pas gishti, edhe pasi duart i ishin tharë prej kohësh. Nuk tha asgjë.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Atë natë Andi e vuri zilen e telefonit për të hënën në orën shtatë e dhjetë, si çdo të diel. Pastaj e ktheu në shtatë e pesë, pa e ditur pse. Pastaj hapi galerinë, gjeti fotografinë e faturës dhe e mbajti gishtin mbi të derisa ekrani i nxori pyetjen nëse donte ta fshinte.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Nuk e fshiu. As nuk e mbylli pyetjen. E la telefonin mbi komodinë me ekranin poshtë, sikur pyetja të mund të priste deri në mëngjes.",
+   "page": 13
+  },
+  {
+   "kind": "section",
+   "text": "Një fjalë që përkëdhel",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Në atë dhomë nuk kishte asnjë njeri të keq. Duhet ta themi që në faqen e parë, sepse gjithë libri varet prej kësaj. Babai nuk po e mësonte djalin të vidhte. Po e mbronte, me mjetin e vetëm që kishte, me përvojën e një jete ku të gjithë ata që e kishin ngritur kokën ishin goditur të parët. Po i jepte atë që kishte më të çmuar, dhe atë që kishte më të çmuar e kishte paguar shtrenjt.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "E megjithatë, atë pasdite tetori, mbi kurrizin e Andit u vendos tulla e parë. Pa zhurmë, me erë kafeje, mes fasules dhe lajmeve pa zë.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Fjala që e vendosi ishte i urtë.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Në shumë gjuhë të botës urtësia është kompliment për mendjen. Te ne, kur thonë për dikë se është njeri i urtë, rrallë e kanë fjalën se ka lexuar shumë ose se i peshon gjërat. E kanë fjalën se nuk bën zhurmë. Mjafton ta dëgjosh si përdoret. Kur një shkuese thotë për një djalë \"është i urtë\", nëna e vajzës e kupton se nuk pi dhe nuk ngre dorë. Kur një drejtor thotë për një punonjës \"është i urtë\", kolegët e kuptojnë se nuk pyet ku shkojnë paratë. Kur lagjja thotë për një fqinj \"është i urtë, rri në punë të vet\", shpesh po përshkruan njeriun që e mbylli dritaren atë natë kur poshtë pallatit u pre pema e vetme e oborrit, dhe që të nesërmen tha se nuk kishte dëgjuar sharrë.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Sokratin e quajti të urtë orakulli i Delfit. Ai nuk e besoi, dhe e kaloi jetën duke e vënë në provë fjalën e orakullit në sheshin e Athinës, duke i ndaluar njerëzit e rëndësishëm me pyetje që nuk u pëlqenin, derisa një ditë qyteti vendosi që ishte më e lehtë ta helmonte sesa t'u përgjigjej. Atë që sot e quajmë urtësi, ai do ta kishte quajtur me një fjalë tjetër, më të shkurtër dhe më pak të sjellshme.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "E çuditshme është se askush nuk fyhet kur e quajnë të urtë. Njeriu skuqet nga kënaqësia. Nuk e dëgjon dot pjesën e fshehur të komplimentit, atë që pëshpërit poshtë fjalës: të duam sepse nuk na kushton asgjë.",
+   "page": 14
+  },
+  {
+   "kind": "section",
+   "text": "Sëpata dhe lima",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Po të duash ta thyesh një njeri me një goditje, të duhet forcë dhe rrezikon. Goditja e hapur e zgjon trupin. Njeriu ngrihet, bërtet, ikën, kafshon. Edhe më i buti prej nesh ka diku brenda një kafshë të vjetër që nuk e duron dorën mbi qafë.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Mekanizmi që prodhon njerëz të urtë e di këtë më mirë se çdo psikolog. Ndaj nuk përdor sëpatën. Përdor limën.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Lima nuk dhemb. Sot të kërkohet të mos thuash asgjë për një faturë. Nesër të kërkohet të qeshësh në mbledhje me shakanë e drejtorit, atë që e bëri edhe javën e kaluar, dhe të qeshësh pak më shumë se herën e parë, që të mos duket se e ke dëgjuar. Pas një muaji të kërkohet të firmosësh procesverbalin e një takimi ku nuk ke qenë. Asnjë nga këto nuk duket thyerje. Secila vjen e veshur me rrobën e maturisë, dhe secila ka gati pyetjen e saj ngushëlluese: çfarë të bëj unë i vetëm? A do ta rregulloj unë këtë vend?",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "E thua në trotuar, duke u kthyer në shtëpi, dhe këmbët vazhdojnë të ecin, dhe dritat e dyqaneve ndizen një nga një, dhe gjithçka duket në rregull. Vetëm pas disa vitesh, kur përpiqesh të ngresh shpinën për të arritur diçka në raftin e lartë, vë re se diçka është limuar aty ku nuk e kishe parë kurrë.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Te Metamorfoza e Kafkës, Gregor Zamza zgjohet një mëngjes i shndërruar në kandërr. Çdo lexues e kujton këtë fjali. Pak e kujtojnë se ç'mendon Gregori menjëherë pas saj. Jo trupin e tij të ri, jo këmbët e panumërta që i dridhen para syve. Mendon se ka humbur trenin e orës pesë. Llogarit nëse mund ta kapë të shtatës. Dhe kur prokuristi i firmës troket në derë për të pyetur pse nuk ka ardhur, Gregori, kandërr e plotë, përpiqet t'i shpjegojë përmes derës se po vjen menjëherë, se nuk ka ndodhur asgjë, se është vetëm një shqetësim i vogël, se nuk ka nevojë për bujë.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Ky është tmerri i vërtetë i asaj novele dhe ai nuk ka të bëjë me insektet. Njeriu mund të humbasë trupin, zërin, emrin, dhe shqetësimi i fundit që i mbetet është të mos zemërojë shefin.",
+   "page": 16
+  },
+  {
+   "kind": "section",
+   "text": "Qyteti me perde",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Pas pesë a dhjetë vitesh limë, sistemi nuk ka nevojë as të flasë. Njeriu ka mësuar ta nuhasë erën para se të hapet dera. E di kur qeshet dhe kur rrihet serioz. E di në cilin çast të mbledhjes duhet të shkruajë diçka në fletore, që të duket i zënë. E di se fjala parim është gjë e shtrenjtë, dhe se njerëzit me kredi në bankë nuk blejnë gjëra të shtrenjta.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Në kronikat e qyteteve të mbyllura që Kadareja i ngriti në gur, ka net kur dëgjohen hapa të rëndë mbi kalldrëm, kur një derë troket dhe një tjetër nuk hapet më. Në mëngjes qepenat ngrihen në orën e zakonshme, gratë dalin në pazar, dikush fshin pragun e dyqanit me ujë, dhe askush nuk ka parë gjë. Perdet kanë qenë të ulura.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Qytetari ideal i atij qyteti nuk ka nevojë të jetë as spiun, as hero. I mjafton të ketë perde. Ai paguan dritat, nuk përzihet, nuk e ngacmon ujkun dhe beson me sinqeritet se ujku do të kalojë para portës së tij pa trokitur. Ujku nuk ka asgjë kundër tij. Thjesht e lë për në fund, sepse atje nuk e pret askush me sëpatë. Kur të parin që foli e kanë thyer, të dytin e kanë izoluar dhe i treti ka marrë avionin, njeriu me perde zbulon se ka mbetur vetëm në një shesh ku nuk ka më askënd që do ta mbrojë, sepse të gjithë ata që mund ta mbronin ishin pikërisht ata që ai nuk i mbrojti.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Ka një emër të saktë për atë që bëhet njeriu në fund të kësaj rruge. Mobilje zyre. E dobishme, e heshtur, e lehtë për t'u zhvendosur sa herë vjen pronar i ri. Karrigia nuk ankohet kur ulet mbi të dikush që nuk e meriton. Tavolina nuk dridhet kur mbi të firmoset një gënjeshtër. Dollapi nuk skuqet për letrat që fsheh në sirtar. Çdo pushtet i kalbur, nga zyra e vogël e lagjes deri te salla e madhe me flamuj, ka të njëjtën ëndërr: të sundojë mbi orendi që marrin frymë.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Por orenditë kanë një problem. Nuk e durojnë dot njeriun që nuk pranon të bëhet orendi. Kur në një dhomë të gjithë kanë rënë dakord të mos shohin, ai që sheh nuk duket shpëtimtar. Duket i pasjellshëm. Njerëzit e përkulur nuk e urrejnë atë që i përkul; me të kanë gjetur një gjuhë, një orar, një mënyrë për të jetuar. Ata urrejnë njeriun që rri drejt pranë tyre, sepse ai, pa thënë asnjë fjalë, u kujton se dorëzimi kishte qenë një zgjedhje.",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Atë të diel Vera, nëna e Andit, nuk foli. Kur burrat ikën në ballkon për të pirë duhan, ajo mblodhi filxhanët, i shpëlau dhe i vuri përmbys mbi peshqir. Pastaj, me një leckë të lagur, u kthye te tavolina e dhomës dhe e fërkoi gjatë rrethin e kafesë në mbulesë, me një këmbëngulje që nuk i përshtatej njollës.",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Ajo e dinte më mirë se të gjithë në atë dhomë sa kushton një firmë që nuk vihet. Por kjo është një histori që nuk e kishte treguar ende, as të birit, as vetes.",
+   "page": 17
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli II",
+   "page": 18
+  },
+  {
+   "kind": "chapter",
+   "text": "Edukata e frikës: nga tryeza e shtëpisë te banka e auditorit",
+   "page": 18
+  },
+  {
+   "kind": "quote",
+   "text": "\"Kur frika mbillet në shtëpi si dashuri dhe vuloset në universitet si diplomë, pushteti nuk ka nevojë për burgje. I mjaftojnë korridoret.\"",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Thyerja nuk nis në derën e ministrisë. Nis shumë më afër, në vendin që e quajmë më të sigurtin në botë, aty ku ka erë buke dhe ku mbulesa e tavolinës ka njollat e të gjitha darkave tona.",
+   "page": 18
+  },
+  {
+   "kind": "section",
+   "text": "Mbreti i tryezës së darkës",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Ka një paradoks që e njohim të gjithë dhe që rrallë e themi me zë. I njëjti burrë që kthehet nga puna me fytyrën e nxirë sepse shefi i ka folur keq përpara të tjerëve, që shan qeverinë në darkë dhe ankohet se në këtë vend nuk dëgjohet fjala e njeriut të ndershëm, ulet në krye të tryezës dhe nuk duron asnjë fjalë kundër. Fëmija që pyet quhet i pafytyrë. Gruaja që mendon ndryshe quhet grindavece. Formula është e vjetër dhe kalon nga goja në gojë si gjë e shenjtë: babait nuk i kthehet fjala.",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Klamansi, personazhi i Kamysë që rrëfehet nëpër baret e Amsterdamit para të huajve që nuk ia kanë kërkuar, e thotë këtë me atë cinizmin e tij të sjellshëm: secili ka nevojë për skllevër ashtu si ka nevojë për ajër të pastër. Ai që nuk komandon askënd jashtë, gjen gjithmonë dikë brenda. Edhe i fundit në shkallët e zyrës ka në shtëpi dikë mbi të cilin mund ta ngrejë zërin pa pasur frikë se do t'ia kthejnë.",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Te Andi kjo ishte më e butë, dhe ndaj më e fortë. Petriti nuk ngrinte dorë dhe rrallë ngrinte zërin. Bënte diçka më efikase: e mbyllte bisedën me një fjali që nuk kishte përgjigje. \"Ha bukën.\" \"Mos u merr me të tjerët.\" \"Ti shiko punën tënde.\" Nuk dukeshin si urdhra. Dukeshin si këshilla. Dhe një fëmijë nuk ka asnjë mbrojtje kundër këshillave të dhëna me dashuri, sepse për t'u mbrojtur do t'i duhej të dyshonte te dashuria, dhe këtë asnjë fëmijë nuk e bën dot pa u shkatërruar pak.",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Andi e mbante mend një darkë kur ishte në klasë të tretë. Jo të gjithë darkën, vetëm disa copa, siç mbahen mend gjërat që na kanë ndryshuar: pjata me makarona, drita e verdhë e llambës sipër tavolinës, dhe ndjesia, e saktë si një dhimbje dhëmbi, se kishte zbuluar një gabim në botë. Mësuesja i kishte vënë dhjetë në matematikë djalit të një njeriu me pushtet në qytet, i cili nuk e dinte tabelën e shumëzimit përtej pesës. Andi e kishte parë me sytë e tij fletën e provimit. Kishte pritur gjithë ditën për ta treguar në shtëpi, me atë besimin e fëmijës se të rriturit, kur e marrin vesh një gabim, e rregullojnë.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "E tregoi. Babai i tha të hante bukën. Nëna i hodhi edhe pak makarona në pjatë, edhe pse ai nuk kishte kërkuar. Kjo e dyta i mbeti në mendje më shumë se e para. Nëna nuk tha asgjë, por i dha më shumë për të ngrënë, sikur padrejtësia të ishte një uri që mund të shuhej.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Gabimi mbeti në botë. Andi mësoi diçka më të rëndësishme se tabela e shumëzimit: se padrejtësia është si shiu. Nuk e ndalon dot. Mund të hapësh vetëm çadrën dhe të ecësh pak më shpejt.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Kur ky fëmijë mbush njëzet e pesë vjeç, nuk i duhet asnjë diktator nga jashtë. E ka të vetin, të qepur brenda xhaketës, me zërin e ngrohtë të babait.",
+   "page": 19
+  },
+  {
+   "kind": "section",
+   "text": "Vajza e urtë",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Për djemtë, fjala do të thotë: mos bëj zhurmë jashtë. Për vajzat, do të thotë diçka më të plotë. Mos bëj zhurmë fare.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Vajzën e urtë e njohim që në fëmijëri. Është ajo që del me tabaka kur vijnë mysafirët, që e mban tabakanë drejt që të mos derdhet kafeja, që e lë filxhanin në tavolinë me dorën e majtë nën të djathtën, që nuk ulet derisa nuk i thonë ulu, dhe kur i thonë, ulet në cep të divanit, me gjunjët bashkë. Gratë e lagjes e shikojnë dhe i thonë nënës, me atë tonin e vlerësimit që ka diçka prej tregu: sa e urtë që është. Vajza skuqet. Ka marrë notën e parë të jetës së saj, dhe nota i është dhënë për heshtjen.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj vjen nusja e urtë, që nuk ia kthen fjalën vjehrrës, që e mbaron darkën e fundit dhe çohet e para, që di ta mbajë zërin aq të ulët sa të mos e dëgjojë njeri në dhomën tjetër kur qan. Pastaj vjen gruaja e urtë, që i duron të gjitha për hir të fëmijëve, dhe që, kur i vdes burri, lavdërohet në varrim se nuk ishte ankuar kurrë.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Këtë lloj urtësie e mësojnë vajzat jo me fjalë, por me trup. Me mënyrën si mbajnë gjunjët, si e mbajnë tabakanë, si e mbajnë frymën kur në dhomë ngrihet zëri i një burri. Dhe trupi e mban mend më gjatë se mendja.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Vera kishte qenë vajzë e urtë. E kishte mbajtur tabakanë drejt për vite të tëra në shtëpinë e prindërve, në një qytet të vogël ku gratë e lagjes e matnin vajzën nga mënyra si ulej. Askush që e njihte atëherë nuk do ta kishte menduar se pikërisht ajo, njëzet vjet më vonë, do të ishte e vetmja në një ndërmarrje të tërë që do ta vinte stilolapsin mbi tavolinë dhe nuk do ta merrte më.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Por kjo histori i takon kapitullit të fundit.",
+   "page": 20
+  },
+  {
+   "kind": "section",
+   "text": "Libri në najlon",
+   "page": 20
+  },
+  {
+   "kind": "quote",
+   "text": "Në raftin e dhomës së Andit, mes dy fjalorëve të vjetër dhe një modeli anijeje që nuk e kishte mbaruar kurrë së ngjituri, rrinte ende një libër i mbështjellë me najlon. \"Bazat e Kontabilitetit Financiar.\" Emri i autorit ishte po ai i profesorit që e jepte lëndën. Çmimi, i shkruar me laps në kopertinë: dy mijë e pesëqind lekë.",
+   "page": 20
+  },
+  {
+   "kind": "quote",
+   "text": "Në vitin e dytë, Andi kishte vendosur ta mësonte lëndën nga shënimet dhe nga dy libra të huaj që i kishte gjetur në bibliotekë, me faqe të zverdhura dhe me vula të vjetra. Kishte ndenjur tri javë mbi ta, natën, me llambën e tavolinës të kthyer nga muri që të mos zgjonte të motrën. Në provim mori pesë. Shoku i bankës, që nuk e kishte hapur asnjë libër, mori tetë. Kishte blerë librin e profesorit në kioskun përballë fakultetit, ku shitësi mbante një listë emrash në një fletore me spirale dhe e mbyllte fletoren sapo afrohej dikush që nuk e njihte.",
+   "page": 20
+  },
+  {
+   "kind": "quote",
+   "text": "Për sesionin e dytë, Andi e bleu librin. Shitësi i kërkoi emrin. Andi ia tha. Shitësi e shkroi ngadalë, duke i lëvizur buzët, dhe Andit iu duk sikur po e shkruante në një regjistër shumë më të madh se ajo fletore.",
+   "page": 21
+  },
+  {
+   "kind": "quote",
+   "text": "Mori shtatë.",
+   "page": 21
+  },
+  {
+   "kind": "quote",
+   "text": "Libri nuk u hap kurrë. Najloni ishte zverdhur pak në qoshe, aty ku e kishte zënë dielli i pasdites për katër vjet. Ndonjëherë, kur kërkonte diçka tjetër në raft, gishtat i preknin atë sipërfaqe të lëmuar dhe ai e tërhiqte dorën shpejt, si nga diçka e nxehtë. Nuk e kishte hedhur. Nuk e dinte pse. Ndoshta sepse ta hidhte do të thoshte të pranonte se e kishte blerë.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "Atë që e nis tryeza e shtëpisë, e mbaron auditori.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "Në një shoqëri të shëndetshme, universiteti është vendi ku mëson të dyshosh. Studenti i mirë është ai që e ngatërron profesorin me një pyetje të cilës ai nuk i ka gati përgjigjen. Te ne, shumë auditorë janë kthyer në salla pritjeje, ku të rinjtë ulen katër vjet në radhë për të marrë një copë karton. Ai që ngre dorën për të kundërshtuar një tezë të vjetëruar quhet i bezdisshëm, dhe emri i tij mbahet mend në sesion.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "Por mësimi më i rëndë i universitetit nuk jepet në leksion. Jepet në kioskun përballë, në zyrën e sekretarisë, në telefonatën e një daje. Është çasti kur një i ri që ka ndenjur net të tëra mbi libra sheh se nota nuk ka lidhje me librat. Diçka këputet atëherë brenda tij, diçka e hollë si fije peri: besimi se përpjekja ka lidhje me rezultatin. Pa atë fije, gjithë jeta e mëvonshme bëhet llogari. Sa kushton. Kë njeh. Ku paguhet.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "Andi mësoi shpejt. Dhe ajo që mësoi më mirë nga të gjitha ishte se rregullat i ka shkruar dikush që nuk ka ndër mend t'i zbatojë.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Universitetet tona nuk prodhojnë injorantë. Kjo do të ishte e lehtë për t'u rregulluar. Prodhojnë cinikë të diplomuar, njerëz që dalin në tregun e punës të bindur se puna e ndershme është vetëm një nga mënyrat për të marrë atë që do, dhe as më e shpejta, as më e zgjuara.",
+   "page": 22
+  },
+  {
+   "kind": "section",
+   "text": "Mbledhja e parë",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Në javën e tretë të punës, Andi u thirr në mbledhje për planin e furnizimit të vitit të ardhshëm. Drejtori e paraqiti në ekran me tabela me ngjyra, me shigjeta jeshile që ngjiteshin lart. Andi pa që shifrat e magazinës ishin marrë nga viti i kaluar, pa llogaritur dy klientët e mëdhenj që ishin larguar në pranverë. Plani ishte i fryrë me rreth një të tretën.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "E pa dhe e dinte që e kishte parë mirë. Dhe pikërisht ky ishte problemi, sepse po ta kishte parë keq, do t'i ishte dukur më e lehtë të fliste.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Ngriti dorën. Zëri i doli më i hollë nga ç'e donte. E tha me numra, pa asnjë fjalë të tepërt, dhe ndërsa fliste dëgjonte veten si nga jashtë, si të dëgjonte një të huaj që po bënte diçka të guximshme dhe paksa qesharake.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Në sallë ra ajo heshtja që e njeh kushdo që ka punuar një ditë në këtë vend. Kolegët ulën sytë mbi fletore. Një stilolaps u rrotullua mes dy gishtave dhe u ndal. Dikush u kollit. Drejtori buzëqeshi, me atë buzëqeshjen që nuk arrin te sytë, dhe tha: \"Je i ri ti, do mësosh.\" Pastaj vazhdoi me tabelën tjetër, ku shigjetat jeshile ngjiteshin edhe më lart.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Në pushimin e kafesë, Elona nga financa, që punonte aty prej gjashtë vjetësh, iu afrua te makineta. Shtypi butonin për kafe pa sheqer dhe, ndërsa makineta zhurmonte, tha me zë të ulët, pa e kthyer kokën:",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "\"Ke të drejtë.\"",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Andi priti.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "\"Por mos e bëj më përpara të gjithëve.\"",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Kafeja mbaroi së rrjedhuri. Ajo e mori filxhanin plastik me dy gishta, sepse ishte i nxehtë, dhe u largua.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Frikacake s'mund ta quaje. Ishte njeriu më i aftë në atë kat, dhe Andi do ta kuptonte këtë më vonë. Thjesht e kishte mësuar mësimin para tij. Nuk po i thoshte të heshtte. Po i tregonte ku mund të fliste: në korridor, me zë të ulët, pranë makinetës së kafesë, aty ku e vërteta nuk dëmton askënd sepse nuk e dëgjon askush që vendos.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Ky është seleksionimi që ka pllakosur zyrat tona. Njerëzit me shtyllë kurrizore nuk dëbohen. Lodhen. Flasin me muret dy, tri, pesë herë, pastaj ose mësojnë të flasin pranë makinetës, ose ikin. Kush ikën në një firmë tjetër, kush në Mynih. Në karrige mbeten ata që e kanë kaluar me dhjetë provimin e zbutjes, njerëzit që thonë \"keni plotësisht të drejtë\" edhe kur anija u afrohet shkëmbinjve, dhe që e masin një ditë të mirë me sa herë e kanë bërë shefin të ndihet i zgjuar.",
+   "page": 23
+  },
+  {
+   "kind": "section",
+   "text": "Polici me turne",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Faza e fundit është më e përsosura, sepse nuk ka më nevojë për askënd.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Në fillim hesht sepse ke frikë nga dikush: nga babai, nga profesori, nga drejtori. Frika ka një fytyrë dhe një adresë. Pastaj, pa e vënë re, fytyra hyn brenda. Orwell-i e përshkroi këtë te 1984 dhe i dha një emër: krimi i mendimit. Policia e Mendimit nuk ka nevojë të të ndjekë kur ke mësuar ta ndjekësh vetë veten.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Ti e njeh këtë polic. Punon me turne të plota dhe nuk merr pushim. Para se të shkruash diçka në rrjet, ai të kujton se drejtori i kushëririt tënd i lexon të gjitha. Para se të mbrosh një koleg të goditur padrejtësisht, ai të pyet nëse e njeh mirë atë koleg, dhe nëse ia vlen, dhe nëse ai do të të kishte mbrojtur ty. Para se të thuash një fjali të sinqertë në një darkë, ai e fshin tri herë, derisa mbetet vetëm një frazë që nuk lëndon askënd dhe që askush nuk do ta mbajë mend.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj ndodh gjëja më e çuditshme. Frika pushon së qeni frikë. Merr një emër tjetër. Quhet pjekuri. Ose, kur njeriu është në humor të mirë, \"e njoh unë këtë vend\". Njeriu fillon të krenohet me policin e tij, si me një qen roje që e ka stërvitur vetë.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Të hënën pas asaj të diele, Andi shkroi në grupin e zyrës një mesazh të gjatë për faturën e firmës së mbyllur. E lexoi dy herë. Ndreqi një presje. E lexoi përsëri. Kursori pulsonte në fund të fjalisë së fundit, një vijë e hollë që ndizej e fikej, ndizej e fikej, me një durim që i dukej pothuajse tallës.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj e fshiu, shkronjë pas shkronje, nga fundi te fillimi, duke e mbajtur gishtin mbi butonin derisa fjalitë u tërhoqën si ujë në rërë, dhe shkroi: \"Mirëmëngjes të gjithëve.\"",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Tre kolegë i kthyen një emoji me diell.",
+   "page": 24
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli III",
+   "page": 25
+  },
+  {
+   "kind": "chapter",
+   "text": "Korridori i spitalit dhe qelia e ulët",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "\"Kur të gjithë jetojnë gërmuq, askush nuk pranon se është i përkulur. Secili betohet se rri drejt dhe se fajin e ka tavani.\"",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "Ora gjashtë e gjysmë e mëngjesit, në korridorin e repartit të kardiologjisë. Drita e neonit kishte një dridhje të lehtë, si një nerv i lodhur, dhe pllakat e dyshemesë ishin ende të lagura nga lecka e pastrueses, e cila tani ecte mbrapsht drejt fundit të korridorit duke e tërhequr kovën pas vetes me një zhurmë rrotash të vogla. Ajri mbante erë klori dhe kafeje të mbetur nga turni i natës.",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "Gjyshja ishte brenda që prej mesnate. Petriti rrinte në këmbë pranë derës, me xhaketën e palosur mbi krah dhe me një fletë analizash në dorë. Ishte rruar në pesë të mëngjesit, në banjën e shtëpisë, me atë kujdes që rruhen burrat e asaj moshe kur shkojnë diku ku duhet të duken të respektueshëm. Andi ishte ulur në stolin përballë, me telefonin në dorë, pa e shikuar.",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "Në xhepin e brendshëm të xhaketës, babai kishte një pesëmijëshe të palosur katërsh.",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "Petriti e kishte palosur në kuzhinë, në pesë e njëzet, ndërsa uji i kafesë ziente. E kishte palosur një herë më dysh, pastaj edhe një herë, dhe e kishte shtypur palën me thua, që të mos hapej. Pastaj kishte menduar nëse duhej të ishte një apo dy. Një i dukej pak. Dy i dukej sikur po e blinte. Kishte mbetur te një, dhe tani, në korridor, i dukej sikur kishte gabuar, sikur e gjithë jeta e nënës së tij varej nga ajo zgjedhje e bërë në kuzhinë mbi tenxheren e kafesë.",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "Ai nuk e mendonte këtë me fjalë. Me fjalë mendonte gjëra të tjera: sa pllaka kishte nga dera deri te dritarja, njëzet e tetë, pse e kishin lyer murin me atë ngjyrë jeshile të zbehtë që të kujtonte supën, nëse shoferi i autobusit të orës nëntë do ta priste po të vonohej. Por dora e tij e dinte. Çdo pesë minuta shkonte vetë te xhepi i brendshëm, e prekte kartëmonedhën nga jashtë me majat e gishtave, dhe kthehej. Andi e numëroi. Tetë herë në dyzet minuta.",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "Petriti kishte punuar tridhjetë vjet në port. Kishte ngarkuar dhe shkarkuar anije me çimento, me drithë, me makina të përdorura nga Italia. Kishte paguar çdo muaj sigurimet, edhe në vitet kur paga vinte me tre muaj vonesë. Kishte një krenari të qetë që Andi e kishte njohur gjithë jetën dhe që nuk e kishte thënë kurrë me zë: nuk i kishte shtrirë dorë askujt.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Në orën shtatë e njëzet u hap dera e zyrës. Doli mjeku, me sytë e skuqur nga nata, duke shkruar diçka në telefon me gishtin e madh.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Andi pa se si babai i tij u bë më i vogël. Ndodhi brenda tri sekondave dhe ishte gjëja më e tmerrshme që kishte parë ndonjëherë, më e tmerrshme se gjyshja me tubin e oksigjenit në hundë. Supet i ranë përpara. Koka u ul një pëllëmbë. Zëri i doli në pëshpëritje, një zë që Andi nuk ia kishte dëgjuar kurrë.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "\"Doktor, më falni. Nëna ime, në shtratin e katërt...\"",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Dora shkoi te xhepi i brendshëm pa e pyetur.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Andi uli sytë te telefoni. Ekrani ishte i fikur. Pa në të reflektimin e vet, të errët, dhe pas tij, të vogla, dy figura në korridor, njëra e bardhë dhe njëra e përkulur.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Kur mjeku u largua, babai e palosi sërish xhaketën mbi krah. Me shumë kujdes, duke i drejtuar mëngët njërën pas tjetrës, duke ia shkundur një pe të bardhë jakës, sikur ajo të ishte e vetmja gjë në atë korridor që mund të vihej ende në rregull.",
+   "page": 26
+  },
+  {
+   "kind": "section",
+   "text": "Aty ku mbarojnë mburojat",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Në zyrë mund të bësh sikur nuk e sheh. Në kafene mund të qeshësh me të. Në zgjedhje mund të mos shkosh fare. Njeriu ka mijëra mënyra për ta mbajtur padrejtësinë në një distancë të sigurt, me ironi, me filozofi, me një \"kështu është ky vend\" të thënë me buzëqeshje dhe me filxhanin në dorë.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Te dera e spitalit të gjitha këto mbarojnë. Atje vjen pa asnjë mburojë. Ke vetëm trupin e dikujt që do, dhe një frikë që nuk lë vend për asnjë mendim tjetër. Pikërisht atje sistemi korr fitoren e tij më të plotë, dhe e korr pa asnjë mund. Nuk ka nevojë të të detyrojë. Ke ardhur vetë, me paratë e palosura që në shtëpi, dhe pas pak do t'i thuash \"faleminderit, doktor, zoti ta shpërbleftë\" njeriut të cilit sapo ia ke dhënë.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Petriti nuk ishte i korruptuar. Duhet ta kuptojmë mirë këtë, sepse përndryshe nuk kuptojmë asgjë. Ishte një njeri i ndershëm që kishte kuptuar se ndershmëria e tij nuk e mbronte nënën. Dhe kur ndershmëria nuk të mbron më atë që do, ajo bëhet diçka që e mban vetëm për veten, një stoli, si ora e babait që nuk e vë kurrë në dorë. Asnjë bir nuk e vendos stolinë e vet mbi zemrën e nënës.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Por ndodhi edhe diçka tjetër në ato tri sekonda, diçka që Petriti nuk do ta kuptonte kurrë plotësisht dhe Andi do ta kuptonte vetëm pas shumë vitesh. Shteti nuk i kishte marrë vetëm paratë. E kishte bërë bashkëfajtor. Tani edhe Petriti kishte një sekret. Tani edhe ai, kur të flitej në darkë për korrupsionin në spitale, do ta ulte zërin pak, do të shikonte pjatën, do të thoshte \"ashtu është\" dhe do të ndërronte temë. Një sistem nuk mbijeton sepse ka shumë njerëz të këqij. Mbijeton sepse arrin ta bëjë çdo njeri të mirë të ketë diçka për të fshehur.",
+   "page": 27
+  },
+  {
+   "kind": "section",
+   "text": "Keqndenja",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Te Rënia, Kamyja përshkruan një qeli të Mesjetës që quhej keqndenja. Nuk kishte zinxhirë dhe as vegla torture. Kishte vetëm përmasa. Tavani ishte aq i ulët sa i burgosuri nuk mund të qëndronte drejt, dhe dyshemeja aq e ngushtë sa nuk mund të shtrihej. Ai jetonte në pozicionin e ndërmjetëm, gjysmë i përkulur, ditë pas dite. Nuk e torturonte askush. E torturonte arkitektura.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Klamansi thotë se nga ngurtësia e trupit të vet i dënuari mësonte çdo ditë se ishte fajtor, dhe se pafajësia nuk ishte gjë tjetër veçse mundësia për t'u shtriqur. Me kohë, shtrembërimi i bëhej natyrë.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Ne kemi ndërtuar një keqndenje me përmasat e një vendi. Paga mjafton për të mos vdekur dhe jo për të jetuar. Ligji zbatohet aq sa të frikësojë të dobëtin, por jo aq sa ta mbrojë. Spitali është i hapur, por dera e tij hapet më lehtë me një pesëmijëshe. Asgjë aq e keqe sa të të ngrejë në këmbë, asgjë aq e mirë sa të të lejojë të rrish drejt. Do ta kishte zili çdo arkitekt mesjetar.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Në atë lartësi të mesme, njeriu mëson të ecë pjerrtas. Ul supet në sportel. Ul zërin para mjekut. Ul sytë para të fortit të lagjes. Ul pritshmëritë për jetën e vet, një milimetër në vit, derisa kruspullosjen e quan normalitet dhe atë që rri drejt e quan të pazhvilluar, ose të huaj, ose, më e keqja, të pasjellshëm.",
+   "page": 28
+  },
+  {
+   "kind": "section",
+   "text": "Pakti i të përkulurve",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Brenda qelisë së ulët lind një lloj miqësie e çuditshme. Njerëzit që kanë bërë kompromise të vogla e njohin njëri-tjetrin me një shikim, si anëtarët e një shoqate që nuk ka statut. Mes tyre lidhet një marrëveshje e pashkruar: unë nuk ta përmend zarfin tënd, ti mos ma përmend telefonatën time. Askush nuk e thotë me zë. Nuk ka nevojë.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Faji kështu bluhet imët dhe shpërndahet mbi supet e të gjithëve, aq imët sa nuk rëndon mbi askënd. E keqja nuk zhduket. Bëhet pluhur, dhe pluhuri nuk ka adresë.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Ky pakt ka vetëm një armik, dhe nuk e gjen as në shtet, as në polici, as te gazetarët. E gjen te kolegu që nuk pranon. Mjeku që e kthen kartëmonedhën në xhepin e të afërmit i bën kolegët e korridorit të duken grabitqarë, pa thënë asnjë fjalë. Nëpunësi që nuk firmos e bën shefin të duket ai që është. Ndaj turma nuk e admiron njeriun e drejtë. Dyshon tek ai. \"Ky do të bëjë si i ndershëm,\" thonë, dhe presin. Presin me një durim të çuditshëm ditën kur halli i parë do ta ulë edhe atë në gjunjë, sepse vetëm atëherë do të mund të marrin frymë të qetë.",
+   "page": 28
+  },
+  {
+   "kind": "section",
+   "text": "Turpi si nerv",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "Ka një prag në këtë rrugë dhe kush e kalon rrallë kthehet. Nuk është dita e kompromisit të parë. Kompromisin e parë e bën pothuajse çdokush, nga halli, nga lodhja, nga dashuria si Petriti. Pragu është dita kur pushon së ndieri turp.",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "Turpi është dhimbja e një nervi që ende funksionon. Sa kohë që dora të dridhet dhe fytyra të nxehet kur ul kokën, trupi yt ende e kujton si ishte të rrije drejt. Është i lënduar, por është gjallë. Dita e rrezikshme është ajo kur fillon të qeshësh. Kur thua me një lloj krenarie \"budalla është ai që nuk përfiton\". Atëherë qelia nuk ka më nevojë për dry. I burgosuri e mbyll derën nga brenda dhe e quan shtëpi.",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "Në makinë, rrugës për në shtëpi, babai nuk foli deri te semafori i dytë. Radioja ishte e fikur. Fshirëset e xhamit lëviznin edhe pse kishte pushuar shiu, dhe asnjëri nuk u kujtua t'i ndalte. Pastaj, me sytë nga rruga, tha:",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "\"Mos i thuaj nënës sate sa i dhashë.\"",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "\"Jo.\"",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "Semafori u bë jeshil. Makina pas tyre i bëri një herë me bori. Babai nuk lëvizi menjëherë. Andi shikoi duart e tij mbi timon, nyjet e bardha të gishtave, dhe atë pikë të vogël të kuqe në faqe ku ishte prerë pak me brisk në mëngjes.",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj makina u nis. Babai i tij kishte turp. Nervi ishte ende gjallë.",
+   "page": 29
+  },
+  {
+   "kind": "kicker",
+   "text": "Pjesa e dytë",
+   "page": 31
+  },
+  {
+   "kind": "chapter",
+   "text": "KATEDRALJA E LETRËS DHE TREGU I ERRËSIRËS",
+   "page": 31
+  },
+  {
+   "kind": "quote",
+   "text": "Mbi ligjet e shkruara me germa të arta për sytë e botës, zarfin që rrëshqet mbi xhamin e tavolinës dhe karriget e shtetit që shiten me lista votash.",
+   "page": 31
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli IV",
+   "page": 32
+  },
+  {
+   "kind": "chapter",
+   "text": "Ligjet e bukura dhe zarfi poshtë tavolinës",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "\"Një pasuri e ndërtuar mbi pensionin e vjedhur të punëtorit quhet kapital vetëm në letër. Në të vërtetë është borxh, dhe borxhi ka afat.\"",
+   "page": 32
+  },
+  {
+   "kind": "p",
+   "text": "Po të vinte dikush që nuk e njeh këtë vend dhe të rrinte një muaj të tërë në një zyrë tonën, duke vëzhguar pa kuptuar, do të shihte në fillim të çdo muaji një ritual të çuditshëm.",
+   "page": 32
+  },
+  {
+   "kind": "p",
+   "text": "Do të shihte njerëz që hyjnë një nga një në një dhomë, si për rrëfim. Do të shihte se brenda u jepet një letër e bardhë e palosur, pa asnjë shkrim mbi të. Do të shihte se ata që e marrin nuk e hapin aty, por e fusin në xhepin që kanë më afër zemrës, dhe se e bëjnë këtë me një lëvizje të shpejtë e të turpshme, si ai që fsheh një letër dashurie. Do të shihte se, pasi dalin, nuk flasin me njëri- tjetrin për atë që ka ndodhur brenda, edhe pse të gjithë kanë qenë në të njëjtën dhomë dhe kanë marrë të njëjtën letër. Dhe do të shihte, gjëja më e çuditshme nga të gjitha, se ata që e marrin letrën falënderojnë atë që ua jep, ndërsa ai që ua jep duket i lodhur e pak i fyer, si dikush që bën gjithmonë mirë dhe nuk vlerësohet sa duhet.",
+   "page": 32
+  },
+  {
+   "kind": "p",
+   "text": "Vizitori ynë do të mendonte se ka parë një ceremoni fetare. Dhe nuk do të gabonte shumë.",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "Data pesë shtator, ora katër e gjysmë pasdite. Katin e tretë e kishin rinovuar verën e kaluar dhe zyra e pronarit ende mbante erë boje të freskët. Tavolina ishte prej xhami të zi dhe pasqyronte tavanin, ndaj kur uleshe përballë dukej sikur rrije buzë një pusi.",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "Zoti Ilir ishte një burrë i shëndoshë, i qeshur, me një orë të rëndë në kyç që e rregullonte shpesh, jo sepse i rrëshqiste, por sepse i pëlqente ta prekte. Ditën e parë ia kishte dhënë dorën Andit me të dyja duart dhe i kishte thënë \"këtu jemi familje\". Tani nxori nga sirtari një zarf të bardhë, pa emër, pa vulë, dhe e shtyu mbi xham me dy gishta, ngadalë, si një gur shahu që e di se fiton.",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "\"Punove mirë këtë muaj. Në bankë të kaloi minimalja, siç ramë dakord. Këto të tjerat po t'i jap në dorë. Ç'ta bëjmë t'ia japim shtetit, që t'i hanë ata atje lart? Më mirë në xhepin tënd.\"",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Andi e shikoi zarfin.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Ishte më i trashë nga ç'e kishte menduar. Ky ishte mendimi i parë, dhe iu duk i turpshëm sapo e mendoi. Mendimi i dytë erdhi menjëherë pas tij, i mësuar, me zërin e profesorit të së drejtës së punës: kontributet, pensioni, kredia, pagesa e paaftësisë, neni sa e sa. E kishte marrë nëntë atë provim. Pa blerë asnjë libër. Mendimi i tretë ishte se duhej të thoshte diçka tani, menjëherë, para se dora... dhe këtu mendimi u ndërpre, sepse pa se dora e tij ishte tashmë mbi xham, pranë zarfit, me gishtat që preknin cepin e letrës, dhe nuk e mbante mend kur e kishte zgjatur.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Pa reflektimin e dorës së vet në xhamin e zi, poshtë, sikur një dorë tjetër po ngjitej nga pusi për ta takuar.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Në korridor, që në mëngjes, kishte parë dy djem me dosje në dorë që prisnin për intervistë. Njëri kishte veshur një kostum që i rrinte pak i madh në supe.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "E mori zarfin. E futi në xhepin e brendshëm të xhaketës, në të njëjtin vend ku babai i tij do të fuste një pesëmijëshe të palosur katërsh pak më shumë se një muaj më vonë, në korridorin e një spitali.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "\"Faleminderit, shef.\"",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Zoti Ilir buzëqeshi dhe e rregulloi orën.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Në shtëpi Andi e futi zarfin në sirtarin e tavolinës, nën fletoret e vjetra të universitetit. Atë të diel të tetorit, kur babai i tha \"merr rrogën dhe mbyll gojën\", Andi mendoi vetëm për atë sirtar. Rrogën e kishte marrë tashmë. Gjysma e saj nuk ekzistonte askund.",
+   "page": 33
+  },
+  {
+   "kind": "section",
+   "text": "Atlasi me dy bilance",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Në peizazhin tonë ekonomik ekziston një figurë që do të meritonte më shumë një antropolog sesa një inspektor tatimor: pronari që e mban shtetin mbi supe.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "E keni dëgjuar në televizor, në dhomat e tregtisë, në dasma. Flet me zë të rëndë, si njeri që ka parë shumë. Taksat e mbysin. Burokracia e lodh. Të rinjtë nuk duan më të punojnë. Ai, megjithatë, vazhdon, sepse ka dhjetëra familje që hanë bukë prej tij. Ka diçka prej Atlasi në mënyrën si i ul supet kur flet, sikur bota t'i rëndonte pikërisht aty, mes qafës dhe shpatullave.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj mbyllet dera e zyrës dhe Atlasi hap sirtarin e dytë.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Bilanci i parë është vepër letrare, dhe e themi këtë pa ironi: ka kërkuar mjeshtëri. Kontabilistë të mirë kanë punuar mbi të javë të tëra që firma të duket e rregullt dhe e lodhur, me një fitim të vogël e të ndershëm, me çdo shpenzim të justifikuar deri në qindarkë. Është shkruar për lexues të caktuar: inspektorin, bankën, ndonjë auditor që nuk ka shumë kohë dhe ka shumë fëmijë.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Bilanci i dytë jeton në një fletore me kapak të zi, në një skedar që nuk ka emër, në kasafortën që hapet pasi është larguar stafi. Atje është firma e vërtetë: xhiroja që nuk kalon në arkë, mallrat që hyjnë pa faturë, fitimet që shndërrohen në apartamente buzë detit dhe në llogari që nuk flasin shqip.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Gogoli, në Frymë të vdekura, krijoi një mashtrues që udhëtonte nëpër Rusi duke blerë fshatarë të vdekur, shpirtra që ende figuronin të gjallë në regjistrat e shtetit dhe mbi të cilët mund të merrte kredi. Ne kemi shpikur të kundërtën. Te ne njerëzit e gjallë figurojnë në regjistra si hije. Sipas listëpagesave të dorëzuara, inxhinieri me pesëmbëdhjetë vjet përvojë, kryepunëtori që e njeh çdo vidë të linjës dhe djali që lan dyshemetë në mbrëmje fitojnë saktësisht njësoj. Në letër, varfëria është e barabartë për të gjithë. Do të ishte demokracia më e përsosur në botë, po të ishte e vërtetë.",
+   "page": 34
+  },
+  {
+   "kind": "section",
+   "text": "Teologjia e bamirësit",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "Shkelja e ligjit, kur thuhet me emrin e vet, lë gjithmonë pak siklet. Prandaj kjo ekonomi ka nevojë për një teologji. Dhe e ka.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "Sipas kësaj teologjie, pronari nuk po i vjedh askujt. Po e shpëton punëtorin nga një shtet grabitqar. Fjalia e zotit Ilir, \"më mirë në xhepin tënd\", ka diçka më të rafinuar se gënjeshtra: një të vërtetë të vogël, se shteti shpenzon keq, të përdorur për të mbuluar një gënjeshtër të madhe. Me atë fjali, ai kursen për vete kontributet e një viti, i heq punëtorit çdo mbrojtje ligjore dhe, kjo është mjeshtëria e vërtetë, e bën që ky ta falënderojë.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "Punëtori del nga zyra me zarfin në xhep dhe atë mbrëmje ndihet më i pasur. E ndien peshën e letrës përmes pëlhurës, kur ecën. Nuk e sheh faturën tjetër, atë që do t'i vijë shumë vite më vonë. Ditën kur të kërkojë kredi për shtëpi, banka do ta shohë si të varfër, sepse në letër është i varfër. Ditën kur një aksident do ta mbajë në shtrat, pagesa e paaftësisë do të llogaritet mbi minimalen. Dhe ditën kur të dalë në pension, do të marrë një shumë që nuk mbulon ilaçet e muajit, dhe do ta mallkojë qeverinë. Njeriu që ia hëngri pensionin do të jetë atëherë diku në një verandë me pamje nga deti, duke u ankuar në telefon për taksat.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "Sepse këtu vjen pjesa më groteske. I njëjti pronar ulet në darkë dhe pyet me indinjatë të sinqertë pse spitalet nuk kanë aparatura, pse rrugët çahen pas shiut të parë, pse djali i tij duhet të shkojë në Vjenë për një kontroll. \"Ku shkojnë taksat tona?\" Nuk gënjen kur e pyet. Me të vërtetë nuk e di. Nuk i ka parë kurrë të shkojnë diku, sepse nuk i ka dhënë kurrë.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "Ai e mban shtetin gjallë si bimë që thith lëngun e një peme tjetër: aq sa të mos thahet, që të ketë gjithmonë ku të mbështetet dhe kë të fajësojë. Një shtet i fortë do ta mbyste brenda tre muajsh, sepse modeli i tij i biznesit nuk mbështetet te cilësia, as te organizimi, as te ndonjë ide e re. Mbështetet te sigurimet që nuk paguhen dhe te heshtja e atyre që nuk i marrin.",
+   "page": 35
+  },
+  {
+   "kind": "section",
+   "text": "Zinxhiri i letrës së bardhë",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "Por zarfi bën edhe një punë tjetër, më të thellë se kursimi i taksave. Disiplinon.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "Në çastin kur Andi e mori zarfin, hyri në të njëjtën varkë me zotin Ilir. Nuk e kuptoi atë ditë. E kuptoi një muaj më vonë, kur e pa faturën e firmës së mbyllur dhe ndjeu se nuk mund ta ngrinte zërin. Me çfarë fytyre? Ai vetë ishte pjesë e bilancit të dytë. Emri i tij nuk ishte në fletoren me kapak të zi, por gjysma e rrogës së tij ishte.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "Nëse një ditë do të fliste, pronari nuk do të kishte nevojë ta pushonte, as të përballej me inspektorin e punës. Do t'i mjaftonte të mos i jepte zarfin muajin tjetër. Do ta linte me minimalen që kalon në bankë. Brenda tridhjetë ditësh qiraja, dritat, kësti i telefonit dhe ilaçet e gjyshes do të bënin vetë punën që dikur e bënte policia.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "Një shoqëri ku mijëra njerëz e marrin gjysmën e bukës në errësirë nuk prodhon qytetarë. Prodhon pengje të sjellshme, që në datën pesë thonë \"faleminderit, shef\" dhe në datën njëzet llogarisin me laps sa ditë kanë mbetur.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "Një natë nëntori, kur të tjerët flinin, Andi u ul në kuzhinë me një stilolaps dhe një pecetë letre. Frigoriferi gumëzhinte dhe ndalonte, gumëzhinte dhe ndalonte. Shkroi moshën e tij, njëzet e tre. Shkroi moshën e pensionit. Bëri zbritjen. Pastaj, nën to, shkroi minimalen dhe atë që merrte në të vërtetë, dhe filloi të shumëzonte me numrin e viteve.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "Nuk e mbaroi llogarinë. E palosi pecetën në katër, siç palosen kartëmonedhat në korridoret e spitaleve, dhe e futi në të njëjtin sirtar me zarfet.",
+   "page": 36
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli V",
+   "page": 37
+  },
+  {
+   "kind": "chapter",
+   "text": "Çmimi i karriges dhe lista e pallatit",
+   "page": 37
+  },
+  {
+   "kind": "quote",
+   "text": "\"Kur dera e shtetit hapet me pesë mijë euro dhe me emrat e fqinjëve, aftësia pushon së qeni virtyt. Bëhet dyshim.\"",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Nëse ekonomia private ka bilancin e dyfishtë, administrata ka katedralen e saj.",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Hap Fletoren Zyrtare dhe lexo ligjin e shërbimit civil. Lexo rregulloret e konkurseve, kriteret e vlerësimit, dokumentet e strategjisë për reformën e administratës. Janë të shkruara mirë. Disa prej tyre janë të shkruara shumë mirë, me ndihmën e ekspertëve të huaj dhe me fonde të huaja, me tabela, me grafikë, me një fjalor që e ke dëgjuar në konferenca. Po t'i lexosh në një dhomë të qetë, mund të mendosh se je në një republikë nordike ku nëpunësi zgjidhet me test anonim dhe ku drejtori nuk e di emrin e kandidatit deri në ditën e fundit.",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj dil nga dhoma dhe shko te kafeneja përballë ministrisë. Ulu në një tavolinë pranë dritares, porosit një kafe dhe dëgjo. Brenda një ore do ta kesh kuptuar se katedralja është prej kartoni, e pikturuar me shumë talent, dhe se prapa saj funksionon një treg me çmime që i dinë të gjithë, nga roja te dera deri te titullari në katin e fundit.",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Në këtë treg diploma, mesatarja, gjuhët e huaja dhe përvoja nuk këmbehen. Ka vetëm dy monedha.",
+   "page": 37
+  },
+  {
+   "kind": "quote",
+   "text": "Ermali trokiti një mbrëmje prilli, gjashtë muaj para asaj të diele tetori, rreth orës nëntë, kur në shtëpi ishte ndezur tashmë televizori i lajmeve. Kishte qenë shoku i Andit në bankën e fundit të auditorit, ai që i jepte shënimet e ligjëratave të humbura dhe që imitonte zërin e profesorit të statistikës aq mirë sa qeshte gjithë salla, edhe vajzat e rreshtit të parë që nuk qeshnin kurrë. Tani mbante një xhaketë të re, pak të ngushtë te supet, dhe një dosje plastike në dorë.",
+   "page": 37
+  },
+  {
+   "kind": "quote",
+   "text": "Vera e qerasi me kafe dhe llokum. Ermali u ul në cep të divanit, me dosjen mbi gjunjë, dhe foli për gjithçka tjetër. Për motin, që ishte çmendur. Për qiratë, që ishin çmendur edhe më. Për një shok të përbashkët që kishte ikur në Angli dhe tani punonte në një magazinë, në turnin e natës, dhe dërgonte fotografi me qiellin gri. Foli shpejt, pa pushim, sikur të kishte frikë nga çasti kur do të mbaronte së foluri. Pastaj e hapi dosjen.",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "Brenda ishte një fletë e printuar me emrat e të gjitha familjeve të shkallës së dytë të pallatit. Pranë disave kishte shenja me laps. Një vizë. Një pikëpyetje. Një yll.",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "\"E di si është,\" i tha Petritit, me një buzëqeshje që kërkonte falje dhe nuk e kërkonte. \"Na i kërkojnë. Unë vetëm i çoj. Po s'i çova unë, i çon një tjetër, dhe ai tjetri nuk është si unë, e di ti, ai i shkruan ashtu si do vetë, pa pyetur njeri. Të paktën kështu i pyes.\"",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "Petriti e mori fletën dhe vuri syzet. E lexoi ngadalë, rresht pas rreshti, duke i lëvizur pak buzët kur takonte një emër të njohur. Andi e shikonte nga dera e ballkonit. Priste që babai të thoshte diçka, nuk e dinte çfarë. Babai nuk tha asgjë. Mori stilolapsin e Ermalit dhe shkroi pranë emrit të tyre katër emra me shkrimin e tij të rregullt, të mësuar në shkollë me pendë e me bojë. Pranë familjes së katit të tretë shkroi \"po\". Pranë plakës së katit të katërt, që jetonte vetëm me një mace dhe me fotografinë e të shoqit mbi televizor, shkroi: \"E marr unë me makinë.\"",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "Ermali tha faleminderit tri herë. Te dera, ndërsa vishte këpucët, iu afrua Andit dhe i tha me zë të ulët, si sekret mes shokësh, si dikur në auditor kur i jepte përgjigjen e një ushtrimi:",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "\"Mua puna në bashki më doli pesë. Por e kam rrogën të sigurt tani. Mos ia thuaj njeriu.\"",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "Pas tij në tavolinë mbeti filxhani bosh dhe një copë llokumi e pangrënë, e mbuluar me sheqer pluhur. Vera e mblodhi pa thënë gjë. Llokumin e futi përsëri në kuti.",
+   "page": 39
+  },
+  {
+   "kind": "p",
+   "text": "Monedha e parë është cash. Pesë mijë për një vend specialisti, më shumë për një sportel ku lëvizin leje dhe inspektime, akoma më shumë për një vend ku firmosen tendera. Paratë kalojnë përmes njerëzve që nuk kanë asnjë titull dhe që të gjithë i dinë me emër. Konkursi shpallet një javë më vonë, me të gjitha formalitetet, dhe qindra të rinj shkojnë në provim të rruar, me këmishë të hekurosur, duke besuar se gara është e vërtetë. Ky është krimi më i heshtur i gjithë mekanizmit: jo që e shet karrigen, por që i lë të tjerët të besojnë se ajo është në garë.",
+   "page": 39
+  },
+  {
+   "kind": "p",
+   "text": "Monedha e dytë nuk të prek portofolin. Të prek fqinjët. Për muaj të tërë para zgjedhjeve, i riu me diplomë bëhet ushtar shtabi. Rri në këmbë në salla mitingjesh, mban flamuj, poston me orar në rrjete, dhe në fund troket derë më derë me një fletë në dorë. Emri, mbiemri, numri i telefonit, si votoi herën e kaluar. Vetëm kur e dorëzon atë tabelë, me shenjat me laps, me vizat dhe yjet, fiton të drejtën të ulet në një zyrë që paguhet nga taksat e po atyre fqinjëve që sapo i dorëzoi.",
+   "page": 39
+  },
+  {
+   "kind": "p",
+   "text": "Ermali nuk ishte njeri i keq. Duhet ta themi përsëri, edhe nëse lodh. Ishte djali që të jepte shënimet kur mungoje. Thjesht kishte kuptuar më herët se Andi në cilën monedhë paguhej e ardhmja në atë qytet, dhe kishte paguar me të dyja. Dhe e dinte, diku shumë thellë, se kishte bërë diçka që nuk duhej, ndaj fliste kaq shumë para se të hapte dosjen, ndaj tha faleminderit tri herë, ndaj i duhej që dikush tjetër të ishte më keq se ai. Ai tjetri nuk pyet. Unë të paktën pyes.",
+   "page": 39
+  },
+  {
+   "kind": "p",
+   "text": "Kështu jemi ne. Na duhet gjithmonë një tjetër, pak më poshtë, që të mund ta mbajmë kokën pak më lart.",
+   "page": 39
+  },
+  {
+   "kind": "section",
+   "text": "Kështjella e telefonatës",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Te Kështjella e Kafkës, një matës tokash i quajtur K. mbërrin në një fshat nën borë, i thirrur për një punë. Kalon gjithë romanin duke u përpjekur të arrijë te Kështjella, ose të paktën te një zyrtar i quajtur Klamm, që mund t'i thotë nëse e kanë thirrur vërtet. Nuk ia del kurrë. Në një skenë ai merr në telefon Kështjellën dhe nga receptori dëgjon vetëm një gumëzhimë, diçka si këngë zërash të largët, të panumërt. Më vonë kryeplaku i shpjegon se lidhjet telefonike me Kështjellën nuk janë të besueshme, se thirrjet nuk kanë asnjë rëndësi zyrtare, dhe se në të njëjtën kohë kanë rëndësi të madhe.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Kushdo që ka hyrë në një sportel të shtetit tonë pa mik e njeh atë gumëzhimë.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Qytetari i zakonshëm që kërkon një leje, një certifikatë ose një të drejtë që ia jep ligji, përballet me një mur të sjellshëm. Mungon një dokument. Sistemi nuk punon sot. Eja të enjten. Pyet në katin e dytë. Në katin e dytë i thonë të pyesë në të parin. Nëpunësi prapa xhamit nuk e sheh atë si njeriun që i paguan rrogën. Ai e di shumë mirë se rroga e tij nuk vjen prej andej. Vjen nga emri që mori fletën e pallatit ose zarfin.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Në këtë kështjellë ligji përdoret si vegël. Kur vjen një telefonatë nga lart, paloset dhe futet në sirtar. Kur vjen një qytetar pa askënd, nxirret nga sirtari, shpaloset nen për nen dhe përdoret si shkop. Procedura, e cila në një shtet normal ekziston pikërisht për ta mbrojtur të dobëtin nga humori i të fortit, këtu është bërë vetë humori i të fortit, i shkruar me numra nenesh.",
+   "page": 40
+  },
+  {
+   "kind": "section",
+   "text": "Aritmetika e karriges",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Le ta lëmë zemërimin për një çast dhe të bëjmë llogari, si do ta bënte një ekonomist pa zemër.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Ermali pagoi pesë mijë euro. Supozojmë se nuk i kishte, sepse djemtë si Ermali nuk i kanë. I mori borxh, një pjesë nga një dajë në Itali, pjesën tjetër me një kredi të vogël me interes të madh. Paga e tij në bashki i mbaron, me pak fat, rreth të njëzetës së muajit. Nëse arrin të kursejë njëqind euro në muaj, gjë që është optimiste për një djalë që paguan qira, do t'i duhen pesëdhjetë muaj për ta shlyer borxhin. Pesëdhjetë muaj janë më shumë se katër vjet.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Mandati është katër vjet.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "Ky është ekuacioni që asnjë fushatë kundër korrupsionit nuk e ka zgjidhur, sepse nuk e ka lexuar kurrë. Borxhi i karriges është më i gjatë se jeta e karriges. Njeriu që ulet në atë zyrë e di që nga mëngjesi i parë se ka më pak kohë se ç'i duhet. Ai nuk ulet aty për të shërbyer, por për ta kthyer investimin para se të vijë zgjedhja tjetër. Çdo dosje që i vjen në tavolinë, çdo firmë që duhet të hedhë, çdo plakë që pret në korridor me një letër në dorë, merr në mendjen e tij një vlerë në euro. Jo sepse ka lindur hajdut. Sepse aritmetika nuk i lë rrugë tjetër, dhe sepse dajës në Itali i duhen paratë.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "Kur hyrja në shtet është pazar, shërbimi do të jetë pazar. Nuk mund të blesh një karrige me para borxh dhe të presësh që mbi të të ulet drejtësia. Do të ulet kreditori.",
+   "page": 41
+  },
+  {
+   "kind": "section",
+   "text": "Shteti pa kujtesë",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "Dëmi më i madh i këtij sistemi nuk është ryshfeti në sportel. Ryshfeti është i dukshëm dhe, në një farë mënyre, i ndershëm: të gjithë e dinë ç'është. Dëmi më i madh është ai që nuk shihet. Është kujtesa e institucioneve, që fshihet çdo katër vjet si një dërrasë e zezë.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "Pas çdo fushate zyrat zbrazen dhe mbushen si kazerma pas ndërrimit të garnizonit. Specialistja që ka punuar dhjetë vjet me dosjet e kadastrës, që e di përmendsh se cila parcelë ka dy pronarë dhe pse, del në rrugë sepse nuk u pa në miting. Në vendin e saj vjen një djalë që ka mbushur tre autobusë me njerëz për fushatë dhe që nuk di të shkruajë një shkresë zyrtare pa e kopjuar nga një e vjetër. Brenda një viti do të mësojë diçka. Pas katër vitesh do të ikë dhe do të vijë një tjetër, me borxhin e vet dhe me dajën e vet.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "Një shtet që e nis gjithçka nga zeroja sa herë ndërrohet drejtori nuk ndërton dot asgjë. Mbetet një kantier i përhershëm, ku fjalët për reformë mbulojnë zhurmën e karrigeve që zvarriten nga një dhomë në tjetrën.",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "Plaka e katit të katërt nuk u ngjit kurrë në makinën e Petritit. U sëmur një javë para zgjedhjeve dhe e çuan te e bija, në Tiranë, me gjithë macen. Petriti i telefonoi Ermalit për t'i treguar, sikur t'i kishte humbur diçka që nuk ishte e tija, dhe Ermali i tha mos u mërzit, xhaxha, s'ka gjë.",
+   "page": 42
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli VI",
+   "page": 43
+  },
+  {
+   "kind": "chapter",
+   "text": "Fisi me kostum modern",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "\"Një drejtues i pasigurt ka nevojë për kushërinj dhe duartrokitje. Një institucion që do të jetojë ka nevojë për njerëz që i thonë jo.\"",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Andi,",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "E di që të kam dërguar vetëm një fotografi dhe asnjë fjalë. Më fal. Kam provuar të shkruaj disa herë dhe çdo herë më dilte ose si ankesë ose si mburrje, dhe nuk dua të jetë asnjëra.",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Ta tregoj si ndodhi, se ti e pe vetëm nga larg.",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Ishte një e martë në nëntor. Po krahasoja inventarin e magazinës me deklaratat e shitjeve, një gjë që nuk ma kishte kërkuar njeri, e bëja sepse më pëlqen kur numrat puthiten. Tre muaj radhazi nga magazina kishte dalë më shumë mall nga ç'ishte shitur në letër. Jo pak. Diferenca ishte e rregullt, e qetë, e njëjtë çdo muaj. Si frymëmarrja e dikujt që fle.",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Printova tabelën. E futa në një këmishë plastike. Natën nuk fjeta mirë, por jo nga frika. Nga diçka tjetër, si para provimit. Të mërkurën në mëngjes ia çova Kristit.",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Ai më dëgjoi me shumë vëmendje. Kjo më çudit edhe sot. Nuk më ndërpreu asnjë herë, mbajti shënime, më pyeti dy gjëra të sakta. Në fund më falënderoi dhe më tha se do ta shikonte me kujdes. Dola nga zyra e tij duke menduar se ndoshta kisha gabuar për të. Se ndoshta një master në Londër e ndryshon njeriun.",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Të hënën aksesi im në modulin e magazinës ishte \"në rikonfigurim\".",
+   "page": 43
+  },
+  {
+   "kind": "quote",
+   "text": "Pas dy javësh mora email-in për njësinë e re të projekteve strategjike. Ti e di si ishte. Tavolina pranë dritares, kompjuteri, asnjë dosje. Për tre muaj vija në tetë dhe ikja në pesë. Shkruaja analiza që nuk i kërkonte njeri dhe ia dërgoja Kristit çdo të premte. Nuk m'u përgjigj asnjë herë, por i hapte. E shikoja në sistem që i hapte.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "Atë që nuk ta kam thënë kurrë është se ditën kur dhashë dorëheqjen, zoti Ilir më thirri në zyrë dhe më tha se i vinte keq. Më tha se isha nga njerëzit më të mirë që kishte pasur. Më tha se po të kisha qenë pak më e urtë, do të isha bërë drejtore. E tha me dashuri, Andi. Kjo është gjëja që s'e harroj dot. E tha si baba.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "Këtu kam një tavolinë të bardhë, një monitor dhe një bimë që ma dhuroi kolegia ditën e parë. Nuk ka nevojë për shumë ujë. Në mur ka një tabelë me emrat e ekipit. I imi është i treti. E di që është qesharake, por çdo mëngjes e shikoj.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "Mos u bëj i urtë.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "E.",
+   "page": 44
+  },
+  {
+   "kind": "p",
+   "text": "Andi e lexoi letrën në autobus, në mëngjes, në rrugën për në punë. E lexoi dy herë. Rreshtin e fundit e lexoi edhe një herë, pastaj e mbylli telefonin dhe shikoi nga dritarja, ku qyteti kalonte i njëjtë si çdo mëngjes, me qepenat që ngriheshin, me një burrë që lante trotuarin para dyqanit me kovë, me një qen që e ndiqte ujin.",
+   "page": 44
+  },
+  {
+   "kind": "p",
+   "text": "Nuk iu përgjigj atë ditë. As të nesërmen.",
+   "page": 44
+  },
+  {
+   "kind": "section",
+   "text": "Kulla prapa xhamit",
+   "page": 44
+  },
+  {
+   "kind": "p",
+   "text": "Po të ecësh sot nëpër bulevardet e reja të kryeqytetit, do të shohësh kulla xhami që pasqyrojnë qiellin dhe njëra-tjetrën, holle me mermer, roje me kufje dhe njerëz me kostume të prera mirë që flasin në telefon në anglisht. Nga jashtë, ky është kapitalizmi i hapur dhe konkurrues që na premtuan.",
+   "page": 44
+  },
+  {
+   "kind": "p",
+   "text": "Rri një javë brenda njërës prej tyre dhe do të dëgjosh, poshtë zhurmës së kondicionerëve, një zemër shumë më të vjetër që rreh.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Te Prilli i thyer i Kadaresë ka një vend që quhet Kulla e Oroshit. Prej andej sundohej Rrafshi, jo me ushtri dhe as me gjykata, por me një ligj të pashkruar dhe me një regjistër. Kulla nuk vriste njeri. Thjesht mbante shënim kush kishte gjak me kë dhe mblidhte taksën e gjakut nga ata që vrisnin. Shteti, gjykatat dhe ligjet e tij mbeteshin jashtë, si diçka e largët dhe pak qesharake.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Kulla e Oroshit nuk është shembur. Ka vënë fasadë xhami dhe ka varur në hyrje një tabelë me shkronja angleze.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Nepotizmi te ne ka kohë që e ka kaluar fazën e favorit për një kushëri në hall. Është bërë arkitekturë. Drejtori financiar është nipi. Përgjegjësi i blerjeve është djali i dajës. Burimet njerëzore i mban mbesa e ortakut. Këshilltari i pronarit është shoku me të cilin luante futboll në lagje. Firma mund të rritet, mund të ketë njëqind punonjës dhe faqe interneti në tri gjuhë, por vendimet e vërteta merren të dielave në drekë, ku besimi nuk matet me rezultate. Matet me gjak dhe me heshtje.",
+   "page": 45
+  },
+  {
+   "kind": "section",
+   "text": "Pse i zoti është i rrezikshëm",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Në çdo organizatë të shëndetshme, njeriu i aftë është gjëja që kërkohet më shumë. E paguajnë më mirë, e ruajnë, i japin përgjegjësi. Në fis, njeriu i aftë është trup i huaj, dhe trupi ka një sistem imunitar të pamëshirshëm.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Arsyet janë të thjeshta. Profesionisti që e di vlerën e vet nuk mund të shantazhohet me vendin e punës, sepse e di se do të gjejë një tjetër. Ai nuk ia ka borxh karrigen askujt, ndaj nuk ndien detyrimin të qeshë me shakatë e pronarit. Dhe, kjo është më e rënda, ai e bën të dukshme paaftësinë e atyre që ka mbi kokë, jo me fjalë, por thjesht duke e bërë punën mirë.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Elona nuk akuzoi askënd. Printoi një tabelë. Por një tabelë e saktë, në një firmë me dy bilance, është akt lufte. Dhe fisi reagoi siç reagon gjithmonë, me një instinkt që nuk ka nevojë për mbledhje. Nuk e pushoi, sepse pushimi lë gjurmë. E izoloi. I mbylli informacionin, i dha një titull të madh dhe një tavolinë bosh, dhe priti që ta bënte vetë hapin e fundit.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Dhe kur ajo e bëri, i tha se i vinte keq. Kjo është pjesa që Kadareja do ta kishte kuptuar menjëherë. Kulla nuk të urren. Të vajton, me sinqeritet, pasi të ka nxjerrë jashtë.",
+   "page": 46
+  },
+  {
+   "kind": "section",
+   "text": "Paranoja e karriges së pamerituar",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Kjo shpjegon pse mediokriteti mbrohet me një zell gati fetar në majë të piramidës.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Drejtori që ka ardhur në krye pa meritë nuk është budalla. Përkundrazi, shpesh është njeriu më i ndjeshëm në ndërtesë, sepse e njeh më mirë se kushdo brishtësinë e vet. E di se në një garë të ndershme nuk do të mbijetonte as një muaj. Kjo dije e bën paranojak. Ligji i tij i vetëm i mbijetesës është të mos lejojë kurrë që poshtë tij të rritet dikush që mund ta zëvendësojë.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Kështu lind një zinxhir i paaftësisë së organizuar. Drejtori i pasigurt zgjedh nëndrejtorë më të dobët se vetja. Ata rrethohen me përgjegjës që nuk dinë të shkruajnë një raport, por dinë të mbajnë sekrete dhe të përcjellin lajme lart. Secili mbron tjetrin, sepse secili varet nga heshtja e tjetrit. Mbi kartëvizita titujt rriten çdo vit, Head of, Chief, Senior, ndërsa në realitet askush nga ata nuk mund të blejë një paketë letër printeri pa e pyetur pronarin.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Dy njerëz mediokër nuk e bëjnë kurrë punën e një njeriu të zoti. Bëjnë më pak se një mediokër i vetëm, sepse e harxhojnë ditën duke u ruajtur nga njëri-tjetri. Ndërkohë, kulla e xhamit mbushet me tituj, dhe profesionistët e vërtetë dalin nga dera e pasme me një kuti kartoni në duar, ku kanë futur një filxhan, një karikues dhe një bimë.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Andi iu përgjigj Elonës një javë më vonë, natën. Shkroi një faqe të tërë. E fshiu. Shkroi gjysmë faqeje. E fshiu edhe atë. Në fund shkroi vetëm: \"E mora letrën. Faleminderit.\" Pastaj, pasi e dërgoi, i shtoi një fjali tjetër, në një mesazh të veçantë, sikur të mos donte që të dyja të ishin në të njëjtën letër:",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "\"Po përpiqem.\"",
+   "page": 47
+  },
+  {
+   "kind": "kicker",
+   "text": "Pjesa e tretë",
+   "page": 49
+  },
+  {
+   "kind": "chapter",
+   "text": "TEATRI I TË PAFAJSHMËVE",
+   "page": 49
+  },
+  {
+   "kind": "quote",
+   "text": "Mbi moralistët e ekraneve të mbrëmjes, fabrikën digjitale të pëlqimeve, gjykatësit pa faj dhe gjuhën që varros të vërtetën.",
+   "page": 49
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli VII",
+   "page": 50
+  },
+  {
+   "kind": "chapter",
+   "text": "Moralistët e ekranit dhe tregu i pëlqimeve",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"Kur vesi vesh kostumin e parimit dhe flet në mikrofon për shtetin ligjor, hipokrizia pushon së qeni dobësi. Bëhet industri me orar transmetimi.\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Ora njëmbëdhjetë pa pesë e natës, në oborrin e pasëm të një televizioni kombëtar, aty ku mbahen kontejnerët e plehrave dhe ku teknikët dalin për të pirë duhan. Emisioni kishte mbaruar pesë minuta më parë, pas dy orësh të drejtpërdrejta. Ishin të njëjtët dy burra që të dielën e tetorit hapnin gojën pa zë në televizorin e dhomës së ndenjes, ndërsa Petriti fshinte rrethin e kafesë në mbulesë.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Në studio ishin akuzuar për tradhti, për vjedhje, për shitje të vendit. Njëri e kishte quajtur tjetrin \"fytyrë e regjimit\". Tjetri i ishte përgjigjur me një dosje që e kishte tundur para kamerës pa e hapur, dhe dosja, pa u hapur, kishte bërë më shumë përshtypje se çdo dokument.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Tani dolën nga dera e shërbimit njëri pas tjetrit. I pari e zgjidhi kravatën me një lëvizje të vetme, të mësuar, dhe e futi në xhepin e xhaketës. I dyti nxori paketën e cigareve dhe i zgjati një.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"E ngrite pak shumë në pjesën e dytë,\" tha i pari, duke e ndezur.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"Po duhej. Po s'u dhe zjarr, publiku fle.\" I dyti pa orën. \"Ecim, se na pret ai miku poshtë. E ka rezervuar tavolinën që në tetë.\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"Dosjen e more?\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "I dyti preku xhepin e xhaketës, pastaj qeshi. \"Ishte e zbrazët. Ma dha regjia.\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Pesëqind metra më tutje, në një kafene lagjeje që po mbyllte, dy burra që mezi e paguanin qiranë po grindeshin ende, duke përsëritur me zë të lartë fjalët e atyre të dyve. Njëri prej tyre e tundte gishtin si dosje. Kamarieri kishte ngritur karriget mbi tavolina dhe priste në këmbë, me çelësat në dorë, duke parë orën mbi banak.",
+   "page": 50
+  },
+  {
+   "kind": "section",
+   "text": "Katedra e mbrëmjes",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Çdo mbrëmje, sapo bie errësira, ndizet teatri i madh i moralit. Nën dritat e studiove, të cilat janë projektuar të fshijnë çdo hije në fytyrë, ulen gjithmonë të njëjtit: politikanë me kostume me porosi, analistë që e ndërrojnë bindjen me stinën e buxhetit, aktivistë që flasin për parimet me atë zjarr që e ka vetëm ai që nuk ka paguar kurrë për to.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Po t'i dëgjosh me sy mbyllur, mund të mendosh se vendin e komenton një akademi filozofësh stoikë. Askush prej tyre nuk ka marrë kurrë një telefonatë. Askush nuk ka punësuar kurrë një kushëri. Ata flasin për shtetin e së drejtës me një ton aq të pastër, sikur të kishin zbritur atë pasdite nga një planet ku nuk ekziston as zarfi, as tenderi, as daja.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Por në atë studio parimi nuk është bindje. Është mall. Ka çmim dhe ka stinë. Ai që e mbron ligjin me zërin më të lartë në mbrëmje, shpesh po rrit çmimin e heshtjes së tij për mëngjesin tjetër.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Kjo ka prodhuar një figurë të re në jetën tonë publike: aktivistin me faturë. Në shoqëritë ku zëri publik kushton, aktivisti është njeriu që rrezikon karrierën e ndonjëherë lirinë. Te ne, për një pjesë jo të vogël, zhurma është stacion kalimtar drejt një bordi, një posti këshilltari, një kontrate konsulence. Sot bërtet kundër një padrejtësie, jo për ta rrëzuar, por për t'u vënë re nga ata që ndajnë karriget. Kur oferta mbërrin, zemërimi i djeshëm zbutet brenda natës dhe bëhet \"qasje konstruktive\".",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Dëmi i kësaj klase matet me diçka më të rëndë se një gënjeshtër më shumë, në një vend ku gënjeshtrat nuk mungojnë. Kjo klasë vret te njeriu i zakonshëm besimin se ekziston dikush që flet pa pasur një çmim në xhep.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Dhe kur ky besim vdes, vdes bashkë me të çdo arsye për të folur vetë. Pse të rrezikosh, kur të gjithë ata që rrezikojnë në ekran po pazarojnë?",
+   "page": 52
+  },
+  {
+   "kind": "section",
+   "text": "Fabrika e pëlqimeve",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Teatri nuk mbaron më në ekranin e televizorit. Ka hyrë në xhepin e secilit prej nesh.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Atë natë, pas ditës në spital, Andi nuk flinte dot. Në orën një e njëzet hapi telefonin dhe filloi të shkruante. Në fillim shkroi për babanë. Për xhaketën e palosur, për pesëmijëshen, për ato tri sekonda. Pastaj ndaloi. Nuk mund ta shkruante babanë. Babai do ta lexonte, ose dikush do t'ia tregonte, dhe ai do të ulej në kuzhinë me telefonin e Verës në dorë dhe do t'i lëviznin buzët ndërsa lexonte, si kur lexonte emrat në fletën e pallatit. Jo. E fshiu babanë. Shkroi \"një burrë\". Pastaj e fshiu edhe burrin, sepse burri ishte prapë babai, kushdo do ta kuptonte. Shkroi \"qytetari\". Qytetari ishte më i sigurt. Qytetari nuk kishte xhaketë.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Në fund kishte shkruar për \"sistemin\", për \"dinjitetin e qytetarit\", për \"një vend ku edhe dhimbja ka çmim\". Ishte i shkruar mirë. Kishte një fjali të fundit që tingëllonte si thikë, dhe ai e lexoi atë fjali katër herë para se ta postonte, dhe çdo herë i pëlqeu më shumë, dhe çdo herë i pëlqeu më pak që i pëlqente.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Në mëngjes kishte dyqind e katërmbëdhjetë pëlqime. Ermali kishte lënë një zemër. Një shok i vjetër i shkollës kishte shkruar \"Fjalë floriri\". Dhe, midis pëlqimeve të para, ishte edhe emri i Kristit, nipit të zotit Ilir, drejtorit financiar që një muaj më vonë do t'i hiqte Elonës aksesin në magazinë.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Andi e pa atë emër për një kohë të gjatë. Pastaj kuptoi diçka që nuk do ta harronte: postimi i tij nuk e kishte shqetësuar askënd. Përkundrazi, u kishte dhënë të gjithëve mundësinë të ndiheshin të mirë për pesë sekonda. Edhe atij.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Rrjetet sociale janë valvula e sigurisë së sistemit. I lejojnë njeriut të urtë të zyrës të shndërrohet natën në luan, të shkarkojë gjithë zemërimin e ditës në një tekst që nuk kushton asgjë, dhe të flejë i lehtësuar me ndjesinë se e ka bërë detyrën. Statusi zë vendin e protestës. Pëlqimi zë vendin e solidaritetit. Dhe ai që ditën nuk ia tha dot gjysmë fjale shefit kur u fye kolegu, mbledh në mbrëmje zemra nga njerëz po aq të heshtur sa ai.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "E njëjta fabrikë prodhon edhe llojin më të ri të vetëcensurës. Njerëzit nuk pyesin më nëse një mendim është i vërtetë. Pyesin si do të pritet. Edhe kur duam të dukemi rebelë, zgjedhim revoltat që nuk kanë adresë. Kundër \"sistemit\" jemi të gjithë heronj. Kundër emrit të shefit tonë, asnjëri.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Dhe ka diçka edhe më të hollë, që Andi e pa atë natë kur e fshiu babanë nga teksti. Vetëcensura nuk e heq vetëm të vërtetën. Heq njerëzit. E kthen burrin me xhaketë në \"qytetar\", nënën në \"pacient\", Elonën në \"një punonjëse\". Dhe padrejtësia ndaj askujt nuk dhemb. Padrejtësia ndaj askujt merr dyqind e katërmbëdhjetë pëlqime dhe harrohet të nesërmen.",
+   "page": 53
+  },
+  {
+   "kind": "section",
+   "text": "28 Nëntori me fishekzjarrë",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Asgjë nuk e tregon më mirë mjeshtërinë e këtij teatri sesa mënyra si pushteti e trajton kujtesën e një populli.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Një sistem i mençur nuk i ndalon kurrë ditët e mëdha të së shkuarës. I feston. I mbush sheshet me skena, koncerte dhe flamuj plastikë prej një euroje, vendos kurora para kamerave dhe mban fjalime që i ka shkruar dikush tjetër. Ka një ligj të vjetër që e njeh çdo pushtet: mënyra më e sigurt për ta vrarë frymën e një rebelimi është ta kthesh në festë popullore.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Më 28 nëntor 1912, në Vlorë, një grup burrash që kishin udhëtuar nëpër një vend të shkelur nga ushtri të huaja, me kalë, me varka dhe nëpër rrugë ku mund t'i kapnin në çdo kthesë, nënshkruan një akt që gjithë diplomacia e Europës e quante të parakohshëm, të pamundur, të rrezikshëm. Nuk ishte festë. Ishte një akt mosbindjeje, nga më të guximshmit që ka bërë ky popull.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Po të kishin arsyetuar si folësit e sotëm të ekranit, si njerëz realistë që e njohin mirë këtë vend, do të kishin ndenjur në shtëpi duke pritur kohë më të mira.",
+   "page": 54
+  },
+  {
+   "kind": "p",
+   "text": "Do t'i kishin quajtur të urtë.",
+   "page": 54
+  },
+  {
+   "kind": "p",
+   "text": "Sot, kur dikush thotë se 28 Nëntori do të duhej të ishte një ditë ku pyesim sa e meritojmë lirinë që na lanë, dhe jo vetëm ditë vallesh, moralistët e ekranit buzëqeshin me atë mirësjelljen e përbuzjes dhe e quajnë këtë utopi. Kanë arsye. Një popull që vallëzon është i padëmshëm. Një popull që kujton pse vallëzon, jo.",
+   "page": 54
+  },
+  {
+   "kind": "p",
+   "text": "Andi nuk e fshiu postimin. Por nuk shkroi më asnjë tjetër për gjashtë muaj. Ndonjëherë, natën vonë, e hapte dhe e lexonte. Numri i pëlqimeve kishte mbetur dyqind e katërmbëdhjetë. Babai nuk ishte më në tekst. Ishte vetëm në kokën e tij, në korridor, me xhaketën mbi krah.",
+   "page": 54
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli VIII",
+   "page": 55
+  },
+  {
+   "kind": "chapter",
+   "text": "Gjykatësit pa faj dhe rrëfimi i autorit",
+   "page": 55
+  },
+  {
+   "kind": "quote",
+   "text": "\"Të gjithë nxitojnë ta gjykojnë fqinjin, dhe e gjykojnë rreptë, vetëm që të mos u mbetet kohë të dëgjojnë vendimin e ndërgjegjes së vet.\"",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Ndalo këdo në rrugë dhe pyete kush e ka fajin për gjendjen e këtij vendi. Do të dëgjosh një aktakuzë të gjatë dhe shpesh inteligjente, me emra, me data, me teori që lidhin Brukselin me sportelin e kadastrës. Në atë listë do të jetë pothuajse çdokush. Nuk do të jetë kurrë një emër i vetëm: i atij që po flet.",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Te ne shfajësimi është zanat i vjetër, i trashëguar si receta e byrekut. Secili e mban alibinë në xhep, të hekurosur dhe të palosur mirë. Ai që shet votën betohet se është i pafajshëm, sepse varfëria nuk ha parime. Ai që e blen është po aq i pafajshëm, sepse po të mos e blinte ai, do ta blinte kundërshtari. Nëpunësi që zgjat dorën nën banak ka pagën e ulët. Qytetari që paguan për të kapërcyer radhën ka nënën në spital. Dhe të gjitha këto janë të vërteta, kjo është pjesa e vështirë. Alibitë tona nuk janë gënjeshtra. Janë të vërteta të vogla që mbulojnë një të vërtetë të madhe.",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Faji te ne nuk mohohet me arrogancë. Tretet me dhembshuri për veten.",
+   "page": 55
+  },
+  {
+   "kind": "section",
+   "text": "Gjyqi i kafenesë",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Shko në një kafene të zakonshme ku ulen katër miq. Sapo i katërti ngrihet dhe del nga dera, të tjerët hapin dosjen e tij. Si e gjeti atë punë. Kujt i bëri fresk. Nga i ka ato para. Gjysmë ore më vonë ngrihet i treti dhe dy të mbeturit e hapin dosjen e tij me të njëjtin zell. Nuk po kërkojnë të vërtetën. Po kryejnë një ritual higjiene. Duke e ulur tjetrin në bankën e të akuzuarit, secili fiton për pak minuta ndjesinë e ëmbël se ai vetë ka ndenjur gjithmonë në bankën e gjykatësit.",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Klamansi i Kamysë e kishte bërë këtë profesion. E quante veten gjykatës- pendestar: rrëfente fajin e vet para të huajve, por e rrëfente në atë mënyrë që, pak nga pak, ai bëhej faji i të gjithëve, dhe dëgjuesi dilte nga bari me ndjesinë se i akuzuari ishte ai vetë.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Ermali u ngrit i pari atë pasdite të shtunës. Andi dëgjoi të tjerët të flisnin për pesë mijë eurot dhe për fletën e pallatit, dhe qeshi bashkë me ta, një të qeshur të shkurtër, me hundë. Pastaj u ngrit edhe ai, ngaqë i duhej të shkonte në spital. Te dera, ndërsa tërhiqte dorezën, e ndjeu me një saktësi që e trembi se ç'po thuhej tani pas shpinës së tij. Për zarfin. Për postimin me dyqind e katërmbëdhjetë pëlqime. Për babanë e tij në korridorin e kardiologjisë. Ndjeu nxehtësi në zverk, si nga një llambë.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Nuk u kthye. Kush kthehet?",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Këtu duhet të ndalem.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Po ta vazhdoja këtë libër me zërin që kam përdorur deri tani, me \"ai\" dhe \"ata\", me njeriun e urtë të parë nga lart si një specie e rrallë nën xhamin e mikroskopit, do të isha bërë edhe unë Klamans. Dhe ti do të më kishe besuar, sepse unë shkruaj, dhe atij që shkruan i besohet më shumë se ç'duhet.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Andi nuk ekziston. Por ka një pasdite që ka ekzistuar, dhe që nuk ia kam treguar askujt, sepse nuk ka asgjë për t'u treguar. Askush nuk vdiq. Askush nuk humbi punën. Unë vetëm duartrokita.",
+   "page": 56
+  },
+  {
+   "kind": "section",
+   "text": "Autobusi i orës katër e dyzet e pesë",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Ishte pranverë, para zgjedhjeve, shumë vite më parë, kur ende punoja në vendin tim. Punoja në një kompani tregtare private dhe isha mjaft i ri sa të besoja se privatja më mbronte nga politika.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Në orën njëmbëdhjetë e katërmbëdhjetë të paradites, në grupin e punës në telefon erdhi një mesazh nga asistentja e pronarit. E mbaj mend fjalë për fjalë, sepse e lexova shumë herë atë ditë: \"Sot mbyllim në 16:30. Të gjithë në parking. Autobusi niset në 16:45. Lista do të mbahet.\" Në fund kishte një flamur të vogël.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Lista do të mbahet. Kjo fjali më mbeti në mendje më shumë se gjithçka tjetër. Nuk thoshte kush do ta mbante. Nuk thoshte pse. Lista thjesht do të mbahej, si shiu do të binte, si dita do të ngrysej. Ishte një fjali pa njeri brenda, dhe pikërisht ndaj nuk kishte me kë të debatoje.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Gjatë pushimit të drekës mora një vendim, dhe e them këtu me gjithë turpin e tij: vendosa të shkoja, por të mos duartrokisja. Nuk mund ta humbja punën. Kisha qira, kisha borxhe të vogla, kisha prindërit. Por do të rrija aty si një dëshmitar, me duart në xhepa. Ishte rezistenca ime, e vogël dhe e llogaritur me kujdes, aq e vogël sa nuk do ta vinte re askush, dhe kjo, mendoja unë, ishte pikërisht gjëja e zgjuar.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Në parking, vajza nga burimet njerëzore qëndronte te dera e autobusit me një dosje me kapëse dhe një stilolaps. I shënonte emrat ndërsa hipnim. Nuk na shikonte në fytyrë. Shikonte listën. Më vonë kuptova se kjo ishte e rëndësishme: lista nuk kishte nevojë për fytyrat tona. I mjaftonin trupat.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Në autobus u bë shaka. Djali i magazinës fjeti me kokën te xhami. Një grua nga kontabiliteti, që kishte një fëmijë në kopsht, i telefonoi së ëmës dhe i foli me zë të ulët, me dorën mbi telefon, sikur të kishte turp nga dikush, dhe nuk e kishte të qartë nga kush. Askush nuk foli për mitingun. Ishte sikur po shkonim në një dasmë të një kushëriri që nuk e donim, dhe të gjithë e kishin kuptuar se nuk kishte kuptim ta thoshin.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "Te hyrja e sheshit kishte kuti kartoni të hapura. Nga ato kuti na dhanë kapele dhe flamuj. Flamuri im ishte prej najloni dhe kishte erë fabrike. Një djalë me jelek fosforeshent na tregoi ku të qëndronim: ne ishim në sektorin e tretë, prapa kangjellave, majtas. Kur e pyeta pse pikërisht aty, më tha se aty binte kamera e dytë. E tha pa asnjë ironi, si dikush që të tregon ku është tualeti. Kuptova atëherë se turma nuk ishte rregulluar për folësin. Ishte rregulluar për objektivin.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "Folësi doli me dyzet minuta vonesë. Unë kisha vendosur të dëgjoja me vëmendje, si dëshmitar, dhe e bëra. Dua ta them me saktësi atë që dëgjova, sepse saktësia është e vetmja gjë që kam për të ofruar këtu. Në dyzet minuta fjalim turma duartrokiti tridhjetë e një herë. I numërova në pëllëmbë me thoin e gishtit të madh, një vijë për çdo herë. Asnjë nga ato duartrokitje nuk erdhi pas një numri, një date ose një premtimi që mund të matej. Të gjitha erdhën pas fjalëve të mëdha: e ardhme, fitore, dinjitet, Shqipëri, ne. Ndonjëherë turma nisi të duartrokiste para se fjalia të kishte mbaruar, sapo dëgjoi fjalën e duhur të vinte. Duartrokitja nuk i përgjigjej mendimit. I përgjigjej tingullit.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "Rreth minutës së tridhjetë e pestë, folësi e ngriti zërin për parullën e fundit. Turma e përsëriti. Pastaj e përsëriti përsëri. Kamera e dytë, ajo që varej nga një krah i gjatë metalik, u kthye ngadalë nga sektori i tretë.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "Drejtori i shitjeve rrinte në të djathtën time. Nuk më shikoi në fytyrë. Më shikoi duart. Ishte një shikim i shpejtë, anash, pa asnjë kërcënim, si ai që i hedh orës në mur.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "I ngrita duart.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "Duartrokita. Dhe tani vjen pjesa që më është dashur shumë vite për ta pranuar: duartrokita mirë. Në ritëm, pa u vonuar, me pëllëmbët e hapura që bëjnë zhurmë të fortë. Pastaj, kur turma e thirri parullën për të tretën herë, e thirra edhe unë. E dëgjova zërin tim të dilte i lartë, i plotë, i panjohur, dhe për një sekondë, vetëm për një sekondë, ndjeva diçka që nuk e prisja. Ndjeva ngrohtësi. Ndjeva lehtësim. Ishte lehtësimi i të qenit si të tjerët, i të mos qenit më ai i vetmi me duar në xhepa në mes të njëzet mijë vetëve. Ishte lehtësimi i njeriut që del nga uji i ftohtë.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "Ky lehtësim ishte gjëja më e keqe e asaj dite. Më e keqe se duartrokitja.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Në autobus, rrugës së kthimit, askush nuk foli. Flamujt ishin palosur në prehër ose ishin lënë mbi ndenjëse. Vajza e burimeve njerëzore e futi dosjen me kapëse në çantë. Unë e kisha futur flamurin tim në xhepin e xhaketës, pa e kuptuar kur. E nxora në shtëpi dhe e hodha në koshin e plehrave, poshtë një qeseje tjetër, që të mos e shihte njeri. Nuk e di nga kush e fsheha. Isha vetëm.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Të nesërmen, në faqen zyrtare të partisë doli një fotografi e madhe e turmës. Në rreshtin e tretë të sektorit të tretë, majtas, isha unë, me duart lart dhe me gojën hapur në mes të një fjale. Një teze e imja e gjeti dhe e postoi në grupin e familjes me një rreth të kuq rreth kokës sime dhe me fjalët: \"Ja ku je! Bravo!\" Poshtë saj vunë zemra katër vetë.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Nuk u përgjigja. Nuk e fshiva. Nuk thashë kurrë që nuk isha unë.",
+   "page": 59
+  },
+  {
+   "kind": "section",
+   "text": "Elefanti dhe dy minutat",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Kur isha i ri e lexova esenë e Orwell-it për elefantin dhe nuk e kuptova. E kuptova atë mbrëmje, në autobus.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Orwell-i ishte oficer i policisë koloniale në Birmani. Një elefant i tërbuar ka shkatërruar tregun dhe ka vrarë një njeri. Kur oficeri e gjen, elefanti është qetësuar dhe po ha bar në një fushë, i padëmshëm. Nuk ka asnjë arsye ta vrasë. Por pas tij janë mbledhur rreth dy mijë vendës, që presin, që e shohin pushkën në duart e tij, që duan të shohin të shtënën. Dhe ai e vret elefantin. E thotë vetë, pa e zbukuruar: e bëra vetëm që të mos dukesha budalla.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Mendojmë gjithmonë se pushteti i shtyp njerëzit nga lart. Orwell-i pa diçka tjetër atë ditë: se edhe ai që mban pushkën është rob i turmës që e shikon, dhe se tirania më e zakonshme është ajo e syve të të tjerëve. Oficeri i bardhë me pushkë ishte në atë fushë më pak i lirë se kushdo.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "Te 1984 ka një skenë që e quajnë Dy Minutat e Urrejtjes. Çdo ditë, punonjësit e Ministrisë mblidhen para një ekrani dhe për dy minuta i bërtasin fytyrës së armikut. Uinstoni e urren Partinë. Dhe megjithatë, çdo herë, pas tridhjetë sekondash, e gjen veten duke bërtitur me të tjerët. Orwell-i shkruan se tmerri nuk ishte që të detyronin të luaje një rol. Tmerri ishte se ishte e pamundur të mos bashkoheshe.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "Kjo është e vërteta që nuk e gjen në asnjë raport për demokracinë. Mekanizmi nuk ka nevojë që ti të besosh. Ka nevojë që ti të jesh aty. Besimi vjen më vonë, dhe vjen vetë, si mënyra e mendjes për t'u pajtuar me atë që kanë bërë duart. Askush në atë autobus nuk na kontrolloi nëse duartrokitëm. Lista numëronte vetëm trupat. Pjesën tjetër e bëmë ne vetë, me policin që secili e kishte sjellë nga shtëpia.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "Dhe më e thella është kjo: të nesërmen, kur pashë fotografinë, një pjesë e imja u përpoq ta besonte. Mendoi se ndoshta folësi nuk kishte qenë aq i keq. Se ndoshta disa gjëra që tha ishin të vërteta. Se ndoshta unë isha shumë kritik, shumë i ftohtë, shumë \"negativ\". Orwell-i ka një fjalë për këtë aftësi të mendjes për të mbajtur njëkohësisht dy bindje që e mohojnë njëra-tjetrën: mendimi i dyfishtë. Nuk e mësova nga libri. E mësova nga një fotografi me një rreth të kuq.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "Ja pse nuk kam të drejtë ta shkruaj këtë libër nga ballkoni. Unë kam qenë në sektorin e tretë. Kam pasur gojën hapur në mes të një fjale.",
+   "page": 60
+  },
+  {
+   "kind": "section",
+   "text": "Dinjiteti i fajit",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "Raskolnikovi i Dostojevskit vret i armatosur me një teori që e kishte shkruar më parë në një artikull: njerëzit e jashtëzakonshëm kanë të drejtë ta kapërcejnë ligjin. Teoria është e zgjuar. Trupi i tij nuk e beson. E zënë ethet, bie në delir, endet nëpër qytet, i afrohet vetë policisë. Shpëtimi i tij nuk nis kur gjen një teori më të mirë. Nis kur Sonja i thotë të shkojë në kryqëzim, të ulet në gjunjë, të puthë tokën dhe t'u thotë njerëzve me zë: unë vrava.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "Tragjedia e një shoqërie nuk është që njerëzit e saj gabojnë. Gabojnë kudo. Tragjedia është kur humbet edhe dinjiteti i fajit. Faji kërkon shtat. Kërkon që njeriu ta pranojë veten si autor të jetës së vet. Kur thua \"më detyruan, nuk kisha rrugë tjetër\", në pamje të parë po mbron veten. Në të vërtetë po nënshkruan dorëheqjen nga liria. Dhe kjo, për çudi, është më e rehatshme. Objekti nuk ka përgjegjësi. Objekti fle i qetë.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Makina e madhe e kalbëzimit nuk lëviz me ajër. Lëviz me vida të vogla, dhe vidat kanë emra. Mësuesja që e kalon nxënësin sepse i ra telefoni nga drejtoria. Polici që e gris gjobën e kushëririt. Fqinji që e hedh qesen e plehrave nga ballkoni natën dhe në mëngjes shan bashkinë. Unë, në sektorin e tretë, majtas, aty ku binte kamera e dytë.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Ti, në sektorin tënd.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Mos u nxito ta kthesh faqen. Nuk po të akuzoj. Po të pyes, ashtu siç e pyes veten në mëngjes, para lavamanit, kur uji ende nuk është ngrohur.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Ku ishte sheshi yt? Kush e mbante listën? Kur i ngrite duart, a të shikoi dikush në fytyrë, apo vetëm duart?",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Nuk ke nevojë të ma tregosh. Kam frikë se e di përgjigjen, sepse është e njëjta me timen. Dhe kam frikë, edhe më shumë, se herën tjetër, kur kamera të kthehet ngadalë nga rreshti ynë, ti dhe unë do të jemi përsëri po aq të zgjuar sa ishim herën e kaluar.",
+   "page": 61
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli IX",
+   "page": 62
+  },
+  {
+   "kind": "chapter",
+   "text": "Fjalori i përmbysur",
+   "page": 62
+  },
+  {
+   "kind": "quote",
+   "text": "\"Kur gjuha shtrembërohet aq sa e zeza quhet e bardhë, njeriu humbet edhe fjalën për atë që po i ndodh. Dhe kur nuk ke fjalë për padrejtësinë, fillon ta quash fat.\"",
+   "page": 62
+  },
+  {
+   "kind": "p",
+   "text": "Pushteti më i përsosur nuk djeg libra. Ndryshon fjalët brenda tyre.",
+   "page": 62
+  },
+  {
+   "kind": "p",
+   "text": "Te 1984 ka një personazh të vogël që quhet Syme. Punon në Ministrinë e së Vërtetës, te Fjalori i Gjuhës së Re, dhe është i entuziazmuar si një fëmijë. I tregon Uinstonit me krenari se po përgatitin botimin e njëmbëdhjetë, dhe se Gjuha e Re është e vetmja gjuhë në botë fjalori i së cilës zvogëlohet çdo vit. Çdo ditë, thotë ai, po shkatërrojmë fjalë, me dhjetëra, me qindra. Qëllimi është i thjeshtë: kur të mos ekzistojë më fjala për një mendim të rrezikshëm, mendimi do të bëhet i pamundur. Nuk do të ketë nevojë ta ndalosh. Thjesht nuk do të ketë me çfarë të mendohet.",
+   "page": 62
+  },
+  {
+   "kind": "p",
+   "text": "Syme zhduket pak faqe më vonë. Emri i tij fshihet nga listat. Ishte shumë i zgjuar, shumë i qartë. Partia nuk i do njerëzit që e kuptojnë shumë mirë atë që po bëjnë.",
+   "page": 62
+  },
+  {
+   "kind": "p",
+   "text": "Te ne nuk u desh asnjë ministri. Me një zell kolektiv që do ta kishte zili çdo Syme, e kemi hartuar vetë fjalorin tonë, pa mbledhje, pa urdhëresa, vetëm duke folur. Është një fjalor që nuk e ka shtypur askush dhe që e dinë përmendsh të gjithë. Ja disa nga zërat e tij, në botimin e fundit.",
+   "page": 62
+  },
+  {
+   "kind": "p",
+   "text": "I URTË Ai që sheh dhe nuk thotë. Kompliment që u bëhet njerëzve nga ata që përfitojnë prej heshtjes së tyre. Përdoret me dashuri nga prindërit, me kënaqësi nga drejtorët dhe me lehtësim nga fqinjët. E kundërta: kokëfortë.",
+   "page": 62
+  },
+  {
+   "kind": "p",
+   "text": "E URTË Për gratë, fjala ka një kuptim më të plotë: ajo që nuk ekziston me zë. Nuse e urtë quhet ajo që nuk ia kthen fjalën vjehrrës; grua e urtë, ajo që i duroi të gjitha dhe për të cilën thuhet në varrim se nuk u ankua kurrë.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "Nuk ka formë mashkullore të barasvlershme.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "I ZOTI Në gjuhën e vjetër: njeriu që e njeh zanatin dhe e mban fjalën. Në fjalorin e ri: ai që i bie ligjit anash pa u kapur, që e ka gjetur derën e pasme të çdo zyre dhe që e tregon këtë në dasma si arritje profesionale.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "BUDALLA Ai që paguan çdo faturë në kohë, pret në radhë pa telefonuar askënd, nuk e prek gjënë e huaj dhe beson se kontrata ka vlerë. Në raste të rënda, edhe se ligji vlen për të gjithë.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "MIK Njeri të cilit i ke borxh një favor ose që të ka borxh një favor. Miqësia matet me numrin e telefonatave që mund t'i bësh pa u prezantuar. Ai që nuk ka asnjë quhet \"i vetëm\" dhe i vjen keq gjithkujt.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "HALL Arsye që fal gjithçka, me kusht që të jetë halli yt. Halli i të tjerëve quhet justifikim.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "KAFE Njësi monetare e korrupsionit të vogël. Një kafe mund të vlejë nga dyqind lekë deri në pesëqind euro, sipas sportelit. \"Të qeras një kafe\" do të thotë gjithçka përveç kafes.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "MIRËSJELLJE Aftësia për të duartrokitur një marrëzi pa e treguar me fytyrë dhe për të mos bërë asnjë pyetje që prish qetësinë e zyrës. Shkalla më e lartë quhet \"njeri i ekipit\".",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "NEGATIVIZËM Guximi për të treguar me shifra se një projekt po dështon. Shoqërohet zakonisht me sëmundjen tjetër, \"mungesë vizioni\".",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "Shërohet me largim.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "FLEKSIBILITET Afatet që shtyhen, takimet që nisin me një orë vonesë dhe puna e një ore që zgjat tri javë. Në CV përshkruhet si virtyt kombëtar.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "REALIST Njeri që e ka nënshkruar dorëzimin pa kushte para së keqes dhe tani u mban leksione të tjerëve se asgjë nuk ndryshon. Shpesh flet me ton atëror. Është i bindur se e njeh botën, sepse ka pushuar së kërkuari ndryshe prej saj.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "UTOPI Çdo kërkesë normale. Një konkurs i ndershëm, një spital pa zarf, një nëpunës që të përgjigjet në telefon. Fjala përdoret me një buzëqeshje të lehtë, ashtu si u flitet fëmijëve që besojnë akoma te Babagjyshi.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "S'KA GJË Shprehja më e rrezikshme e gjuhës sonë. Thuhet pas çdo padrejtësie të vogël, nga ai që e pëson, me qëllim që të mos e pësojë më shumë. Pas njëqind përdorimesh, njeriu fillon ta besojë.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "____________ Shkruaje vetë. Fjala që ti e përdor çdo ditë dhe që e di se ka ndërruar kuptim. Mos u nxito. E ke në gojë më shpesh nga ç'mendon.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "Kur një shoqëri arrin ta quajë normalitetin utopi dhe dorëzimin realizëm, rrethi është mbyllur. E vërteta nuk ka më ku të fshihet, sepse nuk ka më fjalë që ta strehojë. Sa herë përpiqesh ta kapësh padrejtësinë për fyti, ajo të rrëshqet ndër duar, e mbështjellë me një fjalë të butë e të padëmshme, si \"kafe\", si \"s'ka gjë\".",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "Vera, nëna e Andit, e kishte një fjalë të vetën, që nuk e përdorte kurrë. Kur i biri i tregoi për Elonën, për tabelën e printuar, për tavolinën pranë dritares pa asnjë dosje, ajo e dëgjoi deri në fund pa e ndërprerë, duke qëruar patate mbi një gazetë të vjetër. Pastaj tha vetëm një gjë, pa e ngritur kokën.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "\"Kjo vajzë është e ndershme.\"",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "E tha me tonin me të cilin të tjerët thonë një diagnozë.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "Çlirimi nis aty ku nuk e pret askush: te gjuha. Njeriu fillon të ngrihet në këmbë në atë sekondë kur refuzon të flasë me fjalorin e atyre që e mbajnë të përkulur, dhe gjen guximin, ndonjëherë vetëm me vete, në kuzhinë, mbi një gazetë me lëkura patatesh, t'i quajë gjërat sërish me emrin e tyre: vjedhjen vjedhje, servilin servil, heshtjen tonë bashkëfajësi.",
+   "page": 65
+  },
+  {
+   "kind": "kicker",
+   "text": "Pjesa e katërt",
+   "page": 67
+  },
+  {
+   "kind": "chapter",
+   "text": "LAKMIA DHE ÇMIMI I MOS- PËRKULJES",
+   "page": 67
+  },
+  {
+   "kind": "quote",
+   "text": "Mbi urinë që nuk ngopet kurrë, Perëndimin pa iluzione, vetminë e njeriut që rri drejt dhe pasqyrën e mëngjesit.",
+   "page": 67
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli X",
+   "page": 68
+  },
+  {
+   "kind": "chapter",
+   "text": "Uria që nuk ngopet kurrë",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "\"Njeriu nuk e shet ndërgjegjen në një pazar të madh në shesh. E shet me këste të vogla mujore, derisa një mëngjes zbulon se nuk i ka mbetur asgjë e vetja.\"",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "Ora tre e mëngjesit, një natë nga mesi i prillit, në vilën e zotit Ilir në kodër mbi qytet. Gruaja flinte në dhomën e sipërme. Ai ishte ulur në kuzhinë, me pizhame dhe me një gotë ujë që nuk e kishte prekur, përballë një monitori ku ndriçonin gjashtëmbëdhjetë katrorë gri: porta, garazhi, oborri i pasëm, pishina e mbuluar për dimër, rruga deri te kthesa.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "Nuk flinte mirë që prej disa vitesh. Mjeku i kishte dhënë hape. Nuk i merrte. I dukej se, po të flinte shumë thellë, dikush do të hynte.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "Kush? Nuk e dinte. Hajdutët e rrugës nuk ishin problem, kishte roje, kishte qen, kishte këto kamera që i kishte paguar sa një makinë. Problemi ishte tjetër. Problemi ishte se Elona kishte ikur dhe nuk kishte bërë zhurmë. Kjo e shqetësonte më shumë sesa po të kishte bërë. Njeriu që bën zhurmë, e di çfarë do. Njeriu që ikën pa zhurmë, ka diçka në mendje. Dhe Kristi. Kristi që e kishte rritur si djalë, që ia kishte paguar Londrën, Kristi që tani e dinte fletoren me kapak të zi më mirë se ai vetë dhe që i fliste me atë mirësjellje të re, të sjellë nga jashtë, ku çdo fjali fillonte me \"xhaxha, me gjithë respekt\". Me gjithë respekt. Ai e njihte këtë fjalë. E kishte përdorur vetë, në të njëzetat, me njerëzit që më vonë i kishte lënë pas.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "Babai i tij kishte qenë brigadier në kooperativë dhe kishte vdekur pa pasur kurrë asgjë të vetën përveç një ore dore sovjetike, të cilën Iliri e mbante ende në sirtarin e komodinës, e ndalur në dhjetë e njëzet. Dyqanin e tij të parë, një kioskë me cigare dhe çamçakëzë, ia kishin zbrazur brenda një nate në pranverën e nëntëdhjetë e shtatës. Kishte qëndruar në këmbë para rafteve bosh deri në mëngjes, me duart në xhepa, dhe e mbante mend ende erën e asaj kioske bosh, era e kartonit të lagur. Që atë natë i kishte bërë vetes një premtim që nuk ia kishte thënë kurrë askujt: nuk do t'ia linte më asgjë fatit, as shtetit, as njerëzve.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "\"Unë nuk vjedh,\" mendoi, siç e mendonte shpesh në këtë orë. \"Unë mbrohem.\"",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "E mendoi edhe një herë, me fjalë të tjera, për ta parë nëse qëndronte: unë vetëm mbaj atë që do ma merrnin. Qëndronte. E mendoi edhe një herë: unë u jap bukë dyzet familjeve. Edhe kjo qëndronte. Dhe megjithatë, pas tri herësh, mendimi nuk i solli atë qetësinë që i sillte dikur, kur ishte më i ri dhe e mendonte vetëm një herë.",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "Në katrorin e tetë, një mace kaloi mbi murin e oborrit. Iliri e ndoqi me sy derisa doli nga kuadri. Pastaj ekrani hyri në modalitetin e kursimit dhe u errësua, dhe për një çast të shkurtër ai pa në xhamin e zi fytyrën e tij, të zbehtë, të vjetër, me gotën e ujit pranë, me pizhamat me vija si të një spitali.",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "E preku mausin shpejt, që të ktheheshin katrorët.",
+   "page": 69
+  },
+  {
+   "kind": "section",
+   "text": "Ndërgjegjja me këste",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "Kur themi lakmi, mendja na shkon te majat: te koncesionet, te llogaritë në ishuj, te njerëzit si zoti Ilir. Është e lehtë të urrehet lakmia e të tjerëve, sepse ka vila dhe kamera. Por ekziston një lakmi tjetër, shumë më e përhapur dhe shumë më e heshtur, që nuk ka vilë. Është uria e vogël për rehati të pamerituar.",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "Njeriu rrallë e shet veten me një çmim të madh. Pothuajse gjithmonë e shet me këste.",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "Kësti i parë është një favor që të shkurton një radhë ku të tjerët presin prej orës gjashtë. Pas tij vjen një leje që e merr me një telefonatë, ndërsa fqinji yt pret prej tetë muajsh pas derës së ligjit. Më vonë, një bonus që e di se nuk e meriton, ose një vend i rehatshëm në zyrë që ta kanë dhënë sepse ke heshtur në kohën e duhur. Asnjë nga këto nuk të bën të pasur. Por secili të mëson diçka. Të mëson se rruga e shkurtër ekziston, dhe se kushdo që nuk e merr është ose naiv ose krenar.",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj ndodh ajo që ndodh me çdo varësi. Rruga e gjatë fillon të duket e padrejtë. Rroga e rregullt të duket ndëshkim. Taksa e paguar të duket gjobë për budallenjtë. Dhe ti, që dikur e mbaje mend me turp favorin e parë, tani e ke harruar se si ishte të jetoje pa favore, ashtu siç harron njeriu se si ishte të ngjiste shkallët para se të vinin ashensorin.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Ky është kurthi i vërtetë: lakmia nuk të ngop kurrë, por të bind shumë shpejt se pa të nuk jeton dot. Të mban gjithmonë një shkallë mbi fqinjin tënd të varfër, dhe gjithmonë në gjunjë para atij që mban çelësin e radhës.",
+   "page": 70
+  },
+  {
+   "kind": "section",
+   "text": "Gerasimi",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Tolstoi shkroi një novelë të shkurtër për një gjyqtar që quhej Ivan Iliç. Ai bëri gjithçka siç duhej. Mori titujt e duhur, u martua me gruan e duhur, mobiloi shtëpinë me perde të shtrenjta dhe me ato gjëra antike që i kanë të gjithë njerëzit që duan të duken si njerëz që kanë gjëra antike. Duke varur vetë një perde, ra nga shkalla dhe u vra lehtë në ijë. Nga ajo goditje e vogël, që në fillim e tregonte me të qeshur në darka, nisi sëmundja që e vrau.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Gjatë javëve të fundit, kolegët e gjykatës llogarisin kush do të ngjitet në vendin e tij dhe sa do t'u rritet paga. Gruaja e sheh vuajtjen e tij si një pengesë për mbrëmjet e teatrit. Mjekët gënjejnë me profesionalizëm, me atë fytyrën e gjyqtarit që ai vetë e kishte përdorur për vite me të pandehurit. Shtëpia, e cila i kishte kushtuar aq shumë mund, i duket e huaj, e ftohtë dhe e rreme.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Vetëm një njeri në atë shtëpi nuk gënjen. Është Gerasimi, një djalë shërbëtor nga fshati, i thjeshtë, i shëndetshëm, me freskinë e acarit të jashtëm në rroba, që i mban këmbët e të sëmurit mbi supet e veta gjatë natës, sepse kështu Ivan Iliçi ndihet më mirë. Gerasimi nuk ka asgjë. Nuk ka tituj, as perde. Por është i vetmi në atë histori që nuk ka frikë nga e vërteta, sepse nuk ka asnjë pasuri që e vë në rrezik. Kur Ivan Iliçi i kërkon falje për mundimin, ai përgjigjet thjesht se të gjithë do të vdesim një ditë, dhe pse të mos mundohet pak për dikë.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Ivan Iliçi kishte gjithçka dhe asnjë njeri që t'i thoshte të vërtetën. Gerasimi nuk kishte asgjë dhe e mbante të vërtetën në duar, si diçka të zakonshme, si këmbët e një të sëmuri.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Në qytetet tona kjo dramë luhet çdo ditë, por pa aktin e fundit, pa çastin kur njeriu shikon rreth e qark dhe sheh se mobiljet nuk e duan. Njerëzit vrapojnë pas metrave katrorë, pas makinave të parkuara para kafeneve ku do t'i shohin të gjithë, pas titujve që nuk peshojnë asgjë sapo kalon kufirin. Mendojnë se po grumbullojnë siguri. Po grumbullojnë kamera.",
+   "page": 71
+  },
+  {
+   "kind": "section",
+   "text": "Lakmia që ha veten",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Një shoqëri e ndërtuar mbi lakmi nuk ka besim. Ka vetëm armëpushime.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Sot dy ortakë betohen se janë vëllezër dhe ndajnë fitimin në errësirë. Nesër shuma rritet, shfaqet mundësia për ta marrë të gjithën, dhe vëllai i djeshëm bëhet armiku më i egër, gati të sjellë inspektorë, gjykata dhe sekserë për ta fshirë tjetrin nga letra. Ka një logjikë të hekurt në këtë. Ai që shkel ligjin bashkë me ty kur fitoni të dy, nuk ka asnjë arsye ta respektojë kur vendos të fitojë kundër teje. Nuk ka asnjë kontratë që ju mbron, sepse që në fillim ranë dakord që kontratat janë për budallenjtë.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Ndaj njerëzit më të pasur të një tregu të kalbur ndërtojnë muret më të larta. Zoti Ilir nuk ka frikë nga hajdutët e rrugës. Ka frikë nga Kristi, nipi i tij, që di gjithçka për bilancin e dytë dhe që ka një master në Londër. Ka frikë nga kontabilistja që e ka mbajtur fletoren me kapak të zi për dhjetë vjet dhe që po del në pension. Ka frikë, në fund të fundit, nga ajo që do të bënte ai vetë po të ishte në vendin e tyre.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Ata kanë blerë gjithçka, përveç gjumit.",
+   "page": 72
+  },
+  {
+   "kind": "section",
+   "text": "Kufiri",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Mark Aureli, ndërsa mbante mbi supe perandorinë më të madhe të botës së lashtë, shkruante natën në çadrën e tij ushtarake, në një fletore që nuk ia kishte dedikuar askujt, se njeriu ka nevojë për shumë pak gjëra për të jetuar mirë. Nuk ishte asket nga dobësia. Mund të kishte çdo gjë. Pikërisht ndaj e dinte sa pak vlen.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Ka një kufi të qartë mes punës për të ndërtuar mirëqenie dhe etjes për pasuri pa meritë. Kur paraja vjen nga ajo që di të bësh, ajo është liri. Të lejon të mbash shtëpinë dhe, kjo është më e rëndësishmja, të lejon të thuash \"jo\" kur dikush do të të blejë. Kur paraja vjen nga ajo që pranon të mos shohësh, ndodh e kundërta. Nuk po pasurohesh. Po blihesh. Dhe blerësi, herët a vonë, vjen të marrë mallin.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Në mëngjes, pas asaj nate pa gjumë, zoti Ilir e thirri Andin në zyrë. I ofroi kafe, gjë që nuk e kishte bërë kurrë. I tha se kishte dëgjuar gjëra të mira për të, se ishte i ri, i zgjuar, i qetë. Se kontabilistja e vjetër po dilte në pension në qershor dhe se dikush duhej ta mbante fletoren me kapak të zi. Se kjo ishte një përgjegjësi e madhe, dhe një shenjë e madhe besimi, dhe se natyrisht do të kishte edhe një zarf pak më të trashë.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "\"Ti je djalë i urtë,\" i tha. \"Më pëlqejnë njerëzit e urtë.\"",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj u ngrit dhe e përcolli deri te dera, me dorën mbi supin e tij, në një mënyrë që dukej si përkëdhelje dhe peshonte si një mbledhje e tërë.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Andi tha se do ta mendonte. Zoti Ilir qeshi, me një të qeshur të vërtetë, të ngrohtë, si të një xhaxhai që dëgjon një shaka të mirë nga nipi.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "\"Mendoje, mendoje. Por mos e mendo shumë.\"",
+   "page": 72
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli XI",
+   "page": 73
+  },
+  {
+   "kind": "chapter",
+   "text": "Perëndimi pa iluzione dhe vetmia e njeriut që rri drejt",
+   "page": 73
+  },
+  {
+   "kind": "quote",
+   "text": "\"Njeriu mund të shkatërrohet, por nuk mund të mposhtet.\"",
+   "page": 73
+  },
+  {
+   "kind": "quote",
+   "text": "Një e martë me shi në nëntor, në peronin e stacionit qendror të një qyteti gjerman. Treni rajonal mbërriti me dy minuta vonesë dhe altoparlanti kërkoi ndjesë dy herë, në dy gjuhë. Qindra njerëz me pallto të errëta dhe sy të ngulur në ekrane lëvizën në heshtje drejt dyerve që hapeshin me fërshëllimë.",
+   "page": 73
+  },
+  {
+   "kind": "quote",
+   "text": "Më herët atë pasdite, në një zyrë me mure qelqi, kisha marrë një email. Ishte shkruar me një mirësjellje të përsosur. Kishte fjalë si \"përputhje kulturore\", \"komunikim konstruktiv\" dhe \"të ecim përpara bashkë\". Në fund kishte përshëndetjet më të përzemërta. E lexova tri herë para se ta kuptoja çfarë thoshte, dhe ajo që thoshte ishte e thjeshtë: mos e trazo më ujin për një gabim që drejtoria ka vendosur ta harrojë.",
+   "page": 73
+  },
+  {
+   "kind": "quote",
+   "text": "Askush nuk më kishte ngritur zërin. Askush nuk më kishte kërcënuar. Përkundrazi, email-i më falënderonte për \"angazhimin\".",
+   "page": 73
+  },
+  {
+   "kind": "quote",
+   "text": "Në vagon gjeta një vend pranë dritares. Pikat e shiut rrëshqisnin mbi xham në vija të pjerrëta, të shtyra nga shpejtësia, dhe secila merrte me vete disa të tjera rrugës. Mendova për babanë e Andit në korridorin e kardiologjisë. Mendova për veten në një mbledhje, shumë vite më parë, në një qytet tjetër.",
+   "page": 73
+  },
+  {
+   "kind": "quote",
+   "text": "Njeriu i urtë nuk ka pasaportë. Jeton edhe këtu. Vetëm se këtu i shkruan email-e.",
+   "page": 73
+  },
+  {
+   "kind": "section",
+   "text": "Hija e sjellshme",
+   "page": 74
+  },
+  {
+   "kind": "p",
+   "text": "Gabimi më i lehtë për atë që e kritikon kalbëzimin në vendin e vet është ta pikturojë Perëndimin si parajsë. Kush nuk e ka jetuar nga brenda, priret të shohë dy ngjyra: këtej kaos dhe hipokrizi, andej drejtësi dhe guxim. E vërteta është më e mërzitshme dhe më njerëzore.",
+   "page": 74
+  },
+  {
+   "kind": "p",
+   "text": "Edhe në Gjermani, në Zvicër, në Francë, njerëzit heshtin në mbledhje. Edhe atje ka burokraci që të mbyt me formularë që Kafka do t'i kishte njohur menjëherë. Edhe në korporatat më të mëdha ka politikë zyre, lajka të rafinuara, frikë nga konflikti dhe njerëz që nuk flasin për të mos rrezikuar bonusin e vitit. Zbutja atje nuk bëhet me britma dhe me zarfe. Bëhet me buzëqeshje, me email-e të kujdesshme dhe me një gjuhë aq të lëmuar sa nuk gjen dot asnjë vend ku ta kapësh. Askush nuk të fyen në sy. Thjesht, pas disa muajsh, vë re se nuk të ftojnë më në takimet që kanë rëndësi.",
+   "page": 74
+  },
+  {
+   "kind": "p",
+   "text": "Tundimi për t'u përkulur e ka atdheun te natyra e njeriut, jo në Ballkan.",
+   "page": 74
+  },
+  {
+   "kind": "p",
+   "text": "Atëherë ku është dallimi, dhe pse qindra mijëra njerëz e marrin rrugën drejt veriut? Dallimi nuk është mes engjëjve dhe djajve. Dallimi është te dyshemeja që të mban kur vendos të mos përkulesh. Atje ku rregulli është jopersonal, ku kontrata ka peshë në gjykatë, ku paga kalon e tëra në bankë dhe ku spitali të pret pa kartëmonedhën e palosur në xhep, dinjiteti yt nuk varet nga humori i pronarit dhe as nga telefoni i koordinatorit. Mund të përballesh me një zyrë të ftohtë. Mund të mbetesh pa ftesa në darkat e kolegëve. Por nuk të detyron askush të ulesh në gjunjë për bukën e gojës.",
+   "page": 74
+  },
+  {
+   "kind": "p",
+   "text": "Ky është kufiri i hollë, por vendimtar, mes një shoqërie me të meta dhe një xhungle që të limon shtyllën kurrizore çdo mëngjes. Në të parën mund të rrish drejt dhe të paguash me vetmi. Në të dytën, të ndenjurit drejt paguhet me nënën.",
+   "page": 74
+  },
+  {
+   "kind": "section",
+   "text": "Telefonata nga Mynihu",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Elona e mori Andin në telefon një të diel mbrëma, në fillim të majit, një muaj pas letrës. E kishte zërin më të qetë se kurrë, dhe më të lodhur.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Andi e pyeti si ishte. Ajo i tha se ishte mirë. Se askush në zyrë nuk e kishte pyetur kurrë se kë njihte. Se paga i kalonte e plotë më njëzet e tetë të muajit, deri në cent. Se kur kishte gjetur një gabim në një raport, drejtori i kishte thënë \"Danke\" dhe e kishte korrigjuar brenda ditës.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj heshti pak.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "\"Por këtu nuk më fton njeri për kafe,\" tha. \"Jo se janë të këqij. Thjesht... jam akoma ajo që vjen nga diku tjetër. Dhe e di që kur të vij atje në gusht, do të jem ajo që ka ikur.\"",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Andi nuk dinte çfarë t'i thoshte. I tha se zoti Ilir i kishte ofruar fletoren.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Në telefon ra një heshtje kaq e gjatë sa ai mendoi se lidhja ishte prerë.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "\"Alo?\"",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "\"Jam këtu,\" tha ajo. Pastaj: \"Bima ime ka nxjerrë dy gjethe të reja. Ta kam thënë?\"",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "\"Jo.\"",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "\"Dy. Të vogla. Ngjyrë jeshile shumë e çelur, gati e verdhë.\" Heshti përsëri. \"Natën e mirë, Andi.\"",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Ky është paradoksi i dyfishtë i mërgimit, që e njeh vetëm ai që e ka provuar. Jashtë je i mbrojtur nga ligji, por mbetesh gjithmonë pak mysafir në gjuhën dhe kujtimet e të tjerëve. Kur kthehesh, zbulon se je bërë i huaj edhe në shtëpinë tënde. Si Mersoi i Kamysë, që e dënojnë më shumë sepse nuk qau në varrimin e nënës sesa për krimin që bëri, edhe mërgimtari që kthehet dënohet nga qyteti i vet për një faj të paqartë: nuk e flet më gjuhën e hipokrizisë së vendit. Ka harruar si bëhet. Ose ka mësuar të mos e bëjë.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "Ikja nuk është tradhti, pavarësisht britmave të atyre që i dërgojnë fëmijët e tyre në universitetet e Londrës dhe pastaj u flasin të tjerëve për patriotizëm në ekran. Kur një shtëpi digjet nga brenda dhe ata që mbajnë çelësat nuk e shuajnë zjarrin sepse fitojnë nga hiri, të dalësh nga dera quhet vetëmbrojtje, dhe vetëm ata që kanë një shtëpi tjetër në rezervë e quajnë frikë. Por ikja ka çmimin e vet, dhe ai paguhet me këste, si gjithçka tjetër në këtë libër.",
+   "page": 76
+  },
+  {
+   "kind": "section",
+   "text": "Infermierja e turnit të natës",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Ka edhe një të vërtetë tjetër që duhet thënë, sepse pa të ky libër do të ishte i padrejtë.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Natën e tretë që gjyshja e Andit ishte në kardiologji, Petriti qëndroi deri vonë. Infermierja e turnit, një grua rreth të pesëdhjetave me flokë të mbledhura shpejt e shpejt dhe me një xhup leshi mbi bluzën e bardhë, i ndërroi serumin plakës dhe ia rregulloi jastëkun dy herë. Kur po dilte, Petriti u ngrit dhe i futi në xhepin e xhupit një kartëmonedhë të palosur. \"Për një kafe,\" i tha.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Ajo ndaloi. E nxori kartëmonedhën, e shikoi sikur të ishte një fletë analizash, iu afrua Petritit dhe ia futi atë në xhepin e xhaketës së palosur mbi krah. Pastaj ia mbylli zinxhirin e xhepit, me një lëvizje të shpejtë e të sigurt, si i mbyllin nënat xhepat e fëmijëve në mëngjes.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "\"Kafen e pi në shtëpi, xhaxha,\" tha, dhe doli.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Ajo është pjesë e një pakice që nuk del në ekrane. Mjekë që nuk e prekin zarfin. Mësues që nuk e shesin notën. Sipërmarrës që paguajnë çdo kontribut dhe ia dalin, me më pak fitim e me më shumë gjumë. Të rinj që nuk trokasin në asnjë shtab. Ata e mbajnë këtë vend të mos bjerë krejt në errësirë, dhe askush nuk i falënderon, sepse askush nuk di emrat e tyre. Rruga e tyre është më e vështira nga të gjitha, sepse nuk kanë as mbrojtjen e ligjit si ata që ikën, as rehatinë e qelisë si ata që u përkulën.",
+   "page": 76
+  },
+  {
+   "kind": "section",
+   "text": "Skeleti",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "Te romani i shkurtër i Hemingway-t, plaku Santiago kalon tetëdhjetë e katër ditë pa kapur asnjë peshk. Fshati e shikon me mëshirë. Në ditën e tetëdhjetë e pestë ai shkon më larg se të gjithë, aty ku bregu nuk shihet më, dhe kap peshkun më të madh të jetës së tij. Pastaj vijnë peshkaqenët.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "Zakonisht kjo histori lexohet si histori fitoreje. Nuk është. Santiago humbet. Kthehet në breg me një skelet të bardhë të lidhur pas varkës, me duart e çara dhe me trupin e shkatërruar, dhe të nesërmen turistët e shohin skeletin në ujë dhe nuk e kuptojnë se ç'është. Dinjiteti i Santiagos nuk është dinjiteti i fituesit. Është diçka më e rrallë: dinjiteti i atij që humbi duke bërë gjënë e duhur, dhe që nuk e mohon as humbjen, as gjënë e duhur.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "Por në breg e pret djali, Manolini. Qan kur i sheh duart. I sjell kafe. I thotë se do të dalin përsëri bashkë në det. Njeriu që rri drejt mbetet shpesh vetëm, por jo gjithmonë. Ndonjëherë ka dikë në breg që e ka parë se çfarë ndodhi atje larg, dhe që mëson.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "Vetmia është çmimi i parë i lirisë. Kur refuzon lojën e kompromiseve, e para gjë që zhduket janë miqtë e rehatisë. Ftesat rrallohen, tavolinat e kafeneve boshatisen dhe nisin pëshpëritjet: i vështirë, i ftohtë, nuk di të jetojë. Turma e fal më lehtë hajdutin që e ndan plaçkën sesa njeriun që refuzon të ulet në tryezë, sepse hajduti e konfirmon rregullin dhe ai tjetri e vë në dyshim.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "Por skeleti mbetet. Dhe dikush në breg e sheh.",
+   "page": 77
+  },
+  {
+   "kind": "kicker",
+   "text": "Kapitulli XII",
+   "page": 78
+  },
+  {
+   "kind": "chapter",
+   "text": "Pasqyra e mëngjesit",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "\"Bëhu si shkëmbi ku përplasen pa pushim dallgët. Ai rri në vend, dhe rreth tij ujërat e trazuara shkumëzojnë dhe qetësohen.\"",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "Petriti e mori vesh për fletoren nga Vera, dhe Vera nga një fjali që Andi e kishte thënë pa dashje në darkë. Atë natë babai doli në ballkon për të pirë duhan dhe la derën hapur pas vetes, gjë që nuk e bënte kurrë, sepse tymi hynte brenda. Andi e kuptoi se ishte ftesë.",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "Ishte fund prilli dhe ajri kishte erë deti dhe akacieje nga oborri i shkollës përballë. Poshtë, në rrugë, një djalë mësonte të ngiste biçikletën dhe i ati vraponte pas tij duke e mbajtur nga sedilja.",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "\"Të ofroi fletoren,\" tha Petriti.",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "\"Po.\"",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "\"Dhe ti?\"",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "\"I thashë që do ta mendoj.\"",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "Babai pohoi me kokë, sikur kjo të ishte përgjigjja e duhur, ose të paktën një përgjigje që nuk e frikësonte ende. Tymi i doli ngadalë nga hunda.",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "\"Dëgjo këtu. Do të të them diçka dhe nuk dua të më ndërpresësh. Ti mendon se unë kam frikë. Ke të drejtë. Kam frikë. Por ti nuk e di nga se kam frikë. Ti ke lexuar libra, e di, të kam parë natën me llambën nga muri. Dhe librat të thonë që guximi është i bukur. Librat nuk ta thonë sa kushton. Unë e di sa kushton, sepse e kam paguar unë. Jo ti. Jo ata që i shkruajnë librat. Unë. Dy punë për njëzet vjet. Port në mëngjes, magazinë natën. Nëna jote ta ka treguar? Jo. Nuk ta ka treguar. As unë nuk ta kam treguar, sepse nuk dua që ta dish, sepse po ta dish do të mendosh se duhet ta bësh edhe ti, sepse kështu jeni ju të rinjtë, mendoni se nëse diçka është e drejtë, duhet bërë. Jo. Ka gjëra të drejta që nuk bëhen. Ka gjëra të drejta që të vrasin familjen.\"",
+   "page": 78
+  },
+  {
+   "kind": "quote",
+   "text": "Ndaloi. Nxori edhe një cigare, pa e mbaruar të parën, pastaj e futi përsëri në paketë.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"Ti mendon se ata në Gjermani janë më të mirë. Nuk janë. Kanë thjesht më shumë bukë. Njeriu me bukë mund të bëjë si i ndershëm. Ne s'kemi pasur kurrë aq bukë sa të bënim si të ndershëm. Kjo është e gjitha. Kjo është e gjithë filozofia.\"",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "Andi hapi gojën.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"Prit. Edhe një gjë. Unë nuk të them të vjedhësh. Asnjëherë nuk ta kam thënë. Të them mos u bëj hero në një vend ku heronjtë i varrosin pa emër, dhe ku pas një jave nuk ua mban mend njeri as varrin. E di çfarë mbetet nga heroi? Mbetet nëna e tij që qep perde. Kaq.\"",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "U ndal. Poshtë, në rrugë, djali i biçikletës kishte rënë dhe po qante, dhe i ati po i fshinte gjunjët.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "Andi nuk tha asgjë. Kishte përgatitur gjithë mbrëmjen një përgjigje, dhe përgjigjja kishte qenë e mirë, me argumente, me Kamynë e me Tolstoin, dhe tani nuk i kujtohej asnjë fjali e saj. Babai kishte fituar. E dinin të dy.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "U ngrit, iu afrua babait dhe i vuri dorën mbi sup. Thjesht e la aty, pa e shtrënguar, pa e lëvizur. Nuk peshonte asgjë.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "Petriti e shikoi dorën e të birit mbi supin e vet, pastaj ktheu kokën nga rruga. Cigaren e kishte harruar ndër gishta dhe hiri i ra mbi pantallona.",
+   "page": 79
+  },
+  {
+   "kind": "section",
+   "text": "Inkuizitori i dashur",
+   "page": 79
+  },
+  {
+   "kind": "p",
+   "text": "Te Vëllezërit Karamazov, Ivani i tregon të vëllait një poemë që e ka shpikur vetë. Krishti kthehet në tokë, në Sevilje, në kohën e inkuizicionit, dhe e arreston Inkuizitori i Madh, një plak nëntëdhjetëvjeçar. Natën, në qeli, plaku i flet gjatë. I thotë se njerëzit nuk e duan lirinë që Ai u solli. U rëndon. Njerëzit duan bukë, duan mrekulli, duan dikë që t'u thotë çfarë të bëjnë. Dhe kisha, thotë ai, ua mori lirinë nga dashuria, që të mos vuanin. E mori mbi vete, si barrë. Krishti e dëgjon deri në fund pa thënë asnjë fjalë. Pastaj ngrihet dhe e puth plakun në buzët e tij të pagjakta. Kjo është e gjithë përgjigjja.",
+   "page": 79
+  },
+  {
+   "kind": "p",
+   "text": "Shumica e lexuesve e mbajnë mend Inkuizitorin si një përbindësh. Nuk është. Është njeriu më i trishtë i romanit, sepse e beson atë që thotë dhe e thotë nga dashuria. Dhe argumenti i tij është i fortë. Dostojevski, që besonte me gjithë shpirt në të kundërtën, e shkroi argumentin e kundërshtarit të vet aq mirë sa lexuesit kanë një shekull e gjysmë që grinden nëse ia doli ta mposhtte.",
+   "page": 80
+  },
+  {
+   "kind": "p",
+   "text": "Petriti është një inkuizitor i vogël i dashur. E do të birin aq shumë sa do t'ia marrë lirinë, që të mos vuajë. Dhe ka të drejtë për gjithçka që thotë, përveç një gjëje: ai nuk i jep të birit bukë në vend të lirisë. I jep frikën e vet në vend të lirisë, dhe e quan bukë.",
+   "page": 80
+  },
+  {
+   "kind": "p",
+   "text": "Kjo është ndoshta arsyeja pse fjala i urtë është kaq e vështirë për t'u shkulur nga gjuha jonë. Atë nuk e mbajnë gjallë drejtorët dhe pronarët. E mbajnë gjallë baballarët. Dhe me një baba nuk debaton dot. Mund vetëm t'i vësh dorën mbi sup.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "Vera ia tregoi historinë të birit dy javë më vonë, një mbrëmje maji, në ballkon, ndërsa mblidhte rrobat e thara nga teli. Nuk e kishte vendosur ta tregonte. Thjesht Andi i kishte thënë se Kristi e kishte pyetur sot për herë të dytë për fletoren, dhe ajo kishte ndaluar me një kapëse rrobash në dorë.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "Në vitin nëntëdhjetë e dy ishte kontabiliste në ndërmarrjen e tekstileve. Fabrika po mbyllej dhe, para se të mbyllej, drejtori kishte vendosur që disa mijëra metra stof të \"shkarkoheshin\" nga inventari si të dëmtuara nga lagështia. Stofi nuk ishte dëmtuar. Ishte ngarkuar natën në dy kamionë. Duhej vetëm një firmë, e saja, poshtë procesverbalit.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "Ajo nuk e vuri. Nuk bëri zhurmë, nuk shkoi në polici, nuk foli me gazetarë. Thjesht nuk e vuri. Stilolapsin e la mbi tavolinë, pranë letrës, dhe nuk e mori më. Muajin tjetër emri i saj ishte i pari në listën e reduktimit.",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "Për njëzet vjet qepi perde në shtëpi, për fqinjët dhe për njerëz që ia sillnin me rekomandim. Makina e qepjes rrinte ende në cep të dhomës së gjumit, nën një mbulesë të bardhë, dhe Andi e kujtonte zhurmën e saj nga fëmijëria, natën, tak-tak-tak, si një orë që shkonte shpejt.",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "\"Babai yt ka frikë,\" i tha, duke e palosur një këmishë të tij në katër. \"Jo për veten. Ka frikë sepse e pa çfarë kushtoi. Kur të thotë të jesh i urtë, po të thotë mos e bëj atë që bëra unë.\"",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "Andi e pyeti nëse ishte penduar.",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "Vera mbaroi së palosuri këmishën, e vendosi mbi të tjerat në shportë dhe e mendoi gjatë, aq gjatë sa ai mendoi se nuk do t'i përgjigjej.",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "\"Jo,\" tha. \"Por ishte shtrenjt. Mos e harro që ishte shtrenjt.\"",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "Pastaj, me shportën në krah, te dera e ballkonit, pa u kthyer:",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "\"Edhe babai yt nuk është penduar. Por këtë mos ia thuaj kurrë.\"",
+   "page": 81
+  },
+  {
+   "kind": "section",
+   "text": "Kur fiken dritat",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "Çdo shfaqje, sado e zhurmshme, ka një orë kur fiken dritat e sallës, publiku largohet dhe aktori mbetet vetëm në dhomën e zhveshjes, para pasqyrës me llamba rreth e qark. Atje bien të gjitha. Kostumi, titujt, duartrokitjet, bilanci i bukur, miratimi i rrethit. Nuk ka më spektatorë për të bindur.",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "Për shumicën prej nesh, ajo dhomë është banja, në orën gjashtë e gjysmë të mëngjesit. Drita e bardhë mbi lavaman, fytyra ende e fryrë nga gjumi, dhëmbët që duhen larë. Dy minuta. Nuk ka asgjë më të zakonshme në botë.",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "E megjithatë, njeriu i zbutur i ka frikë ato dy minuta më shumë se çdo gjë tjetër. Ndaj i mbush me zhurmë. Lajmet në telefon që në krevat, radioja në kuzhinë, mesazhet e para, lista e gjërave për të bërë. Vetëm që të mos mbetet asnjë çast i zbrazët ku pasqyra të mund të bëjë pyetjen e saj. Pasqyra nuk pyet sa ke fituar, as sa njerëz të përshëndetën me respekt në korridor. Ka vetëm një pyetje, dhe nuk e ndërron kurrë: a ishte ky njeri që sheh, dje, i lirë?",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "Te Konti i Monte Kristos, Edmond Dantesi kalon katërmbëdhjetë vjet në një qeli të Kështjellës së Ifit, i tradhtuar nga zilia dhe lakmia e njerëzve që i quante miq. Errësira nuk e thyen. E pastron nga iluzionet. Kur del, e sheh botën me një qartësi që nuk e kishte kur ishte i lirë. Ndoshta i duhet njeriut një qeli, të paktën për një kohë, që të kuptojë se nuk dëshiron të jetojë në të.",
+   "page": 82
+  },
+  {
+   "kind": "section",
+   "text": "Kështjella e brendshme",
+   "page": 82
+  },
+  {
+   "kind": "p",
+   "text": "Mark Aureli i shkruante vetes se njerëzit kërkojnë strehë në fshat, buzë detit, në male, dhe harrojnë se mund të tërhiqen në çdo çast brenda vetes, aty ku askush nuk hyn pa leje. Në një vend tjetër të fletores e quan mendjen e lirë nga pasionet një kështjellë, më të fortë se çdo mur.",
+   "page": 82
+  },
+  {
+   "kind": "p",
+   "text": "Një sistem i kalbur mund të kontrollojë buxhetin, gjykatat, ekranet dhe karriget. Mund të ta bëjë jetën shumë më të vështirë po nuk u ule. Mund të të heqë aksesin në modulin e magazinës dhe të të ulë pranë dritares pa asnjë dosje. Por ka një territor shumë të vogël, të madh sa një dorë, ku nuk hyn dot asnjë sekser dhe asnjë koordinator. Është vendi ku shkruhet firma jote.",
+   "page": 82
+  },
+  {
+   "kind": "p",
+   "text": "Askush prej nesh nuk mund ta zgjojë nesër një vend të tërë. Ky nuk është libër që të premton këtë, dhe kushdo që ta premton është ose naiv ose po të shet diçka. Por kështjella e brendshme nuk ndërtohet me fjalime në shesh. Ndërtohet me gjëra të vogla dhe të mërzitshme, të bëra pa dëshmitarë. Me një stilolaps që lihet mbi tavolinë dhe nuk merret më, si ai i Verës. Me një kartëmonedhë që kthehet në xhep dhe me zinxhirin që mbyllet sipër saj. Me një tabelë të printuar dhe të çuar në zyrën e duhur, si ajo e Elonës, edhe kur e di se do të përfundosh pranë dritares. Me punën e bërë mirë kur nuk të sheh askush, jo nga frika e shefit, por sepse nesër në mëngjes do të të shohë pasqyra.",
+   "page": 82
+  },
+  {
+   "kind": "p",
+   "text": "Njeriu që mbështetet te ajo që di të bëjë, dhe jo te fisi, te shtabi ose te zarfi, mban me vete diçka që nuk sekuestrohet. Mund të humbasë një karrige. Nuk e humbet veten.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Fjala urtësi, në kuptimin e saj të vjetër, nuk do të thotë të mos kesh frikë. Do të thotë ta shohësh mekanizmin deri në fund, frikën tënde përfshirë, dhe frikën e atyre që të duan, dhe të vendosësh vetë. Pa e fshehur çmimin. Pa e quajtur dorëzimin pjekuri dhe pa e quajtur guximin pa kosto. Mund ta duash babanë dhe të mos i bindesh. Kjo është ndoshta gjëja më e vështirë që i kërkohet një fëmije në këtë vend, dhe askush nuk ta mëson si bëhet.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Të hënën e fundit të majit, në orën tetë e gjysmë, Andi gjeti mbi tavolinë një faturë të re. Shërbime konsulence. Një firmë e regjistruar në janar. Një shumë me katër zero. Pranë saj, Kristi kishte lënë një letër të verdhë ngjitëse: \"Për arkiv. Faleminderit!\" me një buzëqeshje të vizatuar me stilolaps.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Andi e kërkoi firmën në regjistër. Pastaj nxori telefonin dhe hapi galerinë. Fotografia e faturës së tetorit ishte ende aty, mes fotografive të një dasme dhe një qielli me re, e paprekur, me pyetjen që nuk e kishte mbyllur kurrë. Pranë telefonit vuri pecetën e palosur katërsh, me llogarinë e pensionit që nuk e kishte mbaruar. E kishte marrë atë mëngjes nga sirtari i shtëpisë, pa e ditur pse.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "E hapi pecetën. E lexoi. E palosi sërish.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Pastaj u ngrit, me faturën në dorë, dhe doli në korridor. Arkivi ishte në fund, majtas. Zyra e zotit Ilir ishte në fund, djathtas.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Ai eci deri në fund të korridorit, aty ku drita e dritares binte mbi dysheme në një drejtkëndësh të bardhë, dhe ndaloi në mes të tij.",
+   "page": 83
+  }
+ ]
+}

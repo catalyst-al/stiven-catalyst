@@ -340,6 +340,30 @@ vend ka mbetur; nëse një tekst del shumë i gjatë, e thotë vetë cila faqe d
 
 ---
 
+## Libri “Njeriu i Urtë”
+
+Libri i plotë, shqip, falas: shfletohet faqe pas faqeje, lexohet si tekst dhe shkarkohet si PDF. Ka një botim të
+vetëm, shqip, që del i njëjtë në faqen e çdo gjuhe (vetëm butonat dhe shpjegimet ndryshojnë):
+
+- `/sq/books/njeriu-i-urte.html`, `/books/njeriu-i-urte.html`, `/de/books/njeriu-i-urte.html`
+
+Del edhe te **Botime**, te menuja **Botime** dhe te **Shkarkime**. “Mall për Durrësin” nuk preket prej tij.
+
+**Kur ke një version të ri të PDF-së**, kjo bëhet në kompjuter (jo nga paneli):
+
+```
+pip install pymupdf pillow
+cp rruga/per/te/libri.pdf src/media/books/njeriu-i-urte/njeriu-i-urte.pdf
+python3 scripts/library-pages.py src/media/books/njeriu-i-urte/njeriu-i-urte.pdf njeriu-i-urte
+node scripts/thumbnails.mjs
+```
+
+Skripti shkruan faqet te `src/media/books/njeriu-i-urte/` dhe tekstin te `src/_data/library/njeriu-i-urte.json`.
+Kur ka ndryshuar vetëm teksti dhe jo pamja e faqeve, shto `--text-only` në fund: është shumë më i shpejtë.
+Përshkrimi i shkurtër i librit në tri gjuhë (ai që del te faqja dhe te Botime) është në krye të skriptit, te `BOOKS`.
+
+---
+
 ## Audio e një numri të Management Review
 
 Te faqja e një numri, nën butonat **Open the issue**, **Read it as text** dhe **Download PDF**, del një luajtës i

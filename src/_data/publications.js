@@ -46,8 +46,8 @@ export default {
   ...picks,
   special,
   // The months with at least one dated publication, the newest first, each with how many the page shows in it:
-  // its own and the two that stay in every month (the guide and the book).
-  months: monthsOf([...picks.review, ...picks.treatise, ...picks.floor, special]).map((month) => ({ ...month, count: month.count + 2 })),
+  // its own and the three that stay in every month (the guide and the two books).
+  months: monthsOf([...picks.review, ...picks.treatise, ...picks.floor, special]).map((month) => ({ ...month, count: month.count + 3 })),
   kinds,
   ...Object.fromEntries(langs.map((lang) => [lang, resolve(labels, lang)])),
 };
