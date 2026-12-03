@@ -17,7 +17,9 @@ const editions = Object.fromEntries(langs.map((lang) => [lang, read(`./books/${l
 // The further books (src/_data/library/<slug>.json, scripts/library-pages.py): the Albanian original and, where
 // there is one, its translation into the reader's language (<slug>-<lang>.json).
 const readIf = (name) => { try { return read(name); } catch { return null; } };
-const library = ["njeriu-i-urte"].map((slug) => ({ sq: read(`./library/${slug}.json`), en: readIf(`./library/${slug}-en.json`), de: readIf(`./library/${slug}-de.json`) }));
+const library = ["njeriu-i-urte", "roja-i-nates"].map((slug) => ({ sq: read(`./library/${slug}.json`), en: readIf(`./library/${slug}-en.json`), de: readIf(`./library/${slug}-de.json`) }));
+// Books in Albanian only (no translation, by the author's choice): listed on the Albanian page alone.
+const albanianOnly = new Set(["roja-i-nates"]);
 const audio = read("./audio.json");
 
 // The size of a file under src/media, or null when it is not there.
@@ -76,12 +78,12 @@ const sectionsFor = (lang) => {
       // The edition in the reader's language, and with a translation the Albanian original beside it.
       files: [file("PDF", editions[lang].pdf, lang), lang === "sq" ? null : file("PDF", editions.sq.pdf, lang, L.original)].filter(Boolean),
     },
-    ...library.map((book) => {
+    ...library.filter((book) => lang === "sq" || !albanianOnly.has(book.sq.slug)).map((book) => {
       const own = book[lang] || book.sq;
       return {
         title: own.title,
         meta: own.language === "sq" ? L.albanianMeta : L.bookMeta,
-        page: `/books/${book.sq.slug}.html`,
+        page: albanianOnly.has(book.sq.slug) ? `/sq/books/${book.sq.slug}.html` : `/books/${book.sq.slug}.html`,
         files: [file("PDF", own.pdf, lang), own.language === "sq" ? null : file("PDF", book.sq.pdf, lang, L.original)].filter(Boolean),
       };
     }),

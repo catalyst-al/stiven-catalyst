@@ -1,6 +1,7 @@
 """Turn the PDF of a further book (after "Mall për Durrësin", which has scripts/book-pages.py) into the pages of
-the online book reader. For now one book: "Njeriu i Urtë", set in A5 with WeasyPrint, in Albanian and in its
-English and German translations ("The Good Man", "Der brave Mensch"), each set page for page in the same design.
+the online book reader: "Njeriu i Urtë", set in A5 with WeasyPrint, in Albanian and in its English and German
+translations ("The Good Man", "Der brave Mensch"), each set page for page in the same design; and the novella
+"Roja i natës", in Albanian only.
 
     pip install pymupdf pillow
     python3 scripts/library-pages.py path/to/njeriu-i-urte.pdf njeriu-i-urte          # the Albanian original
@@ -60,6 +61,21 @@ BOOKS = {
             "sq": "Dymbëdhjetë kapituj për fjalën \"i urtë\", për zarfin, listën e pallatit dhe çmimin e të ndenjurit drejt. Shfletoje faqe pas faqeje.",
             "en": "Twelve chapters on the word \"i urtë\", the good man, the envelope, the list of the building and the price of standing straight. Leaf through it page by page.",
             "de": "Zwölf Kapitel über das Wort \"i urtë\", den braven Menschen, den Umschlag, die Liste im Wohnblock und den Preis des aufrechten Gangs. Seite für Seite zum Blättern.",
+        },
+    },
+    # Albanian only, by the author's choice: no translations.
+    "roja-i-nates": {
+        "title": "Roja i natës",
+        "subtitle": "Novelë",
+        "author": "Stiven Janaqi",
+        "language": "sq",
+        "edition": "2026",
+        "editions": {},
+        "lede": {
+            "sq": "Një natë dhjetori, në një hotel pranë aeroportit të Frankfurtit, një plak me pallto hyn nga dera me një biletë avioni të vitit 1979. Pas banakut është Gëzim Leka, ish-mësues kimie nga Durrësi, tani recepsionist nate.",
+        },
+        "line": {
+            "sq": "Novelë për një natë të vetme: një plak që ka humbur rrugën, një recepsionist nate nga Durrësi dhe një nënë që harron, larg. Shfletoje faqe pas faqeje.",
         },
     },
 }
