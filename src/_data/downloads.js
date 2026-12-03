@@ -14,6 +14,8 @@ const langs = ["en", "sq", "de"];
 const read = (name) => JSON.parse(fs.readFileSync(new URL(name, import.meta.url), "utf8"));
 // The book in each language: the Albanian original and its translations (src/_data/books/<lang>.json).
 const editions = Object.fromEntries(langs.map((lang) => [lang, read(`./books/${lang}.json`)]));
+// The further books, one Albanian edition each (src/_data/library/<slug>.json, scripts/library-pages.py).
+const library = [read("./library/njeriu-i-urte.json")];
 const audio = read("./audio.json");
 
 // The size of a file under src/media, or null when it is not there.
@@ -36,8 +38,8 @@ const labels = {
   en: {
     eyebrow: "Everything to keep", heading: "Downloads",
     lede: "Every publication of the site as a file to keep, read offline or print: the book, the guide, every issue and volume as a PDF, and the conversations about the issues as MP3. In your language, where it exists.",
-    books: "Book and guide", review: "Management Review", treatise: treatise.en.short, floor: magazine.names.en.name,
-    bookMeta: "A book · translated from the Albanian", original: "the Albanian original", guideMeta: `Edition ${toolsGuide.edition} · ${toolsGuide.editions[0].date.en}`, earlier: "Edition {n}",
+    books: "Books and guide", review: "Management Review", treatise: treatise.en.short, floor: magazine.names.en.name,
+    bookMeta: "A book · translated from the Albanian", albanianMeta: "A book · in Albanian", original: "the Albanian original", guideMeta: `Edition ${toolsGuide.edition} · ${toolsGuide.editions[0].date.en}`, earlier: "Edition {n}",
     special: "Special edition", no: "No.", volume: "Volume", issue: "Issue", open: "Open", more: "All {n} issues",
     files: "{n} files", note: "The PDFs are the printed pages; the MP3s are AI conversations about an issue, the issue is the reference.",
     all: "Download all", allTitle: "Everything at once", allLede: "Every file of this page and all the writing (essays, reflections, field notes) in one ZIP, put together in your browser from the files of the site. Nothing is sent.", allSection: "Download all {n}", allWriting: "All the writing", allBusy: "Downloading {a} of {b}…", allDone: "Ready: {name}", allFailed: "{n} files could not be fetched and are not in the archive.", allError: "The archive could not be made here. Download the files one by one below.",
@@ -45,8 +47,8 @@ const labels = {
   sq: {
     eyebrow: "Gjithçka për ta mbajtur", heading: "Shkarkime",
     lede: "Çdo botim i faqes si skedar për ta mbajtur, për ta lexuar pa internet ose për ta printuar: libri, udhëzuesi, çdo numër dhe vëllim si PDF, dhe bisedat për numrat si MP3. Në gjuhën tënde, aty ku ekziston.",
-    books: "Libri dhe udhëzuesi", review: "Management Review", treatise: treatise.sq.short, floor: magazine.names.sq.name,
-    bookMeta: "Libër · në shqip", original: "origjinali shqip", guideMeta: `Botimi ${toolsGuide.edition} · ${toolsGuide.editions[0].date.sq}`, earlier: "Botimi {n}",
+    books: "Librat dhe udhëzuesi", review: "Management Review", treatise: treatise.sq.short, floor: magazine.names.sq.name,
+    bookMeta: "Libër · në shqip", albanianMeta: "Libër · në shqip", original: "origjinali shqip", guideMeta: `Botimi ${toolsGuide.edition} · ${toolsGuide.editions[0].date.sq}`, earlier: "Botimi {n}",
     special: "Botim i veçantë", no: "Nr.", volume: "Vëllimi", issue: "Numri", open: "Hape", more: "Të gjithë {n} numrat",
     files: "{n} skedarë", note: "PDF-të janë faqet e printuara; MP3-të janë biseda me AI për një numër, referenca mbetet numri.",
     all: "Shkarko të gjitha", allTitle: "Gjithçka njëherësh", allLede: "Çdo skedar i kësaj faqeje dhe gjithë shkrimet (esetë, reflektimet, shënimet nga terreni) në një ZIP, i mbledhur në shfletuesin tënd nga skedarët e faqes. Nuk dërgohet asgjë.", allSection: "Shkarko të gjithë {n}", allWriting: "Gjithë shkrimet", allBusy: "Po shkarkohet {a} nga {b}…", allDone: "Gati: {name}", allFailed: "{n} skedarë nuk u morën dhe nuk janë në arkiv.", allError: "Arkivi nuk u krijua dot këtu. Shkarko skedarët një nga një më poshtë.",
@@ -54,8 +56,8 @@ const labels = {
   de: {
     eyebrow: "Alles zum Behalten", heading: "Downloads",
     lede: "Jede Publikation der Seite als Datei zum Behalten, offline Lesen oder Drucken: das Buch, der Leitfaden, jede Ausgabe und jeder Band als PDF und die Gespräche über die Ausgaben als MP3. In deiner Sprache, wo es sie gibt.",
-    books: "Buch und Leitfaden", review: "Management Review", treatise: treatise.de.short, floor: magazine.names.de.name,
-    bookMeta: "Ein Buch · aus dem Albanischen", original: "das albanische Original", guideMeta: `Ausgabe ${toolsGuide.edition} · ${toolsGuide.editions[0].date.de}`, earlier: "Ausgabe {n}",
+    books: "Bücher und Leitfaden", review: "Management Review", treatise: treatise.de.short, floor: magazine.names.de.name,
+    bookMeta: "Ein Buch · aus dem Albanischen", albanianMeta: "Ein Buch · auf Albanisch", original: "das albanische Original", guideMeta: `Ausgabe ${toolsGuide.edition} · ${toolsGuide.editions[0].date.de}`, earlier: "Ausgabe {n}",
     special: "Sonderausgabe", no: "Nr.", volume: "Band", issue: "Ausgabe", open: "Öffnen", more: "Alle {n} Ausgaben",
     files: "{n} Dateien", note: "Die PDFs sind die gedruckten Seiten; die MP3s sind KI-Gespräche über eine Ausgabe, maßgeblich ist die Ausgabe.",
     all: "Alles herunterladen", allTitle: "Alles auf einmal", allLede: "Jede Datei dieser Seite und alle Texte (Essays, Reflexionen, Field Notes) in einem ZIP, in deinem Browser aus den Dateien der Seite zusammengestellt. Es wird nichts gesendet.", allSection: "Alle {n} herunterladen", allWriting: "Alle Texte", allBusy: "Wird heruntergeladen: {a} von {b} …", allDone: "Fertig: {name}", allFailed: "{n} Dateien konnten nicht geladen werden und fehlen im Archiv.", allError: "Das Archiv konnte hier nicht erstellt werden. Lade die Dateien unten einzeln herunter.",
@@ -72,6 +74,7 @@ const sectionsFor = (lang) => {
       // The edition in the reader's language, and with a translation the Albanian original beside it.
       files: [file("PDF", editions[lang].pdf, lang), lang === "sq" ? null : file("PDF", editions.sq.pdf, lang, L.original)].filter(Boolean),
     },
+    ...library.map((book) => ({ title: book.title, meta: L.albanianMeta, page: `/books/${book.slug}.html`, files: [file("PDF", book.pdf, lang)].filter(Boolean) })),
     {
       title: toolsGuide[lang].title,
       meta: L.guideMeta,

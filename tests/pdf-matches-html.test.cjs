@@ -242,8 +242,9 @@ for (const lang of ['', 'de', 'sq']) {
       // The PDF the page offers: the download button of its hero.
       const actions = html.slice(html.indexOf('class="hero-actions"'));
       const href = actions.match(/href="(\/media\/[^"]+\.pdf)"/)?.[1];
-      // The book's text, page by page, in the language of the page (its reader shows pictures of the pages).
-      const source = href && href.startsWith('/media/books/') ? path.join(ROOT, 'scripts/book', `${lang || 'en'}.txt`) : undefined;
+      // The book's text, page by page, in the language of the page (its reader shows pictures of the pages). Only
+      // "Mall për Durrësin" has it (scripts/book/); a further book is one Albanian PDF, read for its title and pages.
+      const source = href && href.startsWith('/media/books/mall-per-durresin/') ? path.join(ROOT, 'scripts/book', `${lang || 'en'}.txt`) : undefined;
       readers.push({ html: file, page: relative(file), lang: lang || 'en', pdf: href ? path.join(ROOT, 'src', href) : null, href, source });
     }
   }
