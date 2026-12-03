@@ -1,9 +1,9 @@
 {#- The book reader, shared by the three languages. Each language reads its own edition: the Albanian original and
     the English and German translations, set page for page in the same design (scripts/book-edition.py). The pages,
     chapters and text come from src/_data/books/<lang>.json, made from each PDF by scripts/book-pages.py.
-    A further book sets bookSlug in its front matter and reads src/_data/library/<slug>.json instead (made by
-    scripts/library-pages.py): one edition, in Albanian, shown on the page of every language. -#}
-{%- set book = library[bookSlug] if bookSlug else (books[lang or "en"] or books.sq) -%}
+    A further book sets bookSlug in its front matter and reads src/_data/library/<slug>.json (the Albanian original)
+    or <slug>-<lang>.json (its translation, where there is one) instead, made by scripts/library-pages.py. -#}
+{%- set book = (library[bookSlug + "-" + (lang or "en")] or library[bookSlug]) if bookSlug else (books[lang or "en"] or books.sq) -%}
 {%- set bookLang = (' lang="' + book.language + '"') if book.language != (lang or "en") else "" -%}
 {%- set chapterWord = {"sq": "Kapitulli", "en": "Chapter", "de": "Kapitel"}[book.language] -%}
 {%- set editions = [["en", "English"], ["de", "Deutsch"], ["sq", "Shqip"]] -%}
@@ -38,7 +38,7 @@
         <div><dt>{{ "Pages" | t(lang) }}</dt><dd>{{ book.pageCount }}</dd></div>
         <div><dt>{{ "Language" | t(lang) }}</dt><dd>{% if book.language == "sq" %}{{ "Albanian" | t(lang) }}{% else %}{{ {"en": "English", "de": "Deutsch"}[book.language] }} <span>{{ "from the Albanian" | t(lang) }}</span>{% endif %}</dd></div>
         {#- How the translation was made (audit P6-05), as the edition line of the PDF says it. -#}
-        {%- if book.language != "sq" %}<div><dt>{{ "Translation" | t(lang) }}</dt><dd>{{ "with AI assistance" | t(lang) }} <span>{{ "revised by the author" | t(lang) }}</span></dd></div>{% endif %}
+        {%- if book.language != "sq" %}<div><dt>{{ "Translation" | t(lang) }}</dt><dd>{{ "with AI assistance" | t(lang) }} {% if not bookSlug or book.revised %}<span>{{ "revised by the author" | t(lang) }}</span>{% endif %}</dd></div>{% endif %}
         <div><dt>{{ "Edition" | t(lang) }}</dt><dd>{{ book.edition or "2026" }}</dd></div>
       </dl>
       <div class="hero-actions">
@@ -52,7 +52,7 @@
       {#- The same book in the other languages, each named in its own language; the page is the same in each, so the
           reader's place (sc-book-<slug>) carries over. -#}
       {%- set others = [] %}
-      {%- if not bookSlug %}{% for edition in editions %}{% if edition[0] != book.language and books[edition[0]] %}{% set _ = others.push(edition) %}{% endif %}{% endfor %}{% endif %}
+      {%- for edition in editions %}{% if edition[0] != book.language and ((library[bookSlug + ("" if edition[0] == "sq" else "-" + edition[0])]) if bookSlug else books[edition[0]]) %}{% set _ = others.push(edition) %}{% endif %}{% endfor %}
       {%- if others.length %}
       <p class="book-languages">{{ "Also in:" | t(lang) }} {% for edition in others %}<a href="{{ ('/books/' + book.slug + '.html') | local(edition[0]) }}" hreflang="{{ edition[0] }}" lang="{{ edition[0] }}">{{ edition[1] }}</a>{% if edition[0] == "sq" %} <span>{{ "(the original)" | t(lang) }}</span>{% endif %}{% if not loop.last %}<span aria-hidden="true"> · </span>{% endif %}{% endfor %}</p>
       {%- endif %}

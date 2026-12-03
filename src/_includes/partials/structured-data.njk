@@ -77,14 +77,15 @@
     "description": pageDescription,
     "url": (page.url | absoluteUrl),
     "image": socialImage | absoluteUrl,
-    "inLanguage": (library[bookSlug].language if bookSlug else (lang or "en")),
+    "inLanguage": ((library[bookSlug + "-" + (lang or "en")] or library[bookSlug]).language if bookSlug else (lang or "en")),
     "bookFormat": "https://schema.org/EBook",
     "isAccessibleForFree": true,
     "author": { "@id": siteUrl + "#author" },
     "publisher": { "@id": siteUrl + "#publisher" }
   } %}
-  {#- A further book (bookSlug) is one Albanian edition on every page: no translation of anything. -#}
-  {%- if "/books/" in page.url and (lang or "en") != "sq" and alternates.sq and not bookSlug %}
+  {#- A further book (bookSlug) is a translation only where its language has an edition of its own; elsewhere the
+      page shows the Albanian original. -#}
+  {%- if "/books/" in page.url and (lang or "en") != "sq" and alternates.sq and (not bookSlug or library[bookSlug + "-" + (lang or "en")]) %}
     {%- set book = book | merge({ "translationOfWork": { "@type": "Book", "@id": (alternates.sq | absoluteUrl) + "#book", "inLanguage": "sq", "url": alternates.sq | absoluteUrl } }) %}
   {%- endif %}
   {%- set graph = graph.concat([book]) %}

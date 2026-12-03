@@ -1,0 +1,3302 @@
+{
+ "slug": "njeriu-i-urte",
+ "language": "en",
+ "title": "The Good Man",
+ "subtitle": "Anatomy of an Everyday Breaking",
+ "author": "Stiven Janaqi",
+ "edition": "2026",
+ "pdf": "/media/books/njeriu-i-urte/en/the-good-man.pdf",
+ "social": "/media/books/njeriu-i-urte/en/social.jpg",
+ "pageCount": 86,
+ "pages": [
+  {
+   "number": 1,
+   "image": "/media/books/njeriu-i-urte/en/page-01.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-01-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 2,
+   "image": "/media/books/njeriu-i-urte/en/page-02.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-02-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 3,
+   "image": "/media/books/njeriu-i-urte/en/page-03.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-03-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 4,
+   "image": "/media/books/njeriu-i-urte/en/page-04.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-04-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 5,
+   "image": "/media/books/njeriu-i-urte/en/page-05.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-05-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 6,
+   "image": "/media/books/njeriu-i-urte/en/page-06.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-06-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 7,
+   "image": "/media/books/njeriu-i-urte/en/page-07.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-07-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 8,
+   "image": "/media/books/njeriu-i-urte/en/page-08.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-08-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 9,
+   "image": "/media/books/njeriu-i-urte/en/page-09.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-09-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 10,
+   "image": "/media/books/njeriu-i-urte/en/page-10.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-10-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 11,
+   "image": "/media/books/njeriu-i-urte/en/page-11.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-11-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 12,
+   "image": "/media/books/njeriu-i-urte/en/page-12.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-12-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 13,
+   "image": "/media/books/njeriu-i-urte/en/page-13.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-13-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 14,
+   "image": "/media/books/njeriu-i-urte/en/page-14.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-14-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 15,
+   "image": "/media/books/njeriu-i-urte/en/page-15.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-15-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 16,
+   "image": "/media/books/njeriu-i-urte/en/page-16.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-16-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 17,
+   "image": "/media/books/njeriu-i-urte/en/page-17.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-17-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 18,
+   "image": "/media/books/njeriu-i-urte/en/page-18.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-18-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 19,
+   "image": "/media/books/njeriu-i-urte/en/page-19.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-19-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 20,
+   "image": "/media/books/njeriu-i-urte/en/page-20.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-20-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 21,
+   "image": "/media/books/njeriu-i-urte/en/page-21.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-21-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 22,
+   "image": "/media/books/njeriu-i-urte/en/page-22.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-22-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 23,
+   "image": "/media/books/njeriu-i-urte/en/page-23.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-23-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 24,
+   "image": "/media/books/njeriu-i-urte/en/page-24.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-24-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 25,
+   "image": "/media/books/njeriu-i-urte/en/page-25.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-25-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 26,
+   "image": "/media/books/njeriu-i-urte/en/page-26.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-26-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 27,
+   "image": "/media/books/njeriu-i-urte/en/page-27.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-27-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 28,
+   "image": "/media/books/njeriu-i-urte/en/page-28.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-28-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 29,
+   "image": "/media/books/njeriu-i-urte/en/page-29.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-29-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 30,
+   "image": "/media/books/njeriu-i-urte/en/page-30.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-30-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 31,
+   "image": "/media/books/njeriu-i-urte/en/page-31.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-31-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 32,
+   "image": "/media/books/njeriu-i-urte/en/page-32.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-32-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 33,
+   "image": "/media/books/njeriu-i-urte/en/page-33.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-33-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 34,
+   "image": "/media/books/njeriu-i-urte/en/page-34.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-34-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 35,
+   "image": "/media/books/njeriu-i-urte/en/page-35.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-35-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 36,
+   "image": "/media/books/njeriu-i-urte/en/page-36.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-36-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 37,
+   "image": "/media/books/njeriu-i-urte/en/page-37.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-37-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 38,
+   "image": "/media/books/njeriu-i-urte/en/page-38.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-38-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 39,
+   "image": "/media/books/njeriu-i-urte/en/page-39.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-39-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 40,
+   "image": "/media/books/njeriu-i-urte/en/page-40.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-40-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 41,
+   "image": "/media/books/njeriu-i-urte/en/page-41.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-41-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 42,
+   "image": "/media/books/njeriu-i-urte/en/page-42.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-42-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 43,
+   "image": "/media/books/njeriu-i-urte/en/page-43.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-43-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 44,
+   "image": "/media/books/njeriu-i-urte/en/page-44.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-44-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 45,
+   "image": "/media/books/njeriu-i-urte/en/page-45.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-45-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 46,
+   "image": "/media/books/njeriu-i-urte/en/page-46.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-46-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 47,
+   "image": "/media/books/njeriu-i-urte/en/page-47.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-47-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 48,
+   "image": "/media/books/njeriu-i-urte/en/page-48.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-48-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 49,
+   "image": "/media/books/njeriu-i-urte/en/page-49.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-49-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 50,
+   "image": "/media/books/njeriu-i-urte/en/page-50.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-50-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 51,
+   "image": "/media/books/njeriu-i-urte/en/page-51.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-51-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 52,
+   "image": "/media/books/njeriu-i-urte/en/page-52.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-52-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 53,
+   "image": "/media/books/njeriu-i-urte/en/page-53.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-53-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 54,
+   "image": "/media/books/njeriu-i-urte/en/page-54.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-54-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 55,
+   "image": "/media/books/njeriu-i-urte/en/page-55.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-55-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 56,
+   "image": "/media/books/njeriu-i-urte/en/page-56.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-56-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 57,
+   "image": "/media/books/njeriu-i-urte/en/page-57.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-57-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 58,
+   "image": "/media/books/njeriu-i-urte/en/page-58.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-58-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 59,
+   "image": "/media/books/njeriu-i-urte/en/page-59.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-59-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 60,
+   "image": "/media/books/njeriu-i-urte/en/page-60.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-60-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 61,
+   "image": "/media/books/njeriu-i-urte/en/page-61.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-61-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 62,
+   "image": "/media/books/njeriu-i-urte/en/page-62.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-62-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 63,
+   "image": "/media/books/njeriu-i-urte/en/page-63.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-63-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 64,
+   "image": "/media/books/njeriu-i-urte/en/page-64.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-64-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 65,
+   "image": "/media/books/njeriu-i-urte/en/page-65.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-65-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 66,
+   "image": "/media/books/njeriu-i-urte/en/page-66.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-66-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 67,
+   "image": "/media/books/njeriu-i-urte/en/page-67.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-67-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 68,
+   "image": "/media/books/njeriu-i-urte/en/page-68.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-68-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 69,
+   "image": "/media/books/njeriu-i-urte/en/page-69.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-69-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 70,
+   "image": "/media/books/njeriu-i-urte/en/page-70.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-70-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 71,
+   "image": "/media/books/njeriu-i-urte/en/page-71.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-71-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 72,
+   "image": "/media/books/njeriu-i-urte/en/page-72.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-72-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 73,
+   "image": "/media/books/njeriu-i-urte/en/page-73.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-73-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 74,
+   "image": "/media/books/njeriu-i-urte/en/page-74.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-74-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 75,
+   "image": "/media/books/njeriu-i-urte/en/page-75.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-75-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 76,
+   "image": "/media/books/njeriu-i-urte/en/page-76.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-76-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 77,
+   "image": "/media/books/njeriu-i-urte/en/page-77.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-77-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 78,
+   "image": "/media/books/njeriu-i-urte/en/page-78.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-78-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 79,
+   "image": "/media/books/njeriu-i-urte/en/page-79.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-79-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 80,
+   "image": "/media/books/njeriu-i-urte/en/page-80.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-80-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 81,
+   "image": "/media/books/njeriu-i-urte/en/page-81.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-81-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 82,
+   "image": "/media/books/njeriu-i-urte/en/page-82.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-82-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 83,
+   "image": "/media/books/njeriu-i-urte/en/page-83.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-83-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 84,
+   "image": "/media/books/njeriu-i-urte/en/page-84.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-84-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 85,
+   "image": "/media/books/njeriu-i-urte/en/page-85.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-85-2000.webp",
+   "largeWidth": 2000
+  },
+  {
+   "number": 86,
+   "image": "/media/books/njeriu-i-urte/en/page-86.webp",
+   "width": 1000,
+   "height": 1419,
+   "large": "/media/books/njeriu-i-urte/en/page-86-2000.webp",
+   "largeWidth": 2000
+  }
+ ],
+ "chapters": [
+  {
+   "label": "I",
+   "title": "The Most Dangerous Word in Albanian",
+   "page": 12
+  },
+  {
+   "label": "II",
+   "title": "An Education in Fear: From the Kitchen Table to the Lecture Hall",
+   "page": 18
+  },
+  {
+   "label": "III",
+   "title": "The Hospital Corridor and the Low Cell",
+   "page": 25
+  },
+  {
+   "label": "IV",
+   "title": "Beautiful Laws and the Envelope Under the Table",
+   "page": 32
+  },
+  {
+   "label": "V",
+   "title": "The Price of a Chair and the List of the Building",
+   "page": 38
+  },
+  {
+   "label": "VI",
+   "title": "The Clan in a Modern Suit",
+   "page": 44
+  },
+  {
+   "label": "VII",
+   "title": "Moralists of the Screen and the Market of Likes",
+   "page": 50
+  },
+  {
+   "label": "VIII",
+   "title": "Judges Without Guilt, and the Author's Confession",
+   "page": 55
+  },
+  {
+   "label": "IX",
+   "title": "The Inverted Dictionary",
+   "page": 63
+  },
+  {
+   "label": "X",
+   "title": "The Hunger That Is Never Full",
+   "page": 68
+  },
+  {
+   "label": "XI",
+   "title": "The West Without Illusions, and the Solitude of the One Who Stands Straight",
+   "page": 74
+  },
+  {
+   "label": "XII",
+   "title": "The Morning Mirror",
+   "page": 79
+  }
+ ],
+ "lede": {
+  "sq": "Një libër për fjalën më të rrezikshme të gjuhës sonë: i urtë. Për zarfin mbi tavolinë në datën pesë, fletën e pallatit para zgjedhjeve, korridorin e spitalit, dhe një familje ku askush nuk është i keq.",
+  "en": "A book about the most dangerous word in Albanian: i urtë, the quiet, sensible one. About the envelope on the desk on the fifth of the month, the list of voters in the building, the hospital corridor, and a family in which no one is bad.",
+  "de": "Ein Buch über das gefährlichste Wort im Albanischen: i urtë, der Ruhige, Vernünftige. Über den Umschlag auf dem Tisch am Fünften des Monats, die Wählerliste im Wohnblock, den Krankenhausflur und eine Familie, in der niemand böse ist."
+ },
+ "line": {
+  "sq": "Dymbëdhjetë kapituj për fjalën \"i urtë\", për zarfin, listën e pallatit dhe çmimin e të ndenjurit drejt. Shfletoje faqe pas faqeje.",
+  "en": "Twelve chapters on the word \"i urtë\", the good man, the envelope, the list of the building and the price of standing straight. Leaf through it page by page.",
+  "de": "Zwölf Kapitel über das Wort \"i urtë\", den braven Menschen, den Umschlag, die Liste im Wohnblock und den Preis des aufrechten Gangs. Seite für Seite zum Blättern."
+ },
+ "blurb": [
+  "In Albania there is a word that is spoken as a compliment and works as a certificate of surrender: i urtë, the good man. Here a man is not broken with chains. He is filed down every day, with patience and with love, from the kitchen table to the kiosk opposite the faculty, from the hospital corridor to the envelope on the black glass of the desk, from the building's list of voters to a chair of the state that costs five thousand euros.",
+  "Andi is twenty-three and has just started work. His father loves him and tells him to be good. His mother says nothing, because she knows what the opposite costs.",
+  "Weaving a family story into the philosophical essay, in dialogue with Camus, Kadare, Kafka, Tolstoy and Marcus Aurelius, Stiven Janaqi has written a book that does not accuse from a balcony. He speaks from inside the low cell, without illusions about his homeland or about the West, about the real cost of standing straight."
+ ],
+ "quote": "It is a book that does not ask for applause. It asks for two minutes in front of the mirror.",
+ "authorNote": "Stiven Janaqi is a writer and essayist based in Frankfurt am Main, Germany. With roots in Durrës and long experience in structuring and leading European operations, his writing explores the collision between individual dignity, the psychology of power, language and social hypocrisy. He is the author of \"Longing for Durrës\" and the curator of the literary platform stivencatalyst.com.",
+ "text": [
+  {
+   "kind": "quote",
+   "text": "For those who refused to become office furniture.",
+   "page": 5
+  },
+  {
+   "kind": "quote",
+   "text": "For the mothers who did not sign, and for the fathers who paid the rent after them.",
+   "page": 5
+  },
+  {
+   "kind": "section",
+   "text": "EPIGRAPHS",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"The most natural idea for a man, the one that comes to him naively, as if from the depths of his nature, is the idea of his innocence. Each of us wants to be innocent at all costs, even if it means accusing the whole human race and heaven itself.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "Albert Camus, The Fall",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"Power is not a means; it is an end. … The object of power is power.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "George Orwell, 1984",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"When Gregor Samsa woke one morning from troubled dreams, he found himself transformed in his bed into a monstrous insect.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "Franz Kafka, The Metamorphosis",
+   "page": 6
+  },
+  {
+   "kind": "quote",
+   "text": "\"Waste no more time arguing about what a good man should be. Be one.\"",
+   "page": 6
+  },
+  {
+   "kind": "p",
+   "text": "Marcus Aurelius, Meditations",
+   "page": 6
+  },
+  {
+   "kind": "section",
+   "text": "AUTHOR'S NOTE",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "I have heard this word all my life, and always from people who loved me. That is why it took me so long to understand it.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "Be good. It is not your enemy who tells you this. It is someone who held your hand when you crossed the road, someone who waited up at night when you were late, someone who knows the price of things because they paid it themselves. And precisely for that reason the word does not hurt. It soothes. It goes in like a sweet medicine, and only after many years do you understand that it was never a medicine for the pain, but for the voice.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "This book was not written from a balcony. I have no right to write it from there. I know from the inside that small feeling in the stomach that advises you not to speak today, that this is not your fight, that you will speak next time. I have nodded in conversations where I should have raised my head. I have kept silent in rooms where my silence looked like good manners and was not. If there is harshness in these pages, part of it is aimed at the man who wrote them.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "I have lived long enough between two worlds to have no illusions about either. In Germany nobody slides an envelope under the table, but there too people keep quiet in meetings so as not to lose their bonus, there too there are emails so polite that they leave you nothing to hold on to. Conformity has no passport. The difference is in how dearly a person pays for refusing. In our country you pay with your bread, with your mother in hospital, with your child's seat at school. That makes our breaking more naked, and the good man more understandable than I would like.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "In this book you will find a family: a son who has just started work, a father who loves him, a mother who knows more than she says. They do not exist under these names. But nothing that happens to them has been invented. I have seen it, heard it, or done it.",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "There are no names of politicians, owners or institutions, because the faces change every four years and the mechanism stays where it is. It is only a mirror. Each reader decides whether to see his own face in it, or to turn back to the window and blame the weather.",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "A note on the translation: the Albanian word at the heart of this book is i urtë. It means wise, but in everyday speech it means something else: good, quiet, well-behaved, the one who makes no trouble. In English it is rendered here, as in the title, as good, the word a mother uses at the door: be good.",
+   "page": 8
+  },
+  {
+   "kind": "quote",
+   "text": "Stiven Janaqi Frankfurt am Main, 2026",
+   "page": 8
+  },
+  {
+   "kind": "kicker",
+   "text": "Part one",
+   "page": 11
+  },
+  {
+   "kind": "chapter",
+   "text": "THE SCHOOL OF TAMING",
+   "page": 11
+  },
+  {
+   "kind": "quote",
+   "text": "On the old art of turning the child into the obedient, the citizen into a spectator and the free man into a predictable creature.",
+   "page": 11
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter I",
+   "page": 12
+  },
+  {
+   "kind": "chapter",
+   "text": "The Most Dangerous Word in Albanian",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"No one is born bent. They teach you, with patience, with love and with a great deal of coffee, until you forget what it was like to stand straight.\"",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "It was a Sunday in October, and in the living room the smell of freshly brewed coffee mixed with the steam of the beans simmering slowly in the kitchen. The television was on with the sound off. On the screen two men in ties opened their mouths at each other, one held up a folder, the other laughed with his head thrown back, and nobody in the room was watching them.",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "Andi was twenty-three and had been working for two months as a junior accountant at an import firm. He was telling them, more puzzled than angry, about the invoice his supervisor had left on his desk on Friday. Consulting services. A company he had never heard of. He had looked it up in the register during his lunch break, with the phone under the desk like a schoolboy copying: it had been opened in March and closed in August. Five months of life, and in that short life it had sold their firm \"consulting\" for a sum with four zeros.",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"He gave it to me and told me to file it. No questions, he said. Like that, as a joke. No questions.\"",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "His father put his cup down on the table. With the tip of his thumb he wiped the ring the coffee had left on the tablecloth. Once. Then once more, although the stain would not go any more; it had become part of the cloth years ago, like all the other stains on that tablecloth, which Vera washed every Saturday and laid out again every Sunday.",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"And you?\"",
+   "page": 12
+  },
+  {
+   "kind": "quote",
+   "text": "\"I filed it. What could I do? But I took a picture of it first.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "His father's thumb stopped.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"Did you delete it?\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"No.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"Delete it.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Andi laughed a little, the way you laugh when you don't know whether the others are joking. His father did not laugh. He finally raised his head and looked at him with those slightly watery eyes he had always had since fifty, not from emotion but from the salt of the port.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "\"Listen to me. You didn't go there to be a prosecutor. Be good. Take the salary, keep your mouth shut and come home in one piece.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "The uncle, who had come only for coffee and stayed for lunch, nodded with the approval of a man who has heard this sentence many times and said it even more. \"That's how the clever ones get by, son.\"",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "Andi wanted to say something. He had a sentence ready, something about his father himself, about what his father said every evening before the news, that this country will never come right because everyone keeps quiet. The sentence came up as far as his teeth and went back down. It was not fear. It was something softer and harder to defeat. It was his father's face, tired, begging him without saying so.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "His mother was at the kitchen door. She was wiping her hands on her apron, slowly, finger by finger, long after her hands had dried. She said nothing.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "That night Andi set the alarm on his phone for Monday at ten past seven, as on every Sunday. Then he moved it to five past, without knowing why. Then he opened the gallery, found the photo of the invoice and held his finger on it until the screen asked whether he wanted to delete it.",
+   "page": 13
+  },
+  {
+   "kind": "quote",
+   "text": "He did not delete it. Nor did he close the question. He put the phone on the bedside table, screen down, as if the question could wait until morning.",
+   "page": 14
+  },
+  {
+   "kind": "section",
+   "text": "A Word That Caresses",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "There was no bad person in that room. We must say this on the first page, because the whole book depends on it. The father was not teaching his son to steal. He was protecting him, with the only tool he had, the experience of a life in which everyone who raised his head had been hit first. He was giving him the most precious thing he owned, and the most precious thing he owned he had paid for dearly.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "And yet, that October afternoon, the first brick was laid on Andi's back. Without a sound, with the smell of coffee, between the beans and the silent news.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "The word that laid it was i urtë.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "In many languages of the world, wisdom is a compliment to the mind. In ours the word for wise, i urtë, has a second life. When people say of someone that he is i urtë, they rarely mean that he has read a great deal or that he weighs things up. They mean he makes no noise. They mean he is good, the way a child is good. You only have to listen to how it is used. When a matchmaker says of a young man \"he is good\", the girl's mother understands that he does not drink and does not raise his hand. When a director says of an employee \"he is good\", his colleagues understand that he does not ask where the money goes. When the neighbourhood says of a neighbour \"he is good, he minds his own business\", it is often describing the man who closed his window the night the only tree in the courtyard was cut down below the building, and who said the next day that he had heard no saw.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "The oracle at Delphi called Socrates wise. He did not believe it, and spent his life testing the oracle's word in the square of Athens, stopping important men with questions they did not like, until one day the city decided it was easier to poison him than to answer him. What we call wisdom today he would have called by another word, shorter and less polite.",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "The strange thing is that nobody is offended at being called good. A man blushes with pleasure. He cannot hear the hidden part of the compliment, the part that whispers under the word: we love you because you cost us nothing.",
+   "page": 15
+  },
+  {
+   "kind": "section",
+   "text": "The Axe and the File",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "If you want to break a man with one blow, you need strength, and you take a risk. An open blow wakes the body. The man gets up, shouts, runs, bites. Even the gentlest of us has somewhere inside an old animal that will not bear a hand on its neck.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "The mechanism that produces good men knows this better than any psychologist. So it does not use the axe. It uses the file.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "The file does not hurt. Today you are asked to say nothing about an invoice. Tomorrow you are asked to laugh in the meeting at the director's joke, the one he made last week too, and to laugh a little more than the first time, so it does not look as if you have heard it before. After a month you are asked to sign the minutes of a meeting you did not attend. None of this looks like breaking. Each one comes dressed in the clothes of prudence, and each has its comforting question ready: what can I do on my own? Am I going to fix this country?",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "You say it on the pavement on the way home, and your feet keep walking, and the shop lights come on one by one, and everything seems in order. Only after some years, when you try to straighten your back to reach something on the high shelf, do you notice that something has been filed away where you never looked.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "In Kafka's Metamorphosis, Gregor Samsa wakes one morning transformed into a beetle. Every reader remembers that sentence. Few remember what Gregor thinks immediately after it. Not his new body, not the countless legs flickering before his eyes. He thinks that he has missed the five o'clock train. He calculates whether he can catch the seven. And when the chief clerk of the firm knocks at the door to ask why he has not come in, Gregor, a full-grown beetle, tries to explain through the door that he is coming at once, that nothing has happened, that it is only a slight indisposition, that there is no need for a fuss.",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "That is the real horror of the story, and it has nothing to do with insects. A man can lose his body, his voice, his name, and the last worry left to him is not to anger the boss.",
+   "page": 16
+  },
+  {
+   "kind": "section",
+   "text": "The Town with Curtains",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "After five or ten years of the file, the system does not even need to speak. The man has learned to smell the wind before the door opens. He knows when to laugh and when to look serious. He knows at which moment of the meeting to write something in his notebook so as to look busy. He knows that the word principle is an expensive thing, and that people with a bank loan do not buy expensive things.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "In the chronicles of closed towns that Kadare set in stone, there are nights when heavy steps are heard on the cobbles, when one door is knocked on and another never opens again. In the morning the shutters go up at the usual hour, the women go out to market, someone washes the threshold of his shop with water, and nobody has seen anything. The curtains were drawn.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "The ideal citizen of that town need be neither informer nor hero. It is enough that he has curtains. He pays for the electricity, he does not get involved, he does not provoke the wolf, and he sincerely believes the wolf will pass his gate without knocking. The wolf has nothing against him. It simply leaves him for last, because there nobody is waiting with an axe. When the first who spoke has been broken, the second isolated and the third has taken the plane, the man with curtains discovers that he is alone in a square where there is no one left to defend him, because all those who could have defended him were exactly those he did not defend.",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "There is a precise name for what a man becomes at the end of this road. Office furniture. Useful, silent, easy to move each time a new owner arrives. The chair does not complain when someone who does not deserve it sits on it. The desk does not tremble when a lie is signed on it. The cupboard does not blush for the papers it hides in its drawer. Every rotten power, from the small office of the neighbourhood to the great hall with flags, has the same dream: to rule over furniture that breathes.",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "But furniture has a problem. It cannot bear the man who refuses to become furniture. When everyone in a room has agreed not to see, the one who sees does not look like a saviour. He looks rude. The bent do not hate the one who bends them; with him they have found a language, a timetable, a way to live. They hate the man who stands straight beside them, because without saying a word he reminds them that surrender was a choice.",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "That Sunday Vera, Andi's mother, did not speak. When the men went out on the balcony to smoke, she gathered the cups, rinsed them and set them upside down on a towel. Then, with a damp cloth, she went back to the living-room table and rubbed for a long time at the coffee ring on the tablecloth, with a stubbornness out of all proportion to the stain.",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "She knew better than anyone in that room what a signature that is not given costs. But that is a story she had not yet told, not to her son, not to herself.",
+   "page": 17
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter II",
+   "page": 18
+  },
+  {
+   "kind": "chapter",
+   "text": "An Education in Fear: From the Kitchen Table to the Lecture Hall",
+   "page": 18
+  },
+  {
+   "kind": "quote",
+   "text": "\"When fear is sown at home as love and stamped at university as a diploma, power needs no prisons. Corridors are enough.\"",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "The breaking does not begin at the door of the ministry. It begins much closer, in the place we call the safest in the world, where it smells of bread and the tablecloth carries the stains of all our dinners.",
+   "page": 18
+  },
+  {
+   "kind": "section",
+   "text": "The King of the Dinner Table",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "There is a paradox we all know and rarely say aloud. The same man who comes home from work with a dark face because his boss spoke badly to him in front of others, who curses the government at dinner and complains that in this country no one listens to an honest man, sits at the head of the table and will not bear a word against him. The child who asks is called cheeky. The wife who thinks otherwise is called quarrelsome. The formula is old and passes from mouth to mouth like something sacred: you do not answer back to your father.",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Clamence, Camus's character who confesses in the bars of Amsterdam to strangers who never asked him to, puts it with his courteous cynicism: everyone needs slaves as he needs fresh air. The man who commands no one outside always finds someone inside. Even the lowest rung of the office has someone at home at whom he can raise his voice without fear of hearing it raised back.",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "With Andi it was gentler, and so stronger. Petrit did not raise his hand and rarely raised his voice. He did something more efficient: he closed the conversation with a sentence that had no answer. \"Eat your bread.\" \"Don't get mixed up with other people.\" \"Mind your own business.\" They did not sound like orders. They sounded like advice. And a child has no defence against advice given with love, because to defend himself he would have to doubt the love, and no child can do that without breaking a little.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Andi remembered a dinner from when he was in third grade. Not the whole dinner, only pieces, the way we remember the things that changed us: the plate of macaroni, the yellow light of the lamp above the table, and the feeling, as precise as a toothache, that he had discovered a mistake in the world. The teacher had given a ten in mathematics to the son of a powerful man in town, a boy who did not know his times tables past five. Andi had seen the test paper with his own eyes. He had waited all day to tell it at home, with a child's faith that adults, once they learn of a mistake, put it right.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "He told it. His father told him to eat his bread. His mother put a little more macaroni on his plate, although he had not asked. It was the second thing that stayed with him more than the first. His mother said nothing, but she gave him more to eat, as if injustice were a hunger that could be fed.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "The mistake stayed in the world. Andi learned something more important than the times tables: that injustice is like rain. You cannot stop it. You can only open your umbrella and walk a little faster.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "When this child turns twenty-five, he needs no dictator from outside. He has his own, sewn inside his jacket, with his father's warm voice.",
+   "page": 19
+  },
+  {
+   "kind": "section",
+   "text": "The Good Girl",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "For boys, the word means: don't make noise outside. For girls it means something fuller. Don't make noise at all.",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "We know the good girl from childhood. She is the one who comes out with the tray when guests arrive, who holds the tray level so the coffee does not spill, who sets the cup on the table with her left hand under her right, who does not sit down until she is told to sit, and when she is told, sits on the edge of the sofa with her knees together. The women of the neighbourhood watch her and say to her mother, in that tone of appraisal that has something of the market in it: how good she is. The girl blushes. She has received the first grade of her life, and she has been graded for her silence.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Then comes the good bride, who does not answer back to her mother-in- law, who finishes her dinner last and gets up first, who knows how to keep her voice so low that no one in the next room hears when she cries. Then comes the good wife, who bears everything for the children's sake and who, when her husband dies, is praised at the funeral for never having complained.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Girls learn this kind of goodness not with words but with their bodies. With the way they hold their knees, the way they hold the tray, the way they hold their breath when a man's voice rises in the room. And the body remembers longer than the mind.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Vera had been a good girl. She had held the tray level for years in her parents' house, in a small town where the women of the neighbourhood measured a girl by the way she sat. No one who knew her then would have thought that she, twenty years later, would be the only one in a whole enterprise to put her pen down on the desk and not pick it up again.",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "But that story belongs to the last chapter.",
+   "page": 20
+  },
+  {
+   "kind": "section",
+   "text": "The Book in Plastic",
+   "page": 20
+  },
+  {
+   "kind": "quote",
+   "text": "On the shelf in Andi's room, between two old dictionaries and a model ship he had never finished gluing, there was still a book wrapped in plastic. \"Fundamentals of Financial Accounting.\" The author's name was the same as that of the professor who taught the course. The price, written in pencil on the cover: two thousand five hundred lek.",
+   "page": 20
+  },
+  {
+   "kind": "quote",
+   "text": "In his second year, Andi had decided to learn the subject from his notes and from two foreign books he had found in the library, with yellowed pages and old stamps. He had spent three weeks on them, at night, with the desk lamp turned to the wall so as not to wake his sister. In the exam he got a five. His desk-mate, who had not opened a single book, got an eight. He had bought the professor's book at the kiosk opposite the faculty, where the seller kept a list of names in a spiral notebook and closed the notebook whenever someone he did not know came near.",
+   "page": 21
+  },
+  {
+   "kind": "quote",
+   "text": "For the second session, Andi bought the book. The seller asked his name. Andi gave it. The seller wrote it down slowly, moving his lips, and to Andi it seemed he was writing it in a register much larger than that notebook.",
+   "page": 21
+  },
+  {
+   "kind": "quote",
+   "text": "He got a seven.",
+   "page": 21
+  },
+  {
+   "kind": "quote",
+   "text": "The book was never opened. The plastic had yellowed a little at the corner, where the afternoon sun had caught it for four years. Sometimes, when he was looking for something else on the shelf, his fingers touched that smooth surface and he pulled his hand back quickly, as if from something hot. He had not thrown it away. He did not know why. Perhaps because throwing it away would mean admitting that he had bought it.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "What the dinner table begins, the lecture hall completes.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "In a healthy society, the university is where you learn to doubt. The good student is the one who confounds the professor with a question he has no answer ready for. In ours, many lecture halls have become waiting rooms, where young people sit in rows for four years to collect a piece of cardboard. The one who raises his hand to contradict an outdated thesis is called a nuisance, and his name is remembered at exam time.",
+   "page": 21
+  },
+  {
+   "kind": "p",
+   "text": "But the university's hardest lesson is not given in lectures. It is given at the kiosk opposite, in the secretary's office, in an uncle's phone call. It is the moment when a young man who has spent whole nights over his books sees that the grade has nothing to do with the books. Something snaps inside him then, something as thin as a thread: the belief that effort has anything to do with the result. Without that thread, the whole of later life becomes a calculation. How much does it cost. Whom do you know. Where do you pay.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Andi learned quickly. And what he learned best of all was that the rules were written by someone who has no intention of following them.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "Our universities do not produce ignorant people. That would be easy to fix. They produce graduate cynics, people who enter the job market convinced that honest work is only one of the ways to get what you want, and neither the fastest nor the cleverest.",
+   "page": 22
+  },
+  {
+   "kind": "section",
+   "text": "The First Meeting",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "In his third week at work, Andi was called to a meeting about next year's supply plan. The director presented it on screen with coloured tables and green arrows climbing upwards. Andi saw that the warehouse figures had been taken from last year, without counting the two large clients who had left in the spring. The plan was inflated by about a third.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "He saw it, and he knew he had seen it right. That was exactly the problem, because if he had seen it wrong, it would have seemed easier to speak.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "He raised his hand. His voice came out thinner than he wanted. He said it with figures, without a single extra word, and as he spoke he heard himself as if from outside, as if he were listening to a stranger doing something brave and a little ridiculous.",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "In the room fell that silence anyone knows who has worked a single day in this country. Colleagues lowered their eyes to their notebooks. A pen turned between two fingers and stopped. Somebody coughed. The director smiled, with the smile that does not reach the eyes, and said: \"You're young, you'll learn.\" Then he went on to the next table, where the green arrows climbed even higher.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "In the coffee break, Elona from finance, who had worked there for six years, came over to him at the machine. She pressed the button for coffee without sugar and, while the machine hummed, said in a low voice, without turning her head:",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "\"You're right.\"",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Andi waited.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "\"But don't do it in front of everyone again.\"",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "The coffee finished running. She picked up the plastic cup with two fingers, because it was hot, and walked away.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "You could not call her a coward. She was the most capable person on that floor, and Andi would understand this later. She had simply learned the lesson before him. She was not telling him to be silent. She was showing him where he could speak: in the corridor, in a low voice, next to the coffee machine, where the truth harms no one because no one who decides can hear it.",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "This is the selection that has taken over our offices. People with a backbone are not expelled. They get tired. They talk to the walls two, three, five times, and then they either learn to speak by the coffee machine or they leave. Some go to another firm, some to Munich. In the chairs remain those who passed the exam of taming with a ten, the people who say \"you are absolutely right\" even as the ship approaches the rocks, and who measure a good day by how many times they have made the boss feel clever.",
+   "page": 23
+  },
+  {
+   "kind": "section",
+   "text": "The Policeman on Shifts",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "The last stage is the most perfect, because it no longer needs anyone.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "At first you keep silent because you fear someone: your father, your professor, your director. Fear has a face and an address. Then, without your noticing, the face moves inside. Orwell described this in 1984 and gave it a name: thoughtcrime. The Thought Police do not need to follow you once you have learned to follow yourself.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "You know this policeman. He works full shifts and takes no holidays. Before you write something online, he reminds you that your cousin's director reads everything. Before you defend a colleague who has been treated unjustly, he asks whether you know that colleague well, and whether it is worth it, and whether he would have defended you. Before you say a sincere sentence at a dinner, he deletes it three times, until only a phrase remains that hurts no one and that nobody will remember.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Then the strangest thing happens. Fear stops being fear. It takes another name. It is called maturity. Or, when a man is in a good mood, \"I know this country\". He begins to take pride in his policeman, like a guard dog he trained himself.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "On the Monday after that Sunday, Andi wrote a long message in the office group about the invoice from the closed firm. He read it twice. He fixed a comma. He read it again. The cursor blinked at the end of the last sentence, a thin line that lit and went out, lit and went out, with a patience that seemed almost mocking.",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Then he deleted it, letter by letter, from the end to the beginning, holding his finger on the key until the sentences withdrew like water into sand, and wrote: \"Good morning, everyone.\"",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Three colleagues replied with a sun emoji.",
+   "page": 24
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter III",
+   "page": 25
+  },
+  {
+   "kind": "chapter",
+   "text": "The Hospital Corridor and the Low Cell",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "\"When everyone lives stooped, no one admits to being bent. Each swears he stands straight and that the ceiling is to blame.\"",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "Half past six in the morning, in the corridor of the cardiology ward. The neon light had a faint tremor, like a tired nerve, and the floor tiles were still wet from the cleaner's mop; she was now walking backwards towards the end of the corridor, pulling her bucket after her with a noise of small wheels. The air smelled of chlorine and of coffee left over from the night shift.",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "Grandmother had been inside since midnight. Petrit stood by the door, his jacket folded over his arm and a sheet of test results in his hand. He had shaved at five in the morning, in the bathroom at home, with the care with which men of that age shave when they are going somewhere they must look respectable. Andi sat on the bench opposite, his phone in his hand, not looking at it.",
+   "page": 25
+  },
+  {
+   "kind": "quote",
+   "text": "In the inside pocket of the jacket, his father had a five-thousand-lek note folded in four.",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "Petrit had folded it in the kitchen, at twenty past five, while the coffee water boiled. He had folded it once in half, then once more, and pressed the crease with his thumbnail so it would not open. Then he had wondered whether it should be one or two. One seemed too little. Two seemed as if he were buying him. He had settled on one, and now, in the corridor, it seemed to him he had chosen wrong, as if his mother's whole life depended on that decision made in the kitchen over the coffee pot.",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "He did not think this in words. In words he thought other things: how many tiles there were from the door to the window, twenty-eight; why they had painted the wall that pale green that reminded you of soup; whether the driver of the nine o'clock bus would wait if he was late. But his hand knew. Every five minutes it went by itself to the inside pocket, touched the note from outside with the tips of the fingers, and came back. Andi counted. Eight times in forty minutes.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Petrit had worked thirty years at the port. He had loaded and unloaded ships of cement, of grain, of used cars from Italy. He had paid his social insurance every month, even in the years when the wages came three months late. He had a quiet pride that Andi had known all his life and that had never been spoken aloud: he had never held out his hand to anyone.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "At twenty past seven the office door opened. The doctor came out, his eyes red from the night, typing something on his phone with his thumb.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Andi saw his father become smaller. It happened within three seconds, and it was the most terrible thing he had ever seen, more terrible than his grandmother with the oxygen tube in her nose. The shoulders fell forward. The head dropped a hand's breadth. The voice came out in a whisper, a voice Andi had never heard from him.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "\"Doctor, excuse me. My mother, in the fourth bed...\"",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "His hand went to the inside pocket without asking him.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Andi lowered his eyes to his phone. The screen was off. He saw his own reflection in it, dark, and behind him, small, two figures in the corridor, one white and one bent.",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "When the doctor had gone, his father folded the jacket over his arm again. Very carefully, straightening the sleeves one after the other, flicking a white thread off the collar, as if it were the only thing in that corridor that could still be put in order.",
+   "page": 26
+  },
+  {
+   "kind": "section",
+   "text": "Where the Shields End",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "At the office you can pretend not to see it. In the café you can laugh at it. At elections you can stay away altogether. A person has a thousand ways of keeping injustice at a safe distance, with irony, with philosophy, with a \"that's how this country is\" said with a smile and a cup in hand.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "At the hospital door all of this ends. You come there without a shield. You have only the body of someone you love, and a fear that leaves room for no other thought. It is there that the system reaps its most complete victory, and reaps it without effort. It does not need to force you. You came by yourself, with the money folded at home, and in a moment you will say \"thank you, doctor, God reward you\" to the man you have just given it to.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Petrit was not corrupt. We must understand this well, or we understand nothing. He was an honest man who had understood that his honesty did not protect his mother. And when honesty no longer protects the one you love, it becomes something you keep only for yourself, an ornament, like a father's watch you never wear. No son places his ornament above his mother's heart.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "But something else happened in those three seconds, something Petrit would never fully understand and Andi would understand only many years later. The state had not only taken his money. It had made him an accomplice. Now Petrit too had a secret. Now he too, when corruption in hospitals came up at dinner, would lower his voice a little, look at his plate, say \"that's how it is\" and change the subject. A system does not survive because it has many bad people. It survives because it manages to give every good person something to hide.",
+   "page": 27
+  },
+  {
+   "kind": "section",
+   "text": "Little-Ease",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "In The Fall, Camus describes a medieval cell called the little-ease. It had no chains and no instruments of torture. It had only dimensions. The ceiling was too low for the prisoner to stand upright, and the floor too narrow for him to lie down. He lived in the in-between position, half bent, day after day. No one tortured him. The architecture did.",
+   "page": 27
+  },
+  {
+   "kind": "p",
+   "text": "Clamence says that from the stiffness of his own body the condemned man learned every day that he was guilty, and that innocence was nothing but the ability to stretch out. In time, the crookedness became his nature.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "We have built a little-ease the size of a country. The salary is enough not to die and not enough to live. The law is applied enough to frighten the weak but not enough to protect them. The hospital is open, but its door opens more easily with a five-thousand-lek note. Nothing bad enough to make you rise, nothing good enough to let you stand straight. Any medieval architect would envy it.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "At that middling height, a man learns to walk at a slant. He lowers his shoulders at the counter. He lowers his voice before the doctor. He lowers his eyes before the neighbourhood strongman. He lowers his expectations of his own life, a millimetre a year, until he calls the permanent stoop normal and calls the man who stands straight undeveloped, or foreign, or, worst of all, rude.",
+   "page": 28
+  },
+  {
+   "kind": "section",
+   "text": "The Pact of the Bent",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Inside the low cell a strange kind of friendship is born. People who have made small compromises recognise one another at a glance, like members of an association without a charter. Between them an unwritten agreement is made: I won't mention your envelope, you don't mention my phone call. No one says it aloud. There is no need.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "Guilt is thus ground fine and spread over everyone's shoulders, so fine that it weighs on no one. Evil does not disappear. It becomes dust, and dust has no address.",
+   "page": 28
+  },
+  {
+   "kind": "p",
+   "text": "This pact has only one enemy, and you will not find it in the state, nor in the police, nor among journalists. You will find it in the colleague who refuses. The doctor who puts the banknote back in the relative's pocket makes his colleagues in the corridor look like robbers without saying a word. The clerk who does not sign makes his boss look like what he is. So the crowd does not admire the upright man. It suspects him. \"He's playing the honest one,\" they say, and they wait. They wait with a strange patience for the day his first hardship brings him to his knees too, because only then will they be able to breathe easy.",
+   "page": 29
+  },
+  {
+   "kind": "section",
+   "text": "Shame as a Nerve",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "There is a threshold on this road, and whoever crosses it rarely comes back. It is not the day of the first compromise. Almost anyone makes the first compromise, out of hardship, out of tiredness, out of love like Petrit. The threshold is the day you stop feeling ashamed.",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "Shame is the pain of a nerve that still works. As long as your hand trembles and your face burns when you bow your head, your body still remembers what it was like to stand straight. It is wounded, but it is alive. The dangerous day is the day you start to laugh. When you say with a kind of pride, \"the fool is the one who doesn't take advantage\". Then the cell no longer needs a lock. The prisoner closes the door from the inside and calls it home.",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "In the car, on the way home, his father said nothing until the second traffic light. The radio was off. The wipers were still moving although the rain had stopped, and neither of them remembered to turn them off. Then, with his eyes on the road, he said:",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "\"Don't tell your mother how much I gave him.\"",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "\"No.\"",
+   "page": 29
+  },
+  {
+   "kind": "p",
+   "text": "The light turned green. The car behind them hooted once. His father did not move at once. Andi looked at his hands on the wheel, the white knuckles, and the small red spot on his cheek where he had nicked himself shaving that morning.",
+   "page": 30
+  },
+  {
+   "kind": "p",
+   "text": "Then the car moved off. His father was ashamed. The nerve was still alive.",
+   "page": 30
+  },
+  {
+   "kind": "kicker",
+   "text": "Part two",
+   "page": 31
+  },
+  {
+   "kind": "chapter",
+   "text": "THE CATHEDRAL OF PAPER AND THE MARKET OF DARKNESS",
+   "page": 31
+  },
+  {
+   "kind": "quote",
+   "text": "On laws written in golden letters for the eyes of the world, the envelope that slides across the glass of the desk, and the chairs of the state sold for lists of votes.",
+   "page": 31
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter IV",
+   "page": 32
+  },
+  {
+   "kind": "chapter",
+   "text": "Beautiful Laws and the Envelope Under the Table",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "\"A fortune built on the stolen pension of the worker is called capital only on paper. In truth it is a debt, and debts fall due.\"",
+   "page": 32
+  },
+  {
+   "kind": "p",
+   "text": "If someone who did not know this country came and sat for a whole month in one of our offices, watching without understanding, at the start of each month he would see a strange ritual.",
+   "page": 32
+  },
+  {
+   "kind": "p",
+   "text": "He would see people entering a room one by one, as if for confession. He would see that inside they were given a folded white paper, with nothing written on it. He would see that those who received it did not open it there, but put it in the pocket closest to the heart, and that they did so with a quick, ashamed movement, like someone hiding a love letter. He would see that, once outside, they did not speak to each other about what had happened inside, although they had all been in the same room and received the same paper. And he would see, strangest of all, that those who received the paper thanked the one who gave it, while the one who gave it looked tired and a little offended, like someone who always does good and is never appreciated enough.",
+   "page": 32
+  },
+  {
+   "kind": "p",
+   "text": "Our visitor would think he had witnessed a religious ceremony. And he would not be far wrong.",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "The fifth of September, half past four in the afternoon. The third floor had been renovated the summer before, and the owner's office still smelled of fresh paint. The desk was of black glass and reflected the ceiling, so that sitting across from it you seemed to be at the edge of a well.",
+   "page": 32
+  },
+  {
+   "kind": "quote",
+   "text": "Mr Ilir was a stout, smiling man with a heavy watch on his wrist that he adjusted often, not because it slipped but because he liked to touch it. On the first day he had shaken Andi's hand with both of his and said, \"Here we're family.\" Now he took a white envelope out of the drawer, with no name, no stamp, and pushed it across the glass with two fingers, slowly, like a chess piece that knows it is winning.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "\"You did good work this month. The minimum went through the bank, as we agreed. The rest I'm giving you in hand. Why give it to the state, so they can eat it up there? Better in your pocket.\"",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Andi looked at the envelope.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "It was thicker than he had expected. That was the first thought, and it seemed shameful to him the moment he thought it. The second thought came straight after, a learned one, in the voice of his labour-law professor: contributions, pension, credit, sick pay, article such and such. He had got a nine in that exam. Without buying any book. The third thought was that he had to say something now, at once, before his hand... and here the thought broke off, because he saw that his hand was already on the glass, next to the envelope, his fingers touching the corner of the paper, and he did not remember reaching out.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "He saw the reflection of his own hand in the black glass, below, as if another hand were climbing up out of the well to meet it.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "In the corridor, that morning, he had seen two young men with folders in their hands waiting for an interview. One of them wore a suit a little too big in the shoulders.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "He took the envelope. He put it in the inside pocket of his jacket, in the same place where his father would put a folded five-thousand-lek note a little over a month later, in a hospital corridor.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "\"Thank you, boss.\"",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "Mr Ilir smiled and adjusted his watch.",
+   "page": 33
+  },
+  {
+   "kind": "quote",
+   "text": "At home Andi put the envelope in the drawer of his desk, under his old university notebooks. That Sunday in October, when his father told him \"take the salary and keep your mouth shut\", Andi thought only of that drawer. He had already taken the salary. Half of it did not exist anywhere.",
+   "page": 34
+  },
+  {
+   "kind": "section",
+   "text": "Atlas with Two Balance Sheets",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "In our economic landscape there is a figure who would deserve an anthropologist more than a tax inspector: the owner who carries the state on his shoulders.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "You have heard him on television, in chambers of commerce, at weddings. He speaks in a heavy voice, like a man who has seen a great deal. Taxes are choking him. Bureaucracy wears him out. Young people no longer want to work. And yet he carries on, because dozens of families eat bread thanks to him. There is something of Atlas in the way he lowers his shoulders when he speaks, as if the world were pressing exactly there, between his neck and his shoulder blades.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Then the office door closes and Atlas opens the second drawer.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "The first balance sheet is a work of literature, and we say this without irony: it has taken craftsmanship. Good accountants have worked on it for weeks so that the firm looks orderly and tired, with a small honest profit and every expense justified to the last cent. It is written for particular readers: the inspector, the bank, an auditor who has little time and many children.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "The second balance sheet lives in a notebook with a black cover, in a file with no name, in the safe that is opened after the staff have gone home. There is the real firm: the turnover that never passes through the till, the goods that come in without invoices, the profits that turn into flats by the sea and into accounts that do not speak Albanian.",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Gogol, in Dead Souls, created a swindler who travelled across Russia buying dead peasants, souls who still appeared alive in the state's registers and against whom he could borrow money. We have invented the opposite. Here living people appear in the registers as shadows. According to the payrolls submitted, the engineer with fifteen years of experience, the foreman who knows every screw on the line and the boy who washes the floors in the evening earn exactly the same. On paper, poverty is equal for all. It would be the most perfect democracy in the world, if it were true.",
+   "page": 35
+  },
+  {
+   "kind": "section",
+   "text": "The Theology of the Benefactor",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "Breaking the law, when it is called by its own name, always leaves a little discomfort. So this economy needs a theology. And it has one.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "According to this theology, the owner is not stealing from anyone. He is saving the worker from a predatory state. Mr Ilir's sentence, \"better in your pocket\", contains something more refined than a lie: a small truth, that the state spends badly, used to cover a large lie. With that sentence he saves himself a year of contributions, strips the worker of all legal protection and, this is the real artistry, makes the worker thank him.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "The worker leaves the office with the envelope in his pocket and feels richer that evening. He feels the weight of the paper through the cloth as he walks. He does not see the other bill, the one that will reach him many years later. The day he asks for a mortgage, the bank will see him as poor, because on paper he is poor. The day an accident keeps him in bed, his sick pay will be calculated on the minimum. And the day he retires, he will get a sum that does not cover the month's medicines, and he will curse the government. The man who ate his pension will be somewhere on a terrace with a view of the sea, complaining on the phone about taxes.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "For here comes the most grotesque part. The same owner sits down to dinner and asks with sincere indignation why the hospitals have no equipment, why the roads crack after the first rain, why his son has to go to Vienna for a check-up. \"Where do our taxes go?\" He is not lying when he asks. He truly does not know. He has never seen them go anywhere, because he has never paid them.",
+   "page": 35
+  },
+  {
+   "kind": "p",
+   "text": "He keeps the state alive the way one plant sucks the sap of another tree: just enough so it does not wither, so there is always something to lean on and someone to blame. A strong state would choke him within three months, because his business model rests not on quality, nor on organisation, nor on any new idea. It rests on social insurance that is not paid and on the silence of those who do not receive it.",
+   "page": 36
+  },
+  {
+   "kind": "section",
+   "text": "The Chain of White Paper",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "But the envelope does another job, deeper than saving taxes. It disciplines.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "The moment Andi took the envelope, he got into the same boat as Mr Ilir. He did not understand it that day. He understood it a month later, when he saw the invoice from the closed firm and felt that he could not raise his voice. With what face? He himself was part of the second balance sheet. His name was not in the black notebook, but half his salary was.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "If one day he spoke, the owner would not need to fire him, nor face the labour inspector. It would be enough not to give him the envelope the next month. To leave him with the minimum that goes through the bank. Within thirty days the rent, the electricity, the phone instalment and grandmother's medicines would do by themselves the work the police once did.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "A society in which thousands of people receive half their bread in the dark does not produce citizens. It produces polite hostages, who on the fifth say \"thank you, boss\" and on the twentieth count in pencil how many days are left.",
+   "page": 36
+  },
+  {
+   "kind": "p",
+   "text": "One night in November, when the others were asleep, Andi sat in the kitchen with a pen and a paper napkin. The fridge hummed and stopped, hummed and stopped. He wrote his age, twenty-three. He wrote the retirement age. He did the subtraction. Then, below, he wrote the minimum wage and what he actually received, and began to multiply by the number of years.",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "He did not finish the calculation. He folded the napkin in four, the way banknotes are folded in hospital corridors, and put it in the same drawer as the envelopes.",
+   "page": 37
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter V",
+   "page": 38
+  },
+  {
+   "kind": "chapter",
+   "text": "The Price of a Chair and the List of the Building",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "\"When the door of the state opens for five thousand euros and the names of your neighbours, ability stops being a virtue. It becomes a suspicion.\"",
+   "page": 38
+  },
+  {
+   "kind": "p",
+   "text": "If the private economy has its double balance sheet, the administration has its cathedral.",
+   "page": 38
+  },
+  {
+   "kind": "p",
+   "text": "Open the Official Gazette and read the civil service law. Read the rules for public competitions, the evaluation criteria, the strategy documents for reforming the administration. They are well written. Some of them are very well written, with the help of foreign experts and foreign funds, with tables, with charts, with a vocabulary you have heard at conferences. Read them in a quiet room and you might think you are in a Nordic republic where officials are chosen by anonymous test and the director does not know the candidate's name until the last day.",
+   "page": 38
+  },
+  {
+   "kind": "p",
+   "text": "Then leave the room and go to the café opposite the ministry. Sit at a table by the window, order a coffee and listen. Within an hour you will have understood that the cathedral is made of cardboard, painted with great talent, and that behind it runs a market with prices everyone knows, from the guard at the door to the head of the institution on the top floor.",
+   "page": 38
+  },
+  {
+   "kind": "p",
+   "text": "In this market the diploma, the grade average, the foreign languages and the experience cannot be exchanged. There are only two currencies.",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "Ermal knocked one evening in April, six months before that Sunday in October, around nine o'clock, when the television news was already on at home. He had been Andi's friend on the back bench of the lecture hall, the one who lent him notes from the lectures he missed and imitated the statistics professor's voice so well that the whole hall laughed, even the girls in the front row who never laughed. Now he wore a new jacket, a little tight at the shoulders, and carried a plastic folder.",
+   "page": 38
+  },
+  {
+   "kind": "quote",
+   "text": "Vera served him coffee and Turkish delight. Ermal sat on the edge of the sofa, the folder on his knees, and talked about everything else. About the weather, which had gone mad. About rents, which had gone even madder. About a friend of theirs who had left for England and now worked in a warehouse, on the night shift, and sent photos of a grey sky. He talked fast, without pause, as if he were afraid of the moment when he would stop talking. Then he opened the folder.",
+   "page": 39
+  },
+  {
+   "kind": "quote",
+   "text": "Inside was a printed sheet with the names of all the families on the second staircase of the building. Next to some of them there were pencil marks. A dash. A question mark. A star.",
+   "page": 39
+  },
+  {
+   "kind": "quote",
+   "text": "\"You know how it is,\" he said to Petrit, with a smile that asked for forgiveness and did not. \"They ask us for them. I just pass them on. If I don't take them, somebody else will, and that somebody isn't like me, you know, he writes them down however he likes, without asking anyone. At least I ask.\"",
+   "page": 39
+  },
+  {
+   "kind": "quote",
+   "text": "Petrit took the sheet and put on his glasses. He read it slowly, line by line, moving his lips a little when he came to a name he knew. Andi watched him from the balcony door. He was waiting for his father to say something, he did not know what. His father said nothing. He took Ermal's pen and wrote four names next to their own, in his neat handwriting, learned at school with nib and ink. Next to the family on the third floor he wrote \"yes\". Next to the old woman on the fourth floor, who lived alone with a cat and her husband's photograph on top of the television, he wrote: \"I'll drive her.\"",
+   "page": 39
+  },
+  {
+   "kind": "quote",
+   "text": "Ermal said thank you three times. At the door, while putting on his shoes, he leaned towards Andi and said in a low voice, like a secret between friends, as he used to in the lecture hall when he gave him the answer to an exercise:",
+   "page": 39
+  },
+  {
+   "kind": "quote",
+   "text": "\"My job at the town hall cost me five. But my salary's safe now. Don't tell anyone.\"",
+   "page": 39
+  },
+  {
+   "kind": "quote",
+   "text": "Behind him on the table remained the empty cup and a piece of Turkish delight he had not eaten, dusted with powdered sugar. Vera cleared them without a word. The Turkish delight she put back in the box.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "The first currency is cash. Five thousand for a specialist's post, more for a counter where permits and inspections move, more still for a seat where tenders are signed. The money passes through people who have no title and whom everyone knows by name. The competition is announced a week later, with all the formalities, and hundreds of young people go to the exam shaved, in ironed shirts, believing the race is real. This is the quietest crime of the whole mechanism: not that it sells the chair, but that it lets the others believe the chair is in the race.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "The second currency does not touch your wallet. It touches your neighbours. For months before the elections, the young graduate becomes a campaign soldier. He stands at rallies, carries flags, posts on schedule online, and finally knocks from door to door with a sheet in his hand. Name, surname, phone number, how they voted last time. Only when he hands in that table, with the pencil marks, the dashes and the stars, does he earn the right to sit in an office paid for by the taxes of the very neighbours he has just handed in.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "Ermal was not a bad man. We must say it again, even if it becomes tiresome. He was the boy who lent you his notes when you were absent. He had simply understood earlier than Andi in which currency the future was paid in that town, and he had paid in both. And he knew, somewhere very deep, that he had done something he should not have, which is why he talked so much before opening the folder, why he said thank you three times, why he needed someone else to be worse than him. That other one doesn't ask. At least I ask.",
+   "page": 40
+  },
+  {
+   "kind": "p",
+   "text": "That is how we are. We always need someone a little lower, so we can hold our heads a little higher.",
+   "page": 41
+  },
+  {
+   "kind": "section",
+   "text": "The Castle of the Phone Call",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "In Kafka's The Castle, a land surveyor called K. arrives in a village under snow, summoned for a job. He spends the whole novel trying to reach the Castle, or at least an official called Klamm, who could tell him whether he was really summoned. He never manages it. In one scene he telephones the Castle and hears from the receiver only a humming, something like a song of distant, countless voices. Later the village mayor explains to him that telephone connections with the Castle are not reliable, that calls have no official significance whatsoever, and at the same time are of great importance.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "Anyone who has walked up to a counter of our state without a friend knows that humming.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "The ordinary citizen who asks for a permit, a certificate or a right the law gives him faces a polite wall. A document is missing. The system is down today. Come back on Thursday. Ask on the second floor. On the second floor they tell him to ask on the first. The official behind the glass does not see him as the man who pays his salary. He knows very well that his salary does not come from there. It comes from the name that took the building's list, or the envelope.",
+   "page": 41
+  },
+  {
+   "kind": "p",
+   "text": "In this castle the law is used as a tool. When a call comes from above, it is folded and put in the drawer. When a citizen with no one comes, it is taken out of the drawer, unfolded article by article and used as a stick. The procedure, which in a normal state exists precisely to protect the weak from the moods of the strong, has here become the very mood of the strong, written in article numbers.",
+   "page": 41
+  },
+  {
+   "kind": "section",
+   "text": "The Arithmetic of the Chair",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "Let us leave anger aside for a moment and do the sums, as a heartless economist would.",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "Ermal paid five thousand euros. Let us assume he did not have it, because boys like Ermal do not. He borrowed it, part from an uncle in Italy, the rest with a small loan at a large interest rate. His salary at the town hall runs out, with a little luck, around the twentieth of the month. If he manages to save a hundred euros a month, which is optimistic for a young man paying rent, he will need fifty months to repay the debt. Fifty months is more than four years.",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "The mandate is four years.",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "This is the equation no anti-corruption campaign has ever solved, because none has ever read it. The debt of the chair is longer than the life of the chair. The man who sits in that office knows from the first morning that he has less time than he needs. He does not sit there to serve, but to recover his investment before the next election comes. Every file that lands on his desk, every signature he must give, every old woman waiting in the corridor with a letter in her hand, takes on in his mind a value in euros. Not because he was born a thief. Because the arithmetic leaves him no other way, and because the uncle in Italy needs his money back.",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "When entry into the state is a bargain, the service will be a bargain. You cannot buy a chair with borrowed money and expect justice to sit on it. The creditor will sit there.",
+   "page": 42
+  },
+  {
+   "kind": "section",
+   "text": "A State Without Memory",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "The greatest damage of this system is not the bribe at the counter. The bribe is visible and, in a way, honest: everyone knows what it is. The greatest damage is the one you do not see. It is the memory of institutions, wiped every four years like a blackboard.",
+   "page": 42
+  },
+  {
+   "kind": "p",
+   "text": "After each campaign the offices empty and fill again like barracks after a change of garrison. The specialist who has worked ten years with the land registry files, who knows by heart which plot has two owners and why, is put on the street because she was not seen at the rally. In her place comes a young man who filled three buses with people for the campaign and who cannot write an official letter without copying it from an old one. Within a year he will learn something. After four years he will leave and another will come, with his own debt and his own uncle.",
+   "page": 43
+  },
+  {
+   "kind": "p",
+   "text": "A state that starts from zero every time the director changes cannot build anything. It remains a permanent building site, where talk of reform covers the noise of chairs being dragged from one room to another.",
+   "page": 43
+  },
+  {
+   "kind": "p",
+   "text": "The old woman on the fourth floor never got into Petrit's car. She fell ill a week before the elections and was taken to her daughter's in Tirana, cat and all. Petrit phoned Ermal to tell him, as if he had lost something that was not his, and Ermal told him not to worry, uncle, it's nothing.",
+   "page": 43
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter VI",
+   "page": 44
+  },
+  {
+   "kind": "chapter",
+   "text": "The Clan in a Modern Suit",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "\"An insecure leader needs cousins and applause. An institution that wants to live needs people who tell it no.\"",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "Andi,",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "I know I've sent you only a photo and not a single word. I'm sorry. I've tried to write several times, and each time it came out either as a complaint or as a boast, and I don't want it to be either.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "Let me tell you how it happened, because you only saw it from a distance.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "It was a Tuesday in November. I was comparing the warehouse inventory with the sales declarations, something nobody had asked me to do; I did it because I like it when the numbers match. Three months running, more goods had left the warehouse than had been sold on paper. Not a little. The difference was regular, calm, the same every month. Like the breathing of someone asleep.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "I printed the table. I put it in a plastic sleeve. That night I didn't sleep well, but not from fear. From something else, like before an exam. On Wednesday morning I took it to Kristi.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "He listened to me very attentively. That still surprises me. He didn't interrupt me once, he took notes, he asked me two precise questions. In the end he thanked me and said he would look at it carefully. I left his office thinking that maybe I had been wrong about him. That maybe a master's in London changes a person.",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "On Monday my access to the warehouse module was \"being reconfigured\".",
+   "page": 44
+  },
+  {
+   "kind": "quote",
+   "text": "Two weeks later I got the email about the new unit for strategic projects. You know how it was. The desk by the window, the computer, not a single file. For three months I came at eight and left at five. I wrote analyses nobody had asked for and sent them to Kristi every Friday. He never answered once, but he opened them. I could see in the system that he opened them.",
+   "page": 45
+  },
+  {
+   "kind": "quote",
+   "text": "What I never told you is that on the day I handed in my notice, Mr Ilir called me into his office and said he was sorry. He said I was one of the best people he had ever had. He said that if I had been a bit more of a good girl, I would have become a director. He said it with love, Andi. That's the thing I can't forget. He said it like a father.",
+   "page": 45
+  },
+  {
+   "kind": "quote",
+   "text": "Here I have a white desk, a monitor and a plant a colleague gave me on my first day. It doesn't need much water. On the wall there's a board with the names of the team. Mine is the third. I know it's silly, but I look at it every morning.",
+   "page": 45
+  },
+  {
+   "kind": "quote",
+   "text": "Don't be good.",
+   "page": 45
+  },
+  {
+   "kind": "quote",
+   "text": "E.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Andi read the letter on the bus, in the morning, on the way to work. He read it twice. The last line he read once more, then closed the phone and looked out of the window, where the city went by the same as every morning, shutters going up, a man washing the pavement in front of his shop with a bucket, a dog chasing the water.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "He did not answer that day. Nor the next.",
+   "page": 45
+  },
+  {
+   "kind": "section",
+   "text": "The Tower Behind the Glass",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Walk today along the new boulevards of the capital and you will see glass towers reflecting the sky and each other, marble lobbies, guards with earpieces and people in well-cut suits talking on the phone in English. From outside, this is the open, competitive capitalism we were promised.",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Spend a week inside one of them and you will hear, beneath the noise of the air conditioning, a much older heart beating.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "In Kadare's Broken April there is a place called the Tower of Orosh. From there the High Plateau was ruled, not with an army or with courts, but with an unwritten law and a register. The Tower killed no one. It simply kept a record of who owed blood to whom and collected the blood tax from those who killed. The state, its courts and its laws stayed outside, something distant and slightly ridiculous.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "The Tower of Orosh has not fallen. It has put up a glass facade and hung a sign in English letters at the entrance.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Nepotism with us has long since passed the stage of a favour for a cousin in need. It has become architecture. The finance director is the nephew. The head of purchasing is the son of an uncle. Human resources are run by the partner's niece. The owner's adviser is the friend he played football with in the neighbourhood. The firm may grow, may have a hundred employees and a website in three languages, but the real decisions are taken at Sunday lunch, where trust is not measured by results. It is measured by blood and by silence.",
+   "page": 46
+  },
+  {
+   "kind": "section",
+   "text": "Why the Capable Are Dangerous",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "In every healthy organisation, the capable person is the most sought-after thing. They are paid better, kept, given responsibility. In the clan, the capable person is a foreign body, and the body has a merciless immune system.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "The reasons are simple. A professional who knows her worth cannot be blackmailed with her job, because she knows she will find another. She owes her chair to no one, so she feels no obligation to laugh at the owner's jokes. And, worst of all, she makes visible the incompetence of those above her, not with words, but simply by doing the work well.",
+   "page": 46
+  },
+  {
+   "kind": "p",
+   "text": "Elona accused no one. She printed a table. But an accurate table, in a firm with two balance sheets, is an act of war. And the clan reacted as it always does, with an instinct that needs no meeting. It did not fire her, because firing leaves traces. It isolated her. It cut off her information, gave her a big title and an empty desk, and waited for her to take the last step herself.",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "And when she took it, it told her it was sorry. This is the part Kadare would have understood at once. The Tower does not hate you. It mourns you, sincerely, after it has put you out.",
+   "page": 47
+  },
+  {
+   "kind": "section",
+   "text": "The Paranoia of the Undeserved Chair",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "This explains why mediocrity is defended with almost religious zeal at the top of the pyramid.",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "The director who has reached the top without merit is not a fool. On the contrary, he is often the most sensitive person in the building, because he knows his own fragility better than anyone. He knows that in an honest race he would not survive a month. This knowledge makes him paranoid. His only law of survival is never to let anyone grow beneath him who could replace him.",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "So a chain of organised incompetence is born. The insecure director chooses deputies weaker than himself. They surround themselves with managers who cannot write a report but can keep secrets and pass news upwards. Each protects the other, because each depends on the other's silence. On the business cards the titles grow every year, Head of, Chief, Senior, while in reality none of them can buy a pack of printer paper without asking the owner.",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "Two mediocre people never do the work of one capable person. They do less than a single mediocre one, because they spend the day guarding against each other. Meanwhile the glass tower fills with titles, and the real professionals leave by the back door with a cardboard box in their arms, in which they have put a cup, a charger and a plant.",
+   "page": 47
+  },
+  {
+   "kind": "p",
+   "text": "Andi answered Elona a week later, at night. He wrote a whole page. He deleted it. He wrote half a page. He deleted that too. In the end he wrote only: \"I got the letter. Thank you.\" Then, after he had sent it, he added another sentence, in a separate message, as if he did not want both to be in the same letter:",
+   "page": 48
+  },
+  {
+   "kind": "p",
+   "text": "\"I'm trying.\"",
+   "page": 48
+  },
+  {
+   "kind": "kicker",
+   "text": "Part three",
+   "page": 49
+  },
+  {
+   "kind": "chapter",
+   "text": "THE THEATRE OF THE INNOCENT",
+   "page": 49
+  },
+  {
+   "kind": "quote",
+   "text": "On the moralists of the evening screens, the digital factory of likes, the judges without guilt and the language that buries the truth.",
+   "page": 49
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter VII",
+   "page": 50
+  },
+  {
+   "kind": "chapter",
+   "text": "Moralists of the Screen and the Market of Likes",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"When vice puts on the suit of principle and speaks into a microphone about the rule of law, hypocrisy stops being a weakness. It becomes an industry with a broadcast schedule.\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Five to eleven at night, in the back yard of a national television station, where the rubbish bins are kept and the technicians come out to smoke. The programme had ended five minutes earlier, after two hours live. They were the same two men who, that Sunday in October, had opened their mouths without sound on the living-room television while Petrit wiped the coffee ring on the tablecloth.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "In the studio they had accused each other of treason, of theft, of selling out the country. One had called the other \"the face of the regime\". The other had answered with a folder that he waved at the camera without opening it, and the folder, unopened, had made a greater impression than any document.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Now they came out of the service door one after the other. The first loosened his tie with a single practised movement and put it in his jacket pocket. The second took out his cigarettes and offered him one.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"You pushed it a bit too far in the second half,\" said the first, lighting up.",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"Had to. If you don't give them fire, the audience falls asleep.\" The second looked at his watch. \"Let's go, our friend is waiting downstairs. He booked the table at eight.\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "\"Did you bring the folder?\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "The second touched his jacket pocket, then laughed. \"It was empty. The production desk gave it to me.\"",
+   "page": 50
+  },
+  {
+   "kind": "quote",
+   "text": "Five hundred metres away, in a neighbourhood café that was closing, two men who could barely pay their rent were still arguing, repeating loudly the words of those two. One of them waved his finger like a folder. The waiter had put the chairs up on the tables and was standing, keys in hand, looking at the clock above the bar.",
+   "page": 51
+  },
+  {
+   "kind": "section",
+   "text": "The Evening Pulpit",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Every evening, as soon as darkness falls, the great theatre of morality lights up. Under the studio lights, designed to erase every shadow on a face, the same people always sit: politicians in made-to-measure suits, analysts who change their convictions with the budget season, activists who speak of principles with the fire that only belongs to those who have never paid for them.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "Listen to them with your eyes closed and you might think the country is commented on by an academy of Stoic philosophers. None of them has ever received a phone call. None has ever hired a cousin. They speak of the rule of law in a tone so pure, as if they had come down that afternoon from a planet where neither envelope, nor tender, nor uncle exists.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "But in that studio principle is not conviction. It is merchandise. It has a price and a season. The one who defends the law most loudly in the evening is often raising the price of his own silence for the next morning.",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "This has produced a new figure in our public life: the activist with an invoice. In societies where a public voice costs something, the activist is the person who risks his career and sometimes his freedom. With us, for a not insignificant number, noise is a way station towards a board seat, an adviser's post, a consultancy contract. Today he shouts against an injustice, not to bring it down, but to be noticed by those who hand out the chairs. When the offer arrives, yesterday's anger softens overnight and becomes \"a constructive approach\".",
+   "page": 51
+  },
+  {
+   "kind": "p",
+   "text": "The damage this class does is measured in something heavier than one more lie in a country with no shortage of lies. This class kills in the ordinary person the belief that there is anyone who speaks without a price in his pocket. And when that belief dies, every reason to speak oneself dies with it. Why take a risk, when everyone who takes risks on screen is bargaining?",
+   "page": 52
+  },
+  {
+   "kind": "section",
+   "text": "The Factory of Likes",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "The theatre no longer ends on the television screen. It has moved into everyone's pocket.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "That night, after the day at the hospital, Andi could not sleep. At twenty past one he opened his phone and began to write. At first he wrote about his father. About the folded jacket, the five-thousand-lek note, those three seconds. Then he stopped. He could not write his father. His father would read it, or someone would tell him, and he would sit in the kitchen with Vera's phone in his hand and his lips would move as he read, as when he read the names on the building's list. No. He deleted his father. He wrote \"a man\". Then he deleted the man too, because the man was still his father, anyone would see it. He wrote \"the citizen\". The citizen was safer. The citizen had no jacket.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "In the end he had written about \"the system\", about \"the dignity of the citizen\", about \"a country where even pain has a price\". It was well written. It had a last sentence that sounded like a knife, and he read that sentence four times before posting it, and each time he liked it more, and each time he liked less that he liked it.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "In the morning it had two hundred and fourteen likes. Ermal had left a heart. An old school friend had written \"Words of gold\". And among the first likes was the name of Kristi, Mr Ilir's nephew, the finance director who a month later would take away Elona's access to the warehouse.",
+   "page": 52
+  },
+  {
+   "kind": "p",
+   "text": "Andi looked at that name for a long time. Then he understood something he would not forget: his post had disturbed no one. On the contrary, it had given everyone the chance to feel good for five seconds. Him included.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Social media is the system's safety valve. It lets the good man of the office turn into a lion at night, discharge the whole day's anger in a text that costs nothing, and sleep relieved with the feeling that he has done his duty. The status takes the place of the protest. The like takes the place of solidarity. And the man who could not say half a word to his boss during the day when a colleague was insulted collects hearts in the evening from people as silent as he is.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "The same factory produces the newest kind of self-censorship. People no longer ask whether an opinion is true. They ask how it will be received. Even when we want to look rebellious, we choose revolts without an address. Against \"the system\" we are all heroes. Against the name of our own boss, not one of us.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "And there is something subtler still, which Andi saw that night when he deleted his father from the text. Self-censorship does not only remove the truth. It removes people. It turns the man with the jacket into \"the citizen\", the mother into \"the patient\", Elona into \"an employee\". And an injustice done to no one does not hurt. An injustice done to no one gets two hundred and fourteen likes and is forgotten the next day.",
+   "page": 53
+  },
+  {
+   "kind": "section",
+   "text": "The 28th of November with Fireworks",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "Nothing shows the craft of this theatre better than the way power treats a people's memory.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "A clever system never bans the great days of the past. It celebrates them. It fills the squares with stages, concerts and one-euro plastic flags, lays wreaths in front of the cameras and delivers speeches someone else has written. There is an old law every power knows: the surest way to kill the spirit of a rebellion is to turn it into a public holiday.",
+   "page": 53
+  },
+  {
+   "kind": "p",
+   "text": "On the 28th of November 1912, in Vlora, a group of men who had travelled through a country trampled by foreign armies, on horseback, by boat and along roads where they could be caught at any bend, signed an act that the whole diplomacy of Europe called premature, impossible, dangerous. It was not a celebration. It was an act of disobedience, one of the bravest this people has ever done. Had they reasoned like today's speakers on screen, like realistic men who know this country well, they would have stayed at home waiting for better times.",
+   "page": 54
+  },
+  {
+   "kind": "p",
+   "text": "They would have been called good.",
+   "page": 54
+  },
+  {
+   "kind": "p",
+   "text": "Today, when someone says that the 28th of November ought to be a day on which we ask how far we deserve the freedom they left us, and not only a day of dancing, the moralists of the screen smile with the courtesy of contempt and call it utopia. They have their reasons. A people that dances is harmless. A people that remembers why it dances is not.",
+   "page": 54
+  },
+  {
+   "kind": "p",
+   "text": "Andi did not delete the post. But he did not write another for six months. Sometimes, late at night, he opened it and read it. The number of likes had stayed the same, two hundred and fourteen. His father was no longer in the text. He was only in his head, in the corridor, with his jacket over his arm.",
+   "page": 54
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter VIII",
+   "page": 55
+  },
+  {
+   "kind": "chapter",
+   "text": "Judges Without Guilt, and the Author's Confession",
+   "page": 55
+  },
+  {
+   "kind": "quote",
+   "text": "\"Everyone hurries to judge the neighbour, and judges him harshly, only so as to have no time left to hear the verdict of his own conscience.\"",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Stop anyone in the street and ask who is to blame for the state of this country. You will hear a long and often intelligent indictment, with names, with dates, with theories linking Brussels to the land registry counter. Almost everyone will be on that list. There will never be a single name on it: that of the person speaking.",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "With us, self-acquittal is an old craft, handed down like a recipe for pie. Everyone carries his alibi in his pocket, ironed and neatly folded. The man who sells his vote swears he is innocent, because poverty cannot eat principles. The man who buys it is just as innocent, because if he did not buy it, his opponent would. The official who reaches under the counter has a low salary. The citizen who pays to skip the queue has a mother in hospital. And all of this is true; that is the hard part. Our alibis are not lies. They are small truths covering a large one.",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "With us, guilt is not denied with arrogance. It dissolves in self-pity.",
+   "page": 55
+  },
+  {
+   "kind": "section",
+   "text": "The Café Tribunal",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Go into an ordinary café where four friends are sitting. As soon as the fourth gets up and goes out of the door, the others open his file. How he got that job. Whose boots he licked. Where he got that money. Half an hour later the third gets up, and the two who remain open his file with the same zeal. They are not looking for the truth. They are performing a ritual of hygiene. By putting the other in the dock, each gains for a few minutes the sweet feeling that he himself has always sat on the bench of the judge.",
+   "page": 55
+  },
+  {
+   "kind": "p",
+   "text": "Camus's Clamence had made this a profession. He called himself a judge- penitent: he confessed his guilt to strangers, but confessed it in such a way that, little by little, it became everyone's guilt, and the listener left the bar feeling that the accused was himself.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Ermal got up first that Saturday afternoon. Andi heard the others talk about the five thousand euros and the building's list, and he laughed with them, a short laugh through the nose. Then he got up too, because he had to go to the hospital. At the door, as he pulled the handle, he felt with a precision that frightened him what was now being said behind his back. About the envelope. About the post with two hundred and fourteen likes. About his father in the cardiology corridor. He felt heat on the back of his neck, as from a lamp.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "He did not turn round. Who does?",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Here I must stop.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "If I continued this book in the voice I have used so far, with \"he\" and \"they\", with the good man seen from above like a rare species under a microscope, I would have become a Clamence too. And you would have believed me, because I write, and a man who writes is believed more than he should be.",
+   "page": 56
+  },
+  {
+   "kind": "p",
+   "text": "Andi does not exist. But there is an afternoon that did exist, and that I have never told anyone about, because there is nothing to tell. Nobody died. Nobody lost his job. I only applauded.",
+   "page": 56
+  },
+  {
+   "kind": "section",
+   "text": "The Bus at Four Forty-Five",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "It was spring, before the elections, many years ago, when I still worked in my own country. I worked for a private trading company, and I was young enough to believe that being private protected me from politics.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "At fourteen minutes past eleven in the morning, a message arrived in the work group on my phone from the owner's assistant. I remember it word for word, because I read it many times that day: \"Today we close at 16:30. Everyone in the car park. The bus leaves at 16:45. The list will be kept.\" At the end there was a small flag.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "The list will be kept. That sentence stayed in my mind more than anything else. It did not say who would keep it. It did not say why. The list would simply be kept, as rain would fall, as day would darken. It was a sentence with no one inside it, and that is exactly why there was no one to argue with.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "During the lunch break I made a decision, and I state it here with all its shame: I decided to go, but not to applaud. I could not lose my job. I had rent, small debts, my parents. But I would stand there as a witness, with my hands in my pockets. It was my resistance, small and carefully calculated, so small that no one would notice it, and that, I thought, was exactly the clever thing about it.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "In the car park, the girl from human resources stood at the door of the bus with a clipboard and a pen. She ticked off the names as we got on. She did not look at our faces. She looked at the list. Later I understood that this mattered: the list had no need of our faces. Our bodies were enough.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "On the bus there were jokes. The boy from the warehouse slept with his head against the window. A woman from accounts, who had a child at nursery, called her mother and spoke in a low voice, her hand over the phone, as if she were ashamed in front of someone, and was not sure in front of whom. Nobody spoke about the rally. It was as if we were going to the wedding of a cousin we did not love, and everyone had understood there was no point saying so.",
+   "page": 57
+  },
+  {
+   "kind": "p",
+   "text": "At the entrance to the square there were open cardboard boxes. From those boxes we were given caps and flags. My flag was made of nylon and smelled of the factory. A young man in a fluorescent vest showed us where to stand: we were in the third section, behind the barriers, on the left. When I asked why exactly there, he told me that was where the second camera fell. He said it without any irony, like someone telling you where the toilet is. I understood then that the crowd had not been arranged for the speaker. It had been arranged for the lens.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "The speaker came out forty minutes late. I had decided to listen carefully, as a witness, and I did. I want to state precisely what I heard, because precision is the only thing I have to offer here. In a forty-minute speech the crowd applauded thirty-one times. I counted them on my palm with my thumbnail, one line for each time. Not one of those applauses came after a number, a date or a promise that could be measured. All of them came after the big words: future, victory, dignity, Albania, us. Sometimes the crowd began to applaud before the sentence had ended, as soon as it heard the right word coming. The applause was not answering the thought. It was answering the sound.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "Around the thirty-fifth minute, the speaker raised his voice for the final slogan. The crowd repeated it. Then repeated it again. The second camera, the one hanging from a long metal arm, turned slowly towards the third section.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "The sales director stood on my right. He did not look at my face. He looked at my hands. It was a quick glance, sideways, without any threat, like the glance you give a clock on the wall.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "I raised my hands.",
+   "page": 58
+  },
+  {
+   "kind": "p",
+   "text": "I applauded. And now comes the part it took me many years to admit: I applauded well. In rhythm, without lagging, with open palms that make a loud noise. Then, when the crowd shouted the slogan for the third time, I shouted it too. I heard my voice come out high, full, unfamiliar, and for a second, only for a second, I felt something I had not expected. I felt warmth. I felt relief. It was the relief of being like the others, of no longer being the only one with his hands in his pockets among twenty thousand people. It was the relief of a man climbing out of cold water.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "That relief was the worst thing about that day. Worse than the applause.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "On the bus, on the way back, nobody spoke. The flags had been folded on laps or left on the seats. The girl from human resources put the clipboard in her bag. I had put my flag in my jacket pocket without noticing when. I took it out at home and threw it in the bin, under another bag, so that no one would see it. I don't know whom I hid it from. I was alone.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "The next day, on the party's official page, a large photograph of the crowd appeared. In the third row of the third section, on the left, there I was, hands raised and mouth open in the middle of a word. An aunt of mine found it and posted it in the family group with a red circle round my head and the words: \"There you are! Bravo!\" Four people added hearts below.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "I did not reply. I did not delete it. I never said it wasn't me.",
+   "page": 59
+  },
+  {
+   "kind": "section",
+   "text": "The Elephant and the Two Minutes",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "When I was young I read Orwell's essay about the elephant and did not understand it. I understood it that evening, on the bus.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "Orwell was a colonial police officer in Burma. An elephant in a frenzy has wrecked the bazaar and killed a man. When the officer finds it, the elephant has calmed down and is eating grass in a field, harmless. There is no reason to kill it. But behind him some two thousand locals have gathered, waiting, watching the rifle in his hands, wanting to see the shot. And he kills the elephant. He says so himself, without embellishment: he did it solely to avoid looking a fool.",
+   "page": 59
+  },
+  {
+   "kind": "p",
+   "text": "We always think that power crushes people from above. Orwell saw something else that day: that the man holding the rifle is also the prisoner of the crowd watching him, and that the most ordinary tyranny is the tyranny of other people's eyes. The white officer with the rifle was less free in that field than anyone.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "In 1984 there is a scene called the Two Minutes Hate. Every day the employees of the Ministry gather in front of a screen and for two minutes scream at the face of the enemy. Winston hates the Party. And yet, every time, within thirty seconds, he finds himself screaming with the others. Orwell writes that the horror lay not in being forced to play a part, but in finding it impossible not to join in.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "This is the truth you will not find in any report on democracy. The mechanism does not need you to believe. It needs you to be there. Belief comes later, and comes by itself, as the mind's way of making peace with what the hands have done. Nobody on that bus checked whether we applauded. The list counted only bodies. We did the rest ourselves, with the policeman each of us had brought from home.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "And deeper still is this: the next day, when I saw the photograph, a part of me tried to believe it. It thought that perhaps the speaker had not been so bad. That perhaps some of what he said was true. That perhaps I was too critical, too cold, too \"negative\". Orwell has a word for this capacity of the mind to hold at once two convictions that cancel each other out: doublethink. I did not learn it from the book. I learned it from a photograph with a red circle.",
+   "page": 60
+  },
+  {
+   "kind": "p",
+   "text": "That is why I have no right to write this book from a balcony. I have been in the third section. I have had my mouth open in the middle of a word.",
+   "page": 60
+  },
+  {
+   "kind": "section",
+   "text": "The Dignity of Guilt",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Dostoevsky's Raskolnikov kills armed with a theory he had earlier written in an article: extraordinary people have the right to step over the law. The theory is clever. His body does not believe it. Fever takes him, he falls into delirium, he wanders through the city, he walks up to the police himself. His salvation does not begin when he finds a better theory. It begins when Sonya tells him to go to the crossroads, kneel, kiss the earth and say aloud to the people: I killed.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "The tragedy of a society is not that its people make mistakes. They make mistakes everywhere. The tragedy is when even the dignity of guilt is lost. Guilt requires stature. It requires a person to accept himself as the author of his own life. When you say \"they forced me, I had no other way\", at first sight you are defending yourself. In truth you are signing your resignation from freedom. And this, strangely, is more comfortable. An object bears no responsibility. An object sleeps soundly.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "The great machine of rot does not run on air. It runs on small screws, and the screws have names. The teacher who passes the pupil because the phone rang from the director's office. The policeman who tears up his cousin's fine. The neighbour who throws his rubbish bag from the balcony at night and in the morning curses the council for the filth in the courtyard. Me, in the third section, on the left, where the second camera fell.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "You, in yours.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Don't hurry to turn the page. I am not accusing you. I am asking you, the way I ask myself in the morning at the washbasin, when the water has not yet warmed up.",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "Where was your square? Who kept the list? When you raised your hands, did anyone look at your face, or only at your hands?",
+   "page": 61
+  },
+  {
+   "kind": "p",
+   "text": "You don't need to tell me. I'm afraid I know the answer, because it is the same as mine. And I'm afraid, even more, that next time, when the camera turns slowly towards our row, you and I will be just as clever as we were last time.",
+   "page": 62
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter IX",
+   "page": 63
+  },
+  {
+   "kind": "chapter",
+   "text": "The Inverted Dictionary",
+   "page": 63
+  },
+  {
+   "kind": "quote",
+   "text": "\"When language is bent until black is called white, a person loses even the word for what is happening to him. And when you have no word for injustice, you begin to call it fate.\"",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "The most perfect power does not burn books. It changes the words inside them.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "In 1984 there is a minor character called Syme. He works at the Ministry of Truth, on the Newspeak Dictionary, and he is as enthusiastic as a child. He tells Winston proudly that they are preparing the eleventh edition, and that Newspeak is the only language in the world whose vocabulary gets smaller every year. Every day, he says, we are destroying words, dozens of them, hundreds. The aim is simple: once the word for a dangerous thought no longer exists, the thought will become impossible. There will be no need to forbid it. There will simply be nothing to think it with.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "Syme vanishes a few pages later. His name is erased from the lists. He was too intelligent, too clear. The Party does not love people who understand too well what they are doing.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "We needed no ministry. With a collective zeal any Syme would envy, we compiled our own dictionary, without meetings, without decrees, simply by talking. It is a dictionary no one has printed and everyone knows by heart. Here are some of its entries, in the latest edition. The Albanian word stands in brackets.",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "GOOD (I URTË) One who sees and does not say. A compliment paid to people by those who profit from their silence. Used with love by parents, with satisfaction by directors and with relief by neighbours. Opposite:",
+   "page": 63
+  },
+  {
+   "kind": "p",
+   "text": "stubborn.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "GOOD, OF A WOMAN (E URTË) For women the word has a fuller meaning: she who does not exist out loud. A good bride is one who does not answer back to her mother-in-law; a good wife, one who bore everything and of whom it is said at the funeral that she never complained.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "There is no equivalent masculine form.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "CAPABLE (I ZOTI) In the old language: a man who knows his trade and keeps his word. In the new dictionary: one who goes round the law without getting caught, who has found the back door of every office and tells of it at weddings as a professional achievement.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "FOOL (BUDALLA) One who pays every bill on time, waits in the queue without phoning anyone, does not touch what belongs to others and believes a contract has value. In severe cases, also that the law applies to everyone.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "FRIEND (MIK) A person to whom you owe a favour, or who owes you one. Friendship is measured by the number of phone calls you can make without introducing yourself. One who has none is called \"alone\", and everyone feels sorry for him.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "HARDSHIP (HALL) A reason that excuses everything, provided it is your own hardship. The hardship of others is called an excuse.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "COFFEE (KAFE) The monetary unit of petty corruption. A coffee can be worth anything from two hundred lek to five hundred euros, depending on the counter. \"Buying someone a coffee\" means everything except coffee.",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "POLITENESS (MIRËSJELLJE) The ability to applaud a piece of nonsense without showing it on your face and to ask no question that disturbs the peace of the office. The highest degree is called \"a team player\".",
+   "page": 64
+  },
+  {
+   "kind": "p",
+   "text": "NEGATIVITY (NEGATIVIZËM) The courage to show with figures that a project is failing. Usually accompanied by the other disease, \"lack of vision\". Cured by leaving.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "FLEXIBILITY (FLEKSIBILITET) Deadlines that are postponed, meetings that start an hour late and an hour's work that takes three weeks.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "Described in CVs as a national virtue.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "REALIST (REALIST) One who has signed an unconditional surrender to evil and now lectures others that nothing ever changes. Often speaks in a fatherly tone. Is convinced he knows the world, because he has stopped asking anything different of it.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "UTOPIA (UTOPI) Any normal demand. An honest competition, a hospital without envelopes, an official who answers the phone. The word is used with a slight smile, the way one speaks to children who still believe in Father Christmas.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "NEVER MIND (S'KA GJË) The most dangerous expression in our language. Said after every small injustice by the one who suffers it, so that he will not suffer more. After a hundred uses, a person begins to believe it.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "____________ Write it yourself. The word you use every day and know has changed its meaning. Don't hurry. It is in your mouth more often than you think.",
+   "page": 65
+  },
+  {
+   "kind": "p",
+   "text": "When a society manages to call normality utopia and surrender realism, the circle is closed. The truth has nowhere left to hide, because there are no words left to shelter it. Every time you try to take injustice by the throat, it slips through your hands, wrapped in a soft and harmless word, like \"coffee\", like \"never mind\".",
+   "page": 66
+  },
+  {
+   "kind": "p",
+   "text": "Vera, Andi's mother, had a word of her own that she never used. When her son told her about Elona, about the printed table, about the desk by the window without a single file, she listened to the end without interrupting, peeling potatoes over an old newspaper. Then she said just one thing, without raising her head.",
+   "page": 66
+  },
+  {
+   "kind": "p",
+   "text": "\"That girl is honest.\"",
+   "page": 66
+  },
+  {
+   "kind": "p",
+   "text": "She said it in the tone in which other people give a diagnosis.",
+   "page": 66
+  },
+  {
+   "kind": "p",
+   "text": "Liberation begins where no one expects it: in language. A person begins to stand up in the second he refuses to speak with the dictionary of those who keep him bent, and finds the courage, sometimes only to himself, in the kitchen, over a newspaper full of potato peel, to call things by their names again: theft theft, the servile servile, our silence complicity.",
+   "page": 66
+  },
+  {
+   "kind": "kicker",
+   "text": "Part four",
+   "page": 67
+  },
+  {
+   "kind": "chapter",
+   "text": "GREED AND THE PRICE OF NOT BENDING",
+   "page": 67
+  },
+  {
+   "kind": "quote",
+   "text": "On the hunger that is never full, the West without illusions, the solitude of the one who stands straight and the mirror of the morning.",
+   "page": 67
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter X",
+   "page": 68
+  },
+  {
+   "kind": "chapter",
+   "text": "The Hunger That Is Never Full",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "\"A man does not sell his conscience at one great auction in the square. He sells it in small monthly instalments, until one morning he finds that nothing of his own is left.\"",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "Three in the morning, a night in mid-April, in Mr Ilir's villa on the hill above the city. His wife was asleep upstairs. He sat in the kitchen in his pyjamas, with a glass of water he had not touched, in front of a monitor glowing with sixteen grey squares: the gate, the garage, the back garden, the swimming pool covered for winter, the road as far as the bend.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "He had not slept well for some years. The doctor had given him pills. He did not take them. It seemed to him that if he slept too deeply, someone would come in.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "Who? He did not know. Street thieves were not the problem; he had guards, he had a dog, he had these cameras that had cost him as much as a car. The problem was something else. The problem was that Elona had left and made no noise. That worried him more than if she had. A person who makes noise knows what he wants. A person who leaves without noise has something in mind. And Kristi. Kristi, whom he had raised like a son, whose London he had paid for, Kristi who now knew the black notebook better than he did and spoke to him with that new politeness brought from abroad, where every sentence began with \"uncle, with all due respect\". With all due respect. He knew that phrase. He had used it himself, in his twenties, with men he later left behind.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "His father had been a brigade leader on the cooperative and had died without ever owning anything of his own except a Soviet wristwatch, which Ilir still kept in the drawer of his bedside table, stopped at twenty past ten.",
+   "page": 68
+  },
+  {
+   "kind": "quote",
+   "text": "His first shop, a kiosk with cigarettes and chewing gum, had been emptied in a single night in the spring of ninety-seven. He had stood before the empty shelves until morning, hands in his pockets, and he still remembered the smell of that empty kiosk, the smell of wet cardboard. That night he had made himself a promise he had never told anyone: he would never again leave anything to fate, nor to the state, nor to people.",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "\"I don't steal,\" he thought, as he often thought at this hour. \"I protect myself.\"",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "He thought it once more, in other words, to see whether it held: I only keep what they would have taken from me. It held. He thought it once more: I give bread to forty families. That held too. And yet, after three times, the thought did not bring him the calm it used to bring when he was younger and thought it only once.",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "In the eighth square, a cat crossed the garden wall. Ilir followed it with his eyes until it left the frame. Then the screen went into power-saving mode and went dark, and for a brief moment he saw in the black glass his own face, pale, old, with the glass of water beside it, in striped pyjamas like a hospital's.",
+   "page": 69
+  },
+  {
+   "kind": "quote",
+   "text": "He touched the mouse quickly, to bring the squares back.",
+   "page": 69
+  },
+  {
+   "kind": "section",
+   "text": "A Conscience in Instalments",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "When we say greed, our minds go to the summits: to concessions, to island accounts, to men like Mr Ilir. It is easy to hate the greed of others, because it has villas and cameras. But there is another greed, far more widespread and far quieter, that has no villa. It is the small hunger for undeserved comfort.",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "A man rarely sells himself at a high price. Almost always he sells himself in instalments.",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "The first instalment is a favour that lets you skip a queue where others have waited since six in the morning. After it comes a permit you get with a phone call while your neighbour has been waiting eight months behind the door of the law. Later, a bonus you know you do not deserve, or a comfortable place in the office given you because you kept quiet at the right time. None of these makes you rich. But each teaches you something. It teaches you that the short road exists, and that whoever does not take it is either naive or proud.",
+   "page": 69
+  },
+  {
+   "kind": "p",
+   "text": "Then happens what happens with every addiction. The long road begins to look unfair. A regular salary looks like a punishment. A paid tax looks like a fine for fools. And you, who once remembered your first favour with shame, have now forgotten what it was like to live without favours, the way one forgets what it was like to climb the stairs before the lift was put in.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "This is the real trap: greed never fills you, but it convinces you very quickly that you cannot live without it. It keeps you always one rung above your poor neighbour, and always on your knees before the man who holds the key to the queue.",
+   "page": 70
+  },
+  {
+   "kind": "section",
+   "text": "Gerasim",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Tolstoy wrote a short novel about a judge called Ivan Ilyich. He did everything as it should be done. He obtained the right titles, married the right wife, furnished his house with expensive curtains and with those antiques that all people have who want to look like people who have antiques. While hanging a curtain himself, he fell from the ladder and knocked his side slightly. From that small blow, which at first he told about at dinners with a laugh, began the illness that killed him.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "In his last weeks his colleagues at the court calculate who will move into his post and how much their salaries will rise. His wife sees his suffering as an obstacle to her evenings at the theatre. The doctors lie professionally, with the very face of a judge he had used for years with the accused. The house, which had cost him so much effort, seems foreign to him, cold and false.",
+   "page": 70
+  },
+  {
+   "kind": "p",
+   "text": "Only one person in that house does not lie. It is Gerasim, a servant lad from the village, simple, healthy, with the freshness of the frost outside on his clothes, who holds the sick man's legs on his own shoulders through the night because that way Ivan Ilyich feels better. Gerasim has nothing. No titles, no curtains. But he is the only one in that story who is not afraid of the truth, because he has no possession it could endanger. When Ivan Ilyich apologises for the trouble, he answers simply that we shall all die one day, so why should he not take a little trouble for someone.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Ivan Ilyich had everything and no one to tell him the truth. Gerasim had nothing and held the truth in his hands, as something ordinary, like the legs of a sick man.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "In our cities this drama is played every day, but without the last act, without the moment when a man looks around and sees that the furniture does not love him. People run after square metres, after cars parked in front of cafés where everyone will see them, after titles that weigh nothing once you cross the border. They think they are gathering security. They are gathering cameras.",
+   "page": 71
+  },
+  {
+   "kind": "section",
+   "text": "Greed That Eats Itself",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "A society built on greed has no trust. It has only ceasefires.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "Today two partners swear they are brothers and share the profit in the dark. Tomorrow the sum grows, the chance appears to take it all, and yesterday's brother becomes the fiercest enemy, ready to bring in inspectors, courts and fixers to wipe the other off the paper. There is an iron logic to this. The man who breaks the law with you while you both win has no reason to respect you when he decides to win against you. No contract protects you, because from the start you agreed that contracts are for fools.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "That is why the richest people in a rotten market build the highest walls. Mr Ilir is not afraid of street thieves. He is afraid of Kristi, his nephew, who knows everything about the second balance sheet and has a master's from London. He is afraid of the accountant who has kept the black notebook for ten years and is about to retire. He is afraid, in the end, of what he himself would do in their place.",
+   "page": 71
+  },
+  {
+   "kind": "p",
+   "text": "They have bought everything except sleep.",
+   "page": 72
+  },
+  {
+   "kind": "section",
+   "text": "The Line",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Marcus Aurelius, carrying on his shoulders the greatest empire of the ancient world, wrote at night in his army tent, in a notebook he had dedicated to no one, that a person needs very little to live well. He was not an ascetic out of weakness. He could have had anything. That is exactly why he knew how little it is worth.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "There is a clear line between working to build a good life and thirsting for wealth without merit. When money comes from what you know how to do, it is freedom. It lets you keep your home and, most importantly, lets you say \"no\" when someone wants to buy you. When money comes from what you agree not to see, the opposite happens. You are not getting rich. You are being bought. And sooner or later the buyer comes to collect the goods.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "In the morning, after that sleepless night, Mr Ilir called Andi into his office. He offered him coffee, something he had never done. He told him he had heard good things about him, that he was young, clever, calm. That the old accountant was retiring in June and someone had to keep the black notebook. That this was a great responsibility, and a great sign of trust, and that naturally there would be a slightly thicker envelope too.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "\"You're a good boy,\" he said. \"I like good people.\"",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Then he got up and walked him to the door, with his hand on his shoulder, in a way that felt like a caress and weighed as much as a whole meeting.",
+   "page": 72
+  },
+  {
+   "kind": "p",
+   "text": "Andi said he would think about it. Mr Ilir laughed, a real laugh, warm, like an uncle hearing a good joke from his nephew.",
+   "page": 73
+  },
+  {
+   "kind": "p",
+   "text": "\"Think about it, think about it. But don't think too much.\"",
+   "page": 73
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter XI",
+   "page": 74
+  },
+  {
+   "kind": "chapter",
+   "text": "The West Without Illusions, and the Solitude of the One Who Stands Straight",
+   "page": 74
+  },
+  {
+   "kind": "quote",
+   "text": "\"A man can be destroyed but not defeated.\"",
+   "page": 74
+  },
+  {
+   "kind": "quote",
+   "text": "A rainy Tuesday in November, on the platform of the main station of a German city. The regional train arrived two minutes late and the loudspeaker apologised twice, in two languages. Hundreds of people in dark coats, their eyes fixed on screens, moved silently towards the doors that opened with a hiss.",
+   "page": 74
+  },
+  {
+   "kind": "quote",
+   "text": "Earlier that afternoon, in an office with glass walls, I had received an email. It was written with perfect courtesy. It had words like \"cultural fit\", \"constructive communication\" and \"moving forward together\". At the end it had the warmest regards. I read it three times before I understood what it said, and what it said was simple: stop stirring the water over a mistake the management has decided to forget.",
+   "page": 74
+  },
+  {
+   "kind": "quote",
+   "text": "No one had raised his voice at me. No one had threatened me. On the contrary, the email thanked me for my \"commitment\".",
+   "page": 74
+  },
+  {
+   "kind": "quote",
+   "text": "In the carriage I found a seat by the window. Raindrops slid across the glass in slanting lines, pushed by the speed, and each one took a few others with it on the way. I thought of Andi's father in the cardiology corridor. I thought of myself in a meeting, many years ago, in another city.",
+   "page": 74
+  },
+  {
+   "kind": "quote",
+   "text": "The good man has no passport. He lives here too. Only here, he writes emails.",
+   "page": 74
+  },
+  {
+   "kind": "section",
+   "text": "The Polite Shadow",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "The easiest mistake for someone who criticises the rot in his own country is to paint the West as paradise. Those who have not lived it from the inside tend to see two colours: chaos and hypocrisy on this side, justice and courage on that. The truth is duller and more human.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "In Germany, in Switzerland, in France too, people keep quiet in meetings. There too there is a bureaucracy that drowns you in forms Kafka would have recognised at once. In the largest corporations too there are office politics, refined flattery, fear of conflict and people who do not speak so as not to risk the year's bonus. Taming there is not done with shouting and envelopes. It is done with smiles, with careful emails and with a language so smooth that you cannot find a single place to take hold of it. No one insults you to your face. Simply, after a few months, you notice that you are no longer invited to the meetings that matter.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "The temptation to bend has its homeland in human nature, not in the Balkans.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "So where is the difference, and why do hundreds of thousands of people take the road north? The difference is not between angels and devils. The difference is in the floor that holds you when you decide not to bend. Where the rule is impersonal, where a contract carries weight in court, where the whole salary goes through the bank and the hospital receives you without a banknote folded in your pocket, your dignity does not depend on the owner's mood or the coordinator's phone. You may face a cold office. You may be left without invitations to your colleagues' dinners. But no one forces you to your knees for the bread in your mouth.",
+   "page": 75
+  },
+  {
+   "kind": "p",
+   "text": "This is the thin but decisive line between a society with flaws and a jungle that files your backbone every morning. In the first you can stand straight and pay with solitude. In the second, standing straight is paid for with your mother.",
+   "page": 75
+  },
+  {
+   "kind": "section",
+   "text": "The Call from Munich",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Elona phoned Andi one Sunday evening at the beginning of May, a month after the letter. Her voice was calmer than ever, and more tired.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Andi asked how she was. She said she was fine. That no one at the office had ever asked her whom she knew. That her salary came in full on the twenty-eighth of the month, to the cent. That when she had found a mistake in a report, the director had said \"Danke\" and corrected it the same day.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Then she was quiet for a moment.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "\"But here nobody invites me for coffee,\" she said. \"Not that they're bad. It's just... I'm still the one who comes from somewhere else. And I know that when I come back there in August, I'll be the one who left.\"",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Andi did not know what to say to her. He told her Mr Ilir had offered him the notebook.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "On the line there fell a silence so long that he thought the connection had been cut.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "\"Hello?\"",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "\"I'm here,\" she said. Then: \"My plant has put out two new leaves. Did I tell you?\"",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "\"No.\"",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "\"Two. Small ones. A very pale green, almost yellow.\" She was silent again. \"Good night, Andi.\"",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "This is the double paradox of emigration, known only to those who have lived it. Abroad you are protected by the law, but you always remain a little bit a guest in other people's language and memories. When you go back, you find you have become a stranger in your own home too. Like Camus's Meursault, condemned more for not crying at his mother's funeral than for the crime he committed, the emigrant who returns is condemned by his own town for a vague fault: he no longer speaks the local language of hypocrisy. He has forgotten how it is done. Or he has learned not to do it.",
+   "page": 76
+  },
+  {
+   "kind": "p",
+   "text": "Leaving is not treason, whatever is shouted by those who send their own children to the universities of London and then lecture others about patriotism on screen. When a house is burning from inside and those who hold the keys do not put out the fire because they profit from the ashes, walking out of the door is called self-defence, and only those who have another house in reserve call it fear. But leaving has its own price, and it is paid in instalments, like everything else in this book.",
+   "page": 77
+  },
+  {
+   "kind": "section",
+   "text": "The Night-Shift Nurse",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "There is another truth that must be told, because without it this book would be unjust.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "On grandmother's third night in cardiology, Petrit stayed late. The nurse on duty, a woman of about fifty with her hair gathered up in a hurry and a woollen cardigan over her white blouse, changed the old woman's drip and straightened her pillow twice. As she was leaving, Petrit got up and slipped a folded banknote into the pocket of her cardigan. \"For a coffee,\" he said.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "She stopped. She took out the banknote, looked at it as if it were a sheet of test results, came up to Petrit and put it into the pocket of the jacket folded over his arm. Then she zipped the pocket shut, with a quick, sure movement, the way mothers zip their children's pockets in the morning.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "\"I drink my coffee at home, uncle,\" she said, and went out.",
+   "page": 77
+  },
+  {
+   "kind": "p",
+   "text": "She belongs to a minority that never appears on screens. Doctors who do not touch the envelope. Teachers who do not sell grades. Business owners who pay every contribution and get by, with less profit and more sleep. Young people who knock on no campaign office door. They keep this country from falling entirely into darkness, and nobody thanks them, because nobody knows their names. Their road is the hardest of all, because they have neither the protection of the law like those who left, nor the comfort of the cell like those who bent.",
+   "page": 77
+  },
+  {
+   "kind": "section",
+   "text": "The Skeleton",
+   "page": 78
+  },
+  {
+   "kind": "p",
+   "text": "In Hemingway's short novel, the old man Santiago goes eighty-four days without catching a fish. The village looks at him with pity. On the eighty- fifth day he goes farther out than anyone, to where the shore can no longer be seen, and catches the biggest fish of his life. Then come the sharks.",
+   "page": 78
+  },
+  {
+   "kind": "p",
+   "text": "This story is usually read as a story of victory. It is not. Santiago loses. He returns to shore with a white skeleton lashed to his boat, his hands torn and his body broken, and the next day the tourists see the skeleton in the water and do not understand what it is. Santiago's dignity is not the dignity of the winner. It is something rarer: the dignity of one who lost while doing the right thing, and who denies neither the loss nor the right thing.",
+   "page": 78
+  },
+  {
+   "kind": "p",
+   "text": "But on the shore the boy, Manolin, is waiting for him. He cries when he sees his hands. He brings him coffee. He tells him they will go out to sea together again. The one who stands straight is often alone, but not always. Sometimes there is someone on the shore who has seen what happened out there, and who learns.",
+   "page": 78
+  },
+  {
+   "kind": "p",
+   "text": "Solitude is the first price of freedom. When you refuse the game of compromises, the first thing to disappear is the friends of comfort. Invitations thin out, café tables empty, and the whispers begin: difficult, cold, doesn't know how to live. The crowd forgives a thief who shares the loot more easily than a man who refuses to sit at the table, because the thief confirms the rule and the other calls it into question.",
+   "page": 78
+  },
+  {
+   "kind": "p",
+   "text": "But the skeleton remains. And someone on the shore sees it.",
+   "page": 78
+  },
+  {
+   "kind": "kicker",
+   "text": "Chapter XII",
+   "page": 79
+  },
+  {
+   "kind": "chapter",
+   "text": "The Morning Mirror",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"Be like the rock on which the waves break without rest. It stands still, and around it the troubled waters foam and fall quiet.\"",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "Petrit heard about the notebook from Vera, and Vera from a sentence Andi had let slip at dinner. That night his father went out on the balcony to smoke and left the door open behind him, something he never did, because the smoke came in. Andi understood it was an invitation.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "It was the end of April and the air smelled of the sea and of acacia from the schoolyard opposite. Below, in the street, a boy was learning to ride a bicycle, and his father was running behind him holding the saddle.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"He offered you the notebook,\" said Petrit.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"Yes.\"",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"And you?\"",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"I told him I'd think about it.\"",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "His father nodded, as if this were the right answer, or at least an answer that did not frighten him yet. The smoke came slowly out of his nose.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "\"Listen to me. I'm going to tell you something and I don't want you to interrupt. You think I'm afraid. You're right. I am afraid. But you don't know what I'm afraid of. You've read books, I know, I've seen you at night with the lamp turned to the wall. And books tell you that courage is beautiful. Books don't tell you what it costs. I know what it costs, because I paid for it. Not you. Not the people who write the books. Me. Two jobs for twenty years. The port in the morning, a warehouse at night. Has your mother told you? No.",
+   "page": 79
+  },
+  {
+   "kind": "quote",
+   "text": "She hasn't. I haven't told you either, because I don't want you to know, because if you know you'll think you have to do it too, because that's how you young people are, you think that if something is right, it has to be done. No. There are right things that aren't done. There are right things that kill your family.\"",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "He stopped. He took out another cigarette, without finishing the first, then put it back in the packet.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "\"You think those people in Germany are better. They're not. They just have more bread. A man with bread can play the honest man. We've never had enough bread to play the honest man. That's all. That's the whole philosophy.\"",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "Andi opened his mouth.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "\"Wait. One more thing. I'm not telling you to steal. I've never told you that. I'm telling you not to be a hero in a country where heroes are buried without a name, and where after a week nobody even remembers their grave. Do you know what's left of the hero? What's left is his mother sewing curtains. That's it.\"",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "He stopped. Below, in the street, the boy on the bicycle had fallen and was crying, and his father was wiping his knees.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "Andi said nothing. He had prepared an answer all evening, and the answer had been good, with arguments, with Camus and Tolstoy, and now he could not remember a single sentence of it. His father had won. They both knew it.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "He got up, went over to his father and put his hand on his shoulder. He simply left it there, without squeezing, without moving it. It weighed nothing.",
+   "page": 80
+  },
+  {
+   "kind": "quote",
+   "text": "Petrit looked at his son's hand on his shoulder, then turned his head towards the street. He had forgotten the cigarette between his fingers, and the ash fell on his trousers.",
+   "page": 80
+  },
+  {
+   "kind": "section",
+   "text": "The Loving Inquisitor",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "In The Brothers Karamazov, Ivan tells his brother a poem he has invented himself. Christ returns to earth, in Seville, at the time of the Inquisition, and is arrested by the Grand Inquisitor, an old man of ninety. At night, in the cell, the old man speaks to him at length. He tells him that people do not want the freedom He brought them. It weighs on them. People want bread, they want miracles, they want someone to tell them what to do. And the Church, he says, took their freedom from them out of love, so that they would not suffer. It took it upon itself, as a burden. Christ listens to the end without saying a word. Then he rises and kisses the old man on his bloodless lips. That is the whole of his answer.",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "Most readers remember the Inquisitor as a monster. He is not. He is the saddest man in the novel, because he believes what he says and says it out of love. And his argument is strong. Dostoevsky, who believed with his whole soul in the opposite, wrote his opponent's argument so well that readers have argued for a century and a half over whether he managed to defeat it.",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "Petrit is a small, loving inquisitor. He loves his son so much that he would take away his freedom, so that he will not suffer. And he is right about everything he says, except one thing: he does not give his son bread instead of freedom. He gives him his own fear instead of freedom, and calls it bread.",
+   "page": 81
+  },
+  {
+   "kind": "p",
+   "text": "This is perhaps why the word good is so hard to uproot from our language. It is not kept alive by directors and owners. It is kept alive by fathers. And you cannot argue with a father. You can only put your hand on his shoulder.",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "Vera told her son the story two weeks later, one evening in May, on the balcony, as she was taking the dry washing off the line. She had not decided to tell it. It was simply that Andi had told her Kristi had asked him today, for the second time, about the notebook, and she had stopped with a clothes peg in her hand.",
+   "page": 81
+  },
+  {
+   "kind": "quote",
+   "text": "In ninety-two she had been an accountant at the textile enterprise. The factory was closing and, before it closed, the director had decided that several thousand metres of cloth should be \"written off\" the inventory as damaged by damp. The cloth was not damaged. It had been loaded at night onto two lorries. All that was needed was one signature, hers, at the bottom of the report.",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "She did not give it. She made no noise, did not go to the police, did not speak to journalists. She simply did not sign. She left the pen on the desk, next to the paper, and did not pick it up again. The next month her name was first on the list of redundancies.",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "For twenty years she sewed curtains at home, for the neighbours and for people who came on someone's recommendation. The sewing machine still stood in the corner of the bedroom, under a white cover, and Andi remembered its sound from his childhood, at night, tak-tak-tak, like a clock running fast.",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "\"Your father is afraid,\" she told him, folding one of his shirts in four. \"Not for himself. He's afraid because he saw what it cost. When he tells you to be good, he's telling you not to do what I did.\"",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "Andi asked her whether she regretted it.",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "Vera finished folding the shirt, laid it on top of the others in the basket and thought about it for a long time, so long that he thought she would not answer.",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "\"No,\" she said. \"But it was expensive. Don't forget that it was expensive.\"",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "Then, with the basket on her arm, at the balcony door, without turning round:",
+   "page": 82
+  },
+  {
+   "kind": "quote",
+   "text": "\"Your father doesn't regret it either. But never tell him I said so.\"",
+   "page": 82
+  },
+  {
+   "kind": "section",
+   "text": "When the Lights Go Out",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Every performance, however noisy, has an hour when the lights in the hall go out, the audience leaves and the actor remains alone in the dressing room, before the mirror ringed with bulbs. There everything falls away. The costume, the titles, the applause, the fine balance sheet, the approval of the circle. There are no more spectators to convince.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "For most of us, that room is the bathroom at half past six in the morning. The white light above the washbasin, the face still swollen with sleep, the teeth that need brushing. Two minutes. There is nothing more ordinary in the world.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "And yet the tamed man fears those two minutes more than anything. So he fills them with noise. The news on his phone while still in bed, the radio in the kitchen, the first messages, the to-do list. Anything so that no empty moment remains in which the mirror might ask its question. The mirror does not ask how much you earned, nor how many people greeted you respectfully in the corridor. It has only one question, and it never changes it: was the man you see, yesterday, free?",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "In The Count of Monte Cristo, Edmond Dantès spends fourteen years in a cell in the Château d'If, betrayed by the envy and greed of men he called friends. The darkness does not break him. It cleans him of illusions. When he comes out, he sees the world with a clarity he did not have when he was free. Perhaps a man needs a cell, at least for a while, to understand that he does not want to live in one.",
+   "page": 83
+  },
+  {
+   "kind": "section",
+   "text": "The Inner Citadel",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "Marcus Aurelius wrote to himself that people seek retreats in the countryside, by the sea, in the mountains, and forget that they can withdraw at any moment into themselves, where no one enters without leave. In another place in his notebook he calls a mind free of passions a citadel, stronger than any wall.",
+   "page": 83
+  },
+  {
+   "kind": "p",
+   "text": "A rotten system can control the budget, the courts, the screens and the chairs. It can make your life much harder if you do not sit down. It can take away your access to the warehouse module and put you by the window without a single file. But there is a very small territory, the size of a hand, which no fixer and no coordinator can enter. It is the place where your signature is written.",
+   "page": 84
+  },
+  {
+   "kind": "p",
+   "text": "None of us can wake a whole country tomorrow. This is not a book that promises you that, and anyone who promises it is either naive or selling you something. But the inner citadel is not built with speeches in the square. It is built with small and boring things, done without witnesses. With a pen left on the desk and never picked up again, like Vera's. With a banknote put back in a pocket and a zip closed over it. With a printed table taken to the right office, like Elona's, even when you know you will end up by the window. With work done well when no one is watching, not out of fear of the boss, but because tomorrow morning the mirror will see you.",
+   "page": 84
+  },
+  {
+   "kind": "p",
+   "text": "A person who relies on what he knows how to do, and not on the clan, the campaign office or the envelope, carries something that cannot be confiscated. He can lose a chair. He does not lose himself.",
+   "page": 84
+  },
+  {
+   "kind": "p",
+   "text": "The word wisdom, in its old sense, does not mean having no fear. It means seeing the mechanism through to the end, your own fear included, and the fear of those who love you, and deciding for yourself. Without hiding the price. Without calling surrender maturity and without calling courage free of cost. You can love your father and not obey him. This is perhaps the hardest thing asked of a child in this country, and no one teaches you how it is done.",
+   "page": 84
+  },
+  {
+   "kind": "p",
+   "text": "On the last Monday in May, at half past eight, Andi found a new invoice on his desk. Consulting services. A company registered in January. A sum with four zeros. Next to it Kristi had left a yellow sticky note: \"To file. Thanks!\" with a smiley face drawn in pen.",
+   "page": 85
+  },
+  {
+   "kind": "p",
+   "text": "Andi looked the company up in the register. Then he took out his phone and opened the gallery. The photo of October's invoice was still there, between photos of a wedding and a cloudy sky, untouched, with the question he had never closed. Beside the phone he laid the napkin folded in four, with the pension calculation he had never finished. He had taken it that morning from the drawer at home, without knowing why.",
+   "page": 85
+  },
+  {
+   "kind": "p",
+   "text": "He unfolded the napkin. He read it. He folded it again.",
+   "page": 85
+  },
+  {
+   "kind": "p",
+   "text": "Then he got up, with the invoice in his hand, and went out into the corridor. The archive was at the end, on the left. Mr Ilir's office was at the end, on the right.",
+   "page": 85
+  },
+  {
+   "kind": "p",
+   "text": "He walked to the end of the corridor, where the light from the window fell on the floor in a white rectangle, and stopped in the middle of it.",
+   "page": 85
+  }
+ ]
+}

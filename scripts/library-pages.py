@@ -1,22 +1,25 @@
 """Turn the PDF of a further book (after "Mall për Durrësin", which has scripts/book-pages.py) into the pages of
-the online book reader. For now one book: "Njeriu i Urtë", set in A5 with WeasyPrint.
+the online book reader. For now one book: "Njeriu i Urtë", set in A5 with WeasyPrint, in Albanian and in its
+English and German translations ("The Good Man", "Der brave Mensch"), each set page for page in the same design.
 
     pip install pymupdf pillow
-    python3 scripts/library-pages.py path/to/njeriu-i-urte.pdf njeriu-i-urte
+    python3 scripts/library-pages.py path/to/njeriu-i-urte.pdf njeriu-i-urte          # the Albanian original
+    python3 scripts/library-pages.py path/to/the-good-man.pdf njeriu-i-urte en        # a translation (en, de)
 
-Writes:
+Writes (a translation into src/media/books/<slug>/<lang>/ and src/_data/library/<slug>-<lang>.json instead):
   src/media/books/<slug>/page-01.webp ...   one image per page, and page-01-2000.webp ... (scripts/page_images.py)
   src/media/books/<slug>/social.jpg         the preview for social media
   src/_data/library/<slug>.json             page list, chapters, the text, and the lines the site shows about it
 
-Copy the PDF itself to src/media/books/<slug>/<slug>.pdf (for the download), and after a new cover run
+Copy the PDF itself to src/media/books/<slug>/<slug>.pdf (a translation: src/media/books/<slug>/<lang>/<file>.pdf,
+its name in BOOKS below) for the download, and after a new cover run
 node scripts/thumbnails.mjs. Run this again whenever a new version of the PDF is ready. With --text-only at the
 end it keeps the page images it made before and reads only the text again.
 
 How the PDF is read (the layout of the book, by font size and style):
   6.6 pt italic at the top      the running head, left out
   8 pt at the bottom            the page number, left out
-  letter-spaced capitals         KAPITULLI I, PJESA E PARË and the like: kickers
+  letter-spaced capitals         KAPITULLI I, CHAPTER I, KAPITEL I, PJESA E PARË and the like: kickers
   17 pt bold                     the title of a part
   15 pt bold                     the title of a chapter
   10.6 pt bold                   the title of a section in a chapter
@@ -43,6 +46,11 @@ BOOKS = {
         "author": "Stiven Janaqi",
         "language": "sq",
         "edition": "2026",
+        # The translations: their title, subtitle and the name of their PDF; they share the lines below.
+        "editions": {
+            "en": {"title": "The Good Man", "subtitle": "Anatomy of an Everyday Breaking", "pdf": "the-good-man.pdf"},
+            "de": {"title": "Der brave Mensch", "subtitle": "Anatomie des alltäglichen Zerbrechens", "pdf": "der-brave-mensch.pdf"},
+        },
         "lede": {
             "sq": "Një libër për fjalën më të rrezikshme të gjuhës sonë: i urtë. Për zarfin mbi tavolinë në datën pesë, fletën e pallatit para zgjedhjeve, korridorin e spitalit, dhe një familje ku askush nuk është i keq.",
             "en": "A book about the most dangerous word in Albanian: i urtë, the quiet, sensible one. About the envelope on the desk on the fifth of the month, the list of voters in the building, the hospital corridor, and a family in which no one is bad.",
@@ -50,8 +58,8 @@ BOOKS = {
         },
         "line": {
             "sq": "Dymbëdhjetë kapituj për fjalën \"i urtë\", për zarfin, listën e pallatit dhe çmimin e të ndenjurit drejt. Shfletoje faqe pas faqeje.",
-            "en": "Twelve chapters on the word \"i urtë\", the envelope, the list of the building and the price of standing straight. Leaf through it page by page.",
-            "de": "Zwölf Kapitel über das Wort \"i urtë\", den Umschlag, die Liste im Wohnblock und den Preis des aufrechten Gangs. Seite für Seite zum Blättern.",
+            "en": "Twelve chapters on the word \"i urtë\", the good man, the envelope, the list of the building and the price of standing straight. Leaf through it page by page.",
+            "de": "Zwölf Kapitel über das Wort \"i urtë\", den braven Menschen, den Umschlag, die Liste im Wohnblock und den Preis des aufrechten Gangs. Seite für Seite zum Blättern.",
         },
     },
 }
@@ -107,8 +115,8 @@ def kind_of(line):
     size = line["size"]
     if is_spaced(line["text"]):
         raw = unspace(line["text"])
-        numeral = re.fullmatch(r"KAPITULLI ([IVXL]+)", raw)
-        return "kicker", (f"Kapitulli {numeral.group(1)}" if numeral else raw.capitalize())
+        numeral = re.fullmatch(r"(KAPITULLI|CHAPTER|KAPITEL) ([IVXL]+)", raw)
+        return "kicker", (f"{numeral.group(1).capitalize()} {numeral.group(2)}" if numeral else raw.capitalize())
     if size >= CHAPTER:
         return "chapter", line["text"]
     if line["bold"] and size >= SECTION:
@@ -181,13 +189,22 @@ def social(cover):
     return canvas
 
 
-def main(pdf_path, slug, text_only=False):
+CONTENTS = ("PASQYRA E LËNDËS", "CONTENTS", "INHALT")
+CHAPTER_WORDS = ("KAPITULLI", "CHAPTER", "KAPITEL")
+AUTHOR_WORDS = ("AUTORIN", "AUTHOR", "AUTOR")
+
+
+def main(pdf_path, slug, lang="sq", text_only=False):
     """text_only: keep the page images already made and only read the text again (much quicker)."""
-    meta = BOOKS[slug]
-    kept = json.loads((DATA / f"{slug}.json").read_text(encoding="utf8"))["pages"] if text_only else None
+    book = BOOKS[slug]
+    edition = book["editions"][lang] if lang != "sq" else {}
+    meta = {**book, "language": lang, **{key: edition[key] for key in ("title", "subtitle") if key in edition}}
+    data_file = DATA / (f"{slug}.json" if lang == "sq" else f"{slug}-{lang}.json")
+    kept = json.loads(data_file.read_text(encoding="utf8"))["pages"] if text_only else None
     doc = pymupdf.open(pdf_path)
-    media = ROOT / "src" / "media" / "books" / slug
-    url = f"/media/books/{slug}"
+    media = ROOT / "src" / "media" / "books" / slug / ("" if lang == "sq" else lang)
+    url = f"/media/books/{slug}" + ("" if lang == "sq" else f"/{lang}")
+    pdf_name = f"{slug}.pdf" if lang == "sq" else edition["pdf"]
     media.mkdir(parents=True, exist_ok=True)
     if not text_only:
         for old in media.glob("page-*.webp"):
@@ -208,7 +225,7 @@ def main(pdf_path, slug, text_only=False):
         if number == 1:
             continue  # the cover
         text = page.get_text()
-        if "PASQYRA E LËNDËS" in text:
+        if any(word in text for word in CONTENTS) and "...." not in text and number < 12:
             contents_page = number
             continue  # the reader has its own table of contents
         if number <= 4 or number == last:
@@ -216,7 +233,7 @@ def main(pdf_path, slug, text_only=False):
         found = blocks_of(page, number)
         # A chapter starts where its letter-spaced label (KAPITULLI I) stands above a title.
         for i, block in enumerate(found):
-            if block["kind"] == "kicker" and block["text"].upper().startswith("KAPITULLI") and i + 1 < len(found) and found[i + 1]["kind"] == "chapter":
+            if block["kind"] == "kicker" and block["text"].upper().startswith(CHAPTER_WORDS) and i + 1 < len(found) and found[i + 1]["kind"] == "chapter":
                 label = block["text"].split()[-1].upper()
                 chapters.append({"label": label, "title": found[i + 1]["text"], "page": number})
         blocks += found
@@ -227,7 +244,7 @@ def main(pdf_path, slug, text_only=False):
     section = "blurb"
     for block in back:
         if block["kind"] == "kicker":
-            section = "author" if "AUTORIN" in block["text"].upper() else "blurb"
+            section = "author" if any(word in block["text"].upper() for word in AUTHOR_WORDS) else "blurb"
             continue
         if section == "blurb":
             if block["kind"] == "quote":
@@ -238,14 +255,14 @@ def main(pdf_path, slug, text_only=False):
             author_note.append(block["text"])
 
     DATA.mkdir(parents=True, exist_ok=True)
-    (DATA / f"{slug}.json").write_text(json.dumps({
+    data_file.write_text(json.dumps({
         "slug": slug,
         "language": meta["language"],
         "title": meta["title"],
         "subtitle": meta["subtitle"],
         "author": meta["author"],
         "edition": meta["edition"],
-        "pdf": f"{url}/{slug}.pdf",
+        "pdf": f"{url}/{pdf_name}",
         "social": f"{url}/social.jpg",
         "pageCount": len(pages),
         "pages": pages,
@@ -263,6 +280,6 @@ def main(pdf_path, slug, text_only=False):
 
 if __name__ == "__main__":
     args = [arg for arg in sys.argv[1:] if arg != "--text-only"]
-    if len(args) != 2 or args[1] not in BOOKS:
+    if len(args) not in (2, 3) or args[1] not in BOOKS or (len(args) == 3 and args[2] not in BOOKS[args[1]]["editions"]):
         sys.exit(__doc__)
     main(*args, text_only="--text-only" in sys.argv)
