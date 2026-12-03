@@ -342,10 +342,14 @@ vend ka mbetur; nëse një tekst del shumë i gjatë, e thotë vetë cila faqe d
 
 ## Libri “Njeriu i Urtë”
 
-Libri i plotë, shqip, falas: shfletohet faqe pas faqeje, lexohet si tekst dhe shkarkohet si PDF. Ka një botim të
-vetëm, shqip, që del i njëjtë në faqen e çdo gjuhe (vetëm butonat dhe shpjegimet ndryshojnë):
+Libri i plotë, falas: shfletohet faqe pas faqeje, lexohet si tekst dhe shkarkohet si PDF. Ka tri botime, secili
+në faqen e gjuhës së vet, me lidhje nga njëri te tjetri:
 
-- `/sq/books/njeriu-i-urte.html`, `/books/njeriu-i-urte.html`, `/de/books/njeriu-i-urte.html`
+- `/sq/books/njeriu-i-urte.html`: origjinali shqip, “Njeriu i Urtë”
+- `/books/njeriu-i-urte.html`: anglisht, “The Good Man”
+- `/de/books/njeriu-i-urte.html`: gjermanisht, “Der brave Mensch”
+
+Te Shkarkime, në anglisht dhe gjermanisht, krahas PDF-së së përkthimit jepet edhe origjinali shqip.
 
 Del edhe te **Botime**, te menuja **Botime** dhe te **Shkarkime**. “Mall për Durrësin” nuk preket prej tij.
 
@@ -359,6 +363,19 @@ node scripts/thumbnails.mjs
 ```
 
 Skripti shkruan faqet te `src/media/books/njeriu-i-urte/` dhe tekstin te `src/_data/library/njeriu-i-urte.json`.
+
+Për një përkthim, PDF-ja shkon te dosja e gjuhës dhe gjuha shtohet në fund të komandës (`en` ose `de`):
+
+```
+cp rruga/per/te/the-good-man.pdf src/media/books/njeriu-i-urte/en/the-good-man.pdf
+python3 scripts/library-pages.py src/media/books/njeriu-i-urte/en/the-good-man.pdf njeriu-i-urte en
+cp rruga/per/te/der-brave-mensch.pdf src/media/books/njeriu-i-urte/de/der-brave-mensch.pdf
+python3 scripts/library-pages.py src/media/books/njeriu-i-urte/de/der-brave-mensch.pdf njeriu-i-urte de
+node scripts/thumbnails.mjs
+```
+
+Faqet shkojnë te `src/media/books/njeriu-i-urte/en/` (ose `de/`), teksti te `njeriu-i-urte-en.json` (ose `-de.json`).
+Titujt e përkthimeve janë te `BOOKS`, nën `editions`.
 Kur ka ndryshuar vetëm teksti dhe jo pamja e faqeve, shto `--text-only` në fund: është shumë më i shpejtë.
 Përshkrimi i shkurtër i librit në tri gjuhë (ai që del te faqja dhe te Botime) është në krye të skriptit, te `BOOKS`.
 
