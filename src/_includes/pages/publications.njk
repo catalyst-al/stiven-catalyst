@@ -27,9 +27,11 @@
     floating book at the end of the row. Under them, the newest of each series month by month. -#}
 {%- set hubBook = books[ml] or books.sq %}
 {%- set urte = library["njeriu-i-urte-" + ml] or library["njeriu-i-urte"] %}
+{#- "Roja i natës" is in Albanian only and shows only on the Albanian page. #}
+{%- set roja = library["roja-i-nates"] %}
 {%- set D = downloads[ml] %}
   <section class="shell listing pub-list pub-hub" aria-label="{{ 'Publications' | t(lang) }}">
-  {%- for key, url, count, kicker, title, line, cover in [
+  {%- set hub = [
     ["review", "/magazine/management-review.html" | local(lang), "{n} issues" | t(lang) | replace("{n}", weekly.issues | length), weekly[ml].archive.eyebrow, weekly.name, weekly[ml].tagline, magazinePages[weekly.latest.slug][ml].pages[0]],
     ["treatise", "/magazine/operational-treatise.html" | local(lang), "{n} volumes" | t(lang) | replace("{n}", treatise.volumes | length), treatise[ml].archive.eyebrow, treatise[ml].short, treatise[ml].archive.lede, magazinePages[treatise.latest.slug][ml].pages[0]],
     ["floor", "/magazine/from-the-floor.html" | local(lang), "{n} issues" | t(lang) | replace("{n}", magazine.issues | length), magazine.archive[ml].eyebrow, magazine.names[ml].name, magazine.names[ml].tagline, magazinePages[magazine.latest.slug][ml].pages[0]],
@@ -38,6 +40,8 @@
     ["books", "/guides/tools-guide.html" | local(lang), "{n} pages" | t(lang) | replace("{n}", toolsGuidePages[ml].pageCount), "The guide · Edition {n}" | t(lang) | replace("{n}", toolsGuide.edition), toolsGuide[ml].title, "Why the tools are a solar system, what each family is for, and how to use every tool, step by step. Leaf through it page by page, or download the PDF." | t(lang), toolsGuidePages[ml].pages[0]],
     ["downloads", "/downloads.html" | local(lang), "PDF · MP3", D.eyebrow, D.heading, D.lede, null]
   ] %}
+  {%- if ml == "sq" %}{% set _ = hub.splice(5, 0, ["books", "/sq/books/roja-i-nates.html", "{n} pages" | t(lang) | replace("{n}", roja.pageCount), "The book · in Albanian" | t(lang), roja.title, roja.line.sq, roja.pages[0]]) %}{% endif %}
+  {%- for key, url, count, kicker, title, line, cover in hub %}
     <div class="pub-hub-item" data-series="{{ key }}">
     <a class="list-row pub-row" href="{{ url }}">
       <span class="number">{{ count }}</span>
@@ -104,6 +108,11 @@
 <div data-pub data-block="books">
 {{- row("/books/njeriu-i-urte.html" | local(lang), urte.pages[0], "", ("The book · in Albanian" if urte.language == "sq" else "The book · translated from the Albanian") | t(lang), urte.title, urte.line[ml], (' lang="' + urte.language + '"') if urte.language != ml else "") }}
 </div>
+{%- if ml == "sq" %}
+<div data-pub data-block="books">
+{{- row("/sq/books/roja-i-nates.html", roja.pages[0], "", "The book · in Albanian" | t(lang), roja.title, roja.line.sq, "") }}
+</div>
+{%- endif %}
 <div data-pub data-block="books">
 {{- row("/books/mall-per-durresin.html" | local(lang), book.pages[0], "", ("The book · in Albanian" if book.language == "sq" else "The book · translated from the Albanian") | t(lang), book.title, "Seven chapters about growing up in Durrës: friends, the leaving and the coming back. Leaf through it page by page, like a real book." | t(lang), (' lang="' + book.language + '"') if book.language != ml else "") }}
 </div>
