@@ -381,25 +381,6 @@ Përshkrimi i shkurtër i librit në tri gjuhë (ai që del te faqja dhe te Boti
 
 ---
 
-## Novela “Roja i natës”
-
-Vetëm në shqip, me zgjedhjen e autorit: nuk ka përkthim dhe nuk ka faqe në anglisht apo gjermanisht.
-
-- `/sq/books/roja-i-nates.html`: shfletohet faqe pas faqeje, lexohet si tekst dhe shkarkohet si PDF
-
-Del vetëm në faqet shqip: te **Botime**, te menuja **Botime** dhe te **Shkarkime**. Faqet në anglisht dhe
-gjermanisht nuk e shfaqin.
-
-**Kur ke një version të ri të PDF-së**, njësoj si për “Njeriu i Urtë”:
-
-```
-cp rruga/per/te/roja-i-nates.pdf src/media/books/roja-i-nates/roja-i-nates.pdf
-python3 scripts/library-pages.py src/media/books/roja-i-nates/roja-i-nates.pdf roja-i-nates
-node scripts/thumbnails.mjs
-```
-
----
-
 ## Audio e një numri të Management Review
 
 Te faqja e një numri, nën butonat **Open the issue**, **Read it as text** dhe **Download PDF**, del një luajtës i
