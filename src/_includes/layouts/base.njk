@@ -34,8 +34,6 @@
   ["/guides/tools-guide.html" | local(lang), toolsGuide[ml].title, ""],
   ["/downloads.html" | local(lang), "Downloads" | t(lang), ""]
 ] -%}
-{#- "Roja i natës" is in Albanian only: in the menu of the Albanian pages alone, after "Njeriu i Urtë". -#}
-{%- if ml == "sq" %}{% set _ = pubMenu.splice(5, 0, ["/sq/books/roja-i-nates.html", library["roja-i-nates"].title, ""]) %}{% endif -%}
 {#- The career tools have their own place, so the CV is one click away from every page, not only at the end of the
     homepage. -#}
 {#- Like Writing, the item opens a page of its own (cv.html) that lists the three tools, rather than the CV Builder. -#}
