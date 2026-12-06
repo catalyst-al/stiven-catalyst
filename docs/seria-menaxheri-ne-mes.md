@@ -60,3 +60,23 @@ me orën 06:00 për esenë 1 deri në 15:00 për esenë 10 (rendi i serisë del 
 - Mjetet e faqes i ndërtoi vetë.
 
 Asnjë emër punëdhënësi, kolegu, mysafiri, sistemi ose aplikacioni në ese. Asnjë detaj sigurie i hotelit.
+
+## Përgjigjet e 6 dhjetorit 2026
+
+Stiveni iu përgjigj 50 pyetjeve të hapura më 6 dhjetor 2026 (të përgatitura me ndihmën e një asistenti, mbi CV-në,
+shënimet operative të 2025 dhe email-et e tij). Esetë u rishikuan me to po atë ditë; çdo pohim i ri ka burimin
+"Përgjigja N.M" te tabela e draftit. Përgjigjet ndajnë qartë faktin nga reflektimi; reflektimet hyjnë në ese si "sot do
+ta bëja kështu".
+
+Nuk u përdorën:
+
+- **"Dëmet nga 3% në 1%" dhe "porositë e paplota nga 0,8% në 0,1%"** nga CV-ja: më 10 tetor 2026 Stiveni konfirmoi që
+  nuk janë rënie të konfirmuara, por objektiva të arritur në muaj të caktuar (shih `seria-permiresimi-qe-mbahet.md`).
+- Emrat e kompanive, të sistemeve dhe të grupeve të komunikimit (rregulli 5).
+- Detajet e pagesave dhe të sigurisë së hotelit (rregulli 6).
+
+Për rekomandimet e skanerëve pranë rampës, paraskanimit dhe kontrollit final: Stiveni kontrolloi email-et dhe nuk gjeti
+përgjigje ose vendim të dokumentuar. Esetë thonë vetëm këtë: nuk dihet nëse u shqyrtuan, u shtynë apo u refuzuan.
+
+Boshllëqet që mbeten: përgjigjja reale ndaj rekomandimeve, si u mbyll dita e rezervës së automjeteve në gusht 2025,
+një ide e një punonjësi që u bë standard, dhe një vendim lart që lidhet drejtpërdrejt me një raport.
