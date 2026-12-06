@@ -32,6 +32,7 @@ problems:
   - training
   - handover
   - the-system-says
+  - night-shift
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Before your next shift, find out where the official business continuity procedure is. Do not read it on the night you need it."
