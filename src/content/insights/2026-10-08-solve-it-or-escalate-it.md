@@ -15,6 +15,8 @@ relatedTools:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - escalation
+  - night-shift
+  - needs-you
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "For the next problem, answer five questions before you act: my authority, safety, reversible, outside my shift, what if I wait."

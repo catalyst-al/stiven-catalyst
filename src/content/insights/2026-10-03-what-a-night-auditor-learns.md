@@ -14,6 +14,8 @@ relatedTools:
 problems:
   - handover
   - escalation
+  - complaint
+  - night-shift
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Read tonight's night report for what is still open, not as proof that the night went by.

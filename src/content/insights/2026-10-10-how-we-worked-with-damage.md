@@ -29,6 +29,7 @@ checklist:
 problems:
   - defects
   - root-cause
+  - floor-order
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Take one damage case and ask where it happened, not who did it.
