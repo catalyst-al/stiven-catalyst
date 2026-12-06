@@ -49,7 +49,9 @@ This essay asks what happens to that knowledge when it becomes an idea. And what
 
 I have three documented things. The change of August 2025 to the route planning system in last mile, which foresaw using information from the floor. My recommendations for pre-scanning, for scanners near the ramp and for a final completeness check. And a tool I built myself for the work at the front desk.
 
-I do not have an idea board, a suggestion scheme or a regular meeting where the team's ideas were collected, in any of the places I have worked. I have no number for how many ideas came from drivers or colleagues, and no documented case where someone else's idea became a rule. So the second part of this essay is what I would do today, not what I have done.
+I also have the places where ideas could be said. In last mile there were operational communication groups and discussions with shift leaders, dispatchers and transport partners. But I cannot confirm a formal system for ideas, where every proposal was written down, assessed, and given a decision and an answer.
+
+I have no number for how many ideas came from drivers or colleagues. I have no documented case where I can say who had an idea, who approved it and when it became a rule. And I have no case I can honestly tell of an idea I turned down that I now think was right. I will not invent any of them. So the second part of this essay is what I would do today, not what I have done.
 
 ## The idea that stays on the phone
 
@@ -63,7 +65,9 @@ Both are raw material for improvement. But only one of them already has a propos
 
 The clearest case I have is not someone else's idea. It is mine.
 
-In last mile I recommended pre-scanning, scanners near the ramp and a final completeness check. They were recommendations, not measures that were put in place. I have no record of what happened to them afterwards, who assessed them or why they were not put in place. That is the limit of this case: my proposal left no written trace of what happened after it. Today I would ask for every proposal, mine included, to get a written answer.
+In last mile I recommended pre-scanning, scanners near the ramp and a final check before departure. They were recommendations, not measures that were put in place. For this essay I went through the communications I have, and I found no written answer and no documented final decision. I cannot say whether they were reviewed, postponed or turned down. I can only say that I have no documentary trace of how their assessment ended.
+
+That is the limit of this case, and the lesson I draw from it is not about anyone else. A proposal without a written answer leaves nothing, neither for the person who made it nor for whoever comes after. Today I would ask for every proposal, mine included, to get a written answer, whatever that answer is.
 
 The second case is [Front Desk Control](/insights/the-tools-you-build-yourself/). It was born from a gap I saw at work: the instructions were scattered and you could not find them when you needed them. The idea became a tool, but a tool for me. It has no official approval, and nobody else keeps it up to date.
 
@@ -105,7 +109,9 @@ The manager in the middle cannot approve every idea. But they do not need to tak
 
 An idea that stays within the standard of the shift and can be reversed without harm they can try themselves, with the shift leader. An idea that touches another process, another department or a safety rule goes higher, as in [When to solve it yourself and when to take it higher](/insights/solve-it-or-escalate-it/): as a recommendation with its facts, with what was seen and what is proposed.
 
-And then comes the part I did not do with my recommendations: following it until it gets an answer, and taking that answer back to the person who brought the idea.
+When a shift leader brings something that goes beyond my authority, today I would do this. First I would look at the problem the proposal is meant to solve. Then I would ask for the operational arguments. And I would take it to the level that has the authority to decide. I would not turn an idea down only because I do not have the power to approve it.
+
+The last part is the one my own recommendations lack: a written answer that goes back to the person who brought the idea.
 
 ## The road of an idea
 

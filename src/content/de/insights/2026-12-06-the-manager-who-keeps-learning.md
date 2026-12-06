@@ -43,17 +43,21 @@ Dieser letzte handelt von etwas, das sie alle zusammenhält. Die Führungskraft 
 
 Ich habe meinen eigenen Weg, so wie er auf der Seite About und in den früheren Essays steht. Den Abschluss in Betriebswirtschaft. Den Neuanfang in Deutschland von unten. Die Deutschprüfung. Die Methoden, die ich bei der Arbeit nutze. Und die Werkzeuge dieser Seite, die ich selbst gebaut habe.
 
-Ich werde keine Kurse oder Zertifikate aufzählen, die ich hier nie erwähnt habe. Ich habe keine Messung dafür, wie viel mir jedes Einzelne geholfen hat, und ich kann nicht sagen, wie viel meiner Beförderung von dem kommt, was ich gelernt habe, und wie viel von den Umständen. Was ich zeigen kann, ist, wie ich gelernt habe, und wo ich falschlag.
+Ich habe kein formales Lean- oder Six-Sigma-Zertifikat, und ich werde keine Kurse aufzählen, die ich nicht habe. Ich habe keine Messung dafür, wie viel mir jedes Einzelne geholfen hat, und ich kann nicht sagen, wie viel meiner Beförderung von dem kommt, was ich gelernt habe, und wie viel von den Umständen. Was ich zeigen kann, ist, wie ich gelernt habe, und wo ich falschlag.
 
 ## Studium neben dem Laden
 
-Von 2012 bis 2015 habe ich an der Universität Durrës Betriebswirtschaft studiert, mit einem Stipendium, und mit einer Abschlussnote von 9,38 von 10 abgeschlossen. Zur selben Zeit habe ich in den Läden eines Telekommunikationsunternehmens gearbeitet.
+Von 2012 bis 2015 habe ich an der Universität Durrës Betriebswirtschaft studiert, in einem dualen Studiengang, mit einem Stipendium, und mit einer Abschlussnote von 9,38 von 10 abgeschlossen. Zur selben Zeit habe ich in den Läden eines Telekommunikationsunternehmens gearbeitet.
 
 Ich werde hier keinen Moment erfinden, in dem eine Vorlesung im Laden plötzlich nützlich wurde. Was ich sagen kann: Beides lief gleichzeitig, und das ist eine Art zu lernen, die ich beibehalten habe, ohne sie zu wählen. Theorie und Arbeit, nicht nacheinander, sondern in derselben Woche.
 
+Die konkreteste Verbindung, die ich zwischen Studium und Arbeit sehe, ist die Steuerung der kaufmännischen Leistung. Als Filialleiter in Albanien war ich für Umsatz, Bestand, Liquidität und Kosten verantwortlich. Später habe ich als Vertriebsleiter ein Netz mit 61 aktiven Wiederverkäufern aufgebaut, über das ich in [61 Wiederverkäufer](/de/insights/61-resellers/) geschrieben habe. Ein einzelnes Studienfach als Quelle dieser Fähigkeiten kann ich nicht benennen, und ich werde es nicht tun.
+
 ## Von unten lernen
 
-In Deutschland habe ich von vorn angefangen. Wie ich in [Bei null anfangen](/de/insights/starting-from-zero/) geschrieben habe, war die erste Arbeit die Paketzustellung, dann die Disposition, dann das Hotel als Steward und als Night Auditor, dann die Pflege. Im Januar 2025 bin ich als Team Leader in die Last Mile zurückgekehrt und wurde nach fünf Monaten Area Manager.
+In Deutschland habe ich von vorn angefangen. Wie ich in [Bei null anfangen](/de/insights/starting-from-zero/) geschrieben habe, war die erste Arbeit die Paketzustellung, dann die Disposition, dann das Hotel als Steward und als Night Auditor, dann die Pflege. Im Januar 2025 bin ich als Team Leader in die Last Mile zurückgekehrt, bis Mai, und ab Juni war ich Area Manager.
+
+In diesen fünf Monaten habe ich den Betrieb aus der Nähe kennengelernt: die Beladung, die Arbeit der Fahrer, die Abstimmung mit den Transportpartnern, Verspätungen und die Probleme jedes Tages. Diese Grundlage brauchte ich, als ich mich ab Juni nicht mehr mit Problemen einzeln befasste, sondern mit dem System, das sie hervorbrachte.
 
 Was ich in diesen Jobs gelernt habe, stand in keinem Managementbuch. Es war der Prozess, gesehen von der Seite derjenigen, die ihn umsetzen müssen. Wenn ich heute als Führungskraft in der Mitte ein Problem von vor Ort nach oben weitergebe, weiß ich, wie dieses Problem aus dem Transporter, von der Rampe oder von der Rezeption um zwei Uhr nachts aussieht.
 
@@ -63,11 +67,11 @@ Was ich in diesen Jobs gelernt habe, stand in keinem Managementbuch. Es war der 
 
 Als ich ankam, war Deutsch nicht meine Arbeitssprache. Ich musste sie aufbauen, während ich arbeitete. 2025 habe ich die Prüfung auf Niveau B1 abgelegt: 45 von 45 in Hören und Lesen, 15 von 20 im Schreiben, 97 von 100 im Sprechen.
 
-Das Schreiben ist die schwächste dieser Zahlen, und das sage ich offen. Englisch und Italienisch habe ich auf C1, Deutsch auf B1. Ich habe nicht gewartet, bis mein Deutsch perfekt war, um weiterzukommen. Ich habe gleichzeitig gearbeitet, kommuniziert und gelernt, in Betrieben, in denen Anleitungen und Regeln auf Deutsch und auf Englisch waren, wie ich in [Teams mit vielen Sprachen und vielen Herkunftsländern](/de/insights/teams-with-many-languages/) beschrieben habe.
+Das Schreiben ist die schwächste dieser Zahlen, und das sage ich offen. Englisch und Italienisch habe ich auf C1, Deutsch auf B1. Ich habe nicht gewartet, bis mein Deutsch perfekt war, um weiterzukommen. Ich habe gleichzeitig gearbeitet, kommuniziert und gelernt, in Betrieben, in denen Anleitungen und Regeln auf Deutsch und auf Englisch waren, wie ich in [Teams mit vielen Sprachen und vielen Herkunftsländern](/de/insights/teams-with-many-languages/) beschrieben habe. Die Arbeit in der Logistik und in Hotels hat mich immer wieder in Arbeitsgespräche auf Deutsch gebracht. Wie genau ich meine Zeit zwischen Lernen und Arbeit aufgeteilt habe, habe ich nicht festgehalten, und ich werde es nicht aus der Erinnerung nachbauen.
 
 ## Methoden, die man lernt, indem man sie anwendet
 
-Lean, 6S, Gemba-Rundgänge, Pareto und die 5 Warum sind die Methoden, die ich bei der Arbeit nutze. Ich habe sie in den früheren Essays so beschrieben, wie ich sie genutzt habe, ohne diese Nutzung größer zu machen, als sie war.
+Lean, 6S, Gemba-Rundgänge, Pareto, die 5 Warum und das Verfolgen von Kennzahlen sind die Methoden, die ich bei der Arbeit nutze. Ich habe sie gelernt, indem ich sie angewendet habe, nicht mit einem Zertifikat.
 
 Die Werkzeuge dieser Seite gehören zur selben Art zu lernen. Wenn Sie ein Werkzeug für eine Methode bauen, sind Sie gezwungen, sie Schritt für Schritt zu verstehen: was hineingeht, was herauskommt, wo jemand einen Fehler machen kann. [Six Sigma im Lager](/de/tools/six-sigma-dmaic/) und die [Lean-Reifegradbewertung](/de/tools/lean-assessment/) sind zwei davon.
 
@@ -88,6 +92,8 @@ In allen tut die Führungskraft in der Mitte dasselbe: Sie übersetzt. Das Ziel 
 ## Wo ich noch lerne
 
 In [Der Operations Manager, der ich sein will](/de/insights/the-operations-manager-i-want-to-be/) habe ich geschrieben, wo ich weiterlernen will: Datenanalyse, wie der Betrieb mit der GuV und mit Prognosen zusammenhängt, und die Führung von Betrieben mit größerer Reichweite. Daran hat sich nichts geändert.
+
+Was ich jetzt, im Dezember 2026, lerne, ist, die Führung von Betrieben mit Technologie zu verbinden: künstliche Intelligenz, die Standardisierung von Prozessen und ein Berichtswesen, das sich selbst erstellt. Ich übe es mit kleinen Werkzeugen, die ich für meine Arbeit gebaut habe: für die Frühstückskontrolle im Hotel, für die Schichtübergabe und für die Organisation des Night Audit. Außerdem habe ich an einem Modell des [Last-Mile CX Control Tower](/de/tools/cx-control-tower/) gearbeitet, das Kennzahlen, Vorfälle, Ursachen und Korrekturmaßnahmen verbindet. Es ist ein Modell mit Demonstrationsdaten, kein System, von dem ich behaupte, es sei in einem Unternehmen eingeführt worden.
 
 Heute würde ich etwas hinzufügen, das ich beim Schreiben dieser Reihe gelernt habe: Lernen heißt nicht nur, etwas Neues aufzunehmen. Es heißt auch, das, was man weiß, in einer Form zu hinterlassen, die jemand anderes nutzen kann.
 

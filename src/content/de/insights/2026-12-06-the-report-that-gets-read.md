@@ -44,11 +44,15 @@ In [Führen aus der Mitte](/de/insights/the-manager-in-the-middle/), dem ersten 
 
 Was ich habe: In der Last Mile schrieb ich für den Betrieb strukturierte Tagesberichte, in denen jeder Fall mit derselben Struktur ergänzt wurde wie der vorherige. Besondere Fälle gingen in die schriftliche betriebliche Kommunikation, mit einer Beschreibung des Vorfalls und seiner Ursache. Fotos und Screenshots nutzten wir, wenn wir reale Situationen dokumentieren mussten, auf der Straße oder an der Rampe. Später arbeitete ich mit stärker geordneten Strukturen, in denen jeder Fall den Vorfall, die Maßnahme, die Ursache und die Nachverfolgung der Kennzahl hatte. Das habe ich in [Kennzahlen werden nicht in Excel besser](/de/insights/kpis-do-not-improve-in-excel/) beschrieben.
 
-Was ich nicht habe: einen Bericht, den ich veröffentlichen kann, denn es sind interne Dokumente. Keine Messung, wie viel meine Berichte weiter oben gelesen wurden, und keine dokumentierte Rückmeldung von denen, die sie lasen. Deshalb kann ich nicht sagen, dass meine Berichte gut gelesen wurden. Ich kann nur sagen, was ich beim Schreiben gelernt habe und was ich heute ändern würde.
+Die Berichte gingen an die Betriebsleitung, die Schichtleiter und die Transportpartner. Im Laufe des Tages bat ich außerdem alle 90 Minuten um aktuelle Kennzahlen in der Gruppe mit den Transportpartnern, damit die Zahl nicht erst am Ende der Schicht ankam.
+
+Was ich nicht habe: einen Bericht, den ich veröffentlichen kann, denn es sind interne Dokumente. Keine Messung, wie viel meine Berichte weiter oben gelesen wurden, und keine dokumentierte Antwort der Leitung auf einen bestimmten Bericht. Deshalb kann ich nicht sagen, dass meine Berichte gut gelesen wurden. Ich kann nur sagen, was ich beim Schreiben gelernt habe und was ich heute ändern würde.
 
 ## Dieselbe Struktur
 
 Das Erste, was ich von diesen Berichten behalte, ist dieselbe Struktur für jeden Fall.
+
+Die Hauptkennzahlen waren jeden Tag dieselben: Schäden im Tagesverlauf, unvollständige Aufträge, Verspätungen und durchschnittliche Ladezeit, mit der Zahl der Fälle und der Touren. Dazu die Leistung je Transportpartner, die gefundenen betrieblichen Ursachen und die Korrekturmaßnahmen, sofern sie festgelegt waren. Eine feste Länge gab es nicht.
 
 Das wirkt wie ein bürokratisches Detail. Es ist keines. Wenn jeder Fall mit denselben Feldern in derselben Reihenfolge geschrieben ist, sucht der Leser die Information nicht. Er weiß, wo sie steht. Und wenn die Fälle in derselben Form untereinander stehen, zeigt sich das Muster von selbst: dieselbe Ursache, an derselben Stelle, zum dritten Mal in dieser Woche.
 
@@ -64,6 +68,8 @@ Die Zahl muss mit ihrem Kontext kommen: welcher Zeitraum, gegen welches Ziel, wi
 
 ## Bestätigt und vermutet
 
+Ich habe keinen dokumentierten Fall, in dem einer meiner Berichte missverstanden wurde. Aus Sicht der Führung sehe ich es aber so: Eine Prozentzahl ohne Volumen, Zeitraum und Ursache kann einen falschen Eindruck von der Leistung erzeugen.
+
 Der Fehler, der mir in einem Bericht am gefährlichsten scheint, ist nicht die falsche Zahl. Es ist die vermutete Ursache, die als bestätigte dasteht.
 
 „Die Verspätungen wurden durch den Verkehr verursacht“ kann stimmen. Es kann auch der Grund sein, den der Fahrer angegeben hat, noch ungeprüft. In der Last Mile prüften wir die Gründe, die Fahrer nannten, und in manchen Fällen hatten wir Fotos oder Screenshots der Situation auf der Straße. Im Bericht aber sehen beide Sätze gleich aus. Der Leser oben kann sie nicht unterscheiden und trifft die Entscheidung auf einer Vermutung.
@@ -78,7 +84,13 @@ Das ist meine Grenze, und ich sehe sie erst jetzt. Die Tagesberichte, die ich be
 
 Die tägliche Kennzahlenbesprechung musste mit einer konkreten Maßnahme enden: wer das Problem übernimmt, was wir ändern und was wir am nächsten Tag prüfen. Sonst blieb die Besprechung bloßes Berichten. Dasselbe gilt für den schriftlichen Bericht. Braucht ein Problem eine Entscheidung, die mir nicht zusteht, muss diese Entscheidung die sichtbarste Zeile des Berichts sein, nicht ein letzter Satz, bis zu dem der Leser vielleicht nie kommt.
 
-Ein Bericht ohne diese Zeile kann korrekt, vollständig und gut gegliedert sein und trotzdem nichts ändern.
+Die Pareto- und 5-Why-Analysen, die aus diesen Daten entstanden, wurden genutzt, um die Probleme zu finden und Qualitätsmaßnahmen umzusetzen. Eine bestimmte Entscheidung weiter oben kann ich aber nicht mit einem einzelnen Bericht verbinden. Ein Bericht ohne die Zeile für die Entscheidung kann korrekt, vollständig und gut gegliedert sein und trotzdem nichts ändern, auf das jemand zeigen könnte.
+
+## Der Nachtbericht
+
+Im Hotel habe ich diese Struktur selbst aufgebaut. Der Bericht, den ich der Frühschicht hinterlasse, hat immer dieselben Teile: die Zusammenfassung des Night Audit, die Kontrolle der No-Shows und der Fehler, die Tagesstatistik, die Prognose für den nächsten Tag und für das Frühstück, die besonderen Gäste, die anreisen, und die Schichtübergabe. Die Berichte vom Juli 2026 sind Beispiele für diese Arbeitsweise.
+
+Es geht nicht darum zu zeigen, wie viel ich in der Nacht gearbeitet habe. Die Frühschicht soll drei Dinge verstehen, ohne mich anzurufen: was passiert ist, was abgeschlossen ist und was noch Aufmerksamkeit braucht. Die dritte Zeile ist die, die dafür sorgt, dass der Bericht gelesen wird.
 
 ## Wenn der Bericht generiert ist
 

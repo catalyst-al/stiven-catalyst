@@ -8,7 +8,7 @@ featured: true
 summary: "Kur gjithçka është urgjente, asgjë nuk është renditur ende. Puna e parë e menaxherit në mes nuk është të shuajë më shpejt, por të vendosë çfarë vjen e para."
 teaser: Urgjenca e sotme e ha shkakun e nesërm, nëse askush nuk e shkruan.
 description: "Pse “gjithçka urgjente” do të thotë që renditja s'është bërë, katër pyetje për çdo kërkesë, lista e vetme e të hapurave dhe një kartë për renditjen."
-deck: "Eseja e tretë e serisë “Menaxheri në mes”: pse presioni nga shumë drejtime nuk është arsye për të vrapuar pas zërit më të fortë, katër pyetje që rendisin çdo kërkesë, ndarja mes zjarrit të sotëm dhe shkakut të nesërm, dhe një kartë për renditjen."
+deck: "Eseja e tretë e serisë “Menaxheri në mes”: pse presioni nga shumë drejtime nuk është arsye për të vrapuar pas zërit më të fortë, njëzet e një shoferët e 21 gushtit 2025 si pesë lloje problemesh, katër pyetje që rendisin çdo kërkesë, ndarja mes zjarrit të sotëm dhe shkakut të nesërm, dhe një kartë për renditjen."
 relatedTools:
   - /tools/action-tracker/
   - /tools/daily-board/
@@ -21,8 +21,8 @@ checklist:
       hint: "Nëse po, vjen e para, pavarësisht se kush tjetër po pret."
     - label: "Cila orë e kufizon?"
       hint: "Ora e nisjes, ora e mbërritjes së mysafirit, mbyllja e ditës. Një kërkesë pa orë mund të presë."
-    - label: "Sa njerëz ose klientë prek?"
-      hint: "Një shofer apo një turn i tërë; një mysafir apo një kat. Numri, jo zhurma."
+    - label: "Sa njerëz ose klientë prek, dhe a përhapet?"
+      hint: "Një shofer apo një turn i tërë; një mysafir apo një kat. Dhe a mbetet aty ku lindi apo kalon te pjesa tjetër e operacionit."
     - label: "A do të ndodhë sërish nesër?"
       hint: "Nëse po, zgjidhja e sotme nuk mjafton: shkruaje si shkak, me një emër dhe një datë."
     - label: "Kush e merr përsipër dhe kur kontrollohet?"
@@ -35,15 +35,25 @@ firstMove:
 
 Presioni në miljen e fundit vjen nga shumë drejtime njëkohësisht. E kam shkruar te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/): orari i nisjes, klientët që presin, objektivat, shoferët, magazina, çantat që mungojnë, një itinerar që po vonohet ndërsa një tjetër sapo ka krijuar problem. Dhe operacioni nuk ndalet që ta analizosh problemin me qetësi.
 
-Natën në hotel është ndryshe nga forma, jo nga thelbi. Te [Çfarë mëson një Night Auditor](/sq/insights/what-a-night-auditor-learns/) shkrova se natën shumë situata vijnë së pari te ti. Edhe aty, kur vijnë tri njëkohësisht, të tria duken urgjente.
+Natën në hotel është ndryshe nga forma, jo nga thelbi. Te [Çfarë mëson një Night Auditor](/sq/insights/what-a-night-auditor-learns/) shkrova se natën shumë situata vijnë së pari te ti. Mbërritjet e vona, kërkesat e mysafirëve, problemet me rezervimet dhe vetë auditimi i natës mund të përplasen në të njëjtën orë. Edhe aty, kur vijnë tri njëkohësisht, të tria duken urgjente.
 
 Kjo ese nuk është për një situatë të vetme. Është për çastin kur të gjitha kërkojnë vëmendje në të njëjtën kohë dhe menaxheri në mes, ai që është mes objektivit dhe turnit, duhet të vendosë nga cila fillon.
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Kam presionin nga shumë drejtime në miljen e fundit, si Team Leader dhe Area Manager, me katër shefa turni, tetë dispeçerë dhe rreth 250 shoferë. Kam rishikimin ditor të KPI-ve, që duhej të mbyllej me një veprim konkret: kush e merr përsipër problemin, çfarë ndryshojmë dhe çfarë kontrollojmë ditën tjetër. Kam punën si dispeçer në distancë që nga janari 2026, ku një problem mund të raportohet dhe pastaj të mbetet pezull, sepse askush nuk e sheh më.
+Kam presionin nga shumë drejtime në miljen e fundit, si Team Leader dhe Area Manager, me katër shefa turni, tetë dispeçerë dhe rreth 250 shoferë. Kam një ditë konkrete në letër: analizën e vonesave të 21 gushtit 2025. Kam rishikimin ditor të KPI-ve, që duhej të mbyllej me një veprim konkret, dhe veprimet e hapura që i mbanim te raportimi ditor dhe te komunikimi operativ me ekipet. Kam punën si dispeçer në distancë që nga janari 2026, ku një problem mund të raportohet dhe pastaj të mbetet pezull, sepse askush nuk e sheh më.
 
-Nuk kam një metodë renditjeje që e kam shkruar dhe zbatuar në atë kohë. Nuk kam asnjë matje se sa kohë shkonte te zjarret dhe sa te shkaqet. Prandaj katër pyetjet më poshtë janë “sot do ta bëja kështu”, jo një procedurë që e kam përdorur.
+Nuk kam rendin e saktë të ndërhyrjeve të 21 gushtit. Nuk mund të konfirmoj që në atë periudhë kishim një listë të vetme veprimesh, ku secili të kishte përgjegjës, afat dhe një kontroll që e mbyllte. Nuk kam asnjë matje se sa kohë shkonte te zjarret dhe sa te shkaqet. Për natën në hotel, nuk kam matje se cila përplasje kërkesash ndodh më shpesh. Parimi i renditjes është i imi: siguria, ndikimi te klienti, dhe mundësia që problemi të përhapet në pjesën tjetër të operacionit. Katër pyetjet më poshtë janë mënyra si do ta zbatoja sot, jo një procedurë që e kam përdorur.
+
+## 21 gusht 2025: njëzet e një shoferë
+
+Në analizën e vonesave të 21 gushtit 2025 ishin evidentuar 21 shoferë me probleme të ndryshme: çanta që mungonin, karroca të papërgatitura, ngarkim individual, renditje e gabuar dhe ngarkesa të rënda.
+
+Kështu duket “gjithçka është urgjente” kur shkruhet në letër. Njëzet e një emra, secili me vonesën e vet, dhe një orar nisjeje që nuk lëviz për askënd.
+
+Nuk do ta rindërtoj atë ditë. Nuk e di nga cili shofer filluam dhe me çfarë radhe, dhe nuk do të shpik një radhë që sot do të dukej e zgjuar. Ajo që e lexoj sot në atë analizë është tjetër: njëzet e një shoferë nuk ishin njëzet e një probleme. Ishin pesë lloje problemesh, dhe disa prej tyre, si karrocat e papërgatitura, nuk lindnin te shoferi, por më herët, në magazinë.
+
+Ky është dallimi që kjo ese do ta mbajë deri në fund: lista e emrave të thotë sa njerëz po presin. Lista e llojeve të thotë ku lind problemi.
 
 ## “Gjithçka është urgjente” është një diagnozë
 
@@ -53,28 +63,26 @@ Urgjenca nuk është cilësi e kërkesës. Është marrëdhënie mes kërkesës 
 
 **Zëri më i fortë nuk është prioriteti më i lartë. Është vetëm më i afërti.**
 
-Kjo është arsyeja pse menaxheri në mes nuk mund ta lërë renditjen në dorë të rastësisë. Nga lart vjen objektivi, nga poshtë vjen thirrja e radhës. Nëse ai nuk rendit, renditin të tjerët për të, dhe secili sipas interesit të vet.
-
 ## Katër pyetje
 
 Sot çdo kërkesë që vjen njëkohësisht me të tjera do ta kaloja nëpër katër pyetje, me këtë radhë.
 
-1. **A prek sigurinë?** E njerëzve, e mallit, e mysafirit. Nëse po, vjen e para. Këtu nuk ka diskutim për ora apo numra.
+1. **A prek sigurinë?** E njerëzve, e mallit, e mysafirit. Nëse po, vjen e para.
 2. **Cila orë e kufizon?** Nëse brenda një ore duhet të nisen makinat, gjithçka që e pengon nisjen vjen para gjithçkaje që mund të presë deri pasdite.
-3. **Sa njerëz ose klientë prek?** Një shofer me një problem apo një turn i tërë me të njëjtin problem. Një mysafir apo një kat.
+3. **Sa njerëz ose klientë prek, dhe a përhapet?** Një shofer me një problem apo një turn i tërë; një mysafir apo një kat. Dhe a mbetet aty ku lindi, apo kalon te pjesa tjetër e operacionit.
 4. **A do të ndodhë sërish nesër?** Kjo pyetje nuk e ndryshon radhën e sotme. E ndryshon atë që shkruan pasi ta kesh zgjidhur.
 
-Pyetjet 1 deri në 3 thonë nga fillon. Pyetja 4 thotë çfarë nuk duhet harruar kur të kesh mbaruar.
-
-Te [Kur ta zgjidhësh vetë dhe kur ta çosh lart](/sq/insights/solve-it-or-escalate-it/) shkrova pesë pyetje për kufirin e vendimit. Ato thonë kush vendos. Këto katër thonë çfarë vjen e para. Janë dy pyetje të ndryshme, dhe në një turn të ngarkuar shpesh duhen të dyja brenda një minute.
+Te [Kur ta zgjidhësh vetë dhe kur ta çosh lart](/sq/insights/solve-it-or-escalate-it/) shkrova pesë pyetje për kufirin e vendimit. Ato thonë kush vendos. Këto katër thonë çfarë vjen e para.
 
 ## Zjarri i sotëm dhe shkaku i nesërm
 
 Ajo që urgjenca e ha më lehtë është pyetja e katërt.
 
-Kur një çantë mungon gjatë ngarkimit, rregulli ishte i qartë: procesi ndalet, njoftohet Team Leader-i dhe karroca qëndron në zonë derisa të zgjidhet problemi. Ky është zjarri i sotëm, dhe duhet shuar. Por nëse e njëjta mungesë, në të njëjtën pikë, del edhe pas dy ditësh, zjarri i dytë nuk është rast. Është shkaku që nuk u shkrua herën e parë.
+Çantat që mungonin gjatë ngarkimit, karrocat e papërgatitura dhe dëmtimi i produkteve delikate ishin probleme që përsëriteshin. Dilnin me shoferë të ndryshëm dhe me ekipe të ndryshme. Kjo është shenja më e qartë që ndërhyrja te personi nuk mjafton: kur problemi ndryshon emër çdo ditë dhe mbetet i njëjti, duhet analizuar procesi.
 
-Në rishikimin ditor e kishim këtë ndarje në strukturë: veprimi kishte një përgjegjës dhe një kontroll për ditën tjetër. Atë që nuk mund ta them është sa nga këto veprime u mbyllën vërtet dhe sa mbetën të hapura kur erdhi dita tjetër me zjarret e veta. Është një pyetje që nuk e di, dhe dyshoj se nuk jam i vetmi menaxher që nuk e di.
+Kur një çantë mungonte, rregulli ishte i qartë: procesi ndalet, njoftohet Team Leader-i dhe karroca qëndron në zonë derisa të zgjidhet problemi. Ky është zjarri i sotëm, dhe duhet shuar. Por nëse e njëjta mungesë del sërish në të njëjtën pikë, zjarri i dytë nuk është rast. Është shkaku që nuk u shkrua herën e parë.
+
+Veprimet e hapura i mbanim te raportimi ditor dhe te komunikimi operativ. Ajo që nuk mund ta them është sa prej tyre u mbyllën vërtet, sepse nuk kishim një vend të vetëm ku çdo veprim të kishte emrin, afatin dhe kontrollin përfundimtar.
 
 **Urgjenca e sotme e ha shkakun e nesërm, nëse askush nuk e shkruan.**
 
@@ -82,20 +90,20 @@ Në rishikimin ditor e kishim këtë ndarje në strukturë: veprimi kishte një 
 
 Nga distanca, si dispeçer, e shoh edhe më qartë një rrezik që në rampë mund ta fshihja me praninë time: problemi i raportuar që askush nuk e ndjek më. Në rampë e sheh sërish kur kalon pranë. Nga shtëpia, nëse nuk është shkruar diku, zhduket.
 
-Prandaj sot do të mbaja një listë të vetme të të hapurave për gjithë turnin. Jo një në telefon, një në fletore dhe një në kokë. Një, me tri kolona: çfarë, kush, deri kur. [Action Tracker](/sq/tools/action-tracker/) është ndërtuar për këtë: çdo veprim me përgjegjësin dhe afatin, dhe ato që kanë kaluar afatin dalin vetë në krye.
+Sot e kam një rregull për këtë: një problem nuk është i zgjidhur vetëm sepse është komunikuar. Duhet një ndryshim i konfirmuar i statusit, një zgjidhje konkrete, ose një person që e ka marrë përsipër vazhdimin.
 
-Lista nuk e bën turnin më të qetë. E bën më të ndershëm: në fund të ditës sheh çfarë ke mbyllur dhe çfarë po e shtyn.
+Prandaj sot do të mbaja një listë të vetme të të hapurave për gjithë turnin. Jo një në telefon, një në fletore dhe një në kokë. Një, me tri kolona: çfarë, kush, deri kur. [Action Tracker](/sq/tools/action-tracker/) është ndërtuar për këtë: çdo veprim me përgjegjësin dhe afatin, dhe ato që kanë kaluar afatin dalin vetë në krye.
 
 ## Kufiri i kësaj mënyre
 
-Katër pyetjet kanë një rrezik, dhe e shoh qartë. Mund të bëhen një mënyrë e re për të shtyrë gjithçka që nuk ka orë. Merr një shembull të menduar, jo një kujtim: një shef turni kërkon një ndryshim në organizimin e rampës. Kërkesa nuk ka orë, nuk prek sigurinë sot dhe prek vetëm disa njerëz. Sipas pyetjeve, pret. Dhe mund të presë përgjithmonë.
+Katër pyetjet kanë një rrezik. Mund të bëhen një mënyrë e re për të shtyrë gjithçka që nuk ka orë.
 
-Prandaj pyetja e katërt nuk është zbukurim. Ajo që do të ndodhë sërish nesër duhet të ketë vendin e vet, edhe kur nuk ka orë. Përndryshe menaxheri në mes bëhet shumë i mirë në shuarjen e zjarreve dhe shumë i dobët në pakësimin e tyre.
+Merr karrocat e papërgatitura. Karroca e sotme ka orë: nisjen. Por pyetja pse karrocat dalin të papërgatitura nga magazina nuk ka orë, nuk prek sigurinë sot dhe nuk varet nga turni i rampës. Sipas tri pyetjeve të para, pret. Dhe mund të presë përgjithmonë, ndërsa çdo mëngjes e shuan të njëjtin zjarr.
 
-Te [Ditët me volum të lartë](/sq/insights/high-volume-days/) shkrova se presioni shpesh nuk i krijon problemet, por i bën më të dukshme. Kjo vlen edhe për renditjen. Në ditën e qetë, mungesa e saj nuk vihet re. Në ditën e rëndë, del menjëherë.
+Prandaj pyetja e katërt nuk është zbukurim. Ajo që do të ndodhë sërish nesër duhet të ketë vendin e vet, edhe kur nuk ka orë. Përndryshe menaxheri në mes bëhet shumë i mirë në shuarjen e zjarreve dhe shumë i dobët në pakësimin e tyre. Te [Ditët me volum të lartë](/sq/insights/high-volume-days/) shkrova se presioni shpesh nuk i krijon problemet, por i bën më të dukshme. Kjo vlen edhe për renditjen.
 
 ## Renditja e kërkesave të turnit
 
-Karta më poshtë është për çastin kur tri kërkesa vijnë njëkohësisht. Pesë rreshta: siguria, ora, sa njerëz prek, a do të ndodhë sërish dhe kush e merr përsipër. Plotësoje me shpejtësi për secilën, dhe ato që marrin “po” te pyetja e katërt kaloji në listën e të hapurave. [Daily Board](/sq/tools/daily-board/) i mban ato përpara gjithë ekipit, që shkaku i nesërm të mos varet nga kujtesa e një njeriu të vetëm.
+Karta më poshtë është për çastin kur tri kërkesa vijnë njëkohësisht. Pesë rreshta: siguria, ora, sa njerëz prek dhe a përhapet, a do të ndodhë sërish dhe kush e merr përsipër. Plotësoje me shpejtësi për secilën, dhe ato që marrin “po” te pyetja e katërt kaloji në listën e të hapurave. [Daily Board](/sq/tools/daily-board/) i mban ato përpara gjithë ekipit, që shkaku i nesërm të mos varet nga kujtesa e një njeriu të vetëm.
 
 Ajo që do të provoja nesër është e thjeshtë: para se të lëvizësh, dy pyetje. A prek sigurinë, dhe cila orë e kufizon. Pjesa tjetër e renditjes vjen pas tyre.

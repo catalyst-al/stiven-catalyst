@@ -53,9 +53,9 @@ After this essay come: The report that gets read; When everything is urgent; Whe
 
 As everywhere on this site, I keep what I did apart from what I would do today.
 
-What I have: the year 2025 as Team Leader and Area Manager, with the KPIs we followed every day with the shift leaders and dispatchers: damage, incomplete orders, delays and loading time. A few documented figures, which I have used in other essays too. And the years in Albania, where as general sales manager and cluster manager I was also in the middle: between those who set the target and the shops that had to reach it.
+What I have: the year 2025, from January to May as Team Leader and from June to October as Area Manager. Targets were followed through KPIs and operational discussions, with four main indicators: delays, incomplete orders, damage and loading time. The targets changed with performance and with the needs of the operation. I have a few documented figures, which I have used in other essays too. And I have the years in Albania, where as general sales manager and cluster manager I was also in the middle: between those who set the target and the shops that had to reach it.
 
-What I do not have: any document on how the targets were set further up, and no documented case where I challenged a target and got it changed. Nor do I know how the reports I sent were used higher up. I will not invent anything about these.
+What I do not have: I cannot confirm how often the targets changed, or who approved each one. I raised concerns about how the operation worked, but I have no documented case where a target was changed because of my intervention. I will not invent anything about these.
 
 ## The first translation: from the number to the shift
 
@@ -70,6 +70,8 @@ That is the first translation that belongs to the manager in the middle. The tar
 The other translation goes in the opposite direction, and it is harder.
 
 For a period, loading time was about 24 minutes, against a target of about 20. In [What last mile taught me](/insights/what-last-mile-taught-me/) I wrote that the 24 minutes did not say why on their own. The causes were on the ramp: missing bags, trolleys that did not match the route, the order of the stops, drivers waiting.
+
+The concerns I raised were mostly about this: problems that started in the warehouse processes and showed up in last mile performance. I took them upwards in writing, with KPI analyses and in operational discussions. I tried to find the cause before assigning responsibility, because a driver's delay could have been caused by a trolley that had not been prepared in the warehouse.
 
 What arrives above is the number: 24. If the manager in the middle sends up only that, or a general explanation such as “the drivers load slowly”, the decisions taken above are built on the wrong picture. Their job is to turn the ramp into facts that someone who was not there can read: where the problem starts, how many cases there are, which part is in our hands and which is not.
 
@@ -87,7 +89,13 @@ There is a limit here too, and I wrote it openly there: I will not claim that I 
 
 As Area Manager I could not solve every problem myself. With four shift leaders and eight dispatchers, my job was to see the patterns: why the same problem keeps coming back, where it starts, and what has to change so that it does not happen again tomorrow.
 
-That too is part of being in the middle. A manager who keeps solving every problem personally, as in the previous role, becomes the point where everything gets stuck. My move from Team Leader to Area Manager came after about five months, and a quick move carries this risk: you take on the new role with the habits of the old one. I have no documented case where this happened to me. I write it as a risk I see today, not as a memory.
+That was the main change after five months as Team Leader. Back then I dealt directly with the operation, the drivers and the problems of the moment. As Area Manager I moved from managing problems one by one to managing the system that produced them.
+
+A manager who keeps solving every problem personally, as in the previous role, becomes the point where everything gets stuck. A quick move carries this risk: you take on the new role with the habits of the old one. I have no documented case where this happened to me. I write it as a risk I see today, not as a memory.
+
+## In the shops in Albania
+
+I did not learn to be in the middle in last mile. As cluster manager in Albania I coordinated a network of shops and a team of 13 people. One of the decisions was to merge the weaker points of sale into the main one. That was a translation too: when a target cannot be reached in one place, sometimes the structure changes, not only the pressure. I have no documentation of the exact formula by which the targets were split between the shops, so I do not describe it.
 
 ## How I would do it today
 
