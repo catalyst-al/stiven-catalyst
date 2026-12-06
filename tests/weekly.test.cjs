@@ -230,7 +230,9 @@ test('the lists of all issues can be narrowed to the month of an edition', { ski
 test('Publications can be narrowed by month and kind: the newest of each series in each month, the book and the guide in every month', { skip: !hasSite }, async () => {
   const publications = (await import('../src/_data/publications.js')).default;
   const weekly = await load();
-  assert.equal(publications.months[0].id, weekly.latest.month, 'the newest month first');
+  const { default: magazine } = await import('../src/_data/magazine.js');
+  const newest = [weekly.latest.month, magazine.latest.month].sort().at(-1);
+  assert.equal(publications.months[0].id, newest, 'the newest month first');
   for (const lang of LANGS) {
     const prefix = lang === 'en' ? '' : `${lang}/`;
     const page = built(`${prefix}publications.html`);
