@@ -47,9 +47,9 @@ Pas kësaj eseje vijnë: Raporti që lexohet; Kur gjithçka është urgjente; Ku
 
 Si kudo në këtë faqe, e ndaj atë që kam bërë nga ajo që do ta bëja sot.
 
-Ajo që kam: vitin 2025 si Team Leader dhe Area Manager, me KPI-të që i ndiqnim çdo ditë me drejtuesit e turnit dhe dispeçerët: dëmet, porositë e paplota, vonesat dhe kohën e ngarkimit. Disa shifra të dokumentuara, që i kam përdorur edhe në ese të tjera. Dhe vitet në Shqipëri, ku si menaxher i përgjithshëm shitjesh dhe cluster manager isha gjithashtu në mes: mes atyre që caktonin objektivin dhe dyqaneve që duhej ta arrinin.
+Ajo që kam: vitin 2025, nga janari deri në maj si Team Leader dhe nga qershori deri në tetor si Area Manager. Objektivat ndiqeshin përmes KPI-ve dhe diskutimeve operative, me katër tregues kryesorë: vonesat, porositë e paplota, dëmet dhe kohën e ngarkimit. Objektivat ndryshonin sipas performancës dhe nevojave të operacionit. Kam disa shifra të dokumentuara, që i kam përdorur edhe në ese të tjera. Dhe kam vitet në Shqipëri, ku si menaxher i përgjithshëm shitjesh dhe cluster manager isha gjithashtu në mes: mes atyre që caktonin objektivin dhe dyqaneve që duhej ta arrinin.
 
-Ajo që nuk kam: asnjë dokument për mënyrën si caktoheshin objektivat më lart, dhe asnjë rast të dokumentuar ku kam kundërshtuar një objektiv dhe e kam ndryshuar. Nuk e di as si përdoreshin më lart raportet që dërgoja. Për këto nuk do të shpik asgjë.
+Ajo që nuk kam: nuk mund ta konfirmoj sa shpesh ndryshonin objektivat, as kush e miratonte secilin. Kam ngritur shqetësime për mënyrën si punonte operacioni, por nuk kam asnjë rast të dokumentuar ku një objektiv ndryshoi për shkak të ndërhyrjes sime. Për këto nuk do të shpik asgjë.
 
 ## Përkthimi i parë: nga numri te turni
 
@@ -64,6 +64,8 @@ Ky është përkthimi i parë që i takon menaxherit në mes. Objektivi duhet zb
 Përkthimi tjetër shkon në drejtim të kundërt, dhe është më i vështirë.
 
 Për një periudhë, koha e ngarkimit ishte rreth 24 minuta, kundrejt objektivit prej rreth 20. Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se 24 minutat nuk thoshin vetë pse. Shkaqet ishin në rampë: çanta që mungonin, karroca që nuk përputheshin me itinerarin, renditja e ndalesave, shoferë që prisnin.
+
+Shqetësimet që ngrija lidheshin sidomos me këtë: probleme që lindnin në proceset e magazinës dhe dilnin te performanca e miljes së fundit. I çoja lart me shkrim, me analiza të KPI-ve dhe në diskutimet operative. Përpiqesha ta gjeja shkakun para se të caktoja përgjegjësinë, sepse një vonesë e shoferit mund të ishte shkaktuar nga një karrocë e papërgatitur në magazinë.
 
 Lart arrin numri: 24. Nëse menaxheri në mes çon lart vetëm atë, ose një shpjegim të përgjithshëm si “shoferët ngarkojnë ngadalë”, vendimet që merren lart ndërtohen mbi një fotografi të gabuar. Detyra e tij është ta kthejë rampën në fakte që i lexon edhe dikush që nuk ka qenë aty: ku lind problemi, sa raste ka, cila pjesë është në dorën tonë dhe cila jo.
 
@@ -81,7 +83,13 @@ Edhe këtu ka një kufi, dhe e kam shkruar hapur atje: nuk do të pretendoj se e
 
 Si Area Manager nuk mund ta zgjidhja vetë çdo problem. Me katër drejtues turni dhe tetë dispeçerë, puna ime ishte t'i shihja modelet: pse përsëritet i njëjti problem, ku lind dhe çfarë duhet ndryshuar që nesër të mos ndodhë sërish.
 
-Edhe kjo është pjesë e të qenit në mes. Menaxheri që vazhdon ta zgjidhë vetë çdo problem, si në rolin e mëparshëm, bëhet pika ku ngec gjithçka. Kalimi im nga Team Leader në Area Manager ndodhi pas rreth pesë muajsh, dhe një kalim i shpejtë e ka këtë rrezik: rolin e ri e merr me zakonet e të vjetrit. Nuk kam një rast të dokumentuar ku më ndodhi kjo. E shkruaj si rrezik që e shoh sot, jo si kujtim.
+Ky ishte ndryshimi kryesor pas pesë muajve si Team Leader. Atëherë merresha drejtpërdrejt me operacionin, me shoferët dhe me problemet e momentit. Si Area Manager kalova nga menaxhimi i problemeve një nga një te menaxhimi i sistemit që i prodhonte ato.
+
+Menaxheri që vazhdon ta zgjidhë vetë çdo problem, si në rolin e mëparshëm, bëhet pika ku ngec gjithçka. Një kalim i shpejtë e ka këtë rrezik: rolin e ri e merr me zakonet e të vjetrit. Nuk kam një rast të dokumentuar ku më ndodhi kjo. E shkruaj si rrezik që e shoh sot, jo si kujtim.
+
+## Në dyqanet në Shqipëri
+
+Të qenit në mes nuk e mësova në miljen e fundit. Si cluster manager në Shqipëri koordinoja një rrjet dyqanesh dhe një ekip prej 13 vetash. Një nga vendimet ishte që pikat me performancë më të dobët të bashkoheshin me pikën kryesore të shitjes. Edhe ky ishte një përkthim: kur një objektiv nuk arrihet në një vend, ndonjëherë ndryshon struktura, jo vetëm presioni. Formulën e saktë me të cilën ndaheshin objektivat për çdo dyqan nuk e kam të dokumentuar, prandaj nuk e përshkruaj.
 
 ## Sot do ta bëja kështu
 
@@ -117,16 +125,21 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Koha e ngarkimit rreth 24 kundrejt rreth 20 minutave; shkaqet në rampë | "Çfarë më mësoi milja e fundit" |
 | Presioni kthehet në problem operacional; "nuk do të pretendoj se e kam mbrojtur gjithmonë ekipin" | "Të drejtosh njerëzit pa humbur njeriun" |
 | Si Area Manager nuk mund ta zgjidhja vetë çdo problem; modelet | "Çfarë më mësoi milja e fundit" |
-| Asnjë dokument për caktimin e objektivave, asnjë rast kundërshtimi, nuk dihet përdorimi i raporteve lart | Kufi i shënuar: nuk ka burim, eseja e thotë hapur |
+| Janar–maj 2025 Team Leader, qershor–tetor 2025 Area Manager | Përgjigja 1.4 (6 dhjetor 2026) |
+| Objektivat ndiqeshin përmes KPI-ve dhe diskutimeve operative; katër treguesit; ndryshonin sipas performancës dhe nevojave; frekuenca dhe miratimi nuk konfirmohen | Përgjigja 1.1 (6 dhjetor 2026) |
+| Shqetësime për operacionin, sidomos proceset e magazinës që ndikonin te milja e fundit; asnjë rast i dokumentuar ku objektivi ndryshoi | Përgjigja 1.2 (6 dhjetor 2026) |
+| Eskalimi me shkrim, me analiza KPI dhe në diskutime; shkaku para përgjegjësisë; vonesa nga karroca e papërgatitur në magazinë | Përgjigja 1.3 (6 dhjetor 2026) |
+| Nga problemet një nga një te sistemi që i prodhonte | Përgjigja 1.4 (6 dhjetor 2026) |
+| Cluster manager: rrjet dyqanesh, ekip 13 veta; bashkimi i pikave më të dobëta me pikën kryesore; formula e objektivave nuk dokumentohet | Përgjigja 1.5 (6 dhjetor 2026); "ndryshon struktura, jo vetëm presioni" është interpretim |
 | Rreziku i zakoneve të rolit të vjetër | Interpretim, i shënuar si rrezik dhe jo si kujtim |
 | Faqja me gjashtë rreshta | "Sot do ta bëja kështu": rekomandim, jo praktikë e zbatuar |
 
-Kufiri i esesë (rregulli 7): mbrojtja e ekipit nga presioni jo gjithmonë; asnjë rast i dokumentuar kundërshtimi të objektivit.
+Kufiri i esesë (rregulli 7): mbrojtja e ekipit nga presioni jo gjithmonë; asnjë rast i dokumentuar ku një objektiv ndryshoi pas ndërhyrjes sime.
 
-Pyetjet e hapura
-1. Si të vinin objektivat në 2025: me email, në një takim, në një panel? Kush i caktonte dhe sa shpesh ndryshonin?
-2. A ke pasur një rast kur i ke thënë menaxhmentit që një objektiv nuk arrihej dot me procesin e asaj kohe? Çfarë ndodhi?
-3. Si ia çoje lart problemet që lindnin jashtë turnit (magazina, planifikimi)? Me shkrim, në takim?
-4. Çfarë ndryshoi te mënyra si punoje kur kalove nga Team Leader në Area Manager?
-5. Si cluster manager në Shqipëri, si i zbërthje objektivat e shitjeve për çdo dyqan?
+Emri i kompanisë në Shqipëri nuk përdoret (rregulli 5).
+
+Pyetjet e hapura (pas përgjigjeve të 6 dhjetorit 2026)
+1. Kush i miratonte objektivat dhe sa shpesh ndryshonin? (Përgjigja 1.1: nuk konfirmohet.)
+2. A ka një rast konkret kur një shqetësim yt për magazinën çoi në një ndryshim procesi ose objektivi?
+3. Si i ndaje objektivat e shitjeve mes dyqaneve në Shqipëri, edhe përafërsisht?
 -->

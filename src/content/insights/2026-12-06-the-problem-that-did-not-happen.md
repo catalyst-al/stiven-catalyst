@@ -51,7 +51,7 @@ I have rules that existed and that I have described in other essays. When a bag 
 
 I also have two things that did not go to plan, and I tell them below: the vehicle reserve in August 2025, and some recommendations of my own.
 
-What I do not have: any number for the problems that were prevented, and no documented case where I foresaw a problem and stopped it before it happened. This is not modesty; it is the nature of the subject. The problem that did not happen rarely leaves a trace.
+What I do not have: any number for the problems that were prevented, and no documented case where I foresaw a problem and stopped it before it happened. Nor do I have a single documented order where I could prove that the scan inside the temperature zone or the bag check before departure stopped a complaint. I only know that these checks existed for that purpose. This is not modesty; it is the nature of the subject. The problem that did not happen rarely leaves a trace.
 
 ## The rule that looks excessive
 
@@ -69,11 +69,11 @@ In August 2025, as I wrote in [High-volume days](/insights/high-volume-days/), v
 
 As I see it today, this is one of the most common forms of a problem that should not have happened. The plan existed, and someone had thought about the risk. But the measure was no longer free on the day it was needed. How that day was closed I do not have documented, so I do not tell it.
 
-Today I would split the reserve into two questions: does it exist in the plan, and does it exist today? The second question is asked before the heavy day, not on its morning. The same goes for every measure that exists for the case when something goes wrong: a replacement driver, a contact for Maintenance at night, an instruction for the next shift. A measure that has not been checked for a long time is just an old assumption.
+Today I would separate the real reserve from the theoretical one. A vehicle listed as a reserve but already in use is not reserve capacity. I would split it into two questions: does it exist in the plan, and does it exist today? The second question is asked before the operation starts, not on the morning of the heavy day, and it needs a follow-up: what we do if the reserve is used up. The same goes for every measure that exists for the case when something goes wrong: a replacement driver, a contact for Maintenance at night, an instruction for the next shift. A measure that has not been checked for a long time is just an old assumption.
 
 ## The recommendation without a name
 
-This is my limit, the thing I would do differently today. In [What last mile taught me](/insights/what-last-mile-taught-me/) I wrote that I recommended moving the scanners closer to the ramps, pre-scanning and final completeness checks, and that I cannot say whether they were implemented. They were recommendations, not measures in place.
+This is my limit, the thing I would do differently today. In [What last mile taught me](/insights/what-last-mile-taught-me/) I wrote that I recommended moving the scanners closer to the ramps, pre-scanning and final completeness checks. They were recommendations, not measures in place. I cannot confirm who received them or what the answer was. I searched my emails and found no written answer and no documented decision. I do not know whether they were considered, postponed or rejected, and I will not say any of the three.
 
 As I see it today, a recommendation without a person who owns it and without a date when it is checked is not prevention yet. It is a good idea waiting for someone. And a manager in the middle who passes a recommendation upwards has done only half the work. The other half is knowing who holds it, by when, and how they will find out if it was not done.
 
@@ -89,9 +89,11 @@ For a risk that has not happened yet, today I would ask three questions, the sam
 
 For safety risks at work, such as loading and moving around the ramp, [Risk Assessment](/tools/risk-assessment/) does the same thing in its own language. About the hotel's security rules I do not write here: they stay where they belong.
 
+At night in the hotel, the prevention I can describe is simpler: checking the reservations, the no-shows and the forecasts for the next day, and a structured shift handover. Its purpose is that the morning team knows the open issues before they become a problem for a guest.
+
 ## How to make visible what did not happen
 
-There is a way to give prevention a trace. In [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/), the last point of the check before departure was: every missing bag found before departure is recorded with its cause. A missing bag found at the ramp never appears in the incomplete-orders report. If it is written down nowhere, the process learns nothing from it.
+There is a way to give prevention a trace. In [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/), the last point of the check before departure that I proposed there was: every missing bag found before departure is recorded with its cause. I have cases where missing bags appear as a cause of delays. I do not know whether every shortage corrected before departure was recorded, including those that caused no delay. A missing bag found at the ramp never appears in the incomplete-orders report. If it is written down nowhere, the process learns nothing from it.
 
 That is how I would make prevention visible today: by counting the cases that were stopped. Not to dress up the report, but so that on the day someone asks why that check is still needed, there is an answer that is more than “because the rule says so”.
 

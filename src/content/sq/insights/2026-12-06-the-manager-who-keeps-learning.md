@@ -43,17 +43,21 @@ Kjo e fundit është për diçka që i mban të gjitha bashkë. Menaxheri në me
 
 Kam rrugën time, ashtu siç është në faqen About dhe në esetë e mëparshme. Diplomën në Administrim Biznesi. Rifillimin në Gjermani nga poshtë. Provimin e gjermanishtes. Metodat që përdor në punë. Dhe mjetet e kësaj faqeje, që i ndërtova vetë.
 
-Nuk do të rendis kurse apo certifikata që nuk i kam përmendur kurrë këtu. Nuk kam asnjë matje se sa më ndihmoi secila gjë, as nuk mund të them sa nga ngritja ime në detyrë vjen nga ajo që mësova dhe sa nga rrethanat. Ajo që mund të tregoj është si kam mësuar, dhe ku e kam bërë gabim.
+Nuk kam një certifikatë formale Lean ose Six Sigma, dhe nuk do të rendis kurse që nuk i kam. Nuk kam asnjë matje se sa më ndihmoi secila gjë, as nuk mund të them sa nga ngritja ime në detyrë vjen nga ajo që mësova dhe sa nga rrethanat. Ajo që mund të tregoj është si kam mësuar, dhe ku e kam bërë gabim.
 
 ## Universiteti krahas dyqanit
 
-Nga viti 2012 deri në 2015 studiova Administrim Biznesi në Universitetin e Durrësit, me bursë, dhe e mbarova me notë përfundimtare 9,38 nga 10. Në të njëjtën kohë punoja në dyqanet e një kompanie telekomunikacioni.
+Nga viti 2012 deri në 2015 studiova Administrim Biznesi në Universitetin e Durrësit, në një program studimi dual, me bursë, dhe e mbarova me notë përfundimtare 9,38 nga 10. Në të njëjtën kohë punoja në dyqanet e një kompanie telekomunikacioni.
 
 Nuk do të shpik këtu ndonjë moment kur një leksion u bë papritur i dobishëm në dyqan. Ajo që mund të them është se të dyja ecnin njëkohësisht, dhe kjo është një mënyrë mësimi që e kam ruajtur pa e zgjedhur: teoria dhe puna, jo njëra pas tjetrës, por në të njëjtën javë.
 
+Lidhja më konkrete që shoh mes studimeve dhe punës është menaxhimi i performancës tregtare. Si menaxher dyqani në Shqipëri isha përgjegjës për shitjet, inventarin, rrjedhën e parasë dhe kostot. Më vonë, si menaxher i përgjithshëm shitjesh, ndërtova një rrjet me 61 rishitës aktivë, për të cilin kam shkruar te [61 rishitës](/sq/insights/61-resellers/). Nuk mund të veçoj një lëndë universitare si burimin e këtyre aftësive, dhe nuk do ta bëj.
+
 ## Të mësosh nga poshtë
 
-Në Gjermani nisa nga e para. Siç shkrova te [Të fillosh nga zero](/sq/insights/starting-from-zero/), puna e parë ishte shpërndarja e pakove, pastaj dispeçimi, pastaj hoteli si steward dhe si night auditor, pastaj kujdesi. Në janar 2025 u ktheva në miljen e fundit si Team Leader, dhe pas pesë muajsh u bëra Area Manager.
+Në Gjermani nisa nga e para. Siç shkrova te [Të fillosh nga zero](/sq/insights/starting-from-zero/), puna e parë ishte shpërndarja e pakove, pastaj dispeçimi, pastaj hoteli si steward dhe si night auditor, pastaj kujdesi. Në janar 2025 u ktheva në miljen e fundit si Team Leader, deri në maj, dhe nga qershori u bëra Area Manager.
+
+Në ata pesë muaj mësova operacionin nga afër: ngarkimin, punën e shoferëve, koordinimin me partnerët e transportit, vonesat dhe problemet e çdo dite. Kjo bazë më duhej kur, nga qershori, nuk merresha më me problemet një nga një, por me sistemin që i prodhonte.
 
 Ajo që mësova nga këto punë nuk ishte në asnjë libër menaxhimi. Ishte procesi parë nga ana e atij që duhet ta zbatojë. Kur sot si menaxher në mes i çoj lart një problem të terrenit, e di si duket ai problem nga furgoni, nga rampa ose nga recepsioni në orën dy të natës.
 
@@ -63,11 +67,11 @@ Ajo që mësova nga këto punë nuk ishte në asnjë libër menaxhimi. Ishte pro
 
 Kur erdha, gjermanishtja nuk ishte gjuha ime e punës. M'u desh ta ndërtoja ndërsa punoja. Në vitin 2025 dhashë provimin e nivelit B1: 45 nga 45 në dëgjim dhe lexim, 15 nga 20 në shkrim, 97 nga 100 në të folur.
 
-Shkrimi është pika më e dobët e këtyre shifrave, dhe e them hapur. Anglishten dhe italishten i kam në nivelin C1, gjermanishten në B1. Nuk prita që gjermanishtja të bëhej e përsosur për të ecur përpara. Punoja, komunikoja dhe mësoja njëkohësisht, në operacione ku udhëzimet dhe rregullat ishin në gjermanisht dhe në anglisht, siç e përshkrova te [Ekipe me shumë gjuhë dhe shumë vende](/sq/insights/teams-with-many-languages/).
+Shkrimi është pika më e dobët e këtyre shifrave, dhe e them hapur. Anglishten dhe italishten i kam në nivelin C1, gjermanishten në B1. Nuk prita që gjermanishtja të bëhej e përsosur për të ecur përpara. Punoja, komunikoja dhe mësoja njëkohësisht, në operacione ku udhëzimet dhe rregullat ishin në gjermanisht dhe në anglisht, siç e përshkrova te [Ekipe me shumë gjuhë dhe shumë vende](/sq/insights/teams-with-many-languages/). Puna në logjistikë dhe në hoteleri më ka vënë vazhdimisht në biseda pune në gjermanisht. Si e ndava saktësisht kohën mes studimit dhe punës, nuk e kam të shënuar dhe nuk do ta rindërtoj nga kujtesa.
 
 ## Metodat që mësohen duke i përdorur
 
-Lean, 6S, vizitat në terren, Pareto dhe 5 pyetjet “pse” janë metodat që përdor në punë. I kam përshkruar në esetë e mëparshme ashtu siç i kam përdorur, pa e zmadhuar përdorimin.
+Lean, 6S, vizitat në terren, Pareto, 5 pyetjet “pse” dhe ndjekja e KPI-ve janë metodat që përdor në punë. I kam mësuar duke i përdorur, jo me një certifikatë.
 
 Mjetet e kësaj faqeje janë pjesë e po kësaj mënyre mësimi. Kur ndërton një mjet për një metodë, je i detyruar ta kuptosh atë hap pas hapi: çfarë hyn, çfarë del, ku mund të gabojë dikush. [Six Sigma në magazinë](/sq/tools/six-sigma-dmaic/) dhe [Vlerësimi i pjekurisë Lean](/sq/tools/lean-assessment/) janë dy prej tyre.
 
@@ -88,6 +92,8 @@ Në të gjitha, menaxheri në mes bën të njëjtën gjë: përkthen. Objektivin
 ## Ku po mësoj ende
 
 Te [Operations Manager-i që dua të jem](/sq/insights/the-operations-manager-i-want-to-be/) shkrova ku dua të mësoj më tej: analizën e të dhënave, lidhjen e operacioneve me P&L-në dhe me parashikimet, dhe drejtimin e operacioneve me shtrirje më të madhe. Kjo nuk ka ndryshuar.
+
+Ajo që po mësoj tani, në dhjetor 2026, është ta lidh drejtimin e operacioneve me teknologjinë: inteligjencën artificiale, standardizimin e proceseve dhe raportimin që bëhet vetë. E praktikoj me mjete të vogla që i kam ndërtuar për punën: për kontrollin e mëngjesit në hotel, për dorëzimin e turnit dhe për organizimin e auditimit të natës. Kam punuar edhe mbi një model të [Last-Mile CX Control Tower](/sq/tools/cx-control-tower/), që lidh KPI-të, incidentet, shkaqet dhe veprimet korrigjuese. Është një model me të dhëna demonstruese, jo një sistem që pretendoj se është zbatuar në një kompani.
 
 Sot do t'i shtoja diçka që e mësova duke shkruar këtë seri: të mësosh nuk do të thotë vetëm të marrësh diçka të re. Do të thotë edhe ta lësh atë që di në një formë që e përdor dikush tjetër.
 
