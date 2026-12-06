@@ -13,6 +13,10 @@ import { langs as reviewLangs, resolve, blocks, common } from "../../lib/weekly/
 import { issueText, pageNumbers, sourceLineFor, monthOf, monthsOf, blocksOf } from "../../lib/weekly/build.js";
 import floor1 from "../../lib/floor/01.js";
 import floor2 from "../../lib/floor/02.js";
+import floor3 from "../../lib/floor/03.js";
+import floor4 from "../../lib/floor/04.js";
+import floor5 from "../../lib/floor/05.js";
+import floor6 from "../../lib/floor/06.js";
 
 const names = {
   en: { name: "From the Floor", tagline: "The monthly magazine of Stiven Catalyst" },
@@ -87,7 +91,7 @@ const asReview = (issue) => {
   };
 };
 
-const issues = [asReview(floor1), asReview(floor2)];
+const issues = [floor1, floor2, floor3, floor4, floor5, floor6].map(asReview);
 
 export default {
   langs,
