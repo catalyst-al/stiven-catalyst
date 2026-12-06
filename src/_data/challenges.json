@@ -178,5 +178,55 @@
       "sq": "Çdo pyetje vjen te ti, rezultati bie ditën që je i lirë, dhe përmirësimi zgjat vetëm sa kohë që ti shikon."
     },
     "tools": ["/tools/standard-work/", "/tools/skills-matrix/", "/tools/leader-standard-work/"]
+  },
+  {
+    "id": "bad-data",
+    "name": { "en": "Numbers you cannot trust", "de": "Zahlen, denen Sie nicht trauen können", "sq": "Numra që nuk u beson dot" },
+    "line": {
+      "en": "The report, the scan or the spreadsheet says one thing, and you are not sure it describes what really happened.",
+      "de": "Der Bericht, der Scan oder die Tabelle sagt etwas, und Sie sind nicht sicher, ob es beschreibt, was wirklich passiert ist.",
+      "sq": "Raporti, skanimi ose tabela thotë diçka, dhe nuk je i sigurt që përshkruan atë që ndodhi në të vërtetë."
+    },
+    "tools": ["/tools/kpi-diagnostic/", "/tools/sigma-control-chart/", "/tools/pareto/"]
+  },
+  {
+    "id": "report-up",
+    "name": { "en": "Explaining the result upward", "de": "Das Ergebnis nach oben erklären", "sq": "T'ua shpjegosh rezultatin atyre lart" },
+    "line": {
+      "en": "The boss wants to know why the number moved and what you will do, in one page and by tomorrow morning.",
+      "de": "Die Leitung will wissen, warum sich die Zahl bewegt hat und was Sie tun werden, auf einer Seite und bis morgen früh.",
+      "sq": "Shefi do të dijë pse lëvizi numri dhe çfarë do të bësh, në një faqe dhe deri nesër në mëngjes."
+    },
+    "tools": ["/tools/ops-report/", "/tools/a3-report/", "/tools/pareto/"]
+  },
+  {
+    "id": "hidden-waste",
+    "name": { "en": "Time lost that nobody sees", "de": "Verlorene Zeit, die niemand sieht", "sq": "Koha që humbet pa e parë askush" },
+    "line": {
+      "en": "Searching, walking, waiting, doing it twice: the shift is full, and still the work does not move faster.",
+      "de": "Suchen, Laufen, Warten, doppelt Arbeiten: Die Schicht ist voll, und trotzdem geht die Arbeit nicht schneller.",
+      "sq": "Kërkim, ecje, pritje, punë e bërë dy herë: turni është plot, e megjithatë puna nuk ecën më shpejt."
+    },
+    "tools": ["/tools/waste-log/", "/tools/spaghetti-diagram/", "/tools/value-stream-map/"]
+  },
+  {
+    "id": "new-process",
+    "name": { "en": "A new system, a new process", "de": "Ein neues System, ein neuer Ablauf", "sq": "Një sistem i ri, një proces i ri" },
+    "line": {
+      "en": "The change is decided from above; on the floor people still work the old way, or build their own list beside it.",
+      "de": "Die Änderung ist oben beschlossen; vor Ort arbeiten die Leute noch auf die alte Art oder führen ihre eigene Liste daneben.",
+      "sq": "Ndryshimi vendoset lart; në terren njerëzit punojnë ende si më parë, ose mbajnë listën e tyre anash."
+    },
+    "tools": ["/tools/standard-work/", "/tools/process-lab/", "/tools/action-tracker/"]
+  },
+  {
+    "id": "next-job",
+    "name": { "en": "Looking for the next job", "de": "Auf der Suche nach der nächsten Stelle", "sq": "Në kërkim të punës së radhës" },
+    "line": {
+      "en": "Years of experience, a new country or a new industry, and a CV that has to show in one page what you can do.",
+      "de": "Jahre an Erfahrung, ein neues Land oder eine neue Branche und ein Lebenslauf, der auf einer Seite zeigen muss, was Sie können.",
+      "sq": "Vite përvojë, një vend i ri ose një industri e re, dhe një CV që duhet të tregojë në një faqe çfarë di të bësh."
+    },
+    "tools": ["/tools/cv-builder/", "/tools/ats-cv/", "/tools/cover-letter/"]
   }
 ]

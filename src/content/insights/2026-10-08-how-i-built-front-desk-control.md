@@ -31,6 +31,7 @@ problems:
   - standards
   - handover
   - training
+  - new-process
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Choose one procedure and count how many places someone has to open to carry it out.

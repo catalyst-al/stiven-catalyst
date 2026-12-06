@@ -34,6 +34,7 @@ checklist:
 problems:
   - standards
   - needs-you
+  - new-process
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Pick one improvement you made this year and ask whether it would run next week without you.

@@ -15,6 +15,7 @@ relatedTools:
 problems:
   - root-cause
   - red-number
+  - bad-data
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Open yesterday's delay or damage cases and check the category of each one before you count them.

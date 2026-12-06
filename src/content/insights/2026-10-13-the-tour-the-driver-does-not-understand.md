@@ -33,6 +33,7 @@ problems:
   - the-system-says
   - training
   - root-cause
+  - hidden-waste
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "When a driver tells you something about a tour, write it down in their words, with the tour, before you judge it."

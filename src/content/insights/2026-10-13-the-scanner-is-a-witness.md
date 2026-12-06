@@ -33,6 +33,7 @@ problems:
   - defects
   - root-cause
   - mistake
+  - bad-data
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Next time a scan and a trolley do not match, ask first where they last matched, not who did it."

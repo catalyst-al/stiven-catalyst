@@ -15,6 +15,7 @@ relatedTools:
 problems:
   - red-number
   - partners
+  - next-job
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Pick one thing the system says you have and check whether it exists: a parcel, a room status, a payment."

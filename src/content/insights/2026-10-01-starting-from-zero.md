@@ -14,6 +14,7 @@ relatedTools:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - new-role
+  - next-job
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Write down three things you can do today that do not depend on a title.

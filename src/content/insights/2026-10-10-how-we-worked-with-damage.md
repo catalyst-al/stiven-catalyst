@@ -30,6 +30,7 @@ problems:
   - defects
   - root-cause
   - floor-order
+  - report-up
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Take one damage case and ask where it happened, not who did it.

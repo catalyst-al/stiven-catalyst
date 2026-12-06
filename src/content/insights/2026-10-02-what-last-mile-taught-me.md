@@ -16,6 +16,7 @@ problems:
   - defects
   - red-number
   - peak
+  - hidden-waste
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Read today's loading time, delays, incomplete and damage together, not one after the other.
