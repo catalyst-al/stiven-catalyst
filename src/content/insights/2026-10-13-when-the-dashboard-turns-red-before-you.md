@@ -36,6 +36,7 @@ problems:
   - red-number
   - the-system-says
   - escalation
+  - leader-day
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "For every number you follow on a screen, find out what exactly it measures and how old it is when you see it, and write that next to it."

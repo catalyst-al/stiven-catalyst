@@ -15,6 +15,7 @@ relatedTools:
 problems:
   - new-role
   - escalation
+  - team-trust
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Before you take on something outside your role today, ask whether it needs action or a decision that is someone else's.

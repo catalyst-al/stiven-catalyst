@@ -15,6 +15,7 @@ relatedTools:
 problems:
   - mistake
   - new-role
+  - team-trust
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Before you speak to anyone about a mistake, check whether the standard was ever made clear to them.

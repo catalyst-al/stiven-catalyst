@@ -26,6 +26,7 @@ checklist:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - peak
+  - floor-order
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Count the people who can do the work to the standard, not the people on the plan.
