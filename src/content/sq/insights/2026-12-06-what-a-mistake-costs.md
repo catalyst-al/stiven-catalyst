@@ -1,0 +1,101 @@
+---
+title: Sa kushton një gabim
+date: 2026-12-06T12:00:00Z
+category: Operacione
+series: in-the-middle
+status: published
+featured: true
+summary: "Raporti e tregon gabimin si përqindje. Kostoja e tij shpërndahet në minutat e shumë njerëzve, dhe askush nuk e mbledh në një vend."
+teaser: Përqindja të thotë sa gabime ke. Nuk të thotë sa të kushtojnë, as ku kushtojnë më shumë.
+description: "Pse përqindja e dëmeve nuk tregon koston, ku shkon kostoja e një gabimi, katër kutitë e kostos së cilësisë dhe një kartë për çdo gabim."
+deck: "Eseja e shtatë e serisë “Menaxheri në mes”: çfarë tregon një përqindje dëmesh dhe çfarë jo, pse i njëjti gabim kushton më pak në rampë se te dera e klientit, katër kutitë e kostos dhe një kartë që e kthen gabimin në minuta dhe në vende."
+relatedTools:
+  - /tools/cost-of-quality/
+  - /tools/damage-control/
+checklist:
+  title: Kostoja e një gabimi
+  fill: true
+  note: "Një kartë për një gabim. Shkruaj vlerësime dhe shëno që janë vlerësime: një vlerësim i ndershëm vlen më shumë se një shifër që nuk ekziston."
+  items:
+    - label: "Ku u zbulua gabimi?"
+      hint: "Në përgatitje, në rampë, në rrugë, te klienti. Sa më vonë, aq më shtrenjtë."
+    - label: "Kush humbi kohë për të, dhe rreth sa?"
+      hint: "Shoferi, dispeçeri, Team Leader-i, recepsioni, departamenti tjetër. Një vlerësim për secilin."
+    - label: "Çfarë u desh ribërë?"
+      hint: "Një dorëzim i dytë, një kërkim, një telefonatë, një dhomë e pastruar sërish."
+    - label: "Çfarë pa klienti ose mysafiri?"
+      hint: "Asgjë, një vonesë, një porosi të paplotë, një ankesë. Kjo është kostoja që nuk shkruhet në raport."
+    - label: "Çfarë do të kushtonte ta parandalonim?"
+      hint: "Një kontroll, një standard më i qartë, një trajnim. Kohë, jo vetëm para."
+firstMove:
+  - "Merr gabimin e fundit nga raporti dhe numëro sa njerëz humbën kohë për të, nga zbulimi deri te mbyllja."
+  - "Në rishikimin e radhës, pyet jo vetëm sa raste kishim, por ku u zbulua secili: në rampë apo te klienti."
+  - "Shkruaj një vlerësim kohe për një gabim të vetëm dhe shëno qartë që është vlerësim, jo matje."
+---
+
+1,06%. Objektivi ishte 0,8%.
+
+Kështu dukeshin dëmet në raportin e prillit 2025, dhe këtë shifër e kam përdorur edhe te [Si punonim me dëmet](/sq/insights/how-we-worked-with-damage/). Atje pyeta ku lind dëmi. Këtu dua të bëj një pyetje tjetër, që një menaxher në mes e dëgjon shpesh nga lart dhe rrallë e ka të përgatitur: sa kushton?
+
+Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja ishte e saktë, por kostoja e atyre dëmeve ishte shpërndarë në minutat e shumë njerëzve, dhe askush nuk i mblidhte në një vend.
+
+## Çfarë kam dhe çfarë nuk kam
+
+Kam shifrat e dokumentuara: dëmet 1,06% në prill 2025 dhe 0,97% në një raport të qershorit 2025; porositë e paplota 1,18% në prill 2025, kundrejt objektivit 0,8%, dhe 0,63% me 13 raste në një raport të qershorit. Kam edhe kohën e ngarkimit: rreth 24 minuta për një periudhë, kundrejt një objektivi prej rreth 20.
+
+Nuk kam asnjë shifër kostoje. As në euro, as në orë pune. Nuk e di nëse dikush në operacion i llogariste, dhe nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
+
+Pra kjo ese ka një kufi që e them që në fillim: flet për mënyrën si do ta numëroja sot koston e një gabimi, jo për një kosto që e kam matur.
+
+## Ku shkon kostoja
+
+Një porosi e paplotë në raport është një rresht. Në operacion është një varg njerëzish.
+
+Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/) shkrova rregullin për një çantë që mungonte: shoferi njoftonte Team Leader-in dhe karroca qëndronte në zonën e vet derisa të zgjidhej problemi. Kjo do të thotë që një çantë që mungon ndal të paktën dy njerëz dhe një karrocë. Nëse çanta nuk gjendet në rampë, puna vazhdon në rrugë dhe te klienti, ku i shtohen dispeçeri, një telefonatë dhe ndoshta një dorëzim i dytë.
+
+Asnjë nga këto minuta nuk del në përqindje. Përqindja numëron rastin një herë. Kostoja e numëron sa herë dikush ndalet për të.
+
+**Një gabim nuk kushton një herë. Kushton sa herë dikush duhet të ndalet për të.**
+
+## I njëjti gabim, në dy vende
+
+Te porositë e paplota kishte një dallim që e shkrova në esenë e tyre: një çantë që mungon, nëse zbulohet në rampë, është ende vetëm një mungesë. Te dera e klientit është porosi e paplotë.
+
+Siç e shoh sot, ky dallim është gjithashtu dallim kostoje. Në rampë, gabimi kushton një kërkim dhe disa minuta. Te klienti kushton një dorëzim që nuk u bë siç duhej, një ankesë të mundshme dhe besimin e dikujt që nuk e di dhe nuk ka pse ta dijë se çfarë ndodhi në magazinë.
+
+Një ilustrim, jo të dhëna: nëse një mungesë e gjetur në rampë merr dhjetë minuta nga dy njerëz, kjo bën njëzet minuta. Nëse e njëjta mungesë zbulohet te klienti dhe kërkon telefonata, kërkim dhe një dorëzim të dytë, lehtë bëhet një orë e më shumë, nga më shumë njerëz, pa llogaritur atë që humbet te klienti. Numrat e saktë ndryshojnë nga operacioni në operacion. Drejtimi zakonisht jo: sa më vonë zbulohet, aq më shtrenjtë kushton.
+
+## Katër kutitë
+
+Kostoja e cilësisë zakonisht ndahet në katër kuti, dhe kështu e ndan edhe [Kostoja e cilësisë](/sq/tools/cost-of-quality/) në këtë faqe.
+
+1. **Parandalimi:** puna që e ndal gabimin para se të ndodhë. Standardi i qartë, trajnimi, rregulli i karrocës.
+2. **Kontrolli:** puna që e gjen gabimin. Numërimi i çantave, kontrolli i karrocës, auditimi i rampës.
+3. **Dështimi i brendshëm:** gabimi i gjetur para se ta shohë klienti. Çanta e gjetur në rampë, ngarkesa e rirregulluar.
+4. **Dështimi i jashtëm:** gabimi që e gjen klienti. Porosia e paplotë, produkti i dëmtuar, ankesa.
+
+Kutia e katërt është ajo që del në raport. E para është ajo që nuk del askund, sepse suksesi i saj është që nuk ndodh asgjë. Prandaj një operacion që shikon vetëm përqindjen e dëmeve ka prirjen ta shohë parandalimin si kosto dhe dështimin si fat të keq.
+
+## Gabimi i leximit
+
+Ja kufiri im, ai që sot do ta bëja ndryshe. Dëmet dhe porositë e paplota i ndiqnim si KPI çdo ditë, kundrejt objektivit. Ky lexim pyet nëse jemi mbi apo nën vijë. Nuk pyet sa na kushton të jemi mbi të, as sa do të kushtonte të zbrisnim poshtë saj.
+
+Pa këtë pyetje, një menaxher në mes ka vetëm dy fjali për të thënë lart: “jemi mbi objektiv” dhe “po punojmë për ta ulur”. Asnjëra nuk e ndihmon atë që duhet të vendosë nëse ia vlen një kontroll më shumë para nisjes, një trajnim tjetër për të porsaardhurit ose më shumë kohë për ngarkimin.
+
+Ka edhe një kosto që nuk shkruhet në asnjë kuti. Te [KPI-të nuk përmirësohen në Excel](/sq/insights/kpis-do-not-improve-in-excel/) shkrova që, kur e trajton numrin si përgjigje, e ndëshkon shoferin për një çantë që nuk ka qenë kurrë në karrocën e tij. Edhe kjo kushton: besimin e njerëzve te numri, dhe gatishmërinë e tyre për ta thënë gabimin kur e shohin.
+
+## Si do ta numëroja sot
+
+Nuk do të nisja me një model të plotë kostoje. Do të nisja me një gabim të vetëm, të zakonshëm, dhe do ta ndiqja nga zbulimi deri te mbyllja.
+
+Ku u zbulua? Kush ndaloi për të, dhe rreth sa? Çfarë u desh ribërë? Çfarë pa klienti? Dhe çfarë do të kushtonte ta kishim parandaluar?
+
+Përgjigjet do të ishin vlerësime, dhe do t'i shënoja si vlerësime. Por pas dhjetë rastesh, një menaxher në mes ka diçka që përqindja nuk ia jep: një gjuhë për të folur lart. Jo “jemi në 1,06%”, por “këto gabime na marrin kaq orë në javë, dhe pjesa më e madhe e tyre shkon te rastet që zbulohen vonë”. Kjo është gjuha me të cilën merret një vendim, dhe përkthimi mes numrit poshtë dhe vendimit lart është pjesa e punës që i takon menaxherit në mes, siç e shkrova te [Menaxheri në mes](/sq/insights/the-manager-in-the-middle/).
+
+**Përqindja të thotë sa gabime ke. Kostoja të thotë cilat ia vlen të parandalosh të parat.**
+
+## Kostoja e një gabimi
+
+Karta më poshtë është për një gabim të vetëm: ku u zbulua, kush humbi kohë për të, çfarë u desh ribërë, çfarë pa klienti dhe çfarë do të kushtonte parandalimi. Shkruaj vlerësime dhe shëno që janë vlerësime. [Kontrolli i dëmeve](/sq/tools/damage-control/) i mban rastet me fazën ku lindën, dhe [Kostoja e cilësisë](/sq/tools/cost-of-quality/) i mbledh vlerësimet në katër kutitë, që të shihet sa shkon te parandalimi dhe sa te dështimi.
+
+Pas disa kartash, pyetja “sa kushton?” nuk do të të gjejë më bosh. Do të kesh një vlerësim, të shënuar si vlerësim, dhe një listë të gabimeve që ia vlen të ndalen në rampë para se të arrijnë te dera e klientit.

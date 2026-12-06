@@ -1,0 +1,104 @@
+---
+title: The manager who keeps learning
+date: 2026-12-06T15:00:00Z
+category: Leadership
+series: in-the-middle
+status: published
+featured: true
+summary: "The manager in the middle learns from two sides: from the target that comes from above and from the work done below. When they stop learning from one, they start to lead the other badly."
+teaser: A title can be lost in a day. What you learn while working stays, but only if you write it down somewhere.
+description: "University alongside the shop, starting again from below, a language built while working, where I went wrong, what this series closes, and a learning plan."
+deck: "The tenth and last essay in the series “The manager in the middle”: how I have learned alongside work, from university to starting again as a parcel courier, my mistake with knowledge that stays in the head, a look back over the nine essays of the series, and a card for a learning plan."
+# The tools this essay is about (English addresses; the German and Albanian pages follow this list).
+relatedTools:
+  - /tools/six-sigma-dmaic/
+  - /tools/lean-assessment/
+checklist:
+  title: My learning plan for the next three months
+  fill: true
+  note: "One skill at a time. Fill it in today, look at it again in three months and write down what changed at work, not how many hours you studied."
+  items:
+    - label: "Which skill do I want to learn?"
+      hint: "One. Named clearly enough for someone else to understand it too."
+    - label: "Which problem at work asks for it now?"
+      hint: "A case, a number, a decision I could not take well. Without a problem, learning stays theory."
+    - label: "How will I practise it within the shift?"
+      hint: "One concrete task, once a week, in work I do anyway."
+    - label: "Who can I learn it from?"
+      hint: "A colleague, a manager, someone on the floor who knows it better than I do."
+    - label: "How will I know I have learned it?"
+      hint: "What I do differently at work. Not a certificate, but a change someone else can see."
+    - label: "Where do I write it down so it does not stay only in my head?"
+      hint: "An instruction, a card, a note in the shift handover."
+# The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
+problems:
+  - new-role
+  - training
+# Three moves for tomorrow's shift, shown before the text.
+firstMove:
+  - "Today, write down one skill you lack and one case from the last week when you needed it."
+  - "This week, ask someone on the floor how they do something you do differently, and listen to the end."
+  - "At the end of the month, write down something you learned at work where someone else can find it."
+---
+
+This is the last essay in the series “The manager in the middle”. The first nine were about the work done between the target that comes from above and the shift that does the work below: the report, priorities, the day without problems, absences, the mistake, the cost, the risk, the team's ideas.
+
+This last one is about something that holds them all together. The manager in the middle learns from two sides. From above they learn what is expected and why. From below they learn how the work is really done. When they stop learning from one side, they start to lead the other badly.
+
+## What I have and what I do not have
+
+I have my own path, as it stands on the About page and in the earlier essays. The degree in Business Administration. Starting again in Germany from below. The German exam. The methods I use at work. And the tools on this site, which I built myself.
+
+I will not list courses or certificates I have never mentioned here. I have no measure of how much each thing helped me, and I cannot say how much of my promotion comes from what I learned and how much from circumstances. What I can show is how I have learned, and where I got it wrong.
+
+## University alongside the shop
+
+From 2012 to 2015 I studied Business Administration at the University of Durrës, on a scholarship, and finished with a final grade of 9.38 out of 10. At the same time I worked in the shops of a telecommunications company.
+
+I will not invent a moment here when a lecture suddenly became useful in the shop. What I can say is that the two ran at the same time, and that is a way of learning I have kept without choosing it: theory and work, not one after the other, but in the same week.
+
+## Learning from below
+
+In Germany I started from the beginning. As I wrote in [Starting from zero](/insights/starting-from-zero/), the first job was delivering parcels, then dispatch, then the hotel as a steward and as a night auditor, then care work. In January 2025 I went back to last mile as a Team Leader, and after five months I became Area Manager.
+
+What I learned from these jobs was not in any management book. It was the process seen from the side of the person who has to carry it out. When today, as a manager in the middle, I take a problem from the floor higher, I know what that problem looks like from the van, from the ramp or from the front desk at two in the morning.
+
+**A manager in the middle who has never been below can learn the floor. But they have to learn it on purpose, because from above it is not seen by itself.**
+
+## A language built while working
+
+When I arrived, German was not my working language. I had to build it while I worked. In 2025 I took the B1 exam: 45 out of 45 in listening and reading, 15 out of 20 in writing, 97 out of 100 in speaking.
+
+Writing is the weakest of these figures, and I say so openly. I have English and Italian at C1, German at B1. I did not wait for my German to become perfect before moving forward. I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/).
+
+## Methods you learn by using them
+
+Lean, 6S, gemba walks, Pareto and the 5 Whys are the methods I use at work. I have described them in the earlier essays as I have used them, without making that use bigger than it was.
+
+The tools on this site are part of the same way of learning. When you build a tool for a method, you are forced to understand it step by step: what goes in, what comes out, where someone can go wrong. [Six Sigma in the Warehouse](/tools/six-sigma-dmaic/) and the [Lean Assessment](/tools/lean-assessment/) are two of them.
+
+## Where I went wrong
+
+My mistake was not that I learned too little. It was that I often kept what I learned in my head.
+
+In [From Albania to Germany](/insights/from-albania-to-germany/) I wrote that today I would document more: if a process worked because I knew it, I would try to make the system know it. In [The small list beside the system](/insights/the-tools-you-build-yourself/) I saw the same limit in myself: the tool I built depends on me, because nobody else is responsible for keeping it up to date.
+
+Knowledge that stays in one head is learning for one person. For the manager in the middle that is not enough, because their work is precisely that knowledge passes on: upwards, downwards and to the next shift.
+
+## What this series closes
+
+This series began with [The manager in the middle](/insights/the-manager-in-the-middle/), with the question of how a target from above is translated into a shift that can reach it. Then came [the report that gets read](/insights/the-report-that-gets-read/), [the days when everything is urgent](/insights/when-everything-is-urgent/), [the days when nothing goes wrong](/insights/when-nothing-goes-wrong/), [the shift two people short](/insights/two-people-short/), [designing the mistake out](/insights/design-the-mistake-out/), [what a mistake costs](/insights/what-a-mistake-costs/), [the problem that did not happen](/insights/the-problem-that-did-not-happen/) and [ideas from the people who do the work](/insights/ideas-from-the-people-who-do-the-work/).
+
+In all of them the manager in the middle does the same thing: translates. The target into the shift, the floor into the report, the mistake into a measure, the idea into a trial. And to translate well you have to know both languages, that of the people who decide and that of the people who do the work.
+
+## Where I am still learning
+
+In [The operations manager I want to be](/insights/the-operations-manager-i-want-to-be/) I wrote where I want to learn further: data analysis, how operations connect to the P&L and to forecasts, and leading operations with a larger reach. That has not changed.
+
+Today I would add something I learned while writing this series: learning does not only mean taking in something new. It also means leaving what you know in a form someone else can use.
+
+## The learning plan
+
+The card below is for one skill at a time, for the next three months. Fill it in today and look at it again in three months. The most important question is not how much you learned, but what you do differently at work, and where you have written it down so someone else can find it.
+
+A title can be lost in a day. What you learn while working stays, but for the manager in the middle it is fully worth something only when it passes to someone else: to the shift leader, to the night shift, to the newcomer who opens the instruction when you are not there.
