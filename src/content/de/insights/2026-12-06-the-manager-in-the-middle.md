@@ -48,9 +48,9 @@ Nach diesem Essay folgen: Der Bericht, der gelesen wird; Wenn alles dringend ist
 
 Wie überall auf dieser Seite trenne ich, was ich getan habe, von dem, was ich heute tun würde.
 
-Was ich habe: das Jahr 2025 als Team Leader und Area Manager, mit den Kennzahlen, die wir jeden Tag mit den Schichtleitern und Disponenten verfolgten: Schäden, unvollständige Aufträge, Verspätungen und Ladezeit. Einige dokumentierte Zahlen, die ich auch in anderen Essays verwendet habe. Und die Jahre in Albanien, in denen ich als Gesamtvertriebsleiter und Cluster Manager ebenfalls in der Mitte stand: zwischen denen, die das Ziel festlegten, und den Geschäften, die es erreichen mussten.
+Was ich habe: das Jahr 2025, von Januar bis Mai als Team Leader und von Juni bis Oktober als Area Manager. Die Ziele wurden über Kennzahlen und betriebliche Besprechungen verfolgt, mit vier Hauptkennzahlen: Verspätungen, unvollständige Aufträge, Schäden und Ladezeit. Die Ziele änderten sich je nach Leistung und Bedarf des Betriebs. Ich habe einige dokumentierte Zahlen, die ich auch in anderen Essays verwendet habe. Und ich habe die Jahre in Albanien, in denen ich als Gesamtvertriebsleiter und Cluster Manager ebenfalls in der Mitte stand: zwischen denen, die das Ziel festlegten, und den Geschäften, die es erreichen mussten.
 
-Was ich nicht habe: ein Dokument darüber, wie die Ziele weiter oben festgelegt wurden, und keinen dokumentierten Fall, in dem ich ein Ziel infrage gestellt und eine Änderung erreicht habe. Ich weiß auch nicht, wie die Berichte, die ich schickte, weiter oben genutzt wurden. Dazu werde ich nichts erfinden.
+Was ich nicht habe: Ich kann nicht bestätigen, wie oft sich die Ziele änderten oder wer jedes einzelne genehmigte. Ich habe Bedenken dazu geäußert, wie der Betrieb funktionierte, aber ich habe keinen dokumentierten Fall, in dem ein Ziel wegen meines Eingreifens geändert wurde. Dazu werde ich nichts erfinden.
 
 ## Die erste Übersetzung: von der Zahl zur Schicht
 
@@ -65,6 +65,8 @@ Das ist die erste Übersetzung, die der Führungskraft in der Mitte gehört. Das
 Die andere Übersetzung geht in die Gegenrichtung, und sie ist schwieriger.
 
 Eine Zeit lang lag die Ladezeit bei etwa 24 Minuten, bei einem Ziel von etwa 20. In [Was mir die Last Mile über echte Betriebsführung beigebracht hat](/de/insights/what-last-mile-taught-me/) habe ich geschrieben, dass die 24 Minuten von sich aus nicht sagten, warum. Die Ursachen lagen an der Rampe: fehlende Taschen, Trolleys, die nicht zur Tour passten, die Reihenfolge der Stopps, wartende Fahrer.
+
+Die Bedenken, die ich äußerte, betrafen vor allem das: Probleme, die in den Lagerprozessen entstanden und sich in der Leistung der Last Mile zeigten. Ich gab sie schriftlich, mit Kennzahlenanalysen und in betrieblichen Besprechungen nach oben weiter. Ich versuchte, die Ursache zu finden, bevor ich Verantwortung zuwies, denn eine Verspätung des Fahrers konnte von einem Trolley kommen, der im Lager nicht vorbereitet worden war.
 
 Oben kommt die Zahl an: 24. Schickt die Führungskraft in der Mitte nur diese nach oben, oder eine allgemeine Erklärung wie „die Fahrer laden langsam“, dann werden die Entscheidungen oben auf einem falschen Bild aufgebaut. Ihre Aufgabe ist, die Rampe in Tatsachen zu verwandeln, die auch jemand lesen kann, der nicht dort war: wo das Problem entsteht, wie viele Fälle es gibt, welcher Teil in unserer Hand liegt und welcher nicht.
 
@@ -82,7 +84,13 @@ Auch hier gibt es eine Grenze, und ich habe sie dort offen genannt: Ich werde ni
 
 Als Area Manager konnte ich nicht jedes Problem selbst lösen. Mit vier Schichtleitern und acht Disponenten war meine Aufgabe, die Muster zu sehen: warum dasselbe Problem wiederkommt, wo es entsteht und was sich ändern muss, damit es morgen nicht wieder passiert.
 
-Auch das gehört dazu, in der Mitte zu stehen. Eine Führungskraft, die weiterhin jedes Problem selbst löst, wie in der vorherigen Rolle, wird zu dem Punkt, an dem alles hängen bleibt. Mein Wechsel vom Team Leader zum Area Manager kam nach etwa fünf Monaten, und ein schneller Wechsel birgt dieses Risiko: Man übernimmt die neue Rolle mit den Gewohnheiten der alten. Ich habe keinen dokumentierten Fall, in dem mir das passiert ist. Ich schreibe es als Risiko, das ich heute sehe, nicht als Erinnerung.
+Das war die wichtigste Veränderung nach fünf Monaten als Team Leader. Damals kümmerte ich mich direkt um den Betrieb, die Fahrer und die Probleme des Augenblicks. Als Area Manager ging ich vom Steuern einzelner Probleme zum Steuern des Systems über, das sie hervorbrachte.
+
+Eine Führungskraft, die weiterhin jedes Problem selbst löst, wie in der vorherigen Rolle, wird zu dem Punkt, an dem alles hängen bleibt. Ein schneller Wechsel birgt dieses Risiko: Man übernimmt die neue Rolle mit den Gewohnheiten der alten. Ich habe keinen dokumentierten Fall, in dem mir das passiert ist. Ich schreibe es als Risiko, das ich heute sehe, nicht als Erinnerung.
+
+## In den Geschäften in Albanien
+
+In der Mitte zu stehen habe ich nicht erst in der Last Mile gelernt. Als Cluster Manager in Albanien koordinierte ich ein Netz von Geschäften und ein Team von 13 Personen. Eine der Entscheidungen war, die schwächeren Verkaufsstellen mit der Hauptverkaufsstelle zusammenzulegen. Auch das war eine Übersetzung: Wenn ein Ziel an einem Ort nicht erreichbar ist, ändert sich manchmal die Struktur, nicht nur der Druck. Die genaue Formel, nach der die Ziele auf die einzelnen Geschäfte verteilt wurden, habe ich nicht dokumentiert, deshalb beschreibe ich sie nicht.
 
 ## Heute würde ich es so machen
 

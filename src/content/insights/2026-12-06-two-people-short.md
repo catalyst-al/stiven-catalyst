@@ -49,9 +49,9 @@ This essay says why that question is not enough. In [The manager in the middle](
 
 ## What I have and what I do not have
 
-What I have: my reports from last mile in June 2025, where I noted days when demand exceeded the forecast, drivers were called in at the last minute, some arrived late and some, still in the ramp-up phase, had not fully learned the SOPs. The problem with vehicle availability in August 2025. My work as an Area Manager, with four shift leaders and eight dispatchers. And from the hotel, the three nights of training when I started as a Night Auditor, and the night itself, when many situations come to you first.
+What I have: my reports from last mile in June 2025, where I noted days when demand exceeded the forecast, drivers were called in at the last minute, some arrived late and some, still in the ramp-up phase, had not fully learned the SOPs. The problem with vehicle availability in August 2025. My work as an Area Manager, with four shift leaders and eight dispatchers. From the hotel, the three nights of training when I started as a Night Auditor. And today, as Night Manager, leading the night operation with a small team of two.
 
-What I do not have: a documented skills matrix from those jobs, or any figures on absences. I cannot say how often a shift ran with fewer people. So the second part of this essay is what I would do today, marked as such.
+What I do not have: any documented shift with exactly two people short, together with the list of tasks that were postponed that day. I cannot confirm that a formal skills matrix was used in those jobs. As Area Manager the structure was clear: me, the shift leaders and the dispatchers. But I have no documents that show who took the final decision on a replacement for each kind of absence. Nor do I have figures on absences, and I cannot say how often a shift ran with fewer people. So the opening scene is a figure, and the second part of this essay is what I would do today, marked as such.
 
 ## The number on the list and the number who do the work
 
@@ -69,6 +69,8 @@ In August 2025, vehicle availability became a problem: one DSP was not using its
 
 This is the limit I want to state openly. A reserve that nobody has checked recently is not a reserve. It is a line in the plan that keeps you calm until the morning you need it. The same happens with people: the colleague you have down as a stand-in may already be on another shift, or may never have done that task.
 
+I have no record of how that day ended, so I will not describe it. But today I would separate the real reserve from the theoretical one. A vehicle that is listed as reserve but is already in use is not reserve capacity. Before the operation starts I would ask for its availability to be checked, and for an alternative thought out in advance for the case where the reserve is used up.
+
 ## When knowledge lives in one person
 
 In [“Watch how I do it” is not training](/insights/watch-how-i-do-it-is-not-training/) I wrote that when a process is not written down as a clear path, it lives in the person who does it every day. On the day that person is missing, the process is missing with them.
@@ -76,6 +78,8 @@ In [“Watch how I do it” is not training](/insights/watch-how-i-do-it-is-not-
 That is why a single absence can weigh more on a shift than two others. It is not a pair of hands that is missing. It is the only head that knew how a step is closed, where a document is kept or who to call when something goes wrong.
 
 At night this is felt even more. In [What a Night Auditor learns](/insights/what-a-night-auditor-learns/) I wrote that at night many situations come to you first, because there are fewer people to ask. On a shift like that, every task that only one person knows is a point where the shift can get stuck.
+
+At the hotel, the systems we work with are complex, and with two people at night there are not many people to ask. That is why I have worked with detailed instructions, step-by-step procedures and digital tools, so that knowledge does not stay only in someone's head. I have no documented incident where work stopped because the person who knew a task was missing. I see the instructions as the way to prevent that day.
 
 ## What is postponed and what is not
 
@@ -98,8 +102,9 @@ From here on I am describing what I would recommend to a manager today, not what
 1. **A simple table: the critical tasks on one side, the people on the other.** For each task, who does it to standard, who does it under supervision, who is learning.
 2. **Look for the tasks with only one name.** They are the real risk, more than the overall number of people.
 3. **Train a second person for each of them,** in the order I proposed in the essay on training: watch, do it with me, do it while I watch, do it alone, then explain it to me.
-4. **Check the reserve in practice,** once a week, not only in the plan.
+4. **Check the reserve before the operation starts,** not only in the plan, and keep an alternative ready for the day the reserve is used up.
 5. **Decide in advance what is not postponed,** so that a morning with absences starts with a decision already made, not with a discussion.
+6. **Write down who decides on a replacement,** for each kind of absence: the manager, the shift leader or the dispatcher. A morning with absences is not the moment to find out.
 
 The second point is the one I would do first. It shows you where tomorrow's absence will hurt most, before it happens.
 

@@ -44,15 +44,13 @@ Der Bericht sagte es nicht. Er zeigte einen Prozentsatz und ein Ziel. Der Prozen
 
 Ich habe die dokumentierten Zahlen: die Schadensquote mit 1,06 % im April 2025 und 0,97 % in einem Bericht vom Juni 2025; die Unvollständigkeitsquote mit 1,18 % im April 2025, bei einem Ziel von 0,8 %, und 0,63 % mit 13 Fällen in einem Bericht vom Juni. Ich habe auch die Ladezeit: rund 24 Minuten über einen Zeitraum, bei einem Ziel von rund 20.
 
-Ich habe keine einzige Kostenzahl. Weder in Euro noch in Arbeitsstunden. Ich weiß nicht, ob jemand im Betrieb sie berechnet hat, und ich werde keinen Betrag erfinden, um den Essay überzeugender zu machen. Wo ich unten Kostenzahlen verwende, sind sie eine Illustration mit runden Zahlen, als solche gekennzeichnet, und keine Daten aus meiner Arbeit.
-
-Dieser Essay hat also eine Grenze, die ich gleich am Anfang nenne: Er handelt davon, wie ich die Kosten eines Fehlers heute zählen würde, nicht von Kosten, die ich gemessen habe.
+Ich habe keine einzige Kostenzahl. Ich habe keine dokumentierte Berechnung, weder in Euro noch in Arbeitsstunden: Ich habe vor allem mit Prozentsätzen und Fallzahlen gearbeitet. Schäden und unvollständige Bestellungen wurden als Prozentsatz und als Fallzahl berichtet, zusammen mit den betrieblichen Ursachen, die wir fanden: falsche Verladung, empfindliche Produkte, Probleme mit der Temperatur. Ich habe keinen Beleg dafür, dass der Tagesbericht systematisch auch die Kosten von Zweitzustellungen oder Entschädigungen enthielt. Aus dem Hotel habe ich keinen dokumentierten Fehler, bei dem ich die beteiligten Menschen, die verlorene Zeit und die endgültigen Kosten zählen könnte. Ich werde keinen Betrag erfinden, um den Essay überzeugender zu machen. Wo ich unten Kostenzahlen verwende, sind sie eine Illustration mit runden Zahlen, als solche gekennzeichnet, und keine Daten aus meiner Arbeit.
 
 ## Wohin die Kosten gehen
 
 Eine unvollständige Bestellung ist im Bericht eine Zeile. Im Betrieb ist sie eine Kette von Menschen.
 
-In [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/) habe ich die Regel für eine fehlende Tasche beschrieben: Der Fahrer informierte den Team Leader, und der Trolley blieb in seiner Zone, bis das Problem gelöst war. Eine fehlende Tasche hält also mindestens zwei Menschen und einen Trolley an. Wird die Tasche an der Rampe nicht gefunden, geht die Arbeit unterwegs und beim Kunden weiter, wo der Disponent, ein Anruf und vielleicht eine zweite Zustellung dazukommen.
+In [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/) habe ich die Regel für eine fehlende Tasche beschrieben: Der Fahrer informierte den Team Leader, und der Trolley blieb in seiner Zone, bis das Problem gelöst war. Eine fehlende Tasche hält also mindestens zwei Menschen und einen Trolley an. Je nach Problem konnte auch das Lager beteiligt sein. Wie lange das von der Entdeckung bis zur Lösung dauerte, weiß ich nicht: Ich habe keinen dokumentierten Durchschnitt. Wird die Tasche an der Rampe nicht gefunden, geht die Arbeit unterwegs und beim Kunden weiter, wo der Disponent, ein Anruf und vielleicht eine zweite Zustellung dazukommen.
 
 Keine dieser Minuten taucht im Prozentsatz auf. Der Prozentsatz zählt den Fall einmal. Die Kosten zählen ihn jedes Mal, wenn jemand dafür anhält.
 
@@ -76,6 +74,14 @@ Die Qualitätskosten werden üblicherweise in vier Felder geteilt, und so teilt 
 4. **Externer Fehler:** der Fehler, den der Kunde findet. Die unvollständige Bestellung, das beschädigte Produkt, die Beschwerde.
 
 Das vierte Feld ist das, das im Bericht erscheint. Das erste erscheint nirgends, weil sein Erfolg darin besteht, dass nichts passiert. Deshalb neigt ein Betrieb, der nur auf seine Schadensquote schaut, dazu, Vorbeugung als Kosten und Fehler als Pech zu sehen.
+
+## Tempo und Qualität
+
+In unserem Betrieb hatte das erste Feld Kosten mit einem Namen: Zeit.
+
+Die Ladezeit war eine der wichtigsten Kennzahlen, mit einem Ziel von rund 20 Minuten. Gleichzeitig musste jede Qualitäts- und Scankontrolle eingehalten werden. Gekühlte und tiefgekühlte Produkte wurden innerhalb der Temperaturzone gescannt, und Eier und Backwaren mussten dort platziert werden, wo sie nicht beschädigt wurden. Sie falsch zu platzieren und die Kühlkette nicht einzuhalten, waren genau die Fehler, die sich bei verschiedenen Menschen wiederholten.
+
+Das ist meine Lesart, kein Meeting, das ich dokumentiert habe: Jede Kontrolle, die einen Schaden an der Rampe stoppt, verlängert die Verladung um Minuten, und jede Minute, die bei der Verladung gespart wird, kann einen Schaden bis zum Kunden schieben. Zwei Kennzahlen, täglich verfolgt, die in entgegengesetzte Richtungen zogen. Ich habe keinen Fall, in dem diese Spannung in finanzielle Kosten übersetzt wurde. Wenn mehr Tempo verlangt würde, würde ich heute nach oben auch sagen, welche Kontrolle es berührt, und was diese Kontrolle kostet, wenn sie fehlt.
 
 ## Der Lesefehler
 

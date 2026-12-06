@@ -41,9 +41,9 @@ Kjo ese thotë pse kjo pyetje nuk mjafton. Te [Menaxheri në mes](/sq/insights/t
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Ajo që kam: raportimet e mia nga milja e fundit në qershor 2025, ku shënova ditë kur kërkesa e kalonte parashikimin, shoferët thirreshin në minutën e fundit, disa vinin me vonesë dhe disa, ende në fazën e përshtatjes, nuk ishin mësuar plotësisht me SOP-të. Problemin e disponueshmërisë së automjeteve në gusht 2025. Punën si Area Manager, me katër shefa turni dhe tetë dispeçerë. Dhe nga hoteli, tri netët e trajnimit kur fillova si Night Auditor, si dhe natën, kur shumë situata vijnë së pari te ti.
+Ajo që kam: raportimet e mia nga milja e fundit në qershor 2025, ku shënova ditë kur kërkesa e kalonte parashikimin, shoferët thirreshin në minutën e fundit, disa vinin me vonesë dhe disa, ende në fazën e përshtatjes, nuk ishin mësuar plotësisht me SOP-të. Problemin e disponueshmërisë së automjeteve në gusht 2025. Punën si Area Manager, me katër shefa turni dhe tetë dispeçerë. Nga hoteli, tri netët e trajnimit kur fillova si Night Auditor. Dhe sot, si Night Manager, drejtimin e operacionit të natës me një ekip të vogël prej dy vetash.
 
-Ajo që nuk kam: një matricë aftësish të dokumentuar nga ato punë, as shifra për mungesat. Nuk di të them sa shpesh ndodhte një turn me njerëz më pak. Prandaj pjesa e dytë e kësaj eseje është ajo që do të bëja sot, e shënuar si e tillë.
+Ajo që nuk kam: asnjë turn të dokumentuar me saktësisht dy veta më pak, bashkë me listën e detyrave që u shtynë atë ditë. Nuk mund të konfirmoj që në ato punë përdorej një matricë formale aftësish. Si Area Manager struktura ishte e qartë: unë, shefat e turnit dhe dispeçerët. Por nuk kam dokumente që tregojnë kush e merrte vendimin përfundimtar për zëvendësimin në çdo lloj mungese. Nuk kam as shifra për mungesat, dhe nuk di të them sa shpesh ndodhte një turn me njerëz më pak. Prandaj skena e hapjes është figurë, dhe pjesa e dytë e kësaj eseje është ajo që do të bëja sot, e shënuar si e tillë.
 
 ## Numri në listë dhe numri që e bën punën
 
@@ -61,6 +61,8 @@ Në gusht 2025, disponueshmëria e automjeteve u bë problem: një DSP nuk po i 
 
 Ky është kufiri që dua ta them hapur. Një rezervë që askush nuk e ka kontrolluar së fundi nuk është rezervë. Është një rresht në plan që të jep qetësi deri në mëngjesin kur të duhet. Me njerëzit ndodh e njëjta gjë: kolegu që e shënon si zëvendësues mund të jetë tashmë në turn tjetër, ose mund të mos e ketë bërë kurrë atë detyrë.
 
+Nuk kam të dhëna se si u mbyll ajo ditë, prandaj nuk do ta përshkruaj. Por sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por që është tashmë në përdorim, nuk është kapacitet rezervë. Para nisjes së operacionit do të kërkoja një verifikim të disponueshmërisë, dhe një alternativë të menduar më parë për rastin kur rezerva konsumohet.
+
 ## Kur dija jeton te një person
 
 Te [“Shiko si e bëj unë” nuk është trajnim](/sq/insights/watch-how-i-do-it-is-not-training/) shkrova se, kur procesi nuk është i shkruar si një rrugë e qartë, ai jeton te personi që e bën çdo ditë. Ditën që ai person mungon, procesi mungon bashkë me të.
@@ -68,6 +70,8 @@ Te [“Shiko si e bëj unë” nuk është trajnim](/sq/insights/watch-how-i-do-
 Kjo është arsyeja pse një mungesë e vetme mund ta rëndojë turnin më shumë se dy të tjera. Nuk mungon një palë duar. Mungon e vetmja kokë që e dinte si mbyllet një hap, ku gjendet një dokument ose kë duhet thirrur kur diçka nuk shkon.
 
 Natën kjo ndihet edhe më fort. Te [Çfarë mëson një Night Auditor](/sq/insights/what-a-night-auditor-learns/) shkrova se natën shumë situata vijnë së pari te ti, sepse ka më pak njerëz për t'i pyetur. Në një turn të tillë, çdo detyrë që e di vetëm një njeri është një pikë ku turni mund të ngecë.
+
+Në hotel, sistemet me të cilat punojmë janë të ndërlikuara, dhe me dy veta natën nuk ke shumë kë të pyesësh. Prandaj kam punuar me udhëzime të detajuara, procedura hap pas hapi dhe mjete dixhitale, që dija të mos mbetet vetëm në kokën e dikujt. Nuk kam një incident të dokumentuar ku puna u ndal sepse mungonte personi që e dinte një detyrë. Udhëzimet i shoh si mënyrën për ta parandaluar atë ditë.
 
 ## Çfarë shtyhet dhe çfarë jo
 
@@ -90,8 +94,9 @@ Nga këtu flas për atë që do t'i rekomandoja sot një menaxheri, jo për atë
 1. **Një tabelë e thjeshtë: detyrat kritike në një anë, njerëzit në tjetrën.** Për çdo detyrë, kush e bën sipas standardit, kush e bën nën mbikëqyrje, kush po mëson.
 2. **Kërko detyrat me vetëm një emër.** Ato janë rreziku i vërtetë, më shumë se numri i përgjithshëm i njerëzve.
 3. **Trajno një të dytë për secilën prej tyre,** me rendin që propozova te eseja për trajnimin: shiko, bëje bashkë me mua, bëje ti ndërsa unë shikoj, bëje vetëm, pastaj ma shpjego.
-4. **Kontrollo rezervën në praktikë,** një herë në javë, jo vetëm në plan.
+4. **Verifiko rezervën para nisjes së operacionit,** jo vetëm në plan, dhe mbaj gati një alternativë për ditën kur rezerva konsumohet.
 5. **Vendos paraprakisht çfarë nuk shtyhet,** që mëngjesi me mungesa të nisë me një vendim të marrë, jo me një diskutim.
+6. **Shkruaj kush vendos për zëvendësimin,** sipas llojit të mungesës: menaxheri, shefi i turnit apo dispeçeri. Mëngjesi me mungesa nuk është çasti për ta zbuluar.
 
 Pika e dytë është ajo që do ta bëja e para. Ajo të tregon ku mungesa e nesërme do të dhembë më shumë, para se të ndodhë.
 
@@ -104,7 +109,7 @@ Pas turnit, shiko rreshtin e fundit të kartës. Një detyrë që sot e dinte ve
 <!--
 KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
 
-Eseja u shkrua pa pyetje të reja (6 dhjetor 2026): vetëm me faktet e About-it dhe të eseve të botuara.
+Eseja u shkrua më 6 dhjetor 2026 me faktet e About-it dhe të eseve të botuara, dhe u rishikua po atë ditë me përgjigjet e Stivenit (6 dhjetor 2026).
 
 | Pohimi në ese | Burimi |
 |---|---|
@@ -117,17 +122,22 @@ Eseja u shkrua pa pyetje të reja (6 dhjetor 2026): vetëm me faktet e About-it 
 | Kur procesi nuk është i shkruar, jeton te personi | Eseja e botuar "“Shiko si e bëj unë” nuk është trajnim" |
 | Natën shumë situata vijnë së pari te ti | Eseja e botuar "Çfarë mëson një Night Auditor" |
 | Rendi i trajnimit (shiko, bëje bashkë me mua...) | Eseja e botuar "“Shiko si e bëj unë” nuk është trajnim" |
-| Asnjë matricë aftësish e dokumentuar, asnjë shifër mungesash | Kufiri i esesë; e thënë hapur |
-| Tri grupet (nuk shtyhet / shtyhet me emër / pret), pesë hapat, karta | "Sot do ta bëja kështu": rekomandim, jo praktikë e zbatuar |
+| Night Manager sot, operacioni i natës me një ekip prej dy vetash | Përgjigja 5.1 (6 dhjetor 2026), sipas CV-së |
+| Asnjë turn i dokumentuar me saktësisht dy veta më pak dhe me detyrat që u shtynë | Përgjigja 5.1 (6 dhjetor 2026) |
+| Nuk mund të konfirmohet një matricë formale aftësish | Përgjigja 5.2 (6 dhjetor 2026) |
+| Struktura: Area Manager, shefat e turnit, dispeçerët; nuk dihet kush vendoste për zëvendësimin në çdo rast | Përgjigja 5.3 (6 dhjetor 2026) |
+| Sistemet e hotelit të ndërlikuara; udhëzime të detajuara, procedura hap pas hapi, mjete dixhitale; asnjë incident i dokumentuar | Përgjigja 5.4 (6 dhjetor 2026); emrat e sistemeve nuk përmenden |
+| Rezerva reale kundrejt rezervës teorike; verifikim para nisjes; alternativë | Përgjigja 5.5 (6 dhjetor 2026): reflektim, në ese si "sot do ta bëja" |
+| Si u mbyll dita e gushtit 2025: nuk dihet | Përgjigja 5.5 dhe 8.2 (6 dhjetor 2026) |
+| Asnjë shifër mungesash | Kufiri i esesë; e thënë hapur |
+| Tri grupet (nuk shtyhet / shtyhet me emër / pret), gjashtë hapat, karta | "Sot do ta bëja kështu": rekomandim, jo praktikë e zbatuar |
 | Kufiri (rregulli 7): rezerva që ishte zënë | Eseja e botuar "Ditët me volum të lartë" |
 
 Asnjë emër kompanie, kolegu apo sistemi. Asnjë detaj sigurie i hotelit.
 
-Pyetjet e hapura (për një rishikim me përgjigjet e Stivenit):
+Boshllëqet që mbeten pas përgjigjeve të 6 dhjetorit 2026:
 
-1. A ke pasur një turn konkret me njerëz më pak, në miljen e fundit ose në hotel, që mund ta përshkruash? Çfarë u shty atë ditë?
-2. A ekzistonte në ndonjë punë një listë ose tabelë se kush di të bëjë çfarë? Nëse po, si dukej dhe kush e mbante?
-3. Kur dikush mungonte si Area Manager, kush vendoste zëvendësimin: ti, shefat e turnit apo dispeçerët?
-4. Si e ke përjetuar natën në hotel kur një kolegu i mungonte një detyrë që e dinte vetëm dikush tjetër?
-5. Çfarë do të kishe bërë ndryshe në gusht 2025, kur rezerva e automjeteve doli e zënë?
+1. Një turn konkret me njerëz më pak, me detyrat që u shtynë atë ditë.
+2. Kush e merrte vendimin për zëvendësimin, sipas llojit të mungesës.
+3. Si u mbyll dita e gushtit 2025 kur rezerva e automjeteve ishte zënë.
 -->

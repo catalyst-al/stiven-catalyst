@@ -49,15 +49,13 @@ The report did not say. It showed a percentage and a target. The percentage was 
 
 I have the documented figures: damage at 1.06% in April 2025 and 0.97% in a June 2025 report; incomplete orders at 1.18% in April 2025, against a target of 0.8%, and 0.63% with 13 cases in a June report. I also have loading time: around 24 minutes for a period, against a target of around 20.
 
-I do not have a single cost figure. Not in euros, not in working hours. I do not know whether anyone in the operation calculated them, and I will not invent an amount to make the essay more convincing. Where I use cost numbers below, they are an illustration with round numbers, marked as such, not data from my work.
-
-So this essay has a limit that I state at the start: it is about how I would count the cost of a mistake today, not about a cost I have measured.
+I do not have a single cost figure. I have no documented calculation, not in euros, not in working hours: I worked mainly with percentages and the number of cases. Damage and incomplete orders were reported as percentages and as case counts, together with the operational causes we found: wrong loading, delicate products, temperature problems. I have no evidence that the daily report systematically included the cost of redeliveries or compensation as well. From the hotel I have no documented mistake where I could count the people involved, the time lost and the final cost. I will not invent an amount to make the essay more convincing. Where I use cost numbers below, they are an illustration with round numbers, marked as such, not data from my work.
 
 ## Where the cost goes
 
 An incomplete order is one line in the report. In the operation it is a chain of people.
 
-In [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/) I described the rule for a missing bag: the driver told the Team Leader and the trolley stayed in its zone until the problem was solved. That means one missing bag stops at least two people and one trolley. If the bag is not found at the ramp, the work carries on on the road and at the customer, where the dispatcher, a phone call and perhaps a second delivery are added.
+In [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/) I described the rule for a missing bag: the driver told the Team Leader and the trolley stayed in its zone until the problem was solved. That means one missing bag stops at least two people and one trolley. Depending on the problem, the warehouse could be involved too. How long this took from discovery to solution, I do not know: I have no documented average. If the bag is not found at the ramp, the work carries on on the road and at the customer, where the dispatcher, a phone call and perhaps a second delivery are added.
 
 None of these minutes shows up in the percentage. The percentage counts the case once. The cost counts it every time someone stops for it.
 
@@ -81,6 +79,14 @@ The cost of quality is usually split into four boxes, and that is how [Cost of Q
 4. **External failure:** the mistake the customer finds. The incomplete order, the damaged product, the complaint.
 
 The fourth box is the one that appears in the report. The first appears nowhere, because its success is that nothing happens. That is why an operation that only looks at its damage rate tends to see prevention as a cost and failure as bad luck.
+
+## Speed and quality
+
+In our operation, the first box had a cost with a name: time.
+
+Loading time was one of the main KPIs, with a target of around 20 minutes. At the same time every quality and scanning check had to be respected. Chilled and frozen products were scanned inside the temperature zone, and eggs and bakery products had to be placed where they would not be damaged. Placing them wrongly and not respecting the cold chain were exactly the mistakes that kept repeating with different people.
+
+This is my reading, not a meeting I have documented: every check that stops a damage at the ramp adds minutes to loading, and every minute saved in loading can push a damage on to the customer. Two KPIs, followed every day, pulling in opposite directions. I have no case where this tension was translated into a financial cost. Today, when more speed was asked for, I would also say upwards which check it touches, and what that check costs when it is missing.
 
 ## The reading mistake
 

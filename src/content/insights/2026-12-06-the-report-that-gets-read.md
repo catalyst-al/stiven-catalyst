@@ -49,11 +49,15 @@ In [The manager in the middle](/insights/the-manager-in-the-middle/), the first 
 
 What I have: in last mile, I wrote structured daily reports for the operation, in which every case was added with the same structure as the one before. Special cases went into written operational communication, with a description of the incident and its cause. We used photos and screenshots when we needed to document real situations, on the road or on the ramp. Later I worked with more organised structures, in which every case had the incident, the action, the cause and the KPI follow-up. I described these in [KPIs do not improve in Excel](/insights/kpis-do-not-improve-in-excel/).
 
-What I do not have: any report I can publish, because they are internal documents. No measure of how much my reports were read higher up, and no documented comment from the people who read them. So I cannot say that my reports were read well. I can only say what I learned writing them, and what I would change today.
+The reporting went to the operations managers, the shift leaders and the transport partners. During the day I also asked for KPI updates every 90 minutes in the group with the transport partners, so that the number did not arrive only at the end of the shift.
+
+What I do not have: any report I can publish, because they are internal documents. No measure of how much my reports were read higher up, and no documented reply from management to a specific report. So I cannot say that my reports were read well. I can only say what I learned writing them, and what I would change today.
 
 ## The same structure
 
 The first thing I keep from those reports is the same structure for every case.
+
+The main indicators were the same every day: damage during the day, incomplete orders, delays and average loading time, with the number of cases and of routes. Then performance by transport partner, the operational causes found and the corrective measures, when they had been decided. There was no fixed length.
 
 It looks like a bureaucratic detail. It is not. When every case is written with the same fields, in the same order, the reader does not search for the information. They know where it is. And when the cases sit one after another in the same form, the pattern shows itself: the same cause, at the same point, for the third time this week.
 
@@ -69,6 +73,8 @@ The number has to come with its context: which period, against which target, how
 
 ## Confirmed and assumed
 
+I have no documented case where one of my reports was misunderstood. But from a management point of view I see it like this: a percentage without the volume, the period and the cause can create a wrong impression of performance.
+
 The mistake that seems most dangerous to me in a report is not the wrong number. It is the assumed cause written as a confirmed one.
 
 “The delays were caused by traffic” may be true. It may also be the reason the driver gave, not yet verified. In last mile we checked the reasons drivers gave, and in some cases we had photos or screenshots of the situation on the road. But in a report, both sentences look the same. The reader above has no way of telling them apart, and takes the decision on an assumption.
@@ -83,7 +89,13 @@ This is my limit, and I only see it now. The daily reports I describe were built
 
 The daily KPI review had to end with a concrete action: who takes on the problem, what we change and what we check the next day. Otherwise the meeting stayed mere reporting. The same holds for the written report. If a problem needs a decision that is not mine to take, that decision has to be the most visible line in the report, not a last sentence the reader may never reach.
 
-A report without that line can be accurate, complete and well structured, and still change nothing.
+The Pareto and 5 Why analyses that came out of this data were used to find the problems and to put quality measures in place. But I cannot link a specific decision higher up to a single report. A report without the decision line can be accurate, complete and well structured, and still change nothing that anyone could point to.
+
+## The night report
+
+At the hotel I built this structure myself. The report I leave for the morning shift always has the same parts: the night audit summary, the check of no-shows and of errors, the day's statistics, the forecast for the next day and for breakfast, the special guests arriving, and the shift handover. The reports from July 2026 are examples of this way of working.
+
+The point is not to show how much I worked during the night. It is for the morning shift to understand three things without calling me: what happened, what has been closed and what still needs attention. The third line is the one that makes the report get read.
 
 ## When the report is generated
 
