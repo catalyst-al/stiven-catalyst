@@ -5164,5 +5164,169 @@
     }
    ]
   }
+ },
+ "nga-terreni-03": {
+  "en": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-03/en/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-03/en/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "sq": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-03/sq/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-03/sq/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "de": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-03/de/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-03/de/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  }
+ },
+ "nga-terreni-04": {
+  "en": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-04/en/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-04/en/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "sq": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-04/sq/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-04/sq/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "de": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-04/de/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-04/de/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  }
+ },
+ "nga-terreni-05": {
+  "en": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-05/en/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-05/en/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "sq": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-05/sq/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-05/sq/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "de": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-05/de/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-05/de/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  }
+ },
+ "nga-terreni-06": {
+  "en": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-06/en/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-06/en/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "sq": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-06/sq/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-06/sq/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  },
+  "de": {
+   "pageCount": 10,
+   "pages": [
+    {
+     "number": 1,
+     "image": "/media/magazine/nga-terreni-06/de/page-01.webp",
+     "width": 1000,
+     "height": 1417,
+     "large": "/media/magazine/nga-terreni-06/de/page-01-2000.webp",
+     "largeWidth": 2000
+    }
+   ]
+  }
  }
 }
