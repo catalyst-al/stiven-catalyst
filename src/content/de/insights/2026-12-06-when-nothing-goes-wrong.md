@@ -1,0 +1,98 @@
+---
+title: Wenn nichts schiefgeht
+date: 2026-12-06T09:00:00Z
+category: Führung
+series: in-the-middle
+status: published
+featured: true
+summary: "Ein Tag ohne Probleme ist für die Führungskraft kein freier Tag. Er ist der einzige Tag, an dem sie aufbauen kann, was den schweren Tag trägt."
+teaser: Der ruhige Tag ist der Tag, an dem gebaut wird, was den schweren trägt.
+description: "Was eine Führungskraft tut, wenn die Schicht gut läuft: die eigene Routine als Standard, der gute Tag als Information, drei Fragen und eine Karte."
+deck: "Der vierte Essay der Reihe „Führen aus der Mitte“: warum der Tag ohne Probleme der Tag ist, an dem der Betrieb aufgebaut wird, die Routine der Führungskraft als schriftlicher Standard, drei Fragen für den Tag, der gut lief, die Grenze einer Routine, die zum Theater wird, und eine Karte für die Woche der Führungskraft."
+relatedTools:
+  - /tools/leader-standard-work/
+  - /tools/gemba-walk/
+checklist:
+  title: Die Routine der Führungskraft
+  fill: true
+  note: "Füllen Sie sie einmal für den Tag und einmal für die Woche aus. Was auf dieser Karte keine feste Zeit und keinen festen Ort hat, geht am ersten Tag mit Problemen verloren."
+  items:
+    - label: "Was prüfe ich jeden Tag, und um welche Uhrzeit?"
+      hint: "Die wichtigsten Kennzahlen, die offenen Punkte, die Risiken. Wenige Dinge, zur selben Zeit, auch wenn alles gut aussieht."
+    - label: "Welchen Standard schaue ich mir diese Woche vor Ort an?"
+      hint: "Nicht das Problem von gestern: einen Standard, der funktioniert, um zu sehen, ob er so funktioniert, wie er geschrieben ist."
+    - label: "Mit wem spreche ich diese Woche, über Probleme hinaus?"
+      hint: "Ein Name. Die Frage ist nicht „was lief schief“, sondern „was hindert Sie daran, die Arbeit gut zu machen“."
+    - label: "Was hat den guten Tag gut gemacht?"
+      hint: "Eine Ursache, kein Gefühl. Ist sie morgen noch da?"
+    - label: "Welchen Teil meiner Arbeit könnte jemand anders genauso gut machen?"
+      hint: "Was nur Sie wissen, ist das Risiko des Tages, an dem Sie nicht da sind."
+    - label: "Was habe ich diese Woche aus der Routine gestrichen, und warum?"
+      hint: "Eine Routine, die nur wächst, wird zu einer Liste zum Abhaken, nicht zu Arbeit."
+firstMove:
+  - "Füllen Sie den nächsten ruhigen Tag nicht mit liegengebliebener Arbeit. Schauen Sie sich einen Standard an, der funktioniert, und fragen Sie, warum er funktioniert."
+  - "Schreiben Sie auf ein einziges Blatt die drei Dinge, die Sie jeden Tag prüfen, und die Uhrzeit, zu der Sie sie prüfen. Ohne Uhrzeit keine Routine."
+  - "Schreiben Sie am Ende eines guten Tages einen Satz: was ihn gut gemacht hat. Vergleichen Sie die Sätze nach einer Woche."
+---
+
+Die meisten Essays auf dieser Seite beginnen mit einem Problem: einer fehlenden Tasche, einer roten Kennzahl, einem verärgerten Gast, einem System, das ausgefallen ist. Dieser Essay beginnt mit dem Gegenteil. Mit der Schicht, in der die Fahrzeuge pünktlich losfahren, der Bericht nichts Besonderes enthält und das Telefon nicht klingelt.
+
+Was tut die Führungskraft an diesem Tag?
+
+Die Frage wirkt leicht und ist es nicht. Die Führungskraft in der Mitte, die zwischen dem Ziel von oben und der Schicht unten steht, gewöhnt sich daran, an den Problemen gemessen zu werden, die sie löst. Wenn es keine Probleme gibt, weiß sie womöglich nicht, wohin mit sich. Und dann füllt sie den Tag entweder mit Büroarbeit oder schafft selbst Probleme, damit es etwas zu lösen gibt.
+
+## Was ich habe und was nicht
+
+Ich habe die tägliche Durchsicht der Kennzahlen in der Last Mile im Jahr 2025, mit den Schichtleitern und Disponenten: Schadensquote, Unvollständigkeitsquote, Verspätungen, Ladezeit, jeden Tag, auch an den Tagen, an denen die Zahlen im Ziel lagen. Ich habe meine Erfahrung mit der Nacht im Hotel, wo der Tagesabschluss mehr ist als eine Liste. Und ich habe die Woche der Führungskraft, die ich in [Der Operations Manager, der ich sein will](/de/insights/the-operations-manager-i-want-to-be/) beschrieben habe: jeden Tag ein kurzer Überblick, die Arbeit vor Ort, eine wöchentliche Durchsicht, Zeit für Menschen.
+
+Diese Woche ist ein Plan, keine Beschreibung. Ich habe keine schriftliche Routine als Führungskraft, die ich angewendet und gemessen habe, und keine Aufstellung, wie ich meine Zeit zwischen Bränden und Aufbau verteilt habe. Was folgt, ist, wie ich es heute machen würde.
+
+## Der ruhige Tag als Arbeitstag
+
+In [Wenn Verbesserung verblasst](/de/insights/when-improvement-fades/) habe ich geschrieben, dass echte Verbesserung die ist, die weiter funktioniert, auch wenn die Führungskraft geht. Diese Art von Verbesserung wird nicht am schweren Tag gebaut. Am schweren Tag gibt es keine Zeit, den Standard aufzuschreiben, jemanden anzulernen, den Prozess in Ruhe anzusehen.
+
+Sie wird am ruhigen Tag gebaut. Und gerade der ruhige Tag ist der, der am leichtesten für etwas anderes ausgegeben wird.
+
+**Der Tag ohne Probleme ist keine Belohnung für die schweren Tage. Er ist der einzige Tag, an dem Sie sich auf sie vorbereiten können.**
+
+## Die Routine der Führungskraft ist auch ein Standard
+
+Im Betrieb sprechen wir viel über den Standard der Teamarbeit: wie ein Trolley beladen wird, wie gekühlte und tiefgekühlte Produkte innerhalb der Temperaturzonen gescannt werden, wie die Schicht übergeben wird. Wir sprechen viel weniger über den Standard der Arbeit der Führungskraft.
+
+Aber auch die Führungskraft hat Arbeit, die sich wiederholt. Manches muss jeden Tag geprüft werden, manches jede Woche. Wenn es keine feste Zeit und keinen festen Ort hat, wird es nur erledigt, wenn Zeit ist. Und Zeit ist nur an den ruhigen Tagen, genau an denen, die für anderes ausgegeben werden.
+
+Heute würde ich meine Routine so aufschreiben, wie ich einen Standard für das Team aufschreiben würde: was ich prüfe, wann, und was ich tue, wenn ich eine Abweichung finde. Keine lange Liste. Drei oder vier Dinge am Tag, drei oder vier in der Woche. [Leader Standard Work](/de/tools/leader-standard-work/) ist dafür gebaut und hält die Routine auch für die Menschen sichtbar, die mit Ihnen arbeiten.
+
+Es gibt auch einen praktischeren Grund. Wenn die Routine der Führungskraft aufgeschrieben ist, kann jemand anders sie an dem Tag ausführen, an dem die Führungskraft nicht da ist. Wenn sie nur in ihrem Kopf ist, hängt der Betrieb selbst am ruhigsten Tag von ihr ab.
+
+## Gehen Sie zu dem Standard, der funktioniert
+
+In [Gemba](/de/insights/gemba/) habe ich über den Rundgang vor Ort geschrieben, als Weg zu verstehen, wie ein Ergebnis entsteht. Am ruhigen Tag hat dieser Rundgang einen anderen Zweck.
+
+Meistens gehen wir vor Ort, wenn etwas schiefläuft. Heute würde ich auch gehen, wenn alles gut läuft, zu einem Standard, der funktioniert, um zu sehen, ob er so funktioniert, wie er geschrieben ist. Der Standard auf dem Papier und der Standard an der Rampe haben sich oft auseinanderentwickelt, ohne dass es jemand bemerkt hat. Ein guter Tag kann von einer Abkürzung kommen, die jemand gefunden hat, nicht von der Regel.
+
+Manchmal ist die Abkürzung besser als die Regel, und dann sollte die Regel geändert werden. Manchmal ist sie ein Risiko, das sich noch nicht gezeigt hat. In beiden Fällen erfahren Sie es nur, wenn Sie hingehen, obwohl Sie keinen Grund dazu haben.
+
+## Drei Fragen für den guten Tag
+
+Über den schlechten Tag fragen wir viel: was passiert ist, warum, wer es übernimmt. Über den guten Tag fragen wir selten etwas. Heute würde ich drei Fragen stellen.
+
+1. **Was hat ihn gut gemacht?** Eine Ursache, kein Gefühl. Geringeres Aufkommen, ein vollständiges Team, eine Beladung, die pünktlich begann.
+2. **Ist das morgen noch da?** Wenn der Tag gut war, weil das Aufkommen gering war, haben Sie nichts für den Tag mit hohem Aufkommen gelernt.
+3. **Wer weiß es sonst noch?** Wenn nur ein Schichtleiter weiß, warum seine Schicht gut lief, geht dieses Wissen mit ihm.
+
+In [Ein schlechter Tag oder ein Problem?](/de/insights/a-bad-day-or-a-problem/) habe ich geschrieben, dass nicht jeder schlechte Tag ein Problem ist. Das Gegenteil gilt auch: Nicht jeder gute Tag ist eine Verbesserung. **Ein guter Tag, den Sie nicht verstehen, ist genauso Zufall wie ein schlechter Tag, den Sie nicht verstehen.**
+
+## Die Grenze: die Routine, die zum Theater wird
+
+In all dem steckt ein Risiko, das ich deutlich sehe. Eine schriftliche Routine kann zu einer Liste zum Abhaken werden. Die Führungskraft kommt zur selben Zeit vorbei, schaut auf dieselben Dinge, schreibt „in Ordnung“ und sieht nichts mehr. Die Routine bleibt, die Aufmerksamkeit geht.
+
+Ich habe keinen Fall, in dem ich das bei meiner eigenen Routine gesehen habe, denn ich hatte keine schriftliche. Aber ich habe es als Risiko bei den Standards des Teams gesehen, über die ich in [6S ohne Plakat](/de/insights/6s-without-a-poster/) geschrieben habe: Ordnung wird nicht durch ein Plakat bewiesen, sondern dadurch, wie der Arbeitsplatz läuft, wenn der Tag schwer ist.
+
+Deshalb würde ich heute der Routine eine Zeile hinzufügen: was ich diese Woche gestrichen habe. Eine Routine, die nur wächst, ist keine Arbeit mehr. Und es gibt eine zweite Grenze: Ein ruhiger Tag kann nur an der Oberfläche ruhig sein. Manche Probleme zeigen sich erst später. Die Routine deckt nicht alle auf. Sie gibt Ihnen nur eine Chance mehr.
+
+## Die Routine der Führungskraft
+
+Die Karte unten ist für Ihre Routine, nicht die des Teams: was Sie jeden Tag prüfen und wann, welchen Standard Sie sich diese Woche ansehen, mit wem Sie über Probleme hinaus sprechen, was den guten Tag gut gemacht hat, was jemand anders tun könnte und was Sie gestrichen haben. Füllen Sie sie einmal aus und sehen Sie sie dann jede Woche durch. [Gemba Walk](/de/tools/gemba-walk/) hilft Ihnen, den Rundgang zu dem Standard, der funktioniert, vorzubereiten, mit seinen Fragen, bevor Sie losgehen.
+
+Probieren Sie am nächsten ruhigen Tag Folgendes: Bevor Sie ihn mit liegengebliebener Arbeit füllen, gehen Sie zu einem Standard, der funktioniert, und fragen Sie, warum er funktioniert.
