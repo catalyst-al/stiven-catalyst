@@ -18,5 +18,10 @@
     "id": "the-system",
     "name": { "en": "The system is faster than you", "de": "Das System ist schneller als Sie", "sq": "Sistemi është më i shpejtë se ti" },
     "planned": 8
+  },
+  {
+    "id": "in-the-middle",
+    "name": { "en": "The manager in the middle", "de": "Führen aus der Mitte", "sq": "Menaxheri në mes" },
+    "planned": 10
   }
 ]

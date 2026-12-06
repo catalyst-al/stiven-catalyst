@@ -1,0 +1,96 @@
+---
+title: The report that gets read
+date: 2026-12-06T07:00:00Z
+category: Operations
+series: in-the-middle
+status: published
+featured: true
+summary: "A report gets read when it is written for someone who has to decide something. Otherwise it is a list of activities that closes the day and does not change the next one."
+teaser: A report is not proof that you worked. It is how a decision reaches the person who has to take it.
+description: "The report of the manager in the middle: who it is for, the same structure for every case, confirmed and assumed apart, and a card for a one-page report."
+deck: "The second essay in the series “The manager in the middle”: what I keep from the daily reports in last mile, why a number is only the start of a report, how to keep what is confirmed apart from what is assumed, and a card for a report on one page."
+# The tools this essay is about (English addresses; the German and Albanian pages follow this list).
+relatedTools:
+  - /tools/a3-report/
+  - /tools/ops-report/
+checklist:
+  title: The report on one page
+  fill: true
+  note: "One card for a report you send upwards. If the fifth line stays empty, this may not be a report but a note to yourself."
+  items:
+    - label: "Who is it for, and what do they have to decide?"
+      hint: "One person, one decision. If you do not know, the report has no reader yet."
+    - label: "What happened?"
+      hint: "The number with its context: the period, the target, how many cases. Not just the percentage."
+    - label: "Why: what is confirmed and what is assumed?"
+      hint: "Two separate lines. The assumed one is written as a question."
+    - label: "What has been done so far?"
+      hint: "The action, who did it and when. What is still open, too."
+    - label: "What do I need from you?"
+      hint: "A decision, a resource, a deadline. Or clearly: nothing, for information only."
+    - label: "What do we check tomorrow, and who?"
+      hint: "A name and a day. The next report starts from this line."
+# The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
+problems:
+  - red-number
+  - escalation
+# Three moves for tomorrow's shift, shown before the text.
+firstMove:
+  - "Before you send your next report, write in the first line what the reader has to decide."
+  - "Next to every cause in the report, mark whether it is confirmed or assumed. Write the assumed ones as questions."
+  - "Ask the person who reads your reports, once, which line they read first and which one they never read."
+---
+
+At the end of every shift, someone writes a report. At the end of the week, someone else reads a few of them. Between those two moments, the most important thing often gets lost: what was supposed to change tomorrow.
+
+In [The manager in the middle](/insights/the-manager-in-the-middle/), the first essay of this series, I wrote that the manager in the middle has two translations to make: the target from above down to the shift, and the ramp from below up to management. The report is the main tool of the second translation. This essay is about it.
+
+## What I have and what I do not have
+
+What I have: in last mile, I wrote structured daily reports for the operation, in which every case was added with the same structure as the one before. Special cases went into written operational communication, with a description of the incident and its cause. We used photos and screenshots when we needed to document real situations, on the road or on the ramp. Later I worked with more organised structures, in which every case had the incident, the action, the cause and the KPI follow-up. I described these in [KPIs do not improve in Excel](/insights/kpis-do-not-improve-in-excel/).
+
+What I do not have: any report I can publish, because they are internal documents. No measure of how much my reports were read higher up, and no documented comment from the people who read them. So I cannot say that my reports were read well. I can only say what I learned writing them, and what I would change today.
+
+## The same structure
+
+The first thing I keep from those reports is the same structure for every case.
+
+It looks like a bureaucratic detail. It is not. When every case is written with the same fields, in the same order, the reader does not search for the information. They know where it is. And when the cases sit one after another in the same form, the pattern shows itself: the same cause, at the same point, for the third time this week.
+
+A report written differently every day, depending on the time and the mood of whoever writes it, can be accurate case by case and still never show the pattern.
+
+## The number is only the first line
+
+In [What last mile taught me](/insights/what-last-mile-taught-me/) I wrote that if you had 58 delays, “2.8% delays” was only the start. You had to understand which routes they came from, which causes repeated and which part of the problem was in our hands.
+
+The same goes for the report. A report that only says “2.8%” leaves all the work to the reader. They have to compare it with the target themselves, find the period themselves, ask about the cause themselves. And if they have no time, as often happens, they read the number, compare it with its colour and move on to the next report.
+
+The number has to come with its context: which period, against which target, how many cases sit behind the percentage. “Incomplete orders 0.63%, with 13 cases, in a June 2025 report” says more than “0.63%”, because the reader understands straight away that this is about thirteen customers, not an abstraction.
+
+## Confirmed and assumed
+
+The mistake that seems most dangerous to me in a report is not the wrong number. It is the assumed cause written as a confirmed one.
+
+“The delays were caused by traffic” may be true. It may also be the reason the driver gave, not yet verified. In last mile we checked the reasons drivers gave, and in some cases we had photos or screenshots of the situation on the road. But in a report, both sentences look the same. The reader above has no way of telling them apart, and takes the decision on an assumption.
+
+Today I would always split them into two lines: what is confirmed, and what is assumed. I would write the assumed one as a question. That does not make the report weaker. It makes it more trustworthy, because the reader knows where they can lean on it and where they cannot.
+
+**A good report does not say more than its writer knows. It says exactly how much they know, and what is still a question.**
+
+## The missing line
+
+This is my limit, and I only see it now. The daily reports I describe were built around what happened: the incident, the cause, the action, the follow-up. I have nothing showing that they had a separate line for what was being asked of the reader.
+
+The daily KPI review had to end with a concrete action: who takes on the problem, what we change and what we check the next day. Otherwise the meeting stayed mere reporting. The same holds for the written report. If a problem needs a decision that is not mine to take, that decision has to be the most visible line in the report, not a last sentence the reader may never reach.
+
+A report without that line can be accurate, complete and well structured, and still change nothing.
+
+## When the report is generated
+
+In [The report a machine wrote](/insights/the-report-a-machine-wrote/) I wrote about reports produced by the system or by an AI tool, and why responsibility for the content stays with a person. That essay is about accuracy. This one is about the reader. Both questions have to be asked: is what is written true, and does it tell someone what they need in order to decide.
+
+## The report on one page
+
+The card below is for every report you send upwards. Six lines: who it is for and what they have to decide, what happened with its context, what is confirmed and what is assumed, what has been done, what you need from them, and what gets checked tomorrow. [A3 Report](/tools/a3-report/) keeps a single problem on one sheet, from the facts to the follow-up. [Operations Report](/tools/ops-report/) writes the weekly or monthly report for your manager, with one decision and three priorities.
+
+The report closes the day for the person who writes it. For the person who reads it, it should open a decision. If you do not know what the reader has to decide, start from that question, before the number.

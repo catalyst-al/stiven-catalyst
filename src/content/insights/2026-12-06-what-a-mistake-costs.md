@@ -1,0 +1,107 @@
+---
+title: What a mistake costs
+date: 2026-12-06T12:00:00Z
+category: Operations
+series: in-the-middle
+status: published
+featured: true
+summary: "The report shows a mistake as a percentage. Its cost is spread across the minutes of many people, and nobody adds it up in one place."
+teaser: The percentage tells you how many mistakes you have. It does not tell you what they cost, or where they cost most.
+description: "Why a damage rate does not show the cost, where the cost of a mistake goes, the four boxes of the cost of quality, and a card for every mistake."
+deck: "The seventh essay in the series “The manager in the middle”: what a damage rate shows and what it does not, why the same mistake costs less at the ramp than at the customer's door, the four boxes of cost, and a card that turns a mistake into minutes and places."
+# The tools this essay is about (English addresses; the German and Albanian pages follow this list).
+relatedTools:
+  - /tools/cost-of-quality/
+  - /tools/damage-control/
+checklist:
+  title: The cost of one mistake
+  fill: true
+  note: "One card for one mistake. Write estimates and mark them as estimates: an honest estimate is worth more than a figure that does not exist."
+  items:
+    - label: "Where was the mistake found?"
+      hint: "In preparation, at the ramp, on the road, at the customer. The later, the more expensive."
+    - label: "Who lost time over it, and roughly how much?"
+      hint: "The driver, the dispatcher, the Team Leader, the front desk, the other department. One estimate for each."
+    - label: "What had to be done again?"
+      hint: "A second delivery, a search, a phone call, a room cleaned again."
+    - label: "What did the customer or guest see?"
+      hint: "Nothing, a delay, an incomplete order, a complaint. This is the cost that is not written in the report."
+    - label: "What would it have cost to prevent it?"
+      hint: "A check, a clearer standard, a training. Time, not just money."
+# The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
+problems:
+  - defects
+  - red-number
+# Three moves for tomorrow's shift, shown before the text.
+firstMove:
+  - "Take the last mistake in the report and count how many people lost time over it, from discovery to close."
+  - "At the next review, ask not only how many cases there were, but where each was found: at the ramp or at the customer."
+  - "Write a time estimate for one single mistake and mark clearly that it is an estimate, not a measurement."
+---
+
+1.06%. The target was 0.8%.
+
+That is how damage looked in the April 2025 report, and I used that figure in [How we worked with damage](/insights/how-we-worked-with-damage/) too. There I asked where damage is born. Here I want to ask a different question, one that a manager in the middle often hears from above and rarely has ready: what does it cost?
+
+The report did not say. It showed a percentage and a target. The percentage was accurate, but the cost of that damage was spread across the minutes of many people, and nobody added them up in one place.
+
+## What I have and what I do not have
+
+I have the documented figures: damage at 1.06% in April 2025 and 0.97% in a June 2025 report; incomplete orders at 1.18% in April 2025, against a target of 0.8%, and 0.63% with 13 cases in a June report. I also have loading time: around 24 minutes for a period, against a target of around 20.
+
+I do not have a single cost figure. Not in euros, not in working hours. I do not know whether anyone in the operation calculated them, and I will not invent an amount to make the essay more convincing. Where I use cost numbers below, they are an illustration with round numbers, marked as such, not data from my work.
+
+So this essay has a limit that I state at the start: it is about how I would count the cost of a mistake today, not about a cost I have measured.
+
+## Where the cost goes
+
+An incomplete order is one line in the report. In the operation it is a chain of people.
+
+In [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/) I described the rule for a missing bag: the driver told the Team Leader and the trolley stayed in its zone until the problem was solved. That means one missing bag stops at least two people and one trolley. If the bag is not found at the ramp, the work carries on on the road and at the customer, where the dispatcher, a phone call and perhaps a second delivery are added.
+
+None of these minutes shows up in the percentage. The percentage counts the case once. The cost counts it every time someone stops for it.
+
+**A mistake does not cost once. It costs every time someone has to stop for it.**
+
+## The same mistake, in two places
+
+With incomplete orders there was a difference I wrote about in their essay: a missing bag, if it is found at the ramp, is still only a missing bag. At the customer's door it is an incomplete order.
+
+As I see it today, that difference is also a difference in cost. At the ramp, the mistake costs a search and a few minutes. At the customer it costs a delivery that did not go as it should, a possible complaint, and the trust of someone who does not know, and has no reason to know, what happened in the warehouse.
+
+An illustration, not data: if a missing bag found at the ramp takes ten minutes from two people, that makes twenty minutes. If the same missing bag is found at the customer and needs phone calls, a search and a second delivery, it easily becomes an hour or more, from more people, without counting what is lost with the customer. The exact numbers differ from one operation to the next. The direction usually does not: the later it is found, the more it costs.
+
+## The four boxes
+
+The cost of quality is usually split into four boxes, and that is how [Cost of Quality](/tools/cost-of-quality/) on this site splits it too.
+
+1. **Prevention:** the work that stops a mistake before it happens. A clear standard, training, the trolley rule.
+2. **Appraisal:** the work that finds the mistake. Counting the bags, checking the trolley, the ramp audit.
+3. **Internal failure:** the mistake found before the customer sees it. The bag found at the ramp, the load rearranged.
+4. **External failure:** the mistake the customer finds. The incomplete order, the damaged product, the complaint.
+
+The fourth box is the one that appears in the report. The first appears nowhere, because its success is that nothing happens. That is why an operation that only looks at its damage rate tends to see prevention as a cost and failure as bad luck.
+
+## The reading mistake
+
+Here is my limit, the thing I would do differently today. We followed damage and incomplete orders as KPIs every day, against the target. That reading asks whether we are above or below the line. It does not ask what it costs us to be above it, or what it would cost to get below it.
+
+Without that question, a manager in the middle has only two sentences to say upwards: “we are above target” and “we are working on bringing it down”. Neither helps the person who has to decide whether one more check before departure, another training for newcomers or more time for loading is worth it.
+
+There is also a cost that fits in no box. In [KPIs do not improve in Excel](/insights/kpis-do-not-improve-in-excel/) I wrote that when you treat the number as the answer, you punish the driver for a bag that was never on their trolley. That costs too: people's trust in the number, and their willingness to name a mistake when they see it.
+
+## How I would count it today
+
+I would not start with a complete cost model. I would start with a single, ordinary mistake and follow it from discovery to close.
+
+Where was it found? Who stopped for it, and for roughly how long? What had to be done again? What did the customer see? And what would it have cost to prevent it?
+
+The answers would be estimates, and I would mark them as estimates. But after ten cases, a manager in the middle has something the percentage does not give them: a language for talking upwards. Not “we are at 1.06%”, but “these mistakes take us this many hours a week, and most of that goes to the cases found late”. That is the language in which a decision gets made, and translating between the number below and the decision above is the part of the work that belongs to the manager in the middle, as I wrote in [The manager in the middle](/insights/the-manager-in-the-middle/).
+
+**The percentage tells you how many mistakes you have. The cost tells you which ones are worth preventing first.**
+
+## The cost of one mistake
+
+The card below is for a single mistake: where it was found, who lost time over it, what had to be done again, what the customer saw and what prevention would have cost. Write estimates and mark them as estimates. [Damage Control](/tools/damage-control/) keeps the cases with the stage where they were born, and [Cost of Quality](/tools/cost-of-quality/) adds the estimates up in the four boxes, so you can see how much goes to prevention and how much to failure.
+
+After a few cards, the question “what does it cost?” will no longer find you empty-handed. You will have an estimate, marked as an estimate, and a list of the mistakes worth stopping at the ramp before they reach the customer's door.
