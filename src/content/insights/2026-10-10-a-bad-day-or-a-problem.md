@@ -29,6 +29,7 @@ checklist:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - red-number
+  - leader-day
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Before you change a rule, put today's number next to the last ten days.
