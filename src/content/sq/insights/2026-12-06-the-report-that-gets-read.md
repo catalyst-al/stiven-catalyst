@@ -1,0 +1,90 @@
+---
+title: Raporti që lexohet
+date: 2026-12-06T07:00:00Z
+category: Operacione
+series: in-the-middle
+status: published
+featured: true
+summary: "Një raport lexohet kur i shkruhet dikujt që duhet të vendosë diçka. Përndryshe është një listë aktivitetesh që e mbyll ditën dhe nuk e ndryshon të nesërmen."
+teaser: Raporti nuk është prova që ke punuar. Është mënyra si një vendim arrin te njeriu që duhet ta marrë.
+description: "Raporti i menaxherit në mes: për kë shkruhet, struktura e njëjtë për çdo rast, i konfirmuari dhe i supozuari veç, dhe një kartë për raportin në një faqe."
+deck: "Eseja e dytë e serisë “Menaxheri në mes”: çfarë mbaj nga raportet ditore në miljen e fundit, pse një numër është vetëm fillimi i raportit, si ndahet ajo që është konfirmuar nga ajo që supozohet, dhe një kartë për një raport në një faqe."
+relatedTools:
+  - /tools/a3-report/
+  - /tools/ops-report/
+checklist:
+  title: Raporti në një faqe
+  fill: true
+  note: "Një kartë për një raport që dërgon lart. Nëse rreshti i pestë mbetet bosh, ndoshta ky nuk është raport, por shënim për veten."
+  items:
+    - label: "Për kë është, dhe çfarë duhet të vendosë?"
+      hint: "Një njeri, një vendim. Nëse nuk e di, raporti nuk ka ende lexues."
+    - label: "Çfarë ndodhi?"
+      hint: "Numri me kontekstin e vet: periudha, objektivi, sa raste. Jo vetëm përqindja."
+    - label: "Pse: çfarë është konfirmuar dhe çfarë supozohet?"
+      hint: "Dy rreshta të ndarë. I supozuari shkruhet si pyetje."
+    - label: "Çfarë është bërë deri tani?"
+      hint: "Veprimi, kush e bëri dhe kur. Ajo që është e hapur, po ashtu."
+    - label: "Çfarë kërkoj nga ti?"
+      hint: "Një vendim, një burim, një afat. Ose qartë: asgjë, vetëm për dijeni."
+    - label: "Çfarë kontrollojmë nesër, dhe kush?"
+      hint: "Një emër dhe një ditë. Raporti i radhës nis nga ky rresht."
+firstMove:
+  - "Para se të dërgosh raportin e radhës, shkruaj në rreshtin e parë çfarë duhet të vendosë lexuesi."
+  - "Te çdo shkak në raport, shëno nëse është i konfirmuar apo i supozuar. Të supozuarit shkruaji si pyetje."
+  - "Pyet një herë njeriun që i lexon raportet e tua cilin rresht lexon i pari, dhe cilin nuk e lexon fare."
+---
+
+Në fund të çdo turni, dikush shkruan një raport. Në fund të javës, dikush tjetër lexon disa prej tyre. Mes këtyre dy momenteve humbet shpesh gjëja më e rëndësishme: çfarë duhej të ndryshonte nesër.
+
+Te [Menaxheri në mes](/sq/insights/the-manager-in-the-middle/), eseja e parë e kësaj serie, shkrova se menaxheri në mes ka dy përkthime për të bërë: objektivin nga lart te turni, dhe rampën nga poshtë lart. Raporti është mjeti kryesor i përkthimit të dytë. Kjo ese është për të.
+
+## Çfarë kam dhe çfarë nuk kam
+
+Ajo që kam: në miljen e fundit, për operacionin shkruaja raporte ditore të strukturuara, ku çdo rast shtohej me të njëjtën strukturë si i mëparshmi. Rastet e veçanta kalonin në komunikim operacional me shkrim, me përshkrimin e incidentit dhe të shkakut. Fotot dhe pamjet e ekranit i përdornim kur duheshin për të dokumentuar situata reale, në rrugë ose në rampë. Më vonë punova me struktura më të organizuara, ku çdo rast kishte incidentin, veprimin, shkakun dhe ndjekjen e KPI-së. Këto i kam përshkruar te [KPI-të nuk përmirësohen në Excel](/sq/insights/kpis-do-not-improve-in-excel/).
+
+Ajo që nuk kam: asnjë raport që mund ta publikoj, sepse janë dokumente të brendshme. Asnjë matje se sa lexoheshin raportet e mia më lart, dhe asnjë koment të dokumentuar nga ata që i lexonin. Prandaj nuk mund të them që raportet e mia lexoheshin mirë. Mund të them vetëm çfarë mësova duke i shkruar, dhe çfarë do të ndryshoja sot.
+
+## Struktura e njëjtë
+
+Gjëja e parë që mbaj nga ato raporte është struktura e njëjtë për çdo rast.
+
+Duket si detaj burokratik. Nuk është. Kur çdo rast shkruhet me të njëjtat fusha, në të njëjtin rend, lexuesi nuk e kërkon informacionin. Di ku është. Dhe kur rastet janë njëri pas tjetrit në të njëjtën formë, modeli del vetë: i njëjti shkak, në të njëjtën pikë, për të tretën herë këtë javë.
+
+Një raport i shkruar ndryshe çdo ditë, sipas kohës dhe humorit të atij që e shkruan, mund të jetë i saktë rast pas rasti dhe prapë të mos e tregojë kurrë modelin.
+
+## Numri është vetëm rreshti i parë
+
+Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se, nëse kishe 58 vonesa, “2,8% vonesa” ishte vetëm fillimi. Duhej të kuptoje nga cilat itinerare vinin, cilat shkaqe përsëriteshin dhe cila pjesë e problemit ishte në dorën tonë.
+
+Kjo vlen edhe për raportin. Një raport që thotë vetëm “2,8%” i lë lexuesit të gjithë punën. Ai duhet ta krahasojë vetë me objektivin, të gjejë vetë periudhën, të pyesë vetë për shkakun. Dhe nëse nuk ka kohë, siç ndodh shpesh, e lexon numrin, e krahason me ngjyrën dhe kalon te raporti tjetër.
+
+Numri duhet të vijë me kontekstin e vet: cila periudhë, kundrejt cilit objektiv, sa raste ka pas përqindjes. “Porositë e paplota 0,63%, me 13 raste, në një raport të qershorit 2025” thotë më shumë se “0,63%”, sepse lexuesi e kupton menjëherë që bëhet fjalë për trembëdhjetë klientë, jo për një abstraksion.
+
+## I konfirmuari dhe i supozuari
+
+Gabimi që më duket më i rrezikshëm në një raport nuk është numri i gabuar. Është shkaku i supozuar i shkruar si i konfirmuar.
+
+“Vonesat u shkaktuan nga trafiku” mund të jetë e vërtetë. Mund të jetë edhe arsyeja që dha shoferi, ende pa u verifikuar. Në miljen e fundit kontrollonim arsyet që jepnin shoferët, dhe në disa raste kishim foto ose pamje ekrani të situatës në rrugë. Por në raport, të dyja fjalitë duken njësoj. Lexuesi lart nuk e ka mënyrën t'i dallojë, dhe merr vendimin mbi një supozim.
+
+Sot do t'i ndaja gjithmonë në dy rreshta: çfarë është konfirmuar, dhe çfarë supozohet. Të supozuarin do ta shkruaja si pyetje. Kjo nuk e bën raportin më të dobët. E bën më të besueshëm, sepse lexuesi e di ku mund të mbështetet dhe ku jo.
+
+**Një raport i mirë nuk thotë më shumë se sa di ai që e shkruan. Thotë saktë sa di, dhe çfarë mbetet ende pyetje.**
+
+## Rreshti që mungonte
+
+Ky është kufiri im, dhe e shoh vetëm tani. Raportet ditore që përshkruaj ishin të ndërtuara rreth asaj që ndodhi: incidenti, shkaku, veprimi, ndjekja. Nuk kam asnjë gjë që tregon se kishin një rresht të veçantë për atë që i kërkohej lexuesit.
+
+Rishikimi ditor i KPI-ve duhej të mbyllej me një veprim konkret: kush e merr përsipër problemin, çfarë ndryshojmë dhe çfarë kontrollojmë ditën tjetër. Përndryshe mbledhja mbetej vetëm raportim. E njëjta gjë vlen për raportin e shkruar. Nëse një problem ka nevojë për një vendim që nuk më takon mua, ai vendim duhet të jetë rreshti më i dukshëm i raportit, jo një fjali e fundit që lexuesi mund ta mos e arrijë kurrë.
+
+Një raport pa këtë rresht mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë.
+
+## Kur raporti është i gjeneruar
+
+Te [Raporti që e shkroi një makinë](/sq/insights/the-report-a-machine-wrote/) shkrova për raportet që prodhon sistemi ose një mjet AI, dhe pse përgjegjësia për përmbajtjen mbetet te njeriu. Ajo ese është për saktësinë. Kjo është për lexuesin. Të dyja pyetjet duhen bërë: a është e vërtetë ajo që shkruhet, dhe a ia thotë dikujt atë që i duhet për të vendosur.
+
+## Raporti në një faqe
+
+Karta më poshtë është për çdo raport që dërgon lart. Gjashtë rreshta: për kë është dhe çfarë duhet të vendosë, çfarë ndodhi me kontekstin e vet, çfarë është konfirmuar dhe çfarë supozohet, çfarë është bërë, çfarë kërkon prej tij, dhe çfarë kontrollohet nesër. [Raporti A3](/sq/tools/a3-report/) e mban një problem të vetëm në një fletë, nga faktet te ndjekja. [Raporti i operacioneve](/sq/tools/ops-report/) e shkruan raportin e javës ose të muajit për menaxherin tënd, me një vendim dhe tri prioritete.
+
+Raporti e mbyll ditën për atë që e shkruan. Për atë që e lexon, duhet ta hapë një vendim. Nëse nuk e di çfarë duhet të vendosë lexuesi, nis nga kjo pyetje, para numrit.
