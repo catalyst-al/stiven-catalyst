@@ -29,6 +29,7 @@ checklist:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - mistake
+  - team-trust
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Understand the facts before the conversation, and have it in private.

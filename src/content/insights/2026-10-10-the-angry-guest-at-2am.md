@@ -31,6 +31,8 @@ checklist:
 problems:
   - escalation
   - handover
+  - complaint
+  - night-shift
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Listen without interrupting, then say clearly what you can do at this hour.
