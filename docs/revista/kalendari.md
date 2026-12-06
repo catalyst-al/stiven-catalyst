@@ -2,6 +2,22 @@
 
 Miratuar nga autori më 4 tetor 2026. Çdo numër del në ditën e parë të muajit të vet, me datën e atij muaji.
 
+## Ndryshim, 6 dhjetor 2026: katër numra në dhjetor
+
+Me kërkesë të autorit u shkruan katër numra njëherësh (dy të menduar për nëntorin, dy për dhjetorin). Meqë faqja e daton
+çdo numër me muajin kur del online, të katër mbajnë datën Dhjetor 2026. Rubrika "Si e shoh nga terreni" në to është e
+ndërtuar nga fragmente fjalë për fjalë të eseve të autorit (të shkurtuara, jo të rishkruara), sepse nuk kishte përgjigje
+të reja për pyetjet. Tabelat e fakteve: `numri-03.md` deri `numri-06.md`.
+
+| Nr. | Tema | Blloku | Mjeti |
+|---|---|---|---|
+| 3 | Turni që nuk e sheh askush | Njerëzit | Shift Pulse |
+| 4 | Njerëzit që ikin | Njerëzit | Matrica e aftësive |
+| 5 | Problemet që kthehen | KPI | Pareto 80/20 |
+| 6 | Kur vjen sistemi i ri | AI | Standard Work |
+
+Temat e planifikuara më poshtë për Nr. 3–5 u përdorën këtu; numri i radhës është Nr. 7 (janar 2027), me temë të re.
+
 ## Rregullat që vlejnë për çdo numër
 
 - Vetëm fakte që autori i mbështet me përvojën e vet reale. Asnjë histori ose rezultat i shpikur.
