@@ -17,6 +17,7 @@ relatedTools:
 problems:
   - handover
   - peak
+  - leader-day
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Before the briefing, choose two or three priorities and say each one as something the team can see during the work.

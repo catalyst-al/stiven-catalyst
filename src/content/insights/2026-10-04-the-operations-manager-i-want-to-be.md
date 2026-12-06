@@ -15,6 +15,8 @@ relatedTools:
 problems:
   - new-role
   - standards
+  - leader-day
+  - needs-you
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Start tomorrow with four questions: what deviated, what is still open, where is the risk, where am I needed."

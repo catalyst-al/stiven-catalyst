@@ -118,5 +118,65 @@
       "sq": "Skanimi, plani ose tabela është e sigurt, dhe ajo që sheh në turn nuk përputhet. Kujt i beson, dhe kush përgjigjet?"
     },
     "tools": ["/tools/kpi-diagnostic/", "/tools/shift-pulse/", "/tools/shift-handover/"]
+  },
+  {
+    "id": "complaint",
+    "name": { "en": "A complaint, an angry customer", "de": "Eine Beschwerde, ein verärgerter Kunde", "sq": "Një ankesë, një klient i zemëruar" },
+    "line": {
+      "en": "The guest or the customer is at the desk, upset, and the answer you give in the next five minutes is not the end of the case.",
+      "de": "Der Gast oder der Kunde steht verärgert vor Ihnen, und die Antwort in den nächsten fünf Minuten ist nicht das Ende des Falls.",
+      "sq": "Mysafiri ose klienti është para teje, i mërzitur, dhe përgjigjja që jep në pesë minutat e ardhshme nuk e mbyll rastin."
+    },
+    "tools": ["/tools/guest-complaints/", "/tools/cx-control-tower/", "/tools/eight-d/"]
+  },
+  {
+    "id": "team-trust",
+    "name": { "en": "The team does not trust you yet", "de": "Das Team vertraut Ihnen noch nicht", "sq": "Ekipi ende nuk të beson" },
+    "line": {
+      "en": "New to the team, promoted over former colleagues, or after a hard decision: the standard is clear, the people are not with you yet.",
+      "de": "Neu im Team, befördert über frühere Kollegen oder nach einer harten Entscheidung: Der Standard ist klar, die Menschen sind noch nicht bei Ihnen.",
+      "sq": "I ri në ekip, i ngritur mbi ish-kolegët, ose pas një vendimi të vështirë: standardi është i qartë, njerëzit ende nuk janë me ty."
+    },
+    "tools": ["/tools/skills-matrix/", "/tools/shift-pulse/"]
+  },
+  {
+    "id": "floor-order",
+    "name": { "en": "Order and safety on the floor", "de": "Ordnung und Sicherheit vor Ort", "sq": "Rregulli dhe siguria në terren" },
+    "line": {
+      "en": "The workplace looks fine on audit day; on a hard day the walkways close, things have no place and the risk grows quietly.",
+      "de": "Am Audit-Tag sieht der Arbeitsplatz gut aus; an einem harten Tag gehen die Wege zu, nichts hat seinen Platz und das Risiko wächst leise.",
+      "sq": "Ditën e auditimit vendi i punës duket mirë; në një ditë të vështirë rrugët mbyllen, gjërat s'kanë vend dhe rreziku rritet në heshtje."
+    },
+    "tools": ["/tools/five-s-audit/", "/tools/gemba-walk/", "/tools/safety-cross/", "/tools/risk-assessment/"]
+  },
+  {
+    "id": "leader-day",
+    "name": { "en": "Your day runs you", "de": "Ihr Tag führt Sie", "sq": "Dita të drejton ty" },
+    "line": {
+      "en": "From the first call to the last fire, the day is gone and nothing you planned got done. Where does a leader's time go?",
+      "de": "Vom ersten Anruf bis zum letzten Feuer ist der Tag vorbei, und nichts Geplantes ist erledigt. Wohin geht die Zeit einer Führungskraft?",
+      "sq": "Nga telefonata e parë te zjarri i fundit, dita iku dhe asgjë nga ç'kishe planifikuar nuk u bë. Ku shkon koha e një drejtuesi?"
+    },
+    "tools": ["/tools/leader-standard-work/", "/tools/daily-board/", "/tools/action-tracker/"]
+  },
+  {
+    "id": "night-shift",
+    "name": { "en": "Alone on the night shift", "de": "Allein in der Nachtschicht", "sq": "Vetëm në turnin e natës" },
+    "line": {
+      "en": "No manager on site, the system can fail, the guest is at the desk: you decide, and the morning reads what you left behind.",
+      "de": "Keine Führungskraft vor Ort, das System kann ausfallen, der Gast steht am Empfang: Sie entscheiden, und der Morgen liest, was Sie hinterlassen.",
+      "sq": "Asnjë menaxher në vend, sistemi mund të bjerë, mysafiri është në recepsion: vendos ti, dhe mëngjesi lexon atë që le pas."
+    },
+    "tools": ["/tools/night-audit/", "/tools/room-status/", "/tools/shift-handover/"]
+  },
+  {
+    "id": "needs-you",
+    "name": { "en": "Nothing works without you", "de": "Ohne Sie läuft nichts", "sq": "Pa ty nuk ecën asgjë" },
+    "line": {
+      "en": "Every question comes to you, the result drops on your day off, and the improvement lasts only while you watch.",
+      "de": "Jede Frage landet bei Ihnen, an Ihrem freien Tag sinkt das Ergebnis, und die Verbesserung hält nur, solange Sie hinsehen.",
+      "sq": "Çdo pyetje vjen te ti, rezultati bie ditën që je i lirë, dhe përmirësimi zgjat vetëm sa kohë që ti shikon."
+    },
+    "tools": ["/tools/standard-work/", "/tools/skills-matrix/", "/tools/leader-standard-work/"]
   }
 ]
