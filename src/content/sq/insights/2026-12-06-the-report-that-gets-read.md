@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Një raport lexohet kur i shkruhet dikujt që duhet të vendosë diçka. Përndryshe është një listë aktivitetesh që e mbyll ditën dhe nuk e ndryshon të nesërmen."
 teaser: Raporti nuk është prova që ke punuar. Është mënyra si një vendim arrin te njeriu që duhet ta marrë.
-description: "Raporti i menaxherit në mes: për kë shkruhet, struktura e njëjtë për çdo rast, i konfirmuari dhe i supozuari të ndarë, dhe një kartë për një raport në një faqe."
+description: "Raporti i menaxherit në mes: për kë shkruhet, struktura e njëjtë për çdo rast, i konfirmuari dhe i supozuari veç, dhe një kartë për raportin në një faqe."
 deck: "Eseja e dytë e serisë “Menaxheri në mes”: çfarë mbaj nga raportet ditore në miljen e fundit, pse një numër është vetëm fillimi i raportit, si ndahet ajo që është konfirmuar nga ajo që supozohet, dhe një kartë për një raport në një faqe."
 relatedTools:
   - /tools/a3-report/

@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Ritrajnimi e ndreq një njeri, një herë. Një rregull i ndërtuar mirë e ndal gabimin për këdo që vjen pas, edhe në ditën më të keqe."
 teaser: Pyetja nuk është vetëm kush gaboi. Është pse procesi e la gabimin të kalonte.
-description: "Pse ritrajnimi nuk mjafton, si e ndalte gabimin rregulli i karrocës, rekomandimet që mbetën në letër, katër nivele mbrojtjeje dhe një kartë për gabimin që përsëritet."
+description: "Pse ritrajnimi nuk mjafton, si e ndalte gabimin rregulli i karrocës, rekomandimet që mbetën në letër, katër nivele mbrojtjeje dhe një kartë."
 deck: "Eseja e gjashtë e serisë “Menaxheri në mes”: pse ritrajnimi nuk mjafton kur gabimi përsëritet, çfarë bënte rregulli i karrocës, katër nivele për ta ndalur një gabim, dhe një kartë për gabimin që kthehet."
 relatedTools:
   - /tools/poka-yoke/

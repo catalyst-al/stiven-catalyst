@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Nachschulung korrigiert einen Menschen, einmal. Eine gut gebaute Regel hält den Fehler für alle auf, die danach kommen, auch am schlechtesten Tag."
 teaser: Die Frage ist nicht nur, wer den Fehler gemacht hat. Sondern warum der Prozess ihn durchgelassen hat.
-description: "Warum Nachschulung nicht reicht, wie die Trolley-Regel einen Fehler stoppte, Empfehlungen, die auf dem Papier blieben, vier Abwehrstufen und eine Karte."
+description: "Warum Nachschulung nicht reicht, wie die Trolley-Regel einen Fehler stoppte, Empfehlungen auf dem Papier, vier Abwehrstufen und eine Karte."
 deck: "Der sechste Essay der Reihe „Führen aus der Mitte“: warum Nachschulung nicht reicht, wenn sich ein Fehler wiederholt, was die Trolley-Regel leistete, vier Stufen, um einen Fehler aufzuhalten, und eine Karte für den Fehler, der zurückkommt."
 relatedTools:
   - /tools/poka-yoke/

@@ -63,7 +63,7 @@ Both are raw material for improvement. But only one of them already has a propos
 
 The clearest case I have is not someone else's idea. It is mine.
 
-In last mile I recommended pre-scanning, scanners near the ramp and a final completeness check. They were recommendations, not measures that were put in place. I have no record of what happened to them afterwards, who assessed them or why they were not put in place. That is my limit: I proposed them, but I did not follow them up until they got a written answer.
+In last mile I recommended pre-scanning, scanners near the ramp and a final completeness check. They were recommendations, not measures that were put in place. I have no record of what happened to them afterwards, who assessed them or why they were not put in place. That is the limit of this case: my proposal left no written trace of what happened after it. Today I would ask for every proposal, mine included, to get a written answer.
 
 The second case is [Front Desk Control](/insights/the-tools-you-build-yourself/). It was born from a gap I saw at work: the instructions were scattered and you could not find them when you needed them. The idea became a tool, but a tool for me. It has no official approval, and nobody else keeps it up to date.
 

@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Retraining fixes one person, once. A well-built rule stops the mistake for everyone who comes after, even on the worst day."
 teaser: The question is not only who made the mistake. It is why the process let it through.
-description: "Why retraining is not enough, how the trolley rule stopped a mistake, the recommendations that stayed on paper, four levels of defence and a card for a repeat mistake."
+description: "Why retraining is not enough, how the trolley rule stopped a mistake, recommendations that stayed on paper, four levels of defence and a card."
 deck: "The sixth essay in the series “The manager in the middle”: why retraining is not enough when a mistake repeats, what the trolley rule did, four levels for stopping a mistake, and a card for the mistake that comes back."
 # The tools this essay is about (English addresses; the German and Albanian pages follow this list).
 relatedTools:

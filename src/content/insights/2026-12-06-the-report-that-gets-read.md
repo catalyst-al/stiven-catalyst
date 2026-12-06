@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "A report gets read when it is written for someone who has to decide something. Otherwise it is a list of activities that closes the day and does not change the next one."
 teaser: A report is not proof that you worked. It is how a decision reaches the person who has to take it.
-description: "The report of the manager in the middle: who it is for, the same structure for every case, confirmed and assumed kept apart, and a card for a one-page report."
+description: "The report of the manager in the middle: who it is for, the same structure for every case, confirmed and assumed apart, and a card for a one-page report."
 deck: "The second essay in the series “The manager in the middle”: what I keep from the daily reports in last mile, why a number is only the start of a report, how to keep what is confirmed apart from what is assumed, and a card for a report on one page."
 # The tools this essay is about (English addresses; the German and Albanian pages follow this list).
 relatedTools:

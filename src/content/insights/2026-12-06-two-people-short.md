@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "When people are missing, the first question is how many we have. The question that saves the shift is another one: who can do what, and what is never postponed."
 teaser: Capacity is not the number on the list. It is the number of people who do the work to standard.
-description: "Why the number on the list is not capacity, the reserve that was already taken in August 2025, who can do what, what is never postponed, and a card for a short shift."
+description: "Why the number on the list is not capacity, the reserve already taken in August 2025, who can do what, what is never postponed, and a card."
 deck: "The fifth essay in the series “The manager in the middle”: why the number on the list is not capacity, the reserve that exists only on paper, knowledge that lives in one person, and a card for the shift when people are missing."
 # The tools this essay is about (English addresses; the German and Albanian pages follow this list).
 relatedTools:

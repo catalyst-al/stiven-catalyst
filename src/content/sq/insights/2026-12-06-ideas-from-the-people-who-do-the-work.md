@@ -57,7 +57,7 @@ Të dyja janë lëndë e parë për përmirësimin. Por vetëm njëra prej tyre 
 
 Rasti më i qartë që kam nuk është ideja e dikujt tjetër. Është e imja.
 
-Në miljen e fundit rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final të plotësisë. Ishin rekomandime, jo masa të zbatuara. Nuk kam asnjë shënim se çfarë u bë me to më pas, kush i vlerësoi dhe pse nuk u zbatuan. Ky është kufiri im: unë i propozova, por nuk ndoqa që të merrnin një përgjigje të shkruar.
+Në miljen e fundit rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final të plotësisë. Ishin rekomandime, jo masa të zbatuara. Nuk kam asnjë shënim se çfarë u bë me to më pas, kush i vlerësoi dhe pse nuk u zbatuan. Ky është kufiri i rastit: propozimi im nuk la asnjë gjurmë të shkruar të asaj që ndodhi pas tij. Sot do të kërkoja që çdo propozim, edhe i imi, të merrte një përgjigje me shkrim.
 
 Rasti i dytë është [Front Desk Control](/sq/insights/the-tools-you-build-yourself/). Lindi nga një boshllëk që e pashë në punë: udhëzimet ishin të shpërndara dhe nuk i gjeje kur të duheshin. Ideja u bë mjet, por mjet për mua. Nuk ka miratim zyrtar dhe askush tjetër nuk e mban të përditësuar.
 

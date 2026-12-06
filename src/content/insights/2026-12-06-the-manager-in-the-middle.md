@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "The target comes down as a number; the ramp talks to the manager in trolleys and bags. The manager in the middle has to translate both, in both directions."
 teaser: The manager in the middle is not a postman. If you only pass the number down and the explanation up, you have translated nothing.
-description: "The two translations of the manager in the middle: the target down to the shift, the ramp up to management; why pressure is not passed on as it is, and a card."
+description: "The two translations of the manager in the middle: the target down to the shift, the ramp up to management; why pressure is not passed on as it is; a card."
 deck: "The first essay in the series “The manager in the middle”: the two translations that belong to the manager between the target and the shift, why pressure is not passed down as it arrives, what I have and do not have from 2025, and a card that turns one target into work for the shift."
 # The tools this essay is about (English addresses; the German and Albanian pages follow this list).
 relatedTools:

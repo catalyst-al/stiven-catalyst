@@ -57,7 +57,7 @@ Beides ist Rohstoff für Verbesserung. Aber nur eines davon enthält schon einen
 
 Der klarste Fall, den ich habe, ist nicht die Idee eines anderen. Es ist meine.
 
-In der Last Mile habe ich den Pre-Scan, Scanner an der Rampe und eine abschließende Vollständigkeitskontrolle empfohlen. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich habe keine Aufzeichnung darüber, was danach mit ihnen geschah, wer sie bewertet hat oder warum sie nicht umgesetzt wurden. Das ist meine Grenze: Ich habe sie vorgeschlagen, aber nicht nachgehalten, bis sie eine schriftliche Antwort bekamen.
+In der Last Mile habe ich den Pre-Scan, Scanner an der Rampe und eine abschließende Vollständigkeitskontrolle empfohlen. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich habe keine Aufzeichnung darüber, was danach mit ihnen geschah, wer sie bewertet hat oder warum sie nicht umgesetzt wurden. Das ist die Grenze dieses Falls: Mein Vorschlag hat keine schriftliche Spur dessen hinterlassen, was danach geschah. Heute würde ich verlangen, dass jeder Vorschlag, auch meiner, eine schriftliche Antwort bekommt.
 
 Der zweite Fall ist [Front Desk Control](/de/insights/the-tools-you-build-yourself/). Es entstand aus einer Lücke, die ich bei der Arbeit sah: Die Anleitungen waren verstreut, und man fand sie nicht, wenn man sie brauchte. Die Idee wurde zum Werkzeug, aber zu einem Werkzeug für mich. Es hat keine offizielle Freigabe, und niemand sonst hält es aktuell.
 

@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Wenn Leute fehlen, lautet die erste Frage, wie viele wir haben. Die Frage, die die Schicht rettet, ist eine andere: Wer kann was, und was wird nie verschoben?"
 teaser: Kapazität ist nicht die Zahl auf der Liste. Sie ist die Zahl der Menschen, die die Arbeit nach Standard machen.
-description: "Warum die Zahl auf der Liste keine Kapazität ist, die Reserve, die im August 2025 schon vergeben war, wer was kann, was nie verschoben wird, und eine Karte."
+description: "Warum die Zahl auf der Liste keine Kapazität ist, die schon vergebene Reserve im August 2025, wer was kann, was nie verschoben wird, und eine Karte."
 deck: "Der fünfte Essay der Reihe „Führen aus der Mitte“: warum die Zahl auf der Liste keine Kapazität ist, die Reserve, die nur auf dem Papier existiert, Wissen, das in einer Person lebt, und eine Karte für die Schicht, in der Leute fehlen."
 relatedTools:
   - /tools/skills-matrix/

@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Kur mungojnë njerëz, pyetja e parë është sa veta kemi. Pyetja që e shpëton turnin është tjetër: kush di të bëjë çfarë, dhe çfarë nuk shtyhet kurrë."
 teaser: Kapaciteti nuk është numri në listë. Është numri i njerëzve që e bëjnë punën sipas standardit.
-description: "Pse numri në listë nuk është kapacitet, rezerva që ishte zënë në gusht 2025, kush di të bëjë çfarë, çfarë nuk shtyhet kurrë, dhe një kartë për turnin me mungesa."
+description: "Pse numri në listë nuk është kapacitet, rezerva e zënë e gushtit 2025, kush di të bëjë çfarë, çfarë nuk shtyhet kurrë, dhe një kartë për turnin me mungesa."
 deck: "Eseja e pestë e serisë “Menaxheri në mes”: pse numri në listë nuk është kapacitet, rezerva që ekziston vetëm në letër, dija që jeton te një person, dhe një kartë për turnin kur mungojnë njerëz."
 relatedTools:
   - /tools/skills-matrix/
