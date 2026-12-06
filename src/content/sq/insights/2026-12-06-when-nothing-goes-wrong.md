@@ -7,7 +7,7 @@ status: published
 featured: true
 summary: "Dita pa probleme nuk është ditë pushimi për menaxherin. Është dita e vetme kur mund ta ndërtojë atë që do ta mbajë ditën e vështirë."
 teaser: Dita e qetë është dita kur ndërtohet ajo që mban ditën e rëndë.
-description: "Çfarë bën menaxheri kur turni ecën mirë: rutina e vet si standard, pse dita e mirë është e dhënë, tri pyetje për të dhe një kartë për rutinën e menaxherit."
+description: "Çfarë bën menaxheri kur turni ecën mirë: kontrollet ditore, nata e qetë në hotel, rutina si standard, tri pyetje për ditën e mirë dhe një kartë."
 deck: "Eseja e katërt e serisë “Menaxheri në mes”: pse dita pa probleme është dita kur ndërtohet operacioni, rutina e menaxherit si standard i shkruar, tri pyetje për ditën që shkoi mirë, kufiri i një rutine që bëhet teatër, dhe një kartë për javën e menaxherit."
 relatedTools:
   - /tools/leader-standard-work/
@@ -53,7 +53,7 @@ Te [Kur përmirësimi shuhet](/sq/insights/when-improvement-fades/) shkrova se n
 
 Ndërtohet në ditën e qetë. Dhe pikërisht dita e qetë është ajo që shpenzohet më lehtë për diçka tjetër.
 
-Kështu e shoh edhe punën time të vitit 2025. Analiza e treguesve, dobësitë e procesit dhe standardet operative janë punë që bëhen më mirë kur operacioni nuk është nën presion. Nuk do të them që e kam mbrojtur gjithmonë këtë kohë. Them vetëm që ishte aty puna që kishte nevojë për të.
+Kështu e shoh edhe punën time të vitit 2025. Analiza e treguesve, dobësitë e procesit dhe standardet operative janë punë që bëhen më mirë kur operacioni nuk është nën presion.
 
 **Dita pa probleme nuk është shpërblim për ditët e rënda. Është dita e vetme kur mund të përgatitesh për to.**
 
@@ -72,8 +72,6 @@ Në operacione flasim shumë për standardin e punës së ekipit: si ngarkohet k
 Por edhe menaxheri ka një punë që përsëritet. Disa gjëra duhet t'i kontrollojë çdo ditë, disa çdo javë. Nëse ato nuk kanë orë dhe vend të caktuar, kryhen vetëm kur ka kohë. Dhe kohë ka vetëm në ditët e qeta, pikërisht ato që shpenzohen për gjëra të tjera.
 
 Sot do ta shkruaja rutinën time siç do të shkruaja një standard për ekipin: çfarë kontrolloj, kur, dhe çfarë bëj nëse gjej një devijim. Jo një listë e gjatë. Tri a katër gjëra në ditë, tri a katër në javë. [Leader Standard Work](/sq/tools/leader-standard-work/) është ndërtuar për këtë, dhe e mban rutinën të dukshme edhe për ata që punojnë me ty.
-
-Ka edhe një arsye më praktike. Nëse rutina e menaxherit është e shkruar, dikush tjetër mund ta kryejë ditën kur menaxheri nuk është aty. Nëse është vetëm në kokën e tij, operacioni varet prej tij edhe në ditën më të qetë.
 
 ## Shko te standardi që funksionon
 
@@ -97,7 +95,7 @@ Te [Një ditë e keqe apo një problem?](/sq/insights/a-bad-day-or-a-problem/) s
 
 Ka një rrezik që e shoh qartë në gjithë këtë. Një rutinë e shkruar mund të bëhet listë për t'u shënuar. Menaxheri kalon në të njëjtën orë, shikon të njëjtat gjëra, shënon “në rregull” dhe nuk sheh më asgjë. Rutina mbetet, vëmendja ikën.
 
-Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse nuk kisha një të shkruar. Kontrollet e mia ditore kishin listën e tyre, por jo orën dhe jo rreshtin për atë që hiqet. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, provohet nga si funksionon vendi i punës kur dita është e vështirë.
+Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse nuk kisha një të shkruar. Ajo që kontrolloja çdo ditë nuk ishte e shkruar si rutinë, me orë dhe me një rresht për atë që hiqet. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, provohet nga si funksionon vendi i punës kur dita është e vështirë.
 
 Prandaj sot do të shtoja një rresht te rutina: çfarë hoqa këtë javë. Një rutinë që vetëm rritet nuk është më punë. Dhe ka një kufi të dytë: dita e qetë mund të jetë e qetë vetëm në sipërfaqe. Disa probleme duken vetëm më vonë. Rutina nuk i zbulon të gjitha. I jep vetëm një shans më shumë.
 
