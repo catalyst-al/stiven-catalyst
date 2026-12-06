@@ -20,7 +20,7 @@ me shifrat e verifikuara të numrave 40 dhe 56 të Management Review dhe me graf
   protokolli).
 - **Faqet.** Kopertina, editoriali (me tri shtresat dhe kontratën e leximit), përmbajtja (kapitujt me faqet e tyre në tri
   kolona), kapitujt, mjeti i vëllimit, eseja e mbylljes, metoda, burimet, kopertina e pasme. Vëllimi 1 ka 18 faqe, Vëllimi
-  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
+  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
   ruhet si fotografi.
 - **Shifrat.** Vijnë nga Nr. 40 (gemba: Teresko 2004, fjalori i LEI, Womack 2011, Mann 2005 dhe 2014, Tucker & Singer
   2015, Sexton et al. 2014) dhe Nr. 56 (VSM: Rother & Shook 1999, fjalori i LEI, Martin & Osterling 2014, Martin 2009,
@@ -641,6 +641,89 @@ për faqen në tri gjuhët (`lib/treatise/volumes/13.js`). Blloku: Operacioni. 3
 | 128 → 99 → 96; 36,4 / 28,3 / 26,2 / 9,1%; ~46% ndërkufitare; ~150.000 faqe | `lumineau-henderson-2012`, DOI 10.1016/j.jom.2012.03.005 | Abstrakti dhe versioni i punës (MPRA 38510), lexuar |
 | 149 studime, 33.051 marrëdhënie; moderatorët | `cao-lumineau-2015`, DOI 10.1016/j.jom.2014.09.009 | Abstrakti përputhet |
 | 61 rishitës | Sfondi i autorit | Kontekst, jo mostër |
+
+## Vëllimi 14: Borxhi i natës, pse operacionet e lodhura duken normale derisa dështojnë (6 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/14.js`),
+sipas planit të vëllimeve të mëparshme. Blloku: Operacioni. 32 faqe, gjashtë kapituj në tri shtresat, katër grafikë me
+burim.
+
+### Vendimet
+
+- **Tema.** Lodhja dhe turni i natës. Vëllimet 1–13 nuk e trajtojnë; Management Review nr. 45 dhe nr. 89 e kanë
+  prekur, dhe burimet e tyre të kontrolluara u ripërdorën.
+- **Shifra e kopertinës: 17 orë.** 17 orë zgjuar japin performancë si me 0,05% alkool në gjak (Dawson & Reid 1997, sipas
+  citimit të Tefft 2016). Teksti thotë "sipas citimit", sepse letra e Nature nuk u lexua e plotë.
+- **Grafikët.** (1) Rreziku relativ sipas turnit (mëngjes 1,00, pasdite 1,18, natë 1,30) dhe sipas natës së radhës
+  (1,00 / 1,06 / 1,17 / 1,36), nga Folkard & Tucker / Folkard et al. 2005. (2) Barger et al. 2006: muaj me gabime
+  mjekësore të rëndësishme të raportuara 3,8% → 9,8% → 16% sipas numrit të turneve të zgjatura në muaj. (3) Tefft 2016: rreziku relativ i
+  aksidentit sipas orëve të gjumit në 24 orët e fundit (1 / 1,3 / 1,9 / 4,3 / 11,5).
+- **Kufijtë e pohimeve.** Asnjë prag nga Dawson & McCulloch (2005) që abstrakti nuk e jep; Van Dongen et al. (2003)
+  raportohet me 48 të rritur dhe 14 ditë, siç e thotë abstrakti; Cochrane 2023 me 11 studime.
+- **Burimet.** Të reja: `fatigue-van-dongen-2003`, `fatigue-dawson-mcculloch-2005`, `fatigue-lim-dinges-2010`,
+  `fatigue-gander-2011`, të katra me `via` (abstrakti). Të tjerat ekzistonin.
+- **Lidhjet me faqen.** Esetë: what-a-night-auditor-learns, a-bad-day-or-a-problem, high-volume-days,
+  what-last-mile-taught-me, ten-minutes-before-the-shift, leading-people-without-losing-the-person. Mjeti: Shift
+  Capacity (`/tools/shift-capacity/`), për Kartën e gatishmërisë për natën.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| 17 orë zgjuar ≈ 0,05% alkool; 24 orë ≈ 0,10% | `fatigue-dawson-reid-1997`, përmes `fatigue-tefft-2016` | Citim dytësor, i shënuar |
+| 39 veta, privim gjumi kundrejt alkoolit | `fatigue-williamson-2000` | Ekzistues (MR nr. 45) |
+| 48 të rritur, 14 ditë, 4 ose 6 orë gjumë | `fatigue-van-dongen-2003`, DOI 10.1093/sleep/26.2.117 | Abstrakti përputhet |
+| 1,00 / 1,18 / 1,30; 1,00 / 1,06 / 1,17 / 1,36 | `nightwork-folkard-2005` | Ekzistues |
+| Gabime 3,8 / 9,8 / 16% sipas turneve të zgjatura | `fatigue-barger-2006` | Ekzistues |
+| Gabime serioze në terapi intensive; dëmtime vëmendjeje | `fatigue-landrigan-2004`, `fatigue-lockley-2004` | Ekzistues |
+| 70 artikuj; efekti më i madh te vëmendja e thjeshtë | `fatigue-lim-dinges-2010`, DOI 10.1037/a0018883 | Abstrakti përputhet |
+| 7.234 shoferë; 1 / 1,3 / 1,9 / 4,3 / 11,5 | `fatigue-tefft-2016` | Ekzistues |
+| 11 studime | `nightwork-cochrane-2023` | Ekzistues |
+| Sistemi i menaxhimit të rrezikut nga lodhja | `fatigue-dawson-mcculloch-2005`, `fatigue-gander-2011` | Abstrakti (PubMed) |
+| Udhëzimi HSG256; Direktiva 2003/88/KE; Eurofound 2024 | `nightwork-hse-hsg256`, `nightwork-wtd-2003`, `nightwork-ewcs-2024` | Ekzistues |
+
+## Vëllimi 15: Dera rrotulluese, pse operacionet i humbasin njerëzit para se puna të mësojë prej tyre (6 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/15.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, tre grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Largimet dhe mbajtja e njerëzve në operacione. MR nr. 14 (largimet) dhe nr. 24 (hyrja në punë) kishin
+  burime të kontrolluara: `mitchell-2001`, `bauer-2007`, `klinghoffer-2019`, `gallup-turnover-2024`, `bls-nlsy79-2025`.
+- **Shifra e kopertinës: 42%.** Nga 717 të larguar vullnetarisht (Gallup), 42% thanë se drejtuesi ose organizata
+  mund ta kishte parandaluar largimin.
+- **Grafikët.** (1) Piloti i shoqëruesve në Microsoft (Klinghoffer et al. 2019): 56 / 73 / 86 / 97%. (2) BLS NLSY79:
+  pjesa e punëve të mbaruara brenda 1 dhe 5 vjetësh sipas moshës (18–24: 61 → 87; 25–34: 41,7 → 74,0; 45–54:
+  21,4 → 55,9). (3) Hancock et al. 2013: korrelacionet negative mes largimeve dhe performancës (−0,03 deri −0,12).
+- **Kufijtë e pohimeve.** Lee & Mitchell (1994): katër rrugë vendimi, pa pohime për përqindjet e tyre. Shaw et al.
+  (2005): lidhja jolineare, pa detaje mostre që abstrakti nuk i jep. Ton & Huckman (2008): vetëm punë me detyra të
+  njohura të përsëritura, në dyqanet e një rrjeti. Skena e dy stacioneve dhe rishikimi mujor janë hipotetike dhe e
+  thonë.
+- **Burimet.** Të reja, secili me `via` (abstrakti): `turnover-lee-mitchell-1994`, `turnover-shaw-2005`,
+  `turnover-allen-2006`, `turnover-ton-huckman-2008`, `turnover-allen-2010`, `turnover-hancock-2013`,
+  `turnover-heavey-2013`, `turnover-hom-2017`. DOI-të u kontrolluan në OpenAlex/Crossref (autorë, revista, vëllim, faqe).
+- **Lidhjet me faqen.** Esetë: the-first-30-days, watch-how-i-do-it-is-not-training, teams-with-many-languages,
+  high-volume-days, a-good-sop-is-not-a-document, the-operations-manager-i-want-to-be. Mjeti: Skills Matrix
+  (`/tools/skills-matrix/`), për Kartën e rrezikut të largimit.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| Katër rrugë vendimi (modeli i shpalosjes) | `turnover-lee-mitchell-1994`, DOI 10.2307/258835 | Abstrakti përputhet |
+| Lidhja me punën: lidhjet, përshtatja, sakrifica | `mitchell-2001` | Ekzistues (MR nr. 14) |
+| Lidhje jolineare largime–performancë | `turnover-shaw-2005`, DOI 10.5465/amj.2005.15993112 | Abstrakti përputhet |
+| Taktikat e socializimit, lidhja me punën, largimi | `turnover-allen-2006`, DOI 10.1177/0149206305280103 | Abstrakti përputhet |
+| 70 mostra; qartësia e rolit, vetëbesimi, pranimi social | `bauer-2007` | Ekzistues (MR nr. 24) |
+| 48 muaj; asnjë efekt negativ me përputhje të lartë procesi | `turnover-ton-huckman-2008`, DOI 10.1287/orsc.1070.0294 | Abstrakti përputhet |
+| Tri aftësi; keqkuptime → prova | `turnover-allen-2010`, DOI 10.5465/amp.24.2.48 | Abstrakti përputhet |
+| Korrelacione −0,03 deri −0,12 | `turnover-hancock-2013`, DOI 10.1177/0149206311424943 | Abstrakti përputhet |
+| 694 madhësi efekti, 82 studime, gjashtë kategori | `turnover-heavey-2013`, DOI 10.1037/a0032380 | Abstrakti përputhet |
+| Njëqind vjet kërkim | `turnover-hom-2017`, DOI 10.1037/apl0000103 | Abstrakti përputhet |
+| 56 / 73 / 86 / 97% | `klinghoffer-2019` | Ekzistues (MR nr. 24) |
+| 717 të larguar; 42%; 45% | `gallup-turnover-2024` | Ekzistues (MR nr. 14) |
+| Punët e mbaruara brenda 1 dhe 5 vjetësh sipas moshës | `bls-nlsy79-2025` | Ekzistues |
 
 ## Si shtohet një vëllim
 

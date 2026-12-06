@@ -209,7 +209,9 @@ test('the list of all volumes, Publications and the home page show the treatise 
     const publications = built(`${prefix}publications.html`);
     assert.ok(publications.includes(`/${prefix}magazine/${treatise.latest.slug}.html`), `${lang}: newest volume`);
     assert.ok(publications.includes(`/${prefix}magazine/operational-treatise.html`), `${lang}: all volumes`);
-    for (const volume of treatise.volumes.slice(0, -1)) assert.ok(!publications.includes(`/${prefix}magazine/${volume.slug}.html`), `${lang}: ${volume.slug} only on the list`);
+    // Publications shows the newest volume of each month (src/_data/publications.js); the others are only on the list.
+    const shown = new Set(treatise.months.map((month) => treatise.volumes.filter((volume) => volume.month === month.id).at(-1).slug));
+    for (const volume of treatise.volumes.filter((volume) => !shown.has(volume.slug))) assert.ok(!publications.includes(`/${prefix}magazine/${volume.slug}.html`), `${lang}: ${volume.slug} only on the list`);
     const home = built(`${prefix}index.html`);
     assert.ok(home.includes(`/${prefix}magazine/${treatise.latest.slug}.html`), `${lang}: the newest volume on the home shelf`);
   }
