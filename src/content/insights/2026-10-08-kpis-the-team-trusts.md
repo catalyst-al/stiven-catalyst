@@ -24,6 +24,7 @@ checklist:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - red-number
+  - team-trust
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Take one KPI and write its definition in words the whole team would use.

@@ -14,6 +14,7 @@ relatedTools:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - training
+  - needs-you
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "In a new colleague's first hour, tell them five things: the role, the result expected, the rules not up for discussion, who to ask, what not to decide alone."

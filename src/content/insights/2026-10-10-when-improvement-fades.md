@@ -33,6 +33,7 @@ checklist:
 # The challenges this essay answers (src/_data/challenges.json); the German and Albanian pages follow this list.
 problems:
   - standards
+  - needs-you
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Pick one improvement you made this year and ask whether it would run next week without you.

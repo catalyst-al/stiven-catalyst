@@ -24,6 +24,7 @@ problems:
   - handover
   - partners
   - mistake
+  - complaint
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - For one mistake this week, find the point where the work changed hands.
