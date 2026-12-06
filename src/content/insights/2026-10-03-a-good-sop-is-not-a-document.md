@@ -15,6 +15,7 @@ relatedTools:
 problems:
   - standards
   - training
+  - new-process
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Take one SOP and ask a colleague to use it during the shift, without you explaining anything.

@@ -27,6 +27,7 @@ checklist:
 problems:
   - standards
   - floor-order
+  - hidden-waste
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Walk one area at the end of the shift: equipment in its place, loads sorted, gates closed."

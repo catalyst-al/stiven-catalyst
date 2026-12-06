@@ -16,6 +16,8 @@ relatedTools:
 problems:
   - red-number
   - defects
+  - bad-data
+  - report-up
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Take one red number from today's report and go to the place where it is made.

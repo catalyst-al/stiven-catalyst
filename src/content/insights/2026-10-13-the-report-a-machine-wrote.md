@@ -33,6 +33,8 @@ problems:
   - red-number
   - handover
   - the-system-says
+  - bad-data
+  - report-up
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Before you trust today's report, compare it with one thing you know from the shift. If they do not match, ask why before you decide which one is right."

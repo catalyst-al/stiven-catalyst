@@ -35,6 +35,7 @@ problems:
   - training
   - standards
   - new-role
+  - new-process
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Before a new system arrives, write down in one sentence why things are changing. If you cannot, ask someone who knows."

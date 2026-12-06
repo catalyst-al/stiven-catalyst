@@ -30,6 +30,7 @@ checklist:
 problems:
   - red-number
   - leader-day
+  - report-up
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Before you change a rule, put today's number next to the last ten days.

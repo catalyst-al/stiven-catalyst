@@ -34,6 +34,7 @@ problems:
   - training
   - standards
   - the-system-says
+  - new-process
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Write one sentence about your tool: what it does, and what it does not do. Put it at the top."

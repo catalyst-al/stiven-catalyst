@@ -25,6 +25,7 @@ checklist:
 problems:
   - red-number
   - team-trust
+  - bad-data
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Take one KPI and write its definition in words the whole team would use.

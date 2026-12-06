@@ -32,6 +32,7 @@ checklist:
 problems:
   - root-cause
   - standards
+  - report-up
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Write today's problem as one problem, one place, one period.

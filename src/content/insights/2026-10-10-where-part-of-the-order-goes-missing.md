@@ -28,6 +28,7 @@ problems:
   - defects
   - root-cause
   - the-system-says
+  - hidden-waste
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - Before departure, check that the number of bags matches and that no trolley is mixed.

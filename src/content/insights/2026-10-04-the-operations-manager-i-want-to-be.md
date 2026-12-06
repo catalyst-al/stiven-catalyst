@@ -17,6 +17,7 @@ problems:
   - standards
   - leader-day
   - needs-you
+  - next-job
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Start tomorrow with four questions: what deviated, what is still open, where is the risk, where am I needed."

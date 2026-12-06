@@ -14,6 +14,7 @@ relatedTools:
 problems:
   - new-role
   - team-trust
+  - next-job
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - For the next problem you solve, write down who owns it afterwards and what changes so it does not return.
