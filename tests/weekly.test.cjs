@@ -230,8 +230,8 @@ test('the lists of all issues can be narrowed to the month of an edition', { ski
 test('Publications can be narrowed by month and kind: the newest of each series in each month, the book and the guide in every month', { skip: !hasSite }, async () => {
   const publications = (await import('../src/_data/publications.js')).default;
   const weekly = await load();
-  const { default: magazine } = await import('../src/_data/magazine.js');
-  const newest = [weekly.latest.month, magazine.latest.month].sort().at(-1);
+  // The newest month of any dated series comes first: the Management Review, the treatise or From the Floor.
+  const newest = [weekly.latest.month, ...publications.treatise.map((v) => v.month), ...publications.floor.map((i) => i.month)].sort().at(-1);
   assert.equal(publications.months[0].id, newest, 'the newest month first');
   for (const lang of LANGS) {
     const prefix = lang === 'en' ? '' : `${lang}/`;
