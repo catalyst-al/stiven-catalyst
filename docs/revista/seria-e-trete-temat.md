@@ -43,8 +43,18 @@ te Nr. 89, një te Nr. 85 dhe një te Nr. 90. Burimet që u provuan e nuk u hap�
 | 108 | KPI | Vlerësimet online: sa vlen një yll | Luca (HBS 2016); Hu, Pavlou & Zhang (2007); Luca & Zervas (2016); Anderson (2012), Cornell |
 | 109 | Njerëzit | Kur klienti bëhet agresiv | HSE (2025); DGUV (2025); ILO C190; ESENER 2024; Arnetz et al. (2017); Geoffrion et al. (2020), Cochrane |
 | 110 | Operacioni | Pritja që ndien klienti | Maister (1985); Larson (1987), Operations Research; Katz & Martin (1989); Spechbach et al. (2019); HSE INDG69 |
+| 111 | Roli | A ka rëndësi menaxhimi? Eksperimenti në fabrikat e tekstilit | Bloom, Eifert, Mahajan, McKenzie & Roberts (2013), QJE; Bloom & Van Reenen (2007), QJE; Bloom, Mahajan, McKenzie & Roberts (2020), AEJ: Applied |
+| 112 | KPI | Efekti Hawthorne: kur matja ndryshon atë që mat | Levitt & List (NBER 2009); McCambridge, Witton & Elbourne (2014); Srigley et al. (2014), BMJ Quality & Safety |
+| 113 | Strategjia | Paga sipas rezultatit: kur shtyn dhe kur prish | Lazear (NBER 1996); Bandiera, Barankay & Rasul (2005); Gneezy & Rustichini (CentER 1998); JArbSchG §§ 2, 23 |
+| 114 | Njerëzit | Pushimi i shkurtër: çfarë bën një pauzë në turn | Albulescu et al. (2022), PLOS ONE; O'Neill et al. (2022), BMJ Open; Folkard, Lombardi & Tucker (2005); Direktiva 2003/88/KE; ArbZG |
+| 115 | Operacioni | Mbledhja e porosive: ku shkon koha në magazinë | de Koster, Le-Duc & Roodbergen (2007), EJOR; Dekker et al. (2004), Interfaces; Roodbergen & de Koster (2001), EJOR |
+| 116 | AI | AI që të jep të drejtë | Sharma et al. (2023, ICLR 2024); Cheng et al. (preprint 2025); Wei et al. (2023); OpenAI (29 prill dhe 2 maj 2025) |
+| 117 | Roli | Raporti magjik që nuk ishte: lavdërimi dhe kritika | Fredrickson & Losada (2005); Brown, Sokal & Friedman (2013, 2014); Fishbach, Eyal & Finkelstein (2010) |
+| 118 | KPI | Përqindjet që mashtrojnë: relative dhe absolute | Gigerenzer et al. (2007), Psychological Science in the Public Interest; Akl et al. (2011), Cochrane |
+| 119 | Njerëzit | Ulur gjithë ditën: tavolina, këmbë, lëvizje | Shrestha et al. (2018), Cochrane; Waters & Dick (2015); EU-OSHA (2021, pjesë të lexuara të plota); ArbStättV |
+| 120 | Operacioni | Zinxhiri i ftohtë: temperatura si proces | Albrecht et al. (2020); Stefanou et al. (2023); Giarratana et al. (2022); Rregulloret (KE) 852/2004 dhe 37/2005; Direktiva 89/108/KEE |
 
-Tabelat e fakteve: `docs/revista/management-review-nr-81.md` … `nr-110.md`. Aty shkruhet çfarë u lexua e plotë, çfarë
+Tabelat e fakteve: `docs/revista/management-review-nr-81.md` … `nr-120.md`. Aty shkruhet çfarë u lexua e plotë, çfarë
 jo, dhe çdo shifër që u hoq sepse nuk u konfirmua.
 
 ## Lidhjet me faqen
@@ -68,3 +78,12 @@ Nr. 101–110 u shkruan më 6 nëntor 2026 me të njëjtën metodë. Dy burime m
 të lexuara vetëm në copa. Burimet që nuk u hapën të plota u lanë jashtë (p.sh. Dembe et al. 2005, Argote & Epple 1990,
 Surgeon General 2023, Buell & Norton 2011). Lajmi i Reuters për mjetin e rekrutimit të Amazon-it nuk hyri te Nr. 106:
 mbështetet te burime anonime dhe emri mund të prekë rregullin pa emra punëdhënësish. Data online: 7 nëntor 2026, dita e bashkimit.
+
+Nr. 111–120 u shkruan më 6 dhjetor 2026 me të njëjtën metodë dhe e mbyllin serinë e tretë. Asnjë burim nuk mban
+"përmes". Te Nr. 119, nga raporti i EU-OSHA-s (2021) u lexuan të plota vetëm përmbledhja ekzekutive dhe seksionet 2.1
+dhe 8.14–8.15, si te Nr. 99; çdo shifër vjen prej tyre. Burimet që nuk u hapën të plota u lanë jashtë (p.sh. letra e
+Tucker, Folkard & Macdonald 2003 në Lancet, korrigjimi i 2013-s i Fredrickson & Losada, Mercier et al. 2017, Grosse et
+al. 2017); ku një gjetje e tyre hyn, jepet siç e raporton një burim i lexuar dhe shënimi i faqes e thotë. Mjetet: 111
+Lean Assessment, 112 Gemba Walk, 113 KPI Diagnostic, 114 Shift Capacity, 115 Time Study, 116 A3 Report, 117 Skills
+Matrix, 118 dhe 120 Damage Control, 119 Risk Assessment. Data online: 6 dhjetor 2026; nëse bashkimi në main bëhet më
+vonë, ndrysho datat te `src/_data/online.json` në ditën e bashkimit.
