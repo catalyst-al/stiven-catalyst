@@ -82,13 +82,12 @@ for (const { lang, prefix, word, book } of LOCALES) {
     const listed = await results(page).count();
     const target = results(page).nth(listed - 3).locator("a");
     const href = await target.getAttribute("href");
-    // The pointer rests where "show more" was: scrolled under it, a row would lift, and the click would wait for it
-    // and scroll again after the place was measured. It is taken off the list first.
-    await page.mouse.move(1, 1);
     await target.scrollIntoViewIfNeeded();
     await untilSettled(target);
-    const top = (await target.boundingBox()).y;
-    await target.click();
+    // The place is read in the instant of the click, inside the page. A click made from outside first waits for the
+    // row to be still and, when it is not (a row lifting under the resting pointer, a late font), scrolls the page
+    // again before it presses: the page then returns to where it was at the click, not to where it was measured.
+    const top = await target.evaluate((link) => { const y = link.getBoundingClientRect().top; link.click(); return y; });
     await expect(page).toHaveURL(new RegExp(href.replace(/[.]/g, "\\.") + "$"));
     await page.goBack();
     await expect(page).toHaveURL(/search\.html\?q=.*&format=essay$/);
