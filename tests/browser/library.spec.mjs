@@ -2,7 +2,7 @@
 // formats, a field that does not mind accents, issues found inside their collection and never twice, the narrower
 // filters of the essays, the order, an address that can be shared, the way back from a piece, the page without
 // scripts, and nothing stored or requested.
-import { test, expect, expectTheme, expectAccessible } from "./fixtures.mjs";
+import { test, expect, expectTheme, expectAccessible, untilSettled } from "./fixtures.mjs";
 
 const LOCALES = [
   { lang: "en", prefix: "", name: "Library", durres: "Longing for Durrës", word: "durres" },
@@ -13,6 +13,14 @@ const rows = (page) => page.locator("[data-library-item]:visible");
 const count = (page) => page.locator("[data-library-count]");
 const total = (page) => page.locator("[data-library-item]").count();
 const numbers = async (locator) => (await locator.textContent()).match(/\d+/g).map(Number);
+// "Show more" is under a list that has just been drawn again: it is clicked once it has stopped moving, so the click
+// cannot land beside it.
+const showMore = async (page) => {
+  const button = page.locator("[data-library-more] button");
+  await button.scrollIntoViewIfNeeded();
+  await untilSettled(button);
+  await button.click();
+};
 
 for (const { lang, prefix, name, durres, word } of LOCALES) {
   test(`the Library opens on a short list, with the field and the formats at once (${lang})`, async ({ page, theme }) => {
@@ -38,7 +46,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
     await expectAccessible(page);
     // "Show more" opens the next 24 and says how many are shown.
-    await page.locator("[data-library-more] button").click();
+    await showMore(page);
     await expect(rows(page)).toHaveCount(48);
     expect(await numbers(page.locator("[data-library-more] .weekly-shown"))).toEqual([48, all]);
   });
@@ -119,13 +127,14 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
   test(`back from a piece: the filters, the opened list and the place on the page are as they were (${lang})`, async ({ page }) => {
     await page.goto(`${prefix}/library.html`);
     await page.locator('[data-format="reflection"]').click();
-    await page.locator("[data-library-more] button").click();
+    await showMore(page);
     await expect(rows(page)).toHaveCount(48);
     const target = rows(page).nth(40);
     const id = await target.getAttribute("data-id");
     await target.scrollIntoViewIfNeeded();
     const before = await page.evaluate(() => Math.round(scrollY));
     expect(before).toBeGreaterThan(500);
+    const top = (await target.boundingBox()).y;
     await target.click();
     await expect(page).not.toHaveURL(/library\.html/);
     await page.goBack();
@@ -133,7 +142,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     await expect(page.locator('[data-format="reflection"]')).toHaveAttribute("aria-pressed", "true");
     await expect(rows(page)).toHaveCount(48);
     await expect(page.locator(`[data-library-item][data-id="${id}"]`)).toBeInViewport();
-    await expect.poll(() => page.evaluate(() => Math.round(scrollY))).toBeGreaterThan(before - 80);
+    await expect.poll(async () => Math.abs((await page.locator(`[data-library-item][data-id="${id}"]`).boundingBox()).y - top), "the row is at the height of the screen it was at").toBeLessThan(12);
   });
 
   test(`the filters of the essays never empty another format, by a click or by an address (${lang})`, async ({ page }) => {

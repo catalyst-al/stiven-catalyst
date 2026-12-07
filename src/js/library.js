@@ -138,4 +138,29 @@
   more.querySelector("button").addEventListener("click", () => { state.limit += page; apply(); });
 
   apply();
+
+  // The way back. The browser puts the page where it was before this script has narrowed the list, so the place
+  // would be wrong; the page keeps it itself, with the history entry: the row or the issue the reader opened and how
+  // far down the screen it was (or, leaving another way, how far the page was scrolled), and returns there.
+  history.scrollRestoration = "manual";
+  const keep = (place) => history.replaceState({ ...history.state, libraryPlace: place }, "");
+  list.addEventListener("click", (event) => {
+    const link = event.target.closest?.("a[href]");
+    const holder = link?.closest("[data-id]");
+    if (holder) keep({ id: holder.dataset.id, top: Math.round(link.getBoundingClientRect().top), y: Math.round(scrollY) });
+  });
+  addEventListener("pagehide", (event) => { if (!event.persisted && history.state?.libraryPlace?.y !== Math.round(scrollY)) keep({ y: Math.round(scrollY) }); });
+  const place = history.state?.libraryPlace;
+  const back = () => {
+    const holder = place.id && list.querySelector(`[data-id="${CSS.escape(place.id)}"]`);
+    const link = holder?.matches("a") ? holder : holder?.querySelector("a[href]");
+    if (link?.getClientRects().length) scrollBy(0, link.getBoundingClientRect().top - place.top);
+    else scrollTo(0, place.y || 0);
+  };
+  if (place) {
+    back();
+    // Once more when everything of the page has arrived (fonts, covers), unless the reader has moved already.
+    const at = Math.round(scrollY);
+    addEventListener("load", () => { if (Math.abs(scrollY - at) < 4) back(); }, { once: true });
+  }
 })();
