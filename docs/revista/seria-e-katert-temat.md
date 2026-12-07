@@ -37,5 +37,5 @@ Skills Matrix dhe e thotë qartë që mjeti nuk mban paga.
 ## Statusi
 
 Nr. 121–130 të shkruar, të kontrolluar, të printuar në tri gjuhët (6 dhjetor 2026). Çdo faqe A5 mban; disa faqe kanë një
-deri në tre hapa shtrëngimi (`src/_data/pageFit.json`). Data online te `src/_data/online.json` është 6 dhjetor 2026; nëse
+deri në tre hapa shtrëngimi (`src/_data/pageFit.json`). Data online te `src/_data/online.json` është 2026-12-07 (dita e bashkimit); nëse
 bashkimi në main bëhet më vonë, ndrysho datat në ditën e bashkimit.
