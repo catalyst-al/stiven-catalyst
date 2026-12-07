@@ -43,7 +43,9 @@ Dieser Essay fragt, was mit diesem Wissen geschieht, wenn es zur Idee wird. Und 
 
 Ich habe drei dokumentierte Dinge. Die Änderung vom August 2025 am System der Tourenplanung in der Last Mile, die vorsah, Informationen von vor Ort zu nutzen. Meine Empfehlungen für den Pre-Scan, für Scanner an der Rampe und für eine abschließende Vollständigkeitskontrolle. Und ein Werkzeug, das ich selbst für die Arbeit an der Rezeption gebaut habe.
 
-Ich habe keine Ideentafel, kein Vorschlagswesen und kein regelmäßiges Treffen, in dem die Ideen des Teams gesammelt wurden, an keinem der Orte, an denen ich gearbeitet habe. Ich habe keine Zahl dazu, wie viele Ideen von Fahrern oder Kollegen kamen, und keinen dokumentierten Fall, in dem die Idee eines anderen zur Regel wurde. Der zweite Teil dieses Essays ist deshalb das, was ich heute tun würde, nicht das, was ich getan habe.
+Ich habe auch die Orte, an denen Ideen ausgesprochen werden konnten. In der Last Mile gab es Gruppen für die operative Kommunikation und Gespräche mit Schichtleitern, Disponenten und Transportpartnern. Ein formales System für Ideen, in dem jeder Vorschlag festgehalten, bewertet, entschieden und beantwortet wurde, kann ich aber nicht bestätigen.
+
+Ich habe keine Zahl dazu, wie viele Ideen von Fahrern oder Kollegen kamen. Ich habe keinen dokumentierten Fall, in dem ich sagen kann, wer eine Idee hatte, wer sie genehmigt hat und wann sie zur Regel wurde. Und ich habe keinen Fall, den ich ehrlich erzählen kann, in dem ich eine Idee abgelehnt habe, die ich heute für richtig halte. Ich werde keinen davon erfinden. Der zweite Teil dieses Essays ist deshalb das, was ich heute tun würde, nicht das, was ich getan habe.
 
 ## Die Idee, die am Telefon bleibt
 
@@ -57,7 +59,9 @@ Beides ist Rohstoff für Verbesserung. Aber nur eines davon enthält schon einen
 
 Der klarste Fall, den ich habe, ist nicht die Idee eines anderen. Es ist meine.
 
-In der Last Mile habe ich den Pre-Scan, Scanner an der Rampe und eine abschließende Vollständigkeitskontrolle empfohlen. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich habe keine Aufzeichnung darüber, was danach mit ihnen geschah, wer sie bewertet hat oder warum sie nicht umgesetzt wurden. Das ist die Grenze dieses Falls: Mein Vorschlag hat keine schriftliche Spur dessen hinterlassen, was danach geschah. Heute würde ich verlangen, dass jeder Vorschlag, auch meiner, eine schriftliche Antwort bekommt.
+In der Last Mile habe ich den Pre-Scan, Scanner an der Rampe und eine abschließende Kontrolle vor der Abfahrt empfohlen. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Für diesen Essay habe ich die Kommunikation durchgesehen, die mir vorliegt, und weder eine schriftliche Antwort noch eine dokumentierte endgültige Entscheidung gefunden. Ich kann nicht sagen, ob sie geprüft, verschoben oder abgelehnt wurden. Ich kann nur sagen, dass ich keine dokumentarische Spur davon habe, wie ihre Bewertung endete.
+
+Das ist die Grenze dieses Falls, und die Lehre, die ich daraus ziehe, betrifft niemand anderen. Ein Vorschlag ohne schriftliche Antwort hinterlässt nichts, weder für den, der ihn gemacht hat, noch für den, der danach kommt. Heute würde ich verlangen, dass jeder Vorschlag, auch meiner, eine schriftliche Antwort bekommt, wie immer sie ausfällt.
 
 Der zweite Fall ist [Front Desk Control](/de/insights/the-tools-you-build-yourself/). Es entstand aus einer Lücke, die ich bei der Arbeit sah: Die Anleitungen waren verstreut, und man fand sie nicht, wenn man sie brauchte. Die Idee wurde zum Werkzeug, aber zu einem Werkzeug für mich. Es hat keine offizielle Freigabe, und niemand sonst hält es aktuell.
 
@@ -99,7 +103,9 @@ Die Führungskraft in der Mitte kann nicht jede Idee genehmigen. Sie muss aber a
 
 Eine Idee, die innerhalb des Standards der Schicht bleibt und sich ohne Schaden rückgängig machen lässt, kann sie selbst ausprobieren, mit der Schichtleitung. Eine Idee, die einen anderen Prozess, eine andere Abteilung oder eine Sicherheitsregel berührt, geht nach oben, wie in [Wann Sie es selbst lösen und wann Sie es nach oben weitergeben](/de/insights/solve-it-or-escalate-it/): als Empfehlung mit ihren Fakten, mit dem, was gesehen wurde, und dem, was vorgeschlagen wird.
 
-Und dann kommt der Teil, den ich bei meinen Empfehlungen nicht getan habe: sie nachzuhalten, bis sie eine Antwort bekommt, und diese Antwort der Person zurückzubringen, die die Idee hatte.
+Wenn ein Schichtleiter etwas bringt, das über meine Befugnis hinausgeht, würde ich heute so vorgehen. Zuerst würde ich mir das Problem ansehen, das der Vorschlag lösen soll. Dann würde ich nach den operativen Argumenten fragen. Und ich würde ihn an die Ebene weitergeben, die die Befugnis zur Entscheidung hat. Ich würde eine Idee nicht nur deshalb ablehnen, weil ich nicht befugt bin, sie zu genehmigen.
+
+Der letzte Teil ist der, der meinen eigenen Empfehlungen fehlt: eine schriftliche Antwort, die zu der Person zurückgeht, die die Idee hatte.
 
 ## Der Weg einer Idee
 

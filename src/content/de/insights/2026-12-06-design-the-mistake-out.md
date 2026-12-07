@@ -44,9 +44,9 @@ Dieser Essay handelt von der anderen Frage: wie man den Prozess so baut, dass de
 
 ## Was ich habe und was nicht
 
-Was ich habe: die Regeln der Last Mile, über die ich in mehreren Essays geschrieben habe. Die Trolley-Regel, wenn eine Tasche fehlte. Das Scannen gekühlter und tiefgekühlter Produkte innerhalb ihrer eigenen Zonen. Die Probleme, die wir mit gemischten Trolleys und falsch organisierten Ladungen hatten. Die Tatsache, dass bei Verstößen gegen Standards eine Nachschulung verlangt wurde. Und aus dem Hotel, was ich als Night Auditor gelernt habe: Viele Fehler entstehen nicht aus fehlendem Können, sondern aus Unterbrechungen, unvollständiger Kommunikation und dem Satz „Das machen wir später“.
+Was ich habe: die Regeln der Last Mile, über die ich in mehreren Essays geschrieben habe. Die Trolley-Regel, wenn eine Tasche fehlte. Das Scannen gekühlter und tiefgekühlter Produkte innerhalb ihrer eigenen Zonen. Die Probleme, die wir mit gemischten Trolleys und falsch organisierten Ladungen hatten. Zwei Fehler, die sich mit verschiedenen Menschen wiederholten: Taschen und Produkte, die beim Beladen falsch platziert wurden, vor allem Eier und Backwaren, und Abläufe der Kühlkette, die nicht eingehalten wurden. Sie wurden mit betrieblichen Standards und mit Ursachenanalysen behandelt. Die Tatsache, dass bei Verstößen gegen Standards eine Nachschulung verlangt wurde, und ein Katalog von Maßnahmen bei Verstößen, mit Ermahnungen, befristeten Sperren und Nachschulung, an dem ich gearbeitet habe. Und aus dem Hotel, was ich als Night Auditor gelernt habe: Viele Fehler entstehen nicht aus fehlendem Können, sondern aus Unterbrechungen, unvollständiger Kommunikation und dem Satz „Das machen wir später“.
 
-Was ich nicht habe: ein Poka-Yoke-Projekt, das ich selbst geleitet habe, und keine Messung, welche Regel wie viele Fehler verhindert hat. Ich kann nicht sagen, ob die Nachschulung die wiederkehrenden Fehler verringert hat. Deshalb trenne ich hier klar, was es gab, von dem, was ich heute tun würde.
+Was ich nicht habe: ein Poka-Yoke-Projekt, das ich selbst geleitet habe, und keine Messung, welche Regel wie viele Fehler verhindert hat. Ich kann nicht sagen, ob die Nachschulung die wiederkehrenden Fehler verringert hat, wie lange sie dauerte oder wie sie nach jedem Fall überprüft wurde. Und den Maßnahmenkatalog kann ich nicht als genehmigte und vollständig angewandte Richtlinie darstellen: Es ist etwas, an dem ich gearbeitet habe, keine Regel, von der ich weiß, dass sie überall angewandt wurde. Deshalb trenne ich hier klar, was es gab, von dem, was ich heute tun würde.
 
 ## Nachschulung korrigiert einen Menschen
 
@@ -55,6 +55,8 @@ In [Wie man mit jemandem spricht, der einen Fehler gemacht hat](/de/insights/tal
 Aber Nachschulung hat eine Grenze, die selten ausgesprochen wird. Sie erreicht einen Menschen, einmal. Sie erreicht nicht die neue Kraft des nächsten Monats und nicht die müde Person in der letzten Stunde eines Tages mit hohem Aufkommen. Wenn der Prozess den Fehler zulässt, findet der Fehler jemand anderen.
 
 **Wenn derselbe Fehler mit verschiedenen Menschen zurückkommt, liegt das Problem nicht mehr nur bei den Menschen. Es liegt im Prozess, der ihn zulässt.**
+
+Eier und Backwaren sind das Beispiel, das ich habe. Es sind empfindliche Produkte, und der Fehler bei ihrer Platzierung zeigte sich bei verschiedenen Fahrern und Teams.
 
 Das hebt die individuelle Verantwortung nicht auf. Es setzt sie an ihren Platz: die zweite Frage, nach der Frage nach dem Prozess.
 
@@ -70,7 +72,7 @@ Die Regel für gekühlte und tiefgekühlte Produkte tut dasselbe mit einem ander
 
 Das ist die Grenze, die ich offen benennen will, denn sie ist meine. Für die Probleme beim Beladen habe ich außerdem empfohlen, die Scanner näher an die Rampen zu bringen, vorab zu scannen und vor der Abfahrt abschließende Vollständigkeitskontrollen einzuführen. Es blieben Empfehlungen, keine umgesetzten Maßnahmen.
 
-Warum es so kam, kann ich hier nicht erklären, und ich werde es nicht erfinden. Aber die Lehre ist klar: Eine Maßnahme, die nur als Vorschlag existiert, hält keinen Fehler auf. Sie mag die beste Idee im Meeting sein; an der Rampe wirkt sie nicht, bis zu dem Tag, an dem jemand sie umsetzt und jemand prüft, dass sie hält.
+Ich habe keine Unterlagen, die zeigen, wem genau sie vorgelegt wurden, welche Antwort sie bekamen oder warum sie nicht umgesetzt wurden. Ich weiß nicht, ob sie geprüft, verschoben oder abgelehnt wurden, und ohne diese Angaben wäre es nicht fair zu sagen, jemand habe sie abgelehnt oder ignoriert. Aber die Lehre ist klar: Eine Maßnahme, die nur als Vorschlag existiert, hält keinen Fehler auf. Sie mag die beste Idee im Meeting sein; an der Rampe wirkt sie nicht, bis zu dem Tag, an dem jemand sie umsetzt und jemand prüft, dass sie hält.
 
 Heute würde ich eine Empfehlung nicht ohne zwei Dinge lassen: einen Namen, der sie umsetzt, und ein Datum, an dem wir sehen, ob sie wirkt. Und wenn ich von einer Maßnahme gegen einen Fehler höre, ist meine erste Frage nicht, ob sie gut ist. Sondern wer sie umsetzt und wann sie geprüft wird.
 
@@ -85,7 +87,11 @@ So würde ich heute die Abwehr gegen einen wiederkehrenden Fehler aufbauen, von 
 
 Nachschulung steht nicht als Stufe auf dieser Liste. Sie ergänzt jede von ihnen: Menschen müssen wissen, warum es die Regel gibt. Aber wenn die einzige Abwehr darin besteht, dass Menschen sich erinnern, sind Sie auf der schwächsten Stufe, ohne es zu merken.
 
+Ich habe keine Daten, um zu vergleichen, wie lange verschiedene Maßnahmen gehalten haben. Meine Sicht: Es halten die, die sichtbar und in den Arbeitsablauf eingebaut sind, nicht die, die vom Gedächtnis abhängen.
+
 Nachts im Hotel habe ich das von einer anderen Seite gesehen. In [Was ein Night Auditor lernt](/de/insights/what-a-night-auditor-learns/) habe ich geschrieben, dass sich eine Checkliste mechanisch ausfüllen lässt. Ein als erledigt abgehakter Schritt bedeutet nicht, dass das, was dieser Schritt prüfen sollte, wirklich in Ordnung ist. Eine Liste, die sich nur auf Gedächtnis und Haken verlässt, ist die dritte Stufe, die in die vierte rutscht.
+
+Es gibt auch die andere Seite. Beim Night Audit kommen offene Reservierungen und No-Shows zur Prüfung, bevor der Tag abgeschlossen wird. Das ist die zweite Stufe: Der Fehler wird rechtzeitig sichtbar, auch wenn das System nicht garantiert, dass jeder menschliche Fehler verhindert wird.
 
 ## Fünf Warum vor der Maßnahme
 

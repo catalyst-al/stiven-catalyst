@@ -43,15 +43,13 @@ Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja is
 
 Kam shifrat e dokumentuara: dëmet 1,06% në prill 2025 dhe 0,97% në një raport të qershorit 2025; porositë e paplota 1,18% në prill 2025, kundrejt objektivit 0,8%, dhe 0,63% me 13 raste në një raport të qershorit. Kam edhe kohën e ngarkimit: rreth 24 minuta për një periudhë, kundrejt një objektivi prej rreth 20.
 
-Nuk kam asnjë shifër kostoje. As në euro, as në orë pune. Nuk e di nëse dikush në operacion i llogariste, dhe nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
-
-Pra kjo ese ka një kufi që e them që në fillim: flet për mënyrën si do ta numëroja sot koston e një gabimi, jo për një kosto që e kam matur.
+Nuk kam asnjë shifër kostoje. Nuk kam asnjë llogaritje të dokumentuar, as në euro, as në orë pune: unë punoja kryesisht me përqindjet dhe me numrin e rasteve. Dëmet dhe porositë e paplota raportoheshin si përqindje dhe si numër rastesh, bashkë me shkaqet operative që gjenim: ngarkim i gabuar, produkte delikate, probleme me temperaturën. Nuk kam asnjë provë që raporti ditor të mbante sistematikisht edhe koston e ridorëzimeve ose të kompensimeve. Nga hoteli nuk kam një gabim të dokumentuar ku të mund të numëroj njerëzit e përfshirë, kohën e humbur dhe koston përfundimtare. Nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
 
 ## Ku shkon kostoja
 
 Një porosi e paplotë në raport është një rresht. Në operacion është një varg njerëzish.
 
-Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/) shkrova rregullin për një çantë që mungonte: shoferi njoftonte Team Leader-in dhe karroca qëndronte në zonën e vet derisa të zgjidhej problemi. Kjo do të thotë që një çantë që mungon ndal të paktën dy njerëz dhe një karrocë. Nëse çanta nuk gjendet në rampë, puna vazhdon në rrugë dhe te klienti, ku i shtohen dispeçeri, një telefonatë dhe ndoshta një dorëzim i dytë.
+Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/) shkrova rregullin për një çantë që mungonte: shoferi njoftonte Team Leader-in dhe karroca qëndronte në zonën e vet derisa të zgjidhej problemi. Kjo do të thotë që një çantë që mungon ndal të paktën dy njerëz dhe një karrocë. Sipas problemit, mund të përfshihej edhe magazina. Sa zgjaste kjo nga zbulimi deri te zgjidhja, nuk e di: nuk kam një mesatare të dokumentuar. Nëse çanta nuk gjendet në rampë, puna vazhdon në rrugë dhe te klienti, ku i shtohen dispeçeri, një telefonatë dhe ndoshta një dorëzim i dytë.
 
 Asnjë nga këto minuta nuk del në përqindje. Përqindja numëron rastin një herë. Kostoja e numëron sa herë dikush ndalet për të.
 
@@ -75,6 +73,14 @@ Kostoja e cilësisë zakonisht ndahet në katër kuti, dhe kështu e ndan edhe [
 4. **Dështimi i jashtëm:** gabimi që e gjen klienti. Porosia e paplotë, produkti i dëmtuar, ankesa.
 
 Kutia e katërt është ajo që del në raport. E para është ajo që nuk del askund, sepse suksesi i saj është që nuk ndodh asgjë. Prandaj një operacion që shikon vetëm përqindjen e dëmeve ka prirjen ta shohë parandalimin si kosto dhe dështimin si fat të keq.
+
+## Shpejtësia dhe cilësia
+
+Kutia e parë kishte në operacionin tonë një kosto me emër: kohën.
+
+Koha e ngarkimit ishte një nga KPI-të kryesore, me objektiv rreth 20 minuta. Në të njëjtën kohë duhej respektuar çdo kontroll cilësie dhe skanimi. Produktet e ftohura dhe të ngrira skanoheshin brenda zonës së temperaturës, dhe vezët dhe produktet e furrës duhej të vendoseshin aty ku nuk dëmtoheshin. Vendosja e gabuar e tyre dhe mosrespektimi i zinxhirit të ftohtë ishin pikërisht gabimet që përsëriteshin me njerëz të ndryshëm.
+
+Ky është leximi im, jo një takim që e kam të dokumentuar: çdo kontroll që e ndal një dëm në rampë i shton minuta ngarkimit, dhe çdo minutë e kursyer në ngarkim mund ta shtyjë një dëm deri te klienti. Dy KPI, të ndjekura çdo ditë, që tërhiqnin në drejtime të kundërta. Nuk kam asnjë rast ku ky tension të jetë përkthyer në kosto financiare. Sot, kur do të kërkohej më shumë shpejtësi, do të thoja lart edhe cilin kontroll prek ajo, dhe çfarë kushton ai kontroll kur mungon.
 
 ## Gabimi i leximit
 

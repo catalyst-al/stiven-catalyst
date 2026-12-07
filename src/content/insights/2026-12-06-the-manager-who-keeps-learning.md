@@ -49,17 +49,21 @@ This last one is about something that holds them all together. The manager in th
 
 I have my own path, as it stands on the About page and in the earlier essays. The degree in Business Administration. Starting again in Germany from below. The German exam. The methods I use at work. And the tools on this site, which I built myself.
 
-I will not list courses or certificates I have never mentioned here. I have no measure of how much each thing helped me, and I cannot say how much of my promotion comes from what I learned and how much from circumstances. What I can show is how I have learned, and where I got it wrong.
+I do not have a formal Lean or Six Sigma certificate, and I will not list courses I do not have. I have no measure of how much each thing helped me, and I cannot say how much of my promotion comes from what I learned and how much from circumstances. What I can show is how I have learned, and where I got it wrong.
 
 ## University alongside the shop
 
-From 2012 to 2015 I studied Business Administration at the University of Durrës, on a scholarship, and finished with a final grade of 9.38 out of 10. At the same time I worked in the shops of a telecommunications company.
+From 2012 to 2015 I studied Business Administration at the University of Durrës, in a dual study programme, on a scholarship, and finished with a final grade of 9.38 out of 10. At the same time I worked in the shops of a telecommunications company.
 
 I will not invent a moment here when a lecture suddenly became useful in the shop. What I can say is that the two ran at the same time, and that is a way of learning I have kept without choosing it: theory and work, not one after the other, but in the same week.
 
+The most concrete link I see between my studies and my work is managing commercial performance. As a store manager in Albania I was responsible for sales, inventory, cash flow and costs. Later, as general sales manager, I built a network of 61 active resellers, which I wrote about in [61 resellers](/insights/61-resellers/). I cannot single out one university subject as the source of these skills, and I will not.
+
 ## Learning from below
 
-In Germany I started from the beginning. As I wrote in [Starting from zero](/insights/starting-from-zero/), the first job was delivering parcels, then dispatch, then the hotel as a steward and as a night auditor, then care work. In January 2025 I went back to last mile as a Team Leader, and after five months I became Area Manager.
+In Germany I started from the beginning. As I wrote in [Starting from zero](/insights/starting-from-zero/), the first job was delivering parcels, then dispatch, then the hotel as a steward and as a night auditor, then care work. In January 2025 I went back to last mile as a Team Leader, until May, and from June I was Area Manager.
+
+In those five months I learned the operation up close: loading, the drivers' work, coordination with the transport partners, delays and the problems of every day. I needed that ground when, from June, I no longer dealt with problems one by one, but with the system that produced them.
 
 What I learned from these jobs was not in any management book. It was the process seen from the side of the person who has to carry it out. When today, as a manager in the middle, I take a problem from the floor higher, I know what that problem looks like from the van, from the ramp or from the front desk at two in the morning.
 
@@ -69,11 +73,11 @@ What I learned from these jobs was not in any management book. It was the proces
 
 When I arrived, German was not my working language. I had to build it while I worked. In 2025 I took the B1 exam: 45 out of 45 in listening and reading, 15 out of 20 in writing, 97 out of 100 in speaking.
 
-Writing is the weakest of these figures, and I say so openly. I have English and Italian at C1, German at B1. I did not wait for my German to become perfect before moving forward. I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/).
+Writing is the weakest of these figures, and I say so openly. I have English and Italian at C1, German at B1. I did not wait for my German to become perfect before moving forward. I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/). Work in logistics and in hotels has kept putting me in work conversations in German. Exactly how I divided my time between studying and working I have not written down, and I will not reconstruct it from memory.
 
 ## Methods you learn by using them
 
-Lean, 6S, gemba walks, Pareto and the 5 Whys are the methods I use at work. I have described them in the earlier essays as I have used them, without making that use bigger than it was.
+Lean, 6S, gemba walks, Pareto, the 5 Whys and following KPIs are the methods I use at work. I learned them by using them, not with a certificate.
 
 The tools on this site are part of the same way of learning. When you build a tool for a method, you are forced to understand it step by step: what goes in, what comes out, where someone can go wrong. [Six Sigma in the Warehouse](/tools/six-sigma-dmaic/) and the [Lean Assessment](/tools/lean-assessment/) are two of them.
 
@@ -94,6 +98,8 @@ In all of them the manager in the middle does the same thing: translates. The ta
 ## Where I am still learning
 
 In [The operations manager I want to be](/insights/the-operations-manager-i-want-to-be/) I wrote where I want to learn further: data analysis, how operations connect to the P&L and to forecasts, and leading operations with a larger reach. That has not changed.
+
+What I am learning now, in December 2026, is to connect running operations with technology: artificial intelligence, standardising processes and reporting that builds itself. I practise it with small tools I have built for my work: for the breakfast check at the hotel, for the shift handover and for organising the night audit. I have also worked on a model of the [Last-Mile CX Control Tower](/tools/cx-control-tower/), which links KPIs, incidents, causes and corrective actions. It is a model with demonstration data, not a system I claim was put in place at a company.
 
 Today I would add something I learned while writing this series: learning does not only mean taking in something new. It also means leaving what you know in a form someone else can use.
 

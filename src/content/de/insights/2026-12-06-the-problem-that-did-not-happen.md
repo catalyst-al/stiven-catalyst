@@ -46,7 +46,7 @@ Ich habe Regeln, die es gab und die ich in anderen Essays beschrieben habe. Fehl
 
 Ich habe auch zwei Dinge, die nicht nach Plan liefen, und ich erzähle sie unten: die Fahrzeugreserve im August 2025 und einige meiner eigenen Empfehlungen.
 
-Was ich nicht habe: eine Zahl für die Probleme, die verhindert wurden, und keinen dokumentierten Fall, in dem ich ein Problem vorhergesehen und gestoppt habe, bevor es passierte. Das ist keine Bescheidenheit, sondern liegt in der Natur des Themas. Das Problem, das nicht passiert ist, hinterlässt selten eine Spur.
+Was ich nicht habe: eine Zahl für die Probleme, die verhindert wurden, und keinen dokumentierten Fall, in dem ich ein Problem vorhergesehen und gestoppt habe, bevor es passierte. Ich habe auch keine einzige dokumentierte Bestellung, an der ich beweisen könnte, dass gerade der Scan innerhalb der Temperaturzone oder die Taschenkontrolle vor der Abfahrt eine Beschwerde verhindert hat. Ich weiß nur, dass diese Kontrollen zu diesem Zweck existierten. Das ist keine Bescheidenheit, sondern liegt in der Natur des Themas. Das Problem, das nicht passiert ist, hinterlässt selten eine Spur.
 
 ## Die Regel, die übertrieben wirkt
 
@@ -64,11 +64,11 @@ Im August 2025 wurde, wie ich in [Tage mit hohem Aufkommen](/de/insights/high-vo
 
 So wie ich es heute sehe, ist das eine der häufigsten Formen eines Problems, das nicht hätte passieren sollen. Der Plan existierte, und jemand hatte an das Risiko gedacht. Aber die Maßnahme war an dem Tag, an dem sie gebraucht wurde, nicht mehr frei. Wie dieser Tag abgeschlossen wurde, habe ich nicht dokumentiert, deshalb erzähle ich es nicht.
 
-Heute würde ich die Reserve in zwei Fragen teilen: Existiert sie im Plan, und existiert sie heute? Die zweite Frage wird vor dem schweren Tag gestellt, nicht an seinem Morgen. Dasselbe gilt für jede Maßnahme, die für den Fall existiert, dass etwas schiefgeht: ein Ersatzfahrer, ein Kontakt zur Haustechnik in der Nacht, eine Anweisung für die nächste Schicht. Eine Maßnahme, die lange nicht geprüft wurde, ist nur eine alte Annahme.
+Heute würde ich die tatsächliche Reserve von der theoretischen trennen. Ein Fahrzeug, das als Reserve geführt wird, aber schon im Einsatz ist, ist keine Reservekapazität. Ich würde sie in zwei Fragen teilen: Existiert sie im Plan, und existiert sie heute? Die zweite Frage wird vor dem Start des Betriebs gestellt, nicht am Morgen des schweren Tages, und sie braucht eine Fortsetzung: Was tun wir, wenn die Reserve aufgebraucht ist? Dasselbe gilt für jede Maßnahme, die für den Fall existiert, dass etwas schiefgeht: ein Ersatzfahrer, ein Kontakt zur Haustechnik in der Nacht, eine Anweisung für die nächste Schicht. Eine Maßnahme, die lange nicht geprüft wurde, ist nur eine alte Annahme.
 
 ## Die Empfehlung ohne Namen
 
-Das ist meine Grenze, das, was ich heute anders machen würde. In [Was mir die Last Mile beigebracht hat](/de/insights/what-last-mile-taught-me/) habe ich geschrieben, dass ich empfohlen habe, die Scanner näher an die Rampen zu bringen, vorab zu scannen und abschließende Vollständigkeitskontrollen einzuführen, und dass ich nicht sagen kann, ob das umgesetzt wurde. Es waren Empfehlungen, keine umgesetzten Maßnahmen.
+Das ist meine Grenze, das, was ich heute anders machen würde. In [Was mir die Last Mile beigebracht hat](/de/insights/what-last-mile-taught-me/) habe ich geschrieben, dass ich empfohlen habe, die Scanner näher an die Rampen zu bringen, vorab zu scannen und abschließende Vollständigkeitskontrollen einzuführen. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich kann nicht bestätigen, wer sie erhalten hat und was die Antwort war. Ich habe in meinen E-Mails gesucht und weder eine schriftliche Antwort noch eine dokumentierte Entscheidung gefunden. Ich weiß nicht, ob sie geprüft, verschoben oder abgelehnt wurden, und ich werde nichts davon behaupten.
 
 So wie ich es heute sehe, ist eine Empfehlung ohne eine Person, die sie verantwortet, und ohne ein Datum, an dem sie geprüft wird, noch keine Vorbeugung. Sie ist eine gute Idee, die auf jemanden wartet. Und eine Führungskraft in der Mitte, die eine Empfehlung nach oben weitergibt, hat erst die Hälfte der Arbeit getan. Die andere Hälfte ist zu wissen, wer sie hält, bis wann, und wie sie erfährt, wenn sie nicht umgesetzt wurde.
 
@@ -84,9 +84,11 @@ Für ein Risiko, das noch nicht eingetreten ist, würde ich heute drei Fragen st
 
 Für Risiken der Arbeitssicherheit, etwa beim Verladen und bei der Bewegung an der Rampe, macht die [Gefährdungsbeurteilung](/de/tools/risk-assessment/) dasselbe in ihrer eigenen Sprache. Über die Sicherheitsregeln des Hotels schreibe ich hier nicht: Sie bleiben, wo sie hingehören.
 
+Nachts im Hotel ist die Vorbeugung, die ich beschreiben kann, einfacher: die Kontrolle der Reservierungen, der No-Shows und der Prognosen für den nächsten Tag, und eine strukturierte Schichtübergabe. Ihr Zweck ist, dass das Frühteam die offenen Punkte kennt, bevor sie für einen Gast zum Problem werden.
+
 ## Wie man sichtbar macht, was nicht passiert ist
 
-Es gibt einen Weg, der Vorbeugung eine Spur zu geben. In [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/) lautete der letzte Punkt der Kontrolle vor der Abfahrt: Jede vor der Abfahrt entdeckte fehlende Tasche wird mit ihrer Ursache erfasst. Eine fehlende Tasche, die an der Rampe gefunden wird, erscheint nie im Bericht über unvollständige Bestellungen. Wird sie nirgends notiert, lernt der Prozess nichts aus ihr.
+Es gibt einen Weg, der Vorbeugung eine Spur zu geben. In [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/) lautete der letzte Punkt der Kontrolle vor der Abfahrt, die ich dort vorgeschlagen habe: Jede vor der Abfahrt entdeckte fehlende Tasche wird mit ihrer Ursache erfasst. Ich habe Fälle, in denen fehlende Taschen als Ursache von Verspätungen auftauchen. Ich weiß nicht, ob jede vor der Abfahrt behobene Lücke erfasst wurde, auch wenn sie keine Verspätung verursachte. Eine fehlende Tasche, die an der Rampe gefunden wird, erscheint nie im Bericht über unvollständige Bestellungen. Wird sie nirgends notiert, lernt der Prozess nichts aus ihr.
 
 So würde ich Vorbeugung heute sichtbar machen: indem ich die Fälle zähle, die gestoppt wurden. Nicht, um den Bericht zu schmücken, sondern damit es an dem Tag, an dem jemand fragt, warum diese Kontrolle noch nötig ist, eine Antwort gibt, die mehr ist als „weil die Regel es so sagt“.
 

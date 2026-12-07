@@ -43,11 +43,15 @@ Te [Menaxheri në mes](/sq/insights/the-manager-in-the-middle/), eseja e parë e
 
 Ajo që kam: në miljen e fundit, për operacionin shkruaja raporte ditore të strukturuara, ku çdo rast shtohej me të njëjtën strukturë si i mëparshmi. Rastet e veçanta kalonin në komunikim operacional me shkrim, me përshkrimin e incidentit dhe të shkakut. Fotot dhe pamjet e ekranit i përdornim kur duheshin për të dokumentuar situata reale, në rrugë ose në rampë. Më vonë punova me struktura më të organizuara, ku çdo rast kishte incidentin, veprimin, shkakun dhe ndjekjen e KPI-së. Këto i kam përshkruar te [KPI-të nuk përmirësohen në Excel](/sq/insights/kpis-do-not-improve-in-excel/).
 
-Ajo që nuk kam: asnjë raport që mund ta publikoj, sepse janë dokumente të brendshme. Asnjë matje se sa lexoheshin raportet e mia më lart, dhe asnjë koment të dokumentuar nga ata që i lexonin. Prandaj nuk mund të them që raportet e mia lexoheshin mirë. Mund të them vetëm çfarë mësova duke i shkruar, dhe çfarë do të ndryshoja sot.
+Raportimi shkonte te drejtuesit e operacionit, te drejtuesit e turnit dhe te partnerët e transportit. Gjatë ditës kërkoja edhe përditësime të KPI-ve çdo 90 minuta në grupin me partnerët e transportit, që numri të mos mbërrinte vetëm në fund të turnit.
+
+Ajo që nuk kam: asnjë raport që mund ta publikoj, sepse janë dokumente të brendshme. Asnjë matje se sa lexoheshin raportet e mia më lart, dhe asnjë përgjigje të dokumentuar nga drejtuesit për një raport të caktuar. Prandaj nuk mund të them që raportet e mia lexoheshin mirë. Mund të them vetëm çfarë mësova duke i shkruar, dhe çfarë do të ndryshoja sot.
 
 ## Struktura e njëjtë
 
 Gjëja e parë që mbaj nga ato raporte është struktura e njëjtë për çdo rast.
+
+Treguesit kryesorë ishin të njëjtët çdo ditë: dëmet gjatë ditës, porositë e paplota, vonesat dhe koha mesatare e ngarkimit, me numrin e rasteve dhe të itinerareve. Pastaj performanca sipas partnerëve të transportit, shkaqet operative të gjetura dhe masat korrigjuese, kur ishin përcaktuar. Gjatësi fikse nuk kishte.
 
 Duket si detaj burokratik. Nuk është. Kur çdo rast shkruhet me të njëjtat fusha, në të njëjtin rend, lexuesi nuk e kërkon informacionin. Di ku është. Dhe kur rastet janë njëri pas tjetrit në të njëjtën formë, modeli del vetë: i njëjti shkak, në të njëjtën pikë, për të tretën herë këtë javë.
 
@@ -63,6 +67,8 @@ Numri duhet të vijë me kontekstin e vet: cila periudhë, kundrejt cilit objekt
 
 ## I konfirmuari dhe i supozuari
 
+Nuk kam një rast të dokumentuar kur një raport imi u keqkuptua. Por nga ana menaxheriale e shoh kështu: një përqindje pa vëllimin, pa periudhën dhe pa shkakun mund të krijojë një përshtypje të gabuar për performancën.
+
 Gabimi që më duket më i rrezikshëm në një raport nuk është numri i gabuar. Është shkaku i supozuar i shkruar si i konfirmuar.
 
 “Vonesat u shkaktuan nga trafiku” mund të jetë e vërtetë. Mund të jetë edhe arsyeja që dha shoferi, ende pa u verifikuar. Në miljen e fundit kontrollonim arsyet që jepnin shoferët, dhe në disa raste kishim foto ose pamje ekrani të situatës në rrugë. Por në raport, të dyja fjalitë duken njësoj. Lexuesi lart nuk e ka mënyrën t'i dallojë, dhe merr vendimin mbi një supozim.
@@ -77,7 +83,13 @@ Ky është kufiri im, dhe e shoh vetëm tani. Raportet ditore që përshkruaj is
 
 Rishikimi ditor i KPI-ve duhej të mbyllej me një veprim konkret: kush e merr përsipër problemin, çfarë ndryshojmë dhe çfarë kontrollojmë ditën tjetër. Përndryshe mbledhja mbetej vetëm raportim. E njëjta gjë vlen për raportin e shkruar. Nëse një problem ka nevojë për një vendim që nuk më takon mua, ai vendim duhet të jetë rreshti më i dukshëm i raportit, jo një fjali e fundit që lexuesi mund ta mos e arrijë kurrë.
 
-Një raport pa këtë rresht mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë.
+Analizat me Pareto dhe 5 Why që dilnin nga këto të dhëna u përdorën për të gjetur problemet dhe për të zbatuar masa cilësie. Por nuk mund ta lidh një vendim të caktuar më lart me një raport të vetëm. Një raport pa rreshtin e vendimit mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë që dikush mund ta tregojë.
+
+## Raporti i natës
+
+Në hotel e kam bërë këtë strukturë vetë. Raporti që i lë turnit të mëngjesit ka gjithmonë të njëjtat pjesë: përmbledhjen e auditimit të natës, kontrollin e mysafirëve që nuk u paraqitën dhe të gabimeve, statistikat e ditës, parashikimin për ditën tjetër dhe për mëngjesin, mysafirët e veçantë që vijnë, dhe dorëzimin e turnit. Raportet e korrikut 2026 janë shembuj të kësaj mënyre pune.
+
+Qëllimi nuk është të tregoj sa punova natën. Është që turni i mëngjesit të kuptojë tri gjëra pa më thirrur: çfarë ndodhi, çfarë është mbyllur dhe çfarë kërkon ende vëmendje. Rreshti i tretë është ai që e bën raportin të lexohet.
 
 ## Kur raporti është i gjeneruar
 

@@ -40,7 +40,9 @@ Kjo ese pyet çfarë ndodh me këtë dije kur kthehet në ide. Dhe çfarë mund 
 
 Kam tri gjëra të dokumentuara. Ndryshimin e gushtit 2025 në sistemin e planifikimit të rrugëve në miljen e fundit, që parashikonte përdorimin e informacionit nga terreni. Rekomandimet e mia për paraskanimin, për skanerët pranë rampës dhe për një kontroll final të plotësisë. Dhe një mjet që e ndërtova vetë për punën në recepsion.
 
-Nuk kam një tabelë idesh, një skemë sugjerimesh ose një takim të rregullt ku mblidheshin idetë e ekipit, në asnjë nga vendet ku kam punuar. Nuk kam asnjë numër se sa ide erdhën nga shoferët apo nga kolegët, dhe asnjë rast të dokumentuar ku ideja e dikujt tjetër u bë rregull. Prandaj pjesa e dytë e kësaj eseje është ajo që do të bëja sot, jo ajo që kam bërë.
+Kam edhe vendet ku idetë mund të thuheshin. Në miljen e fundit kishte grupe komunikimi operativ dhe diskutime me shefat e turnit, dispeçerët dhe partnerët e transportit. Por nuk mund të konfirmoj një sistem formal për idetë, ku çdo propozim shënohej, vlerësohej, merrte një vendim dhe një përgjigje.
+
+Nuk kam asnjë numër se sa ide erdhën nga shoferët apo nga kolegët. Nuk kam asnjë rast të dokumentuar ku mund të them kush e pati një ide, kush e miratoi dhe kur u bë rregull. Dhe nuk kam asnjë rast që mund ta tregoj me ndershmëri të një ideje që e refuzova dhe që sot mendoj se ishte e drejtë. Nuk do ta shpik asnjërin. Prandaj pjesa e dytë e kësaj eseje është ajo që do të bëja sot, jo ajo që kam bërë.
 
 ## Ideja që mbetet në telefon
 
@@ -54,7 +56,9 @@ Të dyja janë lëndë e parë për përmirësimin. Por vetëm njëra prej tyre 
 
 Rasti më i qartë që kam nuk është ideja e dikujt tjetër. Është e imja.
 
-Në miljen e fundit rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final të plotësisë. Ishin rekomandime, jo masa të zbatuara. Nuk kam asnjë shënim se çfarë u bë me to më pas, kush i vlerësoi dhe pse nuk u zbatuan. Ky është kufiri i rastit: propozimi im nuk la asnjë gjurmë të shkruar të asaj që ndodhi pas tij. Sot do të kërkoja që çdo propozim, edhe i imi, të merrte një përgjigje me shkrim.
+Në miljen e fundit rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final para nisjes. Ishin rekomandime, jo masa të zbatuara. Për këtë ese kontrollova komunikimet që kam, dhe nuk gjeta një përgjigje të shkruar ose një vendim përfundimtar të dokumentuar. Nuk mund të them nëse u shqyrtuan, u shtynë apo u refuzuan. Mund të them vetëm se nuk kam asnjë gjurmë dokumentare se si mbaroi vlerësimi i tyre.
+
+Ky është kufiri i rastit, dhe mësimi që nxjerr prej tij nuk ka të bëjë me askënd tjetër. Një propozim pa përgjigje të shkruar nuk i lë asgjë as atij që e bëri, as atij që vjen pas tij. Sot do të kërkoja që çdo propozim, edhe i imi, të merrte një përgjigje me shkrim, cilado qoftë ajo.
 
 Rasti i dytë është [Front Desk Control](/sq/insights/the-tools-you-build-yourself/). Lindi nga një boshllëk që e pashë në punë: udhëzimet ishin të shpërndara dhe nuk i gjeje kur të duheshin. Ideja u bë mjet, por mjet për mua. Nuk ka miratim zyrtar dhe askush tjetër nuk e mban të përditësuar.
 
@@ -96,7 +100,9 @@ Menaxheri në mes nuk mund t'i miratojë të gjitha idetë. Por nuk ka nevojë t
 
 Një ide që mbetet brenda standardit të turnit dhe që mund të kthehet mbrapsht pa dëm mund ta provojë vetë, me shefin e turnit. Një ide që prek një proces tjetër, një departament tjetër ose një rregull sigurie shkon lart, si te [Kur ta zgjidhësh vetë dhe kur ta çosh lart](/sq/insights/solve-it-or-escalate-it/): si rekomandim me faktet e veta, me atë që u pa dhe me atë që propozohet.
 
-Dhe pastaj vjen pjesa që unë nuk e bëra me rekomandimet e mia: ta ndjekë derisa të marrë një përgjigje, dhe atë përgjigje t'ia kthejë atij që e solli idenë.
+Kur një shef turni sjell diçka që e kalon autoritetin tim, sot do të veproja kështu. Së pari do të shihja problemin që propozimi do të zgjidhë. Pastaj do të kërkoja argumentet operative. Dhe do ta çoja te niveli që ka autoritetin për të vendosur. Nuk do ta refuzoja një ide vetëm sepse nuk kam kompetencën ta miratoj.
+
+Pjesa e fundit është ajo që u mungon rekomandimeve të mia: një përgjigje e shkruar, që i kthehet atij që e solli idenë.
 
 ## Rruga e një ideje
 
@@ -112,19 +118,21 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Ndryshimi i gushtit 2025 në planifikimin e rrugëve, me synim plane më realiste dhe përdorim të informacionit nga terreni | Eseja "Sistemi është më i shpejtë se ti"; "Rruga që shoferi nuk e kupton" |
 | Nuk e kam të matur çfarë ndryshoi pas tij; qëllimi nuk provon që ekzistonte procesi | Po ato ese |
 | Rekomandimet: paraskanimi, skanerët pranë rampës, kontrolli final i plotësisë; vetëm rekomandime, jo masa të zbatuara | Korrigjimi i 13 tetorit 2026 te seria-sistemi-me-i-shpejte.md |
-| Nuk ka shënim se çfarë u bë me rekomandimet, kush i vlerësoi, pse nuk u zbatuan; "sot do të kërkoja përgjigje me shkrim" | "Nuk e di" te përgjigjet e serisë "Sistemi"; mësimi është "sot do ta bëja", jo fakt. Pyetja 1 mbetet e hapur |
+| Rekomandimet: paraskanimi, skanerët pranë rampës, kontrolli final para nisjes; asnjë përgjigje e shkruar ose vendim përfundimtar i dokumentuar; nuk dihet nëse u shqyrtuan, u shtynë apo u refuzuan; asnjë gjurmë se si mbaroi vlerësimi | Përgjigja 9.1 (6 dhjetor 2026), pas kontrollit të email-eve; formulimi i saj |
+| "Sot do të kërkoja që çdo propozim, edhe i imi, të merrte një përgjigje me shkrim" | Mësim, "sot do ta bëja" |
+| Grupe komunikimi operativ dhe diskutime me shefat e turnit, dispeçerët dhe partnerët e transportit; asnjë sistem formal idesh i konfirmuar | Përgjigja 9.2 (6 dhjetor 2026) |
+| Asnjë rast i dokumentuar ku dihet autori i idesë, kush e miratoi dhe kur u zbatua | Përgjigja 9.3 (6 dhjetor 2026) |
+| Si do t'i përgjigjesha një shefi turni me një propozim jashtë autoritetit tim | Përgjigja 9.4 (6 dhjetor 2026), parim, "sot do ta bëja" |
+| Asnjë rast i një ideje të refuzuar që sot duket e drejtë | Përgjigja 9.5 (6 dhjetor 2026) |
 | Front Desk Control: lindi nga informacioni i shpërndarë; pa miratim zyrtar; askush tjetër nuk e përditëson | Eseja "Lista e vogël pranë sistemit" |
 | Problemi i zgjidhur në telefon zgjidhet vetëm për atë ditë | Eseja "Rruga që shoferi nuk e kupton" |
-| Asnjë tabelë idesh, skemë sugjerimesh, takim idesh; asnjë numër; asnjë rast i dokumentuar | Asnjë burim nuk i përmend; e thënë hapur si mungesë |
+| Asnjë numër idesh | Asnjë burim nuk e përmend; e thënë hapur si mungesë |
 | Tri arsyet pse heshtin njerëzit | Mendim, i shënuar si i tillë |
 | Pesë hapat e rrugës së një ideje; çfarë mund të provojë menaxheri në mes | "Sot do ta bëja kështu"; lidhje me "Kur ta zgjidhësh vetë..." dhe "Kur përmirësimi shuhet" |
 
-Kufiri i esesë (rregulli 7): nuk ka sistem idesh të dokumentuar; rekomandimet e mia mbetën pa përgjigje të ndjekur (shih pyetjen 1).
+Kufiri i esesë (rregulli 7): asnjë sistem formal idesh i konfirmuar; rekomandimet e mia pa përgjigje të shkruar të dokumentuar, pa pohuar që dikush i refuzoi ose i injoroi.
 
-Pyetjet e hapura për Stivenin:
-1. A është e saktë që rekomandimet për paraskanimin dhe skanerët pranë rampës nuk morën përgjigje të shkruar, apo morën një përgjigje që mund ta përmendim?
-2. A ka pasur ndonjëherë, në dyqan në Shqipëri, në miljen e fundit ose në hotel, një mënyrë ku ekipi propozonte ndryshime (takim, tabelë, grup mesazhesh)?
-3. A të kujtohet një ide e një shoferi, dispeçeri ose kolegu në recepsion që u bë rregull ose praktikë? Çfarë ishte dhe kush e miratoi?
-4. Si i përgjigjeshe si Area Manager një shefi turni që propozonte diçka jashtë autoritetit tënd?
-5. A ka ndonjë ide që e refuzove dhe sot mendon se kishte të drejtë ai që e propozoi?
+Boshllëqet që mbeten pas përgjigjeve të 6 dhjetorit 2026:
+1. Përgjigjja reale ndaj rekomandimeve për paraskanimin, skanerët pranë rampës dhe kontrollin final, nëse del ndonjëherë.
+2. Një ide e një shoferi, dispeçeri ose kolegu që u bë standard, me autorin (pa emër), miratimin dhe kohën.
 -->
