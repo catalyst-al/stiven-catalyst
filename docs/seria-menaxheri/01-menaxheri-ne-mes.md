@@ -72,7 +72,7 @@ Për një periudhë, koha e ngarkimit ishte rreth 24 minuta, kundrejt objektivit
 
 Shqetësimet që ngrija lidheshin sidomos me këtë: probleme që lindnin në proceset e magazinës dhe dilnin te performanca e miljes së fundit. I çoja lart me shkrim, me analiza të KPI-ve dhe në diskutimet operative. Përpiqesha ta gjeja shkakun para se të caktoja përgjegjësinë, sepse një vonesë e shoferit mund të ishte shkaktuar nga një karrocë e papërgatitur në magazinë.
 
-Një nga këto shqetësime e ktheva në propozim. Analizova kapacitetin e zonës së ftohtë dhe propozova që pozicionet të organizoheshin ndryshe: nga pesë në shtatë për nivel. Nuk kam konfirmim nëse u zbatua, prandaj e shkruaj si propozim, jo si ndryshim.
+Një nga këto shqetësime e ktheva në propozim. Analizova kapacitetin e zonës së ftohtë dhe propozova që pozicionet të organizoheshin ndryshe: nga pesë në shtatë për nivel. Në teori, kjo do të thoshte 40% më shumë kapacitet. Nuk kam konfirmim nëse u zbatua, prandaj e shkruaj si propozim, jo si ndryshim.
 
 Lart arrin numri: 24. Nëse menaxheri në mes çon lart vetëm atë, ose një shpjegim të përgjithshëm si “shoferët ngarkojnë ngadalë”, vendimet që merren lart ndërtohen mbi një fotografi të gabuar. Detyra e tij është ta kthejë rampën në fakte që i lexon edhe dikush që nuk ka qenë aty: ku lind problemi, sa raste ka, cila pjesë është në dorën tonë dhe cila jo.
 
@@ -138,6 +138,7 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Objektivat fillestare të një faze: ngarkimi 24 → 20 min, vonesat 2,2% → 2,0%, porositë e paplota 1,18% → 0,8%, dëmet 1,06% → 0,8%; i përkasin asaj faze, jo domosdoshmërisht gjithë vitit | Përgjigja e 7 dhjetorit, 1.1 |
 | Analiza e kapacitetit të zonës së ftohtë; propozimi nga pesë në shtatë pozicione për nivel; zbatimi nuk konfirmohet | Përgjigja e 7 dhjetorit, 1.2 |
 | Ndarja e objektivave mes dyqaneve sipas historikut, sezonit, potencialit, punonjësve, kapacitetit | Përgjigja e 7 dhjetorit, 1.3: metodë e sotme, jo formula e atëhershme |
+| Propozimi për zonën e ftohtë: në teori 40% më shumë kapacitet (nga pesë në shtatë pozicione për nivel); zbatimi nuk konfirmohet | Raundi i tretë, 1 |
 
 Kufiri i esesë (rregulli 7): mbrojtja e ekipit nga presioni jo gjithmonë; asnjë rast i dokumentuar ku një objektiv ndryshoi pas ndërhyrjes sime.
 
@@ -145,6 +146,6 @@ Emri i kompanisë në Shqipëri nuk përdoret (rregulli 5).
 
 Pyetjet e hapura (pas përgjigjeve të 7 dhjetorit 2026)
 1. Kush i miratonte objektivat dhe sa shpesh ndryshonin? (Ende pa konfirmim.)
-2. A u zbatua propozimi për zonën e ftohtë (nga pesë në shtatë pozicione për nivel)?
+2. A u zbatua propozimi për zonën e ftohtë (nga pesë në shtatë pozicione për nivel, +40% kapacitet teorik)? (Raundi i tretë: zbatimi ende pa konfirmim.)
 3. Formula e atëhershme e ndarjes së objektivave mes dyqaneve (nuk ka dokumentacion).
 -->
