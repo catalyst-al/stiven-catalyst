@@ -3,8 +3,10 @@
 // "ä", "ö", "ü" as the ATS CV matcher reads them: "fuehrung" and "fuhrung" both find "Führung". Every word must
 // appear, and titles count more than summaries, summaries more than the text. A word of one letter, or one written
 // with signs ("C#", "C++"), is looked for as a whole word, as written. The count says how many pages were found; the
-// first 30 are listed. The question is kept in the address (?q=), so a search can be shared or reloaded. Nothing is
-// sent anywhere.
+// first 30 are listed and "show more" lists the next 30, to the last one. Above them the formats of what was found,
+// each with how many, narrow the list. The question and the format are kept in the address (?q=, &format=), so a
+// search can be shared or reloaded; how far the list was opened and where the reader was are kept with the history
+// entry, for the way back from a result. Nothing is sent anywhere and nothing is stored.
 (() => {
   const root = document.querySelector("[data-search]");
   if (!root) return;
@@ -14,6 +16,16 @@
   let kinds = {};
   try { kinds = JSON.parse(root.dataset.kinds || "{}"); } catch { /* the kind stays unnamed */ }
   const SHOWN = 30;
+  const formats = root.querySelector("[data-search-formats]");
+  const chips = formats ? [...formats.querySelectorAll("[data-format]")] : [];
+  const more = root.querySelector("[data-search-more]");
+  // The format of a kind: the numbered publications, the guide and the podcast are "publication".
+  const FORMAT = { issue: "publication", treatise: "publication", floor: "publication", guide: "publication", podcast: "publication" };
+  const formatOf = (item) => FORMAT[item.k] || item.k;
+  const asked = new URL(location.href).searchParams;
+  let format = chips.some((chip) => chip.dataset.format === asked.get("format")) ? asked.get("format") : "";
+  let limit = SHOWN;
+  let found = [];
 
   // Lower case without accents, character by character, with where each character came from in the original,
   // so a match in the folded text can be marked in the original one. Two ways, as people write German without its
@@ -120,57 +132,131 @@
   };
 
   // More pages than are listed: "The first 30 of 136 results".
-  const say = (n) => {
+  const say = (n, shown = SHOWN) => {
     const some = root.dataset.someLabel;
     count.textContent = n === 0 ? root.dataset.noneLabel : n === 1 ? root.dataset.oneLabel
-      : n > SHOWN && some ? some.replace("{shown}", SHOWN).replace("{n}", n) : root.dataset.countLabel.replace("{n}", n);
+      : n > shown && some ? some.replace("{shown}", shown).replace("{n}", n) : root.dataset.countLabel.replace("{n}", n);
+  };
+
+  const row = (item, terms, order) => {
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = item.u;
+    const kind = document.createElement("span");
+    kind.className = "search-kind";
+    kind.textContent = kinds[item.k] || item.k;
+    const title = document.createElement("strong");
+    title.append(snippet(item.t, terms, 400));
+    link.append(kind, title);
+    const text = item.s && terms.some((term) => has(item.fs, term)) ? item.s : item.b && terms.some((term) => has(item.fb, term)) ? item.b : item.s;
+    if (text) {
+      const p = document.createElement("p");
+      p.append(snippet(text, terms));
+      link.append(p);
+    }
+    li.append(link);
+    // The results come in one after another (styles.css: .is-entering); on the way back they are simply there.
+    if (!returning) {
+      li.className = "is-entering";
+      li.style.setProperty("--i", Math.min(order, 12));
+    }
+    return li;
+  };
+  // The results of the chosen format, as far as the list is opened: the rows already there stay, the next are added.
+  let terms = [];
+  let returning = false;
+  const draw = () => {
+    const inFormat = format ? found.filter((item) => formatOf(item) === format) : found;
+    const shown = inFormat.slice(0, limit);
+    const from = list.children.length;
+    for (let i = from; i < shown.length; i++) list.append(row(shown[i], terms, i - from));
+    say(inFormat.length, shown.length);
+    if (more) more.hidden = inFormat.length <= shown.length;
+    // The formats of what was found, each with how many; a format with nothing is left out, and with one format only
+    // there is nothing to choose.
+    const numbers = { "": found.length };
+    for (const item of found) numbers[formatOf(item)] = (numbers[formatOf(item)] || 0) + 1;
+    chips.forEach((chip) => {
+      chip.querySelector("[data-chip-count]").textContent = numbers[chip.dataset.format] || "";
+      chip.hidden = !numbers[chip.dataset.format];
+      chip.setAttribute("aria-pressed", String(chip.dataset.format === format));
+    });
+    if (formats) formats.hidden = Object.keys(numbers).length < 3;
+  };
+  const address = (query) => {
+    const url = new URL(location.href);
+    if (query) url.searchParams.set("q", query); else url.searchParams.delete("q");
+    if (query && format) url.searchParams.set("format", format); else url.searchParams.delete("format");
+    history.replaceState({ ...history.state, searchLimit: limit }, "", url);
   };
 
   const render = async () => {
     const query = input.value.trim();
-    const url = new URL(location.href);
-    if (query) url.searchParams.set("q", query); else url.searchParams.delete("q");
-    history.replaceState(null, "", url);
+    address(query);
     list.replaceChildren();
+    found = [];
+    if (formats) formats.hidden = true;
+    if (more) more.hidden = true;
     if (!query) { count.textContent = ""; return; }
     // Only signs ("?!"): there is nothing to look for, and the page says so.
-    const terms = termsOf(query);
+    terms = termsOf(query);
     if (!terms.length) { say(0); return; }
     const items = await load();
     if (input.value.trim() !== query) return;
-    const found = items
+    found = items
       .map((item) => ({ item, points: score(item, terms) }))
       .filter((hit) => hit.points > 0)
-      .sort((a, b) => b.points - a.points);
-    say(found.length);
-    for (const { item } of found.slice(0, SHOWN)) {
-      const li = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = item.u;
-      const kind = document.createElement("span");
-      kind.className = "search-kind";
-      kind.textContent = kinds[item.k] || item.k;
-      const title = document.createElement("strong");
-      title.append(snippet(item.t, terms, 400));
-      link.append(kind, title);
-      const text = item.s && terms.some((term) => has(item.fs, term)) ? item.s : item.b && terms.some((term) => has(item.fb, term)) ? item.b : item.s;
-      if (text) {
-        const p = document.createElement("p");
-        p.append(snippet(text, terms));
-        link.append(p);
-      }
-      li.append(link);
-      // The results come in one after another (styles.css: .is-entering).
-      li.className = "is-entering";
-      li.style.setProperty("--i", Math.min(list.children.length, 12));
-      list.append(li);
-    }
+      .sort((a, b) => b.points - a.points)
+      .map((hit) => hit.item);
+    // A format the question has nothing in is let go, so a shared address never shows an empty list for it.
+    if (format && !found.some((item) => formatOf(item) === format)) { format = ""; address(query); }
+    draw();
   };
 
   let timer;
-  input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 120); });
-  root.querySelector("form").addEventListener("submit", (event) => { event.preventDefault(); render(); });
-  const asked = new URL(location.href).searchParams.get("q");
-  if (asked) { input.value = asked; render(); }
-  input.focus({ preventScroll: true });
+  // A new question starts from the first thirty of every format's place in the list.
+  const again = () => { limit = SHOWN; return render(); };
+  input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(again, 120); });
+  root.querySelector("form").addEventListener("submit", (event) => { event.preventDefault(); clearTimeout(timer); again(); });
+  chips.forEach((chip) => chip.addEventListener("click", () => {
+    format = chip.dataset.format;
+    limit = SHOWN;
+    list.replaceChildren();
+    address(input.value.trim());
+    draw();
+  }));
+  more?.querySelector("button").addEventListener("click", () => { limit += SHOWN; address(input.value.trim()); draw(); });
+
+  // The way back from a result: the results are drawn after the index has arrived, later than the browser puts the
+  // page where it was, so the page keeps the place itself, with the history entry: the result that was opened and
+  // how far down the screen it was (or how far the page was scrolled), and returns there once the list is drawn.
+  history.scrollRestoration = "manual";
+  const keep = (place) => history.replaceState({ ...history.state, searchPlace: place }, "");
+  list.addEventListener("click", (event) => {
+    const link = event.target.closest?.("a[href]");
+    if (!link) return;
+    keep({ href: link.getAttribute("href"), top: Math.round(link.getBoundingClientRect().top), y: Math.round(scrollY) });
+    clicked = true;
+  });
+  // Leaving another way than by a link of the list, the page keeps how far it was scrolled. A place kept by a
+  // click is not replaced: on the way out the page may already have moved.
+  let clicked = false;
+  addEventListener("pageshow", () => { clicked = false; });
+  addEventListener("pagehide", (event) => { if (!event.persisted && !clicked) keep({ y: Math.round(scrollY) }); });
+  const place = history.state?.searchPlace;
+  const question = asked.get("q");
+  if (question) {
+    input.value = question;
+    limit = Math.max(SHOWN, Number(history.state?.searchLimit) || 0);
+    returning = !!place;
+    render().then(() => {
+      returning = false;
+      if (!place) return;
+      const link = place.href && [...list.querySelectorAll("a")].find((a) => a.getAttribute("href") === place.href);
+      if (link) scrollBy(0, link.getBoundingClientRect().top - place.top);
+      else scrollTo(0, place.y || 0);
+    });
+  }
+  // On the way back the reader is reading the list, not typing: the field takes the focus on a fresh visit only.
+  if (!place) input.focus({ preventScroll: true });
 })();
