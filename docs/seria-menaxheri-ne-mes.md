@@ -80,3 +80,18 @@ përgjigje ose vendim të dokumentuar. Esetë thonë vetëm këtë: nuk dihet n�
 
 Boshllëqet që mbeten: përgjigjja reale ndaj rekomandimeve, si u mbyll dita e rezervës së automjeteve në gusht 2025,
 një ide e një punonjësi që u bë standard, dhe një vendim lart që lidhet drejtpërdrejt me një raport.
+
+## Përgjigjet e 7 dhjetorit 2026
+
+Stiveni dërgoi një raund të dytë përgjigjesh më 7 dhjetor 2026, nga kërkimi në shënimet e vitit 2025. Burimi te draftet:
+"Përgjigja e 7 dhjetorit, N". Të reja: raportimi i 12 qershorit 2025 (vonesat 2,8% me 58 raste: trafiku 17, performanca
+e shoferëve 16, ngarkimi 4; koha mesatare e ngarkimit 19 minuta; masat e propozuara: kontrolle cilësie në rampë,
+përgjegjësi për skanerët, postera me procedurat, trajnim për produktet delikate dhe të rënda, ndjekja e partnerëve të
+transportit); objektivat fillestare të një faze (ngarkimi 24 → 20 min, vonesat 2,2% → 2,0%, porositë e paplota 1,18% →
+0,8%, dëmet 1,06% → 0,8%); propozimi për zonën e ftohtë (nga pesë në shtatë pozicione për nivel, pa konfirmim
+zbatimi); rastet e 21 gushtit 2025 (dy çanta që mungonin, karroca të paorganizuara dhe të panumëruara, çanta të
+përziera në një kuti, një çantë e ngarkuar gabim me nisje 14:28 → 14:29; një ngarkim i gabuar iu atribua ekipit të
+ngarkimit të magazinës, pa afat të dokumentuar); standardet me të cilat punoi; nata e 25 korrikut 2026 në hotel.
+
+Nuk u përdorën: emri i kompanisë në Shqipëri dhe i institutit të provimit B1, "rezultatet në CV", asnjë vendim i
+miratuar që nuk është dokumentuar. Katër pyetjet kryesore mbeten pjesërisht ose plotësisht të hapura.
