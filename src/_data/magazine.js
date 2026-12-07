@@ -17,6 +17,8 @@ import floor3 from "../../lib/floor/03.js";
 import floor4 from "../../lib/floor/04.js";
 import floor5 from "../../lib/floor/05.js";
 import floor6 from "../../lib/floor/06.js";
+import floor7 from "../../lib/floor/07.js";
+import floor8 from "../../lib/floor/08.js";
 
 const names = {
   en: { name: "From the Floor", tagline: "The monthly magazine of Stiven Catalyst" },
@@ -91,7 +93,7 @@ const asReview = (issue) => {
   };
 };
 
-const issues = [floor1, floor2, floor3, floor4, floor5, floor6].map(asReview);
+const issues = [floor1, floor2, floor3, floor4, floor5, floor6, floor7, floor8].map(asReview);
 
 export default {
   langs,

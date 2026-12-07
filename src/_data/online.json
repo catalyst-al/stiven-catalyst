@@ -127,13 +127,13 @@
   "published": "2026-12-06",
   "modified": "2026-12-06"
  },
- "management-review-nr-120": {
-  "published": "2026-12-06",
-  "modified": "2026-12-06"
- },
  "management-review-nr-12": {
   "published": "2026-10-08",
   "modified": "2026-10-28"
+ },
+ "management-review-nr-120": {
+  "published": "2026-12-06",
+  "modified": "2026-12-06"
  },
  "management-review-nr-13": {
   "published": "2026-10-08",
@@ -506,6 +506,14 @@
  "nga-terreni-06": {
   "published": "2026-12-06",
   "modified": "2026-12-06"
+ },
+ "nga-terreni-07": {
+  "published": "2027-01-01",
+  "modified": "2027-01-01"
+ },
+ "nga-terreni-08": {
+  "published": "2027-01-01",
+  "modified": "2027-01-01"
  },
  "operational-treatise-vol-01": {
   "published": "2026-10-12",

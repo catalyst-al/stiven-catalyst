@@ -71,7 +71,7 @@ test('the publications say when they went online, and tell search engines the sa
   }
   // Every issue, From the Floor and the treatise has its dates; a date is a real day, the change never before it.
   for (const [slug, { published, modified }] of Object.entries(online)) {
-    assert.match(published, /^2026-\d\d-\d\d$/, slug);
+    assert.match(published, /^20\d\d-\d\d-\d\d$/, slug);
     assert.ok(modified >= published, slug);
   }
   assert.equal(Object.keys(online).filter((slug) => slug.startsWith('management-review-nr-')).length, 120);
