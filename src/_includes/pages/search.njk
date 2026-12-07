@@ -16,7 +16,7 @@
 {%- set kinds = {
   essay: "Essay" | t(lang), reflection: "Reflection" | t(lang), note: "Field note" | t(lang), tool: "Tool" | t(lang), page: "Page" | t(lang),
   issue: (weekly[ln] or weekly.en).name, treatise: (treatise.volumes[0][ln] or treatise.volumes[0].en).edition,
-  floor: (magazine.names[ln] or magazine.names.en).name, guide: (toolsGuide[ln] or toolsGuide.en).title, podcast: "Podcast"
+  floor: (magazine.names[ln] or magazine.names.en).name, guide: (toolsGuide[ln] or toolsGuide.en).title, podcast: "Podcast", book: "Book" | t(lang)
 } -%}
 <section class="shell section search-page" data-search data-index="{{ indexUrl }}"
   data-kinds='{{ kinds | dump }}'
