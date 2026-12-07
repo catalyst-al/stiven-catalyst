@@ -9,6 +9,8 @@ const path = require('node:path');
 const matter = require('gray-matter');
 
 const hasSite = fs.existsSync('_site/search-index.json');
+// The catalogues as the build itself made them (eleventy.config.js writes them beside the site, without the long text).
+const hasBuild = hasSite;
 const built = (file) => fs.readFileSync(path.join('_site', file), 'utf8');
 const LANGS = [['en', '', 'src/content'], ['de', 'de/', 'src/content/de'], ['sq', 'sq/', 'src/content/sq']];
 const FIELDS = ['id', 'kind', 'title', 'summary', 'body', 'url', 'date', 'series', 'number', 'category', 'problems'];
@@ -36,9 +38,12 @@ const fromSources = async () => {
     weekly: await dataOf('weekly'), treatise: await dataOf('treatise'), magazine: await dataOf('magazine'), review: await dataOf('review'),
     toolsGuide: await dataOf('toolsGuide'), podcast: await dataOf('podcast'), bookSources: [folder('src/_data/books'), folder('src/_data/library')],
   };
+  // The situations of an essay are written on the English essay only (collections.challengeMap in eleventy.config.js).
+  const situations = Object.fromEntries(items('src/content/insights', () => '').map((item) => [item.fileSlug, Array.isArray(item.data.problems) ? item.data.problems : []]));
   const lists = {};
   for (const [lang, prefix, content] of LANGS) {
     lists[lang] = catalogue({
+      situations,
       essays: items(`${content}/insights`, (slug) => `/${prefix}insights/${slug}/`),
       reflections: items(`${content}/reflections`, (slug) => `/${prefix}reflections/${slug}/`),
       notes: items(`${content}/notes`, () => ''),
@@ -64,6 +69,11 @@ test('an entry has one shape, and an id that a translation shares with its origi
   assert.deepEqual(german.map((item) => item.id), ['essay:leadership-without-a-title', 'essay:same-name']);
   assert.equal(german[1].series, 'ten-years', 'an essay that names no series is in the first one, as on its page');
   assert.equal(writingEntries({ essays: [essay('own-name', { original: 'other' })] }, 'en')[0].id, 'essay:own-name');
+  // The situations are written on the English essay; a translation has none of its own and reads them from there,
+  // by its own name or by the name of its original.
+  const map = { 'leadership-without-a-title': ['new-role', 'red-number'], 'same-name': ['handover'] };
+  const translated = writingEntries({ essays: [essay('fuehren-ohne-titel', { original: 'leadership-without-a-title' }), essay('same-name', {}), essay('no-situation', { problems: ['ignored'] })], situations: map }, 'de');
+  assert.deepEqual(translated.map((item) => item.problems), [['new-role', 'red-number'], ['handover'], []]);
   // A reflection and a note: nothing the source does not say.
   const [reflection, note] = writingEntries({
     reflections: [{ fileSlug: 'a-reflection', url: '/sq/reflections/a-reflection/', date: new Date('2026-10-01T00:00:00Z'), rawInput: 'Text.', data: { title: 'R', summary: 'S' } }],
@@ -137,6 +147,11 @@ test('the catalogue holds every piece of its sources once, under the same ids in
       assert.ok(numbered.every((item) => /^\d{4}-\d{2}$/.test(item.date) && item.series), `${lang}: ${kind} months and series`);
     }
   }
+  // An essay answers the same situations in every language: they are written once, on the English essay.
+  const answers = (lang) => Object.fromEntries(lists[lang].filter((item) => item.kind === 'essay').map((item) => [item.id, item.problems]));
+  assert.ok(Object.values(answers('en')).every((problems) => problems.length), 'every English essay names a situation');
+  assert.deepEqual(answers('de'), answers('en'), 'German essays answer the situations of their originals');
+  assert.deepEqual(answers('sq'), answers('en'), 'Albanian essays answer the situations of their originals');
   assert.deepEqual([...ids.de].sort(), [...ids.en].sort(), 'German has the pieces of English, under the same ids');
   assert.deepEqual([...ids.sq].sort(), [...ids.en].sort(), 'Albanian has the pieces of English, under the same ids');
 });
@@ -173,5 +188,35 @@ test('the address of every field note leads to that note on the page of its lang
       assert.ok(fragment && anchors.has(fragment), `${lang}: #${fragment} is on the page`);
     }
     assert.equal(new Set(notes.map((note) => note.u)).size, notes.length, `${lang}: no note address twice`);
+  }
+});
+
+test('the catalogue the build made: an essay has the situations and the number of its page, the same in every language', { skip: !hasBuild }, async () => {
+  const { lists } = await fromSources();
+  const made = Object.fromEntries(LANGS.map(([lang]) => [lang, json(`.cache/catalogue/${lang}.json`)]));
+  const essays = (lang) => made[lang].filter((item) => item.kind === 'essay');
+  const by = (lang, field) => Object.fromEntries(essays(lang).map((item) => [item.id, item[field]]));
+  const english = Object.fromEntries(fs.readdirSync('src/content/insights').filter((file) => file.endsWith('.md')).map((file) => [`essay:${file.replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, '')}`, matter(fs.readFileSync(`src/content/insights/${file}`, 'utf8')).data]));
+  for (const [lang, prefix] of LANGS) {
+    // The build and the sources read without it agree on what there is; the build adds the number in the series.
+    const plain = (list) => list.map(({ body, number, ...rest }) => JSON.stringify(rest)).sort();
+    assert.deepEqual(plain(made[lang]), plain(lists[lang]), `${lang}: the build made the catalogue of the sources`);
+    assert.deepEqual(Object.keys(made[lang][0]), FIELDS.filter((field) => field !== 'body'), `${lang}: shape`);
+    // The situations: the ones of the English essay, in its order.
+    for (const item of essays(lang)) assert.deepEqual(item.problems, english[item.id].problems, `${lang}: ${item.id} situations`);
+    for (const field of ['problems', 'series', 'number', 'date']) assert.deepEqual(by(lang, field), by('en', field), `${lang}: ${field} as in English`);
+    // The numbers: in every series 1, 2, 3 … without a gap, in the order of the dates.
+    const series = {};
+    for (const item of essays(lang)) (series[item.series] ||= []).push(item);
+    for (const [id, list] of Object.entries(series)) {
+      const ordered = [...list].sort((a, b) => a.number - b.number);
+      assert.deepEqual(ordered.map((item) => item.number), list.map((_, i) => i + 1), `${lang}: ${id} is numbered without a gap`);
+      assert.deepEqual(ordered.map((item) => item.date), ordered.map((item) => item.date).sort(), `${lang}: ${id} is numbered in the order of the dates`);
+    }
+    // And the page of the essays shows the same: each row its address, its situations and its number.
+    const rows = [...built(`${prefix}insights.html`).matchAll(/<a class="list-row" href="([^"]+)"[^>]*? data-topic="([^"]*)"[^>]*>\s*<span class="number">(\d+)<\/span>/g)];
+    assert.equal(rows.length, essays(lang).length, `${lang}: a row for every essay`);
+    const shown = Object.fromEntries(rows.map(([, url, topics, number]) => [url, [topics ? topics.split('|') : [], Number(number)]]));
+    for (const item of essays(lang)) assert.deepEqual([item.problems, item.number], shown[item.url], `${lang}: ${item.id} as on the page of the essays`);
   }
 });

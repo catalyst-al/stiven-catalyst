@@ -372,16 +372,28 @@ export default function (eleventyConfig) {
   });
   // The catalogue of a language (lib/catalogue.js): everything published to read, once, from the collections of the
   // language and the data of the publications.
+  const catalogues = new Map();
   const catalogueOf = (lang, collections, publications) => {
     const suffix = TRANSLATED.has(lang) ? lang[0].toUpperCase() + lang.slice(1) : "";
-    return catalogue({
+    const code = TRANSLATED.has(lang) ? lang : "en";
+    const list = catalogue({
       essays: collections[`insights${suffix}`],
       reflections: collections[`reflections${suffix}`],
       notes: collections[`notes${suffix}`],
+      situations: collections.challengeMap,
       publications,
       local: (url) => localUrl(url, lang),
-    }, TRANSLATED.has(lang) ? lang : "en");
+    }, code);
+    catalogues.set(code, list);
+    return list;
   };
+  // The catalogues as this build made them, written beside the site and not into it (.cache/ is not deployed and not
+  // tracked), without the long text: what tests/catalogue.test.cjs reads to check the build itself, not a copy of it.
+  eleventyConfig.on("eleventy.before", () => catalogues.clear());
+  eleventyConfig.on("eleventy.after", () => {
+    fs.mkdirSync(".cache/catalogue", { recursive: true });
+    for (const [code, list] of catalogues) fs.writeFileSync(`.cache/catalogue/${code}.json`, JSON.stringify(list.map(({ body, ...rest }) => rest)));
+  });
   eleventyConfig.addFilter("catalogue", catalogueOf);
   // The search index of a language, as JSON (lib/search-index.js, read by js/search.js): the catalogue, the tools and
   // the main pages.

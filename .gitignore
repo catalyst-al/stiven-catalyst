@@ -35,3 +35,5 @@ Non-critical?issues.csv
 .dev.vars
 *.pem
 stiven-catalyst-work*.json
+# What a build writes beside the site for the tests (the catalogue of each language).
+.cache/
