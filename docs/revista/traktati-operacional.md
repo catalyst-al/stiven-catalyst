@@ -20,7 +20,7 @@ me shifrat e verifikuara të numrave 40 dhe 56 të Management Review dhe me graf
   protokolli).
 - **Faqet.** Kopertina, editoriali (me tri shtresat dhe kontratën e leximit), përmbajtja (kapitujt me faqet e tyre në tri
   kolona), kapitujt, mjeti i vëllimit, eseja e mbylljes, metoda, burimet, kopertina e pasme. Vëllimi 1 ka 18 faqe, Vëllimi
-  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
+  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32, Vëllimi 16 ka 32, Vëllimi 17 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
   ruhet si fotografi.
 - **Shifrat.** Vijnë nga Nr. 40 (gemba: Teresko 2004, fjalori i LEI, Womack 2011, Mann 2005 dhe 2014, Tucker & Singer
   2015, Sexton et al. 2014) dhe Nr. 56 (VSM: Rother & Shook 1999, fjalori i LEI, Martin & Osterling 2014, Martin 2009,
@@ -724,6 +724,91 @@ Blloku: Operacioni. 32 faqe, gjashtë kapituj, tre grafikë me burim.
 | 56 / 73 / 86 / 97% | `klinghoffer-2019` | Ekzistues (MR nr. 24) |
 | 717 të larguar; 42%; 45% | `gallup-turnover-2024` | Ekzistues (MR nr. 14) |
 | Punët e mbaruara brenda 1 dhe 5 vjetësh sipas moshës | `bls-nlsy79-2025` | Ekzistues |
+
+## Vëllimi 16: Kamxhiku, pse ndryshimet e vogla të kërkesës bëhen kriza më lart në zinxhir (6 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/16.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, tre grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Efekti kamxhik (bullwhip) në zinxhirin e furnizimit. MR nr. 88 kishte burime të kontrolluara:
+  `bullwhip-sterman-1989`, `bullwhip-lee-1997`, `bullwhip-croson-2006`. Pa mbivendosje me Vëllimin 5 (radhët, Kingman).
+- **Shifra e kopertinës: 700%.** Sterman (1989): në lojën e birrës, porositë e klientit u rritën nga 4 në 8 kuti në
+  javë, ndërsa porositë e fabrikës arritën mesatarisht kulmin në 32.
+- **Grafikët.** (1) Kulmi mesatar i porosive në lojën e birrës, kuti në javë (8 / 15 / 19 / 27 / 32). (2) Croson & Donohue (2006):
+  varianca e porosive sipas pozicionit pa dhe me informacion për stokun (shitja me pakicë 10,7 → 10,1; shumicë
+  18,6 → 17,0; shpërndarës 47,8 → 23,2; prodhues 58,0 → 36,4). (3) Cachon & Fisher (2000), studim numerik: ulja mesatare e kostove 2,2% / 21% / 22%.
+- **Kufijtë e pohimeve.** Cachon et al. (2007) dhe Bray & Mendelson (2012): efekti është i vërtetë, por më i vogël dhe
+  më i rrallë në të dhënat e industrisë sesa në lojë; vëllimi e thotë. Fransoo & Wouters (2000), Wang & Disney (2016):
+  matja varet nga zgjedhjet (agregimi, periudha). Metters (1997): 10–30% vetëm në modelin e tij. Skenat dhe protokollet
+  janë hipotetike dhe e thonë. Nëntitulli i pavërtetuar i Sterman & Dogan (2015) u hoq.
+- **Burimet.** Të reja, secili me `via` (abstrakti): `bullwhip-metters-1997`, `bullwhip-chen-2000`,
+  `bullwhip-cachon-fisher-2000`, `bullwhip-fransoo-wouters-2000`, `bullwhip-lee-2004`, `bullwhip-cachon-2007`,
+  `bullwhip-bray-mendelson-2012`, `bullwhip-sterman-dogan-2015`, `bullwhip-wang-disney-2016`. DOI-të u kontrolluan në
+  Crossref/OpenAlex. Disney & Towill, Holweg dhe Dejonckheere u lanë jashtë: abstraktet nuk u hapën.
+- **Lidhjet me faqen.** Esetë: 61-resellers, when-everything-is-urgent, where-part-of-the-order-goes-missing,
+  high-volume-days, kpis-do-not-improve-in-excel, mistakes-get-lost-between-departments. Mjeti: Inventory ABC
+  (`/tools/inventory-abc/`), për Kartën e sinjalit të porosisë.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| Rreth 700%; 44 lojtarë; pesha e linjës së furnizimit 0,34 | `bullwhip-sterman-1989` | Ekzistues (MR nr. 88) |
+| Përkufizimi; katër shkaqe | `bullwhip-lee-1997`, `bullwhip-lee-2004` (DOI 10.1287/mnsc.1040.0305) | Ekzistues / abstrakti përputhet |
+| Varianca sipas pozicionit me dhe pa informacion | `bullwhip-croson-2006` | Ekzistues (MR nr. 88) |
+| Kohët e furnizimit dhe parashikimi rrisin efektin | `bullwhip-chen-2000`, DOI 10.1287/mnsc.46.3.436.12069 | Abstrakti përputhet |
+| 2,2% / 21% / 22% | `bullwhip-cachon-fisher-2000`, DOI 10.1287/mnsc.46.8.1032.12029 | Abstrakti përputhet |
+| Matja varet nga agregimi | `bullwhip-fransoo-wouters-2000`, DOI 10.1108/13598540010319993 | Abstrakti përputhet |
+| Efekti në të dhënat e industrisë | `bullwhip-cachon-2007`, DOI 10.1287/msom.1060.0149 | Abstrakti përputhet |
+| 4.689 firma; rreth 2/3 me efekt | `bullwhip-bray-mendelson-2012`, DOI 10.1287/mnsc.1110.1467 | Abstrakti përputhet |
+| Paniku në mungesë; 22% porositën mbi 25 herë kërkesën | `bullwhip-sterman-dogan-2015`, DOI 10.1016/j.jom.2015.07.002 | Abstrakti përputhet |
+| Matja e efektit, zgjedhjet | `bullwhip-wang-disney-2016`, DOI 10.1016/j.ejor.2015.07.022 | Abstrakti përputhet |
+| 10–30% në model | `bullwhip-metters-1997`, DOI 10.1016/S0272-6963(96)00098-8 | Abstrakti përputhet |
+
+## Vëllimi 17: Minutat më të gjata, pse klientët e gjykojnë pritjen para se të gjykojnë shërbimin (6 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/17.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, tre grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Perceptimi i pritjes, jo kapaciteti (Kingman dhe ligji i Little janë te Vëllimi 5). MR nr. 110 kishte
+  burime të lexuara të plota: `wait-maister-1985`, `wait-larson-1987`, `wait-katz-1989`, `wait-hse-indg69`,
+  `wait-spechbach-2019`.
+- **Shifra e kopertinës: 52%.** Katz & Martin (1989), banka në Boston: pritja e matur mesatarisht 4,2 minuta, e ndier
+  5,1 minuta.
+- **Grafikët.** (1) Katz & Martin: 98% kundrejt 18%. (2) Pritja e matur dhe e ndier (3,6 → 4,7; 4,8 → 6,0; 4,3 → 4,6;
+  4,2 → 5,1). (3) Ekranet e lajmeve: interesi 3,9 → 5,0 (nën 4 min, p = 0,086) dhe 3,8 → 5,6 (4–12 min, p = 0,021);
+  pritja e ndier dhe kënaqësia nuk ndryshuan ndjeshëm, dhe vëllimi e thotë.
+- **Kufijtë e pohimeve.** Larson (1987) është spekulativ sipas vetë autorit; rasti i Houstonit rrëfehet sipas Larson, pa
+  lexuar raportin origjinal, dhe flamuri e thotë. Spechbach: "mesatarisht 78 minuta", jo mediana. Rasti i HSE-së: pa
+  shifra, siç e jep udhëzuesi. Buell & Norton (2011), i lënë jashtë te MR nr. 110 sepse nuk u hap i plotë, hyn këtu
+  vetëm me abstraktin. Skenat, protokollet dhe karta janë të redaksisë.
+- **Burimet.** Të reja, secili me `via` (abstrakti): `wait-taylor-1994`, `wait-hui-tse-1996`, `wait-antonides-2002`,
+  `wait-zhou-soman-2003`, `wait-munichor-rafaeli-2007`, `wait-buell-norton-2011`, `wait-lu-2013`. DOI-të u kontrolluan
+  në Crossref/OpenAlex.
+- **Lidhjet me faqen.** Esetë: how-i-built-front-desk-control, two-people-short, the-angry-guest-at-2am,
+  the-night-the-system-went-down, high-volume-days, the-system-is-faster-than-you. Mjeti: Guest Complaints
+  (`/tools/guest-complaints/`, kategoria e pritjes në check-in), për Kartën e radhës së pritjes.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| S = P − E; parimet e pritjes | `wait-maister-1985` | Ekzistues (MR nr. 110) |
+| Drejtësia e radhës; rasti i Houstonit | `wait-larson-1987` | Ekzistues (MR nr. 110) |
+| 4,2 / 5,1 min; 98% / 18%; ekranet e lajmeve | `wait-katz-1989` | Ekzistues (MR nr. 110) |
+| Vonesa vepron përmes ndjenjave negative; kontrolli dhe koha e zënë | `wait-taylor-1994`, DOI 10.1177/002224299405800205 | Abstrakti përputhet |
+| Çfarë t'u thuhet klientëve sipas gjatësisë së pritjes | `wait-hui-tse-1996`, DOI 10.1177/002224299606000206 | Abstrakti përputhet |
+| Informacioni dhe pritja e ndier (eksperiment në terren) | `wait-antonides-2002`, DOI 10.1207/S15327663JCP1203_02 | Abstrakti përputhet |
+| Njerëzit pas teje ndryshojnë përvojën | `wait-zhou-soman-2003`, DOI 10.1086/346247 | Abstrakti përputhet |
+| Paketa e masave uli tensionin dhe dhunën | `wait-hse-indg69` | Ekzistues (MR nr. 110) |
+| 123 thirrje reale; numra apo falje | `wait-munichor-rafaeli-2007`, DOI 10.1037/0021-9010.92.2.511 | Abstrakti përputhet |
+| Iluzioni i punës; pesë eksperimente | `wait-buell-norton-2011`, DOI 10.1287/mnsc.1110.1376 | Abstrakti përputhet |
+| Efekt jolinear i pritjes mbi blerjet; klientët shohin gjatësinë e radhës | `wait-lu-2013`, DOI 10.1287/mnsc.1120.1686 | Abstrakti përputhet |
+| 509 pacientë; 53,2%; 23%; mesatarisht 78 min | `wait-spechbach-2019` | Ekzistues (MR nr. 110) |
 
 ## Si shtohet një vëllim
 
