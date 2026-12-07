@@ -147,9 +147,15 @@
   list.addEventListener("click", (event) => {
     const link = event.target.closest?.("a[href]");
     const holder = link?.closest("[data-id]");
-    if (holder) keep({ id: holder.dataset.id, top: Math.round(link.getBoundingClientRect().top), y: Math.round(scrollY) });
+    if (!holder) return;
+    keep({ id: holder.dataset.id, top: Math.round(link.getBoundingClientRect().top), y: Math.round(scrollY) });
+    clicked = true;
   });
-  addEventListener("pagehide", (event) => { if (!event.persisted && history.state?.libraryPlace?.y !== Math.round(scrollY)) keep({ y: Math.round(scrollY) }); });
+  // Leaving another way than by a link of the list, the page keeps how far it was scrolled. A place kept by a
+  // click is not replaced: on the way out the page may already have moved.
+  let clicked = false;
+  addEventListener("pageshow", () => { clicked = false; });
+  addEventListener("pagehide", (event) => { if (!event.persisted && !clicked) keep({ y: Math.round(scrollY) }); });
   const place = history.state?.libraryPlace;
   const back = () => {
     const holder = place.id && list.querySelector(`[data-id="${CSS.escape(place.id)}"]`);

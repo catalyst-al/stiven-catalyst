@@ -1,12 +1,12 @@
 {#- Search, shared by the three languages: one field over the essays, reflections, field notes, tools, main pages and
-    publications of this language. js/search.js reads the index (/search-index.json, /de/…, /sq/…) once and searches in the browser;
+    publications of this language, the formats of what was found, and the results thirty at a time. js/search.js reads the index (/search-index.json, /de/…, /sq/…) once and searches in the browser;
     nothing is sent anywhere. Without JavaScript the form still shows what was asked and points to the lists. -#}
 {%- set indexUrl = "/search-index.json" if not lang or lang == "en" else "/" + lang + "/search-index.json" -%}
 {#- The address carries a stamp of the index (the same JSON partials/search-index.njk writes), so after a new essay the
     browser fetches the new index instead of one it kept. -#}
 {%- set indexStamp -%}{% include "partials/search-index.njk" %}{%- endset -%}
 {%- set indexUrl = indexUrl + "?v=" + (indexStamp | stamp) -%}
-<section class="shell page-hero search-hero">
+<section class="shell library-head search-head">
   <p class="eyebrow">{{ "Essays, field notes, tools" | t(lang) }}</p>
   <h1>{{ "Search" | t(lang) }}</h1>
 </section>
@@ -26,9 +26,19 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
     <input id="search-input" type="search" name="q" placeholder="{{ 'For example: handover, KPI, standard' | t(lang) }}" autocomplete="off" data-search-input>
   </form>
+  {#- The formats of what was found, each with how many; shown once there is something to narrow (js/search.js). -#}
+  <div class="filter-chips search-formats" role="group" aria-label="{{ 'Format' | t(lang) }}" data-search-formats hidden>
+    {%- for id, name in [["", "All"], ["essay", "Essays"], ["reflection", "Reflections"], ["note", "Field notes"], ["publication", "Publications"], ["book", "Books"], ["tool", "Tools"], ["page", "Pages"]] %}
+    <button type="button" class="chip" aria-pressed="{{ 'true' if not id else 'false' }}" data-format="{{ id }}">{{ name | t(lang) }}<span class="weekly-n" data-chip-count></span></button>
+    {%- endfor %}
+  </div>
   <p class="search-count" data-search-count aria-live="polite"></p>
   <ol class="search-results" data-search-results></ol>
+  <div class="weekly-more search-more" data-search-more hidden>
+    <button type="button" class="button-secondary">{{ "Show more" | t(lang) }}</button>
+  </div>
   <p class="search-browse">{{ "Or browse:" | t(lang) }}
+    <a href="{{ '/library.html' | local(lang) }}">{{ "Library" | t(lang) }}</a> ·
     <a href="{{ '/insights.html' | local(lang) }}">{{ "Insights" | t(lang) }}</a> ·
     <a href="{{ '/reflections.html' | local(lang) }}">{{ "Reflections" | t(lang) }}</a> ·
     <a href="{{ '/field-notes.html' | local(lang) }}">{{ "Field Notes" | t(lang) }}</a> ·

@@ -1,6 +1,6 @@
 /* Search */
 .search-hero { padding-bottom: 10px; }
-.section.search-page { padding-top: 32px; }
+.section.search-page { padding-top: 8px; }
 .search-page > * { max-width: 900px; }
 .search-form {
   position: relative;
@@ -34,7 +34,16 @@
   outline: none;
 }
 .search-form input::placeholder { color: var(--muted); }
-.search-count { min-height: 1.5em; margin: 22px 0 8px; color: var(--muted); font-size: 14px; }
+.search-count { min-height: 1.5em; margin: 18px 0 8px; color: var(--muted); font-size: 14px; }
+/* The formats of what was found, under the field; "show more" under the list. */
+.search-formats { margin-top: 18px; }
+.search-formats[hidden] { display: none; }
+.search-more { margin-top: 30px; }
+@media (max-width: 760px) {
+  .search-formats { gap: 6px; }
+  .search-formats button { padding: 7px 10px; font-size: 11px; letter-spacing: .05em; }
+  .search-formats button .weekly-n { margin-left: 5px; }
+}
 .search-results { margin: 0; padding: 0; list-style: none; }
 .search-results li { border-top: 1px solid var(--line); }
 .search-results a { display: block; padding: 22px 0; }
