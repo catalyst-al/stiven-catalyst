@@ -59,6 +59,48 @@ test('each language has an index of its essays, reflections, notes, tools and pa
   }
 });
 
+test('a book is indexed by its title in this language and in the others, its line, its cover text and its chapters', async () => {
+  const { bookEntries, publicationEntries } = await import('../lib/search-index.js');
+  const sq = { title: 'Mall për Durrësin', subtitle: 'Një qytet', author: 'Stiven Janaqi', quote: 'Një fjali.', blurb: ['Një **çantë**.'], chapters: [{ title: 'Qyteti i dytë' }], text: [{ text: 'faqja nuk indeksohet' }] };
+  const en = { title: 'Longing for Durrës', subtitle: 'A city', author: 'Stiven Janaqi', blurb: ['A school bag.'], chapters: [{ title: 'The Second City' }] };
+  const books = [{ slug: 'mall-per-durresin', editions: { sq, en } }, { slug: 'empty', editions: {} }, { editions: { sq } }];
+  const [entry, ...rest] = bookEntries(books, 'en');
+  assert.equal(rest.length, 0, 'a book without a title or an address is left out');
+  assert.deepEqual([entry.k, entry.t, entry.s, entry.u], ['book', 'Longing for Durrës', 'A city', '/books/mall-per-durresin.html']);
+  assert.match(entry.b, /The Second City/);
+  assert.match(entry.b, /Mall për Durrësin/, 'the original title finds the translation');
+  // A language without an edition of its own reads the Albanian original, as the book page does.
+  const [german] = bookEntries(books, 'de');
+  assert.equal(german.t, 'Mall për Durrësin');
+  assert.match(german.b, /çantë/);
+  assert.doesNotMatch(german.b, /\*|faqja nuk indeksohet/, 'no Markdown marks and no page text');
+  assert.deepEqual(publicationEntries({ books }, 'sq').map((item) => item.k), ['book']);
+  assert.deepEqual(publicationEntries({}, 'en'), []);
+});
+
+test('both books are found in every language, once each, at the address of their page', { skip: !hasSite }, () => {
+  const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const titles = {
+    en: ['Longing for Durrës', 'The Good Man'], de: ['Sehnsucht nach Durrës', 'Der brave Mensch'], sq: ['Mall për Durrësin', 'Njeriu i Urtë'],
+  };
+  for (const [lang, prefix] of [['en', ''], ['de', 'de/'], ['sq', 'sq/']]) {
+    const index = JSON.parse(built(`${prefix}search-index.json`));
+    const found = index.filter((item) => item.k === 'book');
+    assert.deepEqual(found.map((item) => item.t), titles[lang], `${lang}: the titles of this language`);
+    assert.deepEqual(found.map((item) => item.u), ['mall-per-durresin', 'njeriu-i-urte'].map((slug) => `/${prefix}books/${slug}.html`), `${lang}: addresses`);
+    for (const item of found) {
+      assert.ok(exists(item.u), `${lang}: ${item.u} exists`);
+      assert.ok(item.s && item.b.length > 200 && item.b.length < 4000, `${lang}: ${item.t} has a line and a bounded text (${item.b.length})`);
+    }
+    // The Albanian names find the books in every language; a word from the city finds the first.
+    assert.ok(fold(found[0].b + found[0].t).includes('mall per durresin'), `${lang}: Mall për Durrësin`);
+    assert.ok(fold(found[1].b + found[1].t).includes('njeriu i urte'), `${lang}: Njeriu i Urtë`);
+    assert.equal(new Set(index.map((item) => item.u)).size, index.length, `${lang}: no address twice`);
+    const page = built(`${prefix}search.html`);
+    assert.match(page, /data-kinds='[^']*&quot;book&quot;:&quot;(Book|Buch|Libër)&quot;|data-kinds='[^']*"book":"(Book|Buch|Lib[^"]*)"/, `${lang}: the kind has a name`);
+  }
+});
+
 test('the Search page and the header link to it in every language; the page stays out of search engines', { skip: !hasSite }, () => {
   for (const [page, home, search] of [['search.html', 'index.html', '/search.html'], ['de/search.html', 'de/index.html', '/de/search.html'], ['sq/search.html', 'sq/index.html', '/sq/search.html']]) {
     const html = built(page);
