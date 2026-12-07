@@ -45,7 +45,7 @@ Pyetja duket e lehtë dhe nuk është. Menaxheri në mes, ai që është mes obj
 
 Kam atë që kontrolloja çdo ditë në miljen e fundit, në vitin 2025, edhe në ditët kur numrat ishin brenda objektivit: kohën e ngarkimit, vonesat, porositë e paplota, dëmet, performancën e partnerëve të transportit dhe respektimin e standardeve të rampës dhe të zinxhirit të ftohtë. Kam pjesën e punës që nuk ishte zjarr: analizën e treguesve, gjetjen e dobësive në proces dhe përgatitjen e standardeve operative. Kam natën në hotel, ku edhe nata e qetë ka punën e vet, dhe një raport të shkruar për një natë të tillë. Dhe kam javën e menaxherit që e përshkrova te [Operations Manager-i që dua të jem](/sq/insights/the-operations-manager-i-want-to-be/): një pasqyrë e shkurtër çdo ditë, terreni, një rishikim javor, kohë për njerëzit.
 
-Ajo javë është një plan, jo një përshkrim. Nuk kam një ditë të qetë të dokumentuar si Area Manager, as një rutinë të shkruar të menaxherit që e kam zbatuar dhe matur. Kam të dhëna për muaj kur performanca u përmirësua, por asnjë analizë të shkruar të një dite të mirë, me të gjithë faktorët që e bënë të mirë. Dhe nuk kam asnjë rast të dokumentuar ku një mënyrë pune e ekipit zëvendësoi një rregull të shkruar. Ajo që vjen më poshtë, përveç natës në hotel, është mënyra si do ta bëja sot.
+Ajo javë është një plan, jo një përshkrim. Nuk kam një ditë të qetë të dokumentuar si Area Manager, as një rutinë të shkruar të menaxherit që e kam zbatuar dhe matur. Kam disa shifra mujore, por asnjë seri të plotë që më lejon t'i rendis muajt sipas performancës, dhe asnjë analizë të shkruar të një dite të mirë, me të gjithë faktorët që e bënë të mirë. Dhe nuk kam asnjë rast të dokumentuar ku një mënyrë pune e ekipit zëvendësoi një rregull të shkruar. Ajo që vjen më poshtë, përveç natës në hotel, është mënyra si do ta bëja sot.
 
 ## Dita e qetë si ditë pune
 
@@ -54,6 +54,8 @@ Te [Kur përmirësimi shuhet](/sq/insights/when-improvement-fades/) shkrova se n
 Ndërtohet në ditën e qetë. Dhe pikërisht dita e qetë është ajo që shpenzohet më lehtë për diçka tjetër.
 
 Kështu e shoh edhe punën time të vitit 2025. Analiza e treguesve, dobësitë e procesit dhe standardet operative janë punë që bëhen më mirë kur operacioni nuk është nën presion.
+
+Gjatë gjithë kohës në miljen e fundit kam punuar me standarde dhe materiale për sigurinë dhe organizimin e rampës, procedurat e ngarkimit dhe të skanimit, çantat që mungojnë, zinxhirin e ftohtë, produktet delikate, katalogun e shkeljeve me masat korrigjuese dhe ritrajnimin, dhe raportimin e KPI-ve. Disa prej tyre nisin që kur isha Team Leader. Nuk mund të them kur u zbatua dhe u miratua zyrtarisht secili. Por sot do të thoja se standarde të tilla nuk shkruhen dot në një ditë kur rampa digjet.
 
 **Dita pa probleme nuk është shpërblim për ditët e rënda. Është dita e vetme kur mund të përgatitesh për to.**
 
@@ -83,7 +85,7 @@ Ndonjëherë shkurtorja është më e mirë se rregulli. Nuk kam një rast të d
 
 ## Tri pyetje për ditën e mirë
 
-Për ditën e keqe pyesim shumë: çfarë ndodhi, pse, kush e merr përsipër. Për ditën e mirë rrallë pyesim diçka. Edhe unë: kam muaj me numra më të mirë, por asnjë faqe ku shkruhet pse. Sot do t'i bëja tri pyetje.
+Për ditën e keqe pyesim shumë: çfarë ndodhi, pse, kush e merr përsipër. Për ditën e mirë rrallë pyesim diçka. Edhe unë: kam disa shifra më të mira, por asnjë faqe ku shkruhet pse. Sot do t'i bëja tri pyetje.
 
 1. **Çfarë e bëri të mirë?** Një shkak, jo një ndjesi. Volumi më i ulët, një ekip i plotë, një ngarkim që nisi në kohë.
 2. **A do të jetë aty edhe nesër?** Nëse dita ishte e mirë sepse volumi ishte i ulët, nesër nuk ke mësuar asgjë për ditën me volum të lartë.
@@ -95,7 +97,7 @@ Te [Një ditë e keqe apo një problem?](/sq/insights/a-bad-day-or-a-problem/) s
 
 Ka një rrezik që e shoh qartë në gjithë këtë. Një rutinë e shkruar mund të bëhet listë për t'u shënuar. Menaxheri kalon në të njëjtën orë, shikon të njëjtat gjëra, shënon “në rregull” dhe nuk sheh më asgjë. Rutina mbetet, vëmendja ikën.
 
-Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse nuk kisha një të shkruar. Ajo që kontrolloja çdo ditë nuk ishte e shkruar si rutinë, me orë dhe me një rresht për atë që hiqet. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, provohet nga si funksionon vendi i punës kur dita është e vështirë.
+Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse ajo që kontrolloja çdo ditë nuk ishte e shkruar si rutinë. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, por nga si funksionon vendi i punës kur dita është e vështirë.
 
 Prandaj sot do të shtoja një rresht te rutina: çfarë hoqa këtë javë. Një rutinë që vetëm rritet nuk është më punë. Dhe ka një kufi të dytë: dita e qetë mund të jetë e qetë vetëm në sipërfaqe. Disa probleme duken vetëm më vonë. Rutina nuk i zbulon të gjitha. I jep vetëm një shans më shumë.
 
