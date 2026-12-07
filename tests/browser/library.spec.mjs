@@ -131,6 +131,8 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     await expect(rows(page)).toHaveCount(48);
     const target = rows(page).nth(40);
     const id = await target.getAttribute("data-id");
+    // The pointer rests where "show more" was; off the list, no row lifts under it while the place is measured.
+    await page.mouse.move(1, 1);
     await target.scrollIntoViewIfNeeded();
     const before = await page.evaluate(() => Math.round(scrollY));
     expect(before).toBeGreaterThan(500);

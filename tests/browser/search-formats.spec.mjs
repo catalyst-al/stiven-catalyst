@@ -82,6 +82,9 @@ for (const { lang, prefix, word, book } of LOCALES) {
     const listed = await results(page).count();
     const target = results(page).nth(listed - 3).locator("a");
     const href = await target.getAttribute("href");
+    // The pointer rests where "show more" was: scrolled under it, a row would lift, and the click would wait for it
+    // and scroll again after the place was measured. It is taken off the list first.
+    await page.mouse.move(1, 1);
     await target.scrollIntoViewIfNeeded();
     await untilSettled(target);
     const top = (await target.boundingBox()).y;
