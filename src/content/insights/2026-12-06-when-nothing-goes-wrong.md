@@ -51,7 +51,7 @@ The question looks easy and is not. The manager in the middle, the one between t
 
 I have what I checked every day in last mile in 2025, including the days when the numbers were within target: loading time, delays, incomplete orders, damage, the performance of the delivery partners, and whether the ramp and cold-chain standards were kept. I have the part of the work that was not firefighting: analysing the indicators, finding the weak points in the process and preparing operational standards. I have the night in the hotel, where even a quiet night has its own work, and a written report of one such night. And I have the manager's week I described in [The Operations Manager I want to be](/insights/the-operations-manager-i-want-to-be/): a short overview every day, the floor, a weekly review, time for people.
 
-That week is a plan, not a description. I do not have a documented quiet day as Area Manager, nor a written manager's routine that I applied and measured. I have data for months when performance improved, but no written analysis of one good day with all the factors that made it good. And I have no documented case where a way of working found by the team replaced a written rule. What follows, apart from the night in the hotel, is how I would do it today.
+That week is a plan, not a description. I do not have a documented quiet day as Area Manager, nor a written manager's routine that I applied and measured. I have some monthly figures, but no complete series that would let me rank the months by performance, and no written analysis of one good day with all the factors that made it good. And I have no documented case where a way of working found by the team replaced a written rule. What follows, apart from the night in the hotel, is how I would do it today.
 
 ## The quiet day as a working day
 
@@ -60,6 +60,8 @@ In [When improvement fades](/insights/when-improvement-fades/) I wrote that real
 It is built on the quiet day. And the quiet day is exactly the one most easily spent on something else.
 
 That is how I see my own work in 2025 too. Analysing the indicators, the weak points of the process and the operational standards are work that is done better when the operation is not under pressure.
+
+Throughout my time in last mile I worked with standards and materials on the safety and organisation of the ramp, the loading and scanning procedures, missing bags, the cold chain, delicate products, the catalogue of breaches with its corrective measures and retraining, and KPI reporting. Some of them go back to my time as Team Leader. I cannot say when each one was put in place or formally approved. But today I would say that standards like these cannot be written on a day when the ramp is on fire.
 
 **The day without problems is not a reward for the heavy days. It is the only day on which you can prepare for them.**
 
@@ -89,7 +91,7 @@ Sometimes the shortcut is better than the rule. I have no documented case of it,
 
 ## Three questions for the good day
 
-About the bad day we ask a lot: what happened, why, who takes it on. About the good day we rarely ask anything. Neither did I: I have months with better numbers, but no page that says why. Today I would ask three questions.
+About the bad day we ask a lot: what happened, why, who takes it on. About the good day we rarely ask anything. Neither did I: I have some better figures, but no page that says why. Today I would ask three questions.
 
 1. **What made it good?** A cause, not a feeling. Lower volume, a full team, a loading that started on time.
 2. **Will it still be there tomorrow?** If the day was good because the volume was low, you have learned nothing for the high-volume day.
@@ -101,7 +103,7 @@ In [A bad day or a problem?](/insights/a-bad-day-or-a-problem/) I wrote that not
 
 There is a risk in all of this that I see clearly. A written routine can become a list to tick. The manager walks past at the same time, looks at the same things, writes “fine” and no longer sees anything. The routine stays, the attention goes.
 
-I have no case where I saw this happen to my own routine, because I did not have a written one. What I checked every day was not written down as a routine, with a time and a line for what gets taken out. But I have seen it as a risk with the team's standards, which I wrote about in [6S without a poster](/insights/6s-without-a-poster/): order is not proven by a poster, it is proven by how the workplace runs when the day is hard.
+I have no case where I saw this happen to my own routine, because what I checked every day was not written down as a routine. But I have seen it as a risk with the team's standards, which I wrote about in [6S without a poster](/insights/6s-without-a-poster/): order is not proven by a poster, but by how the workplace runs when the day is hard.
 
 So today I would add one line to the routine: what I took out this week. A routine that only grows is no longer work. And there is a second limit: a quiet day can be quiet only on the surface. Some problems show only later. The routine does not uncover them all. It only gives you one more chance.
 

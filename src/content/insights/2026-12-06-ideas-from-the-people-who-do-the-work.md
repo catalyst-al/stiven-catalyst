@@ -47,11 +47,11 @@ This essay asks what happens to that knowledge when it becomes an idea. And what
 
 ## What I have and what I do not have
 
-I have three documented things. The change of August 2025 to the route planning system in last mile, which foresaw using information from the floor. My recommendations for pre-scanning, for scanners near the ramp and for a final completeness check. And a tool I built myself for the work at the front desk.
+I have four documented things. The change of August 2025 to the route planning system in last mile, which foresaw using information from the floor. The measures proposed in the material of the operational meeting of 12 June 2025. My recommendations for pre-scanning, for scanners near the ramp and for a final check before departure. And a tool I built myself for the work at the front desk.
 
 I also have the places where ideas could be said. In last mile there were operational communication groups and discussions with shift leaders, dispatchers and transport partners. But I cannot confirm a formal system for ideas, where every proposal was written down, assessed, and given a decision and an answer.
 
-I have no number for how many ideas came from drivers or colleagues. I have no documented case where I can say who had an idea, who approved it and when it became a rule. And I have no case I can honestly tell of an idea I turned down that I now think was right. I will not invent any of them. So the second part of this essay is what I would do today, not what I have done.
+I have no number for how many ideas came from drivers or colleagues. I have no documented case where I can say who had an idea, who approved it and when it became a rule. And I would not attribute an idea to an employee without being sure it was theirs. Nor do I have a case I can honestly tell of an idea I turned down that I now think was right. I will not invent any of them. So the second part of this essay is what I would do today, not what I have done.
 
 ## The idea that stays on the phone
 
@@ -65,7 +65,9 @@ Both are raw material for improvement. But only one of them already has a propos
 
 The clearest case I have is not someone else's idea. It is mine.
 
-In last mile I recommended pre-scanning, scanners near the ramp and a final check before departure. They were recommendations, not measures that were put in place. For this essay I went through the communications I have, and I found no written answer and no documented final decision. I cannot say whether they were reviewed, postponed or turned down. I can only say that I have no documentary trace of how their assessment ended.
+In the material of the operational meeting of 12 June 2025, the analysis of delays showed 2.8%, with 58 cases: traffic 17, driver performance 16, loading 4. Next to it were the proposed measures: quality checks at the ramp, someone responsible for the scanners, posters with the standard procedures, training for delicate and heavy products, and following the performance of the transport partners. This material documents the link between the analysis and the proposal. It does not document that the proposals were approved, or by whom.
+
+For pre-scanning, scanners near the ramp and the final check before departure, the trace is even thinner. They were recommendations, not measures that were put in place. I cannot confirm who received them, or whether a decision was given verbally. For this essay I went through the communications I have, and I found no written answer and no documented final decision. I cannot say whether they were reviewed, postponed or turned down. I can only say that I have no documentary trace of how their assessment ended.
 
 That is the limit of this case, and the lesson I draw from it is not about anyone else. A proposal without a written answer leaves nothing, neither for the person who made it nor for whoever comes after. Today I would ask for every proposal, mine included, to get a written answer, whatever that answer is.
 
@@ -79,7 +81,7 @@ Both cases show the same thing from two sides. The idea from below had substance
 
 The change of August 2025 aimed at fewer unrealistic plans and foresaw that information from the floor would be used to improve planning. I read it as an admission, in the system's own language, that what drivers know is worth something.
 
-But as I wrote in [The system is faster than you](/insights/the-system-is-faster-than-you/), I have not measured what changed after it. And an aim does not prove that the road existed. Wanting information from the floor and having a way for it to arrive, be checked and turn into the plan are two different things.
+But as I wrote in [The system is faster than you](/insights/the-system-is-faster-than-you/), I have not measured what changed after it. And an aim does not prove that a road existed for information from the floor.
 
 ## Why people go quiet
 

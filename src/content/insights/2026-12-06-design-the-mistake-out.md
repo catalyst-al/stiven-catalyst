@@ -51,7 +51,7 @@ This essay is about the other question: how to build the process so that the mis
 
 What I have: the rules in last mile, which I have written about in several essays. The trolley rule when a bag was missing. Scanning chilled and frozen products inside their own zones. The problems we had with mixed trolleys and wrongly organised loads. Two mistakes that repeated with different people: bags and products placed wrongly during loading, above all eggs and bakery products, and cold chain procedures not being followed. They were handled with operational standards and with root cause analyses. The fact that when standards were broken, retraining was required, and a catalogue of measures for breaches, with warnings, temporary suspensions and retraining, that I worked on. And from the hotel, what I learned as a Night Auditor: many mistakes are not born from a lack of skill, but from interruptions, incomplete communication and the sentence “we will do it later”.
 
-What I do not have: a poka-yoke project that I led myself, and any measurement of which rule prevented how many mistakes. I cannot say whether retraining reduced the mistakes that repeated, how long it took, or how it was checked after each case. And I cannot present the catalogue of measures as an approved and fully applied policy: it is something I worked on, not a rule I know was applied everywhere. So here I keep what existed clearly apart from what I would do today.
+What I do not have: a poka-yoke project that I led myself, and any measurement of which rule prevented how many mistakes. The catalogue of measures I prepared foresaw retraining for breaches, but I cannot say whether it reduced the mistakes that repeated, how long it took, whether it was tested afterwards or how the person was followed in the days after. And I cannot present the catalogue of measures as an approved and fully applied policy: it is something I worked on, not a rule I know was applied everywhere. So here I keep what existed clearly apart from what I would do today.
 
 ## Retraining fixes one person
 
@@ -75,11 +75,13 @@ The rule for chilled and frozen products does the same with another means: the p
 
 ## The recommendations that stayed on paper
 
-This is the limit I want to state openly, because it is mine. For the loading problems I also recommended moving the scanners closer to the ramps, pre-scanning and final completeness checks before departure. They remained recommendations, not measures that were put in place.
+This is the limit I want to state openly, because it is mine. In the material of the operational meeting of 12 June 2025, next to the analysis of the delays, the proposed measures were: quality checks at the ramp, defining who is responsible for the scanners, posters with the standard procedures, training on handling delicate and heavy products, and following the performance of the transport partners. For the loading problems I also recommended moving the scanners closer to the ramps, pre-scanning and final completeness checks before departure. These last ones remained recommendations, not measures that were put in place.
 
-I have no documents that show exactly who they were presented to, what answer they received or why they were not put in place. I do not know whether they were considered, postponed or turned down, and without that information it would not be fair to say that anyone rejected or ignored them. But the lesson is clear: a measure that exists only as a proposal stops no mistake. It may be the best idea in the meeting; at the ramp it has no effect until the day someone puts it in place and someone checks that it holds.
+The word that matters is “proposed”. The material shows that the analysis led to proposals. It does not show who approved them, which ones were put in place, or how far.
 
-Today I would not leave a recommendation without two things: a name that puts it in place and a date when we see whether it works. And when I hear about a measure against a mistake, my first question is not whether it is good. It is who puts it in place and when it is checked.
+For pre-scanning and the final check I have no documents that show exactly who they were presented to, whether any decision was taken, even verbally, or why they were not put in place. I do not know whether they were considered, postponed or turned down, and without that information it would not be fair to say that anyone rejected or ignored them. But the lesson is clear: a measure that exists only as a proposal stops no mistake.
+
+Today I would not leave a recommendation without two things: a name that puts it in place and a date when we see whether it works.
 
 ## Four levels
 
@@ -92,9 +94,7 @@ This is how I would build the defence against a repeat mistake today, from the s
 
 Retraining is not on this list as a level. It is a complement to each of them: people need to know why the rule exists. But if the only defence is that people remember, you are at the weakest level without realising it.
 
-I have no data to compare how long different measures lasted. My view is that the ones that last are visible and built into the flow of work, not the ones that depend on memory.
-
-At night in the hotel I saw this from another side. In [What a Night Auditor learns](/insights/what-a-night-auditor-learns/) I wrote that a checklist can be filled in mechanically. A step ticked as done does not mean that what the step was meant to check is really in order. A list that relies only on memory and the tick is the third level sliding towards the fourth.
+I have no historical analysis that compares how long different measures lasted. My view is that the ones that last are visible and built into the flow of work, not the ones that depend on memory.
 
 There is another side too. During the night audit, unclosed reservations and guests who did not show up come up for checking before the day is closed. That is the second level: the mistake becomes visible in time, even though the system does not guarantee that every human mistake is prevented.
 

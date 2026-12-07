@@ -61,6 +61,8 @@ Një raport i shkruar ndryshe çdo ditë, sipas kohës dhe humorit të atij që 
 
 Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se, nëse kishe 58 vonesa, “2,8% vonesa” ishte vetëm fillimi. Duhej të kuptoje nga cilat itinerare vinin, cilat shkaqe përsëriteshin dhe cila pjesë e problemit ishte në dorën tonë.
 
+Ato 58 raste janë nga raportimi i 12 qershorit 2025, dhe raporti nuk ndalej te përqindja. Ndër shkaqet figuronin trafiku me 17 raste, performanca e shoferëve me 16 dhe ngarkimi me 4. Koha mesatare e ngarkimit atë ditë ishte 19 minuta. Me këtë ndarje, lexuesi sheh menjëherë se shkaqet nuk ishin e njëjta gjë, dhe se secili kërkonte një bisedë tjetër.
+
 Kjo vlen edhe për raportin. Një raport që thotë vetëm “2,8%” i lë lexuesit të gjithë punën. Ai duhet ta krahasojë vetë me objektivin, të gjejë vetë periudhën, të pyesë vetë për shkakun. Dhe nëse nuk ka kohë, siç ndodh shpesh, e lexon numrin, e krahason me ngjyrën dhe kalon te raporti tjetër.
 
 Numri duhet të vijë me kontekstin e vet: cila periudhë, kundrejt cilit objektiv, sa raste ka pas përqindjes. “Porositë e paplota 0,63%, me 13 raste, në një raport të qershorit 2025” thotë më shumë se “0,63%”, sepse lexuesi e kupton menjëherë që bëhet fjalë për trembëdhjetë klientë, jo për një abstraksion.
@@ -83,17 +85,13 @@ Ky është kufiri im, dhe e shoh vetëm tani. Raportet ditore që përshkruaj is
 
 Rishikimi ditor i KPI-ve duhej të mbyllej me një veprim konkret: kush e merr përsipër problemin, çfarë ndryshojmë dhe çfarë kontrollojmë ditën tjetër. Përndryshe mbledhja mbetej vetëm raportim. E njëjta gjë vlen për raportin e shkruar. Nëse një problem ka nevojë për një vendim që nuk më takon mua, ai vendim duhet të jetë rreshti më i dukshëm i raportit, jo një fjali e fundit që lexuesi mund ta mos e arrijë kurrë.
 
-Analizat me Pareto dhe 5 Why që dilnin nga këto të dhëna u përdorën për të gjetur problemet dhe për të zbatuar masa cilësie. Por nuk mund ta lidh një vendim të caktuar më lart me një raport të vetëm. Një raport pa rreshtin e vendimit mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë që dikush mund ta tregojë.
+Raportimi i 12 qershorit shoqërohej me masa të propozuara: kontrolle cilësie në rampë, përcaktimin e përgjegjësisë për skanerët, postera me procedurat standarde, trajnim për trajtimin e produkteve delikate dhe të rënda, dhe ndjekjen e performancës së partnerëve të transportit. Kjo e tregon lidhjen mes analizës dhe rekomandimeve. Nuk tregon që ndonjë drejtues i miratoi, dhe nuk mund ta lidh një vendim të caktuar më lart me një raport të vetëm. Një raport pa rreshtin e vendimit mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë që dikush mund ta tregojë.
 
 ## Raporti i natës
 
-Në hotel e kam bërë këtë strukturë vetë. Raporti që i lë turnit të mëngjesit ka gjithmonë të njëjtat pjesë: përmbledhjen e auditimit të natës, kontrollin e mysafirëve që nuk u paraqitën dhe të gabimeve, statistikat e ditës, parashikimin për ditën tjetër dhe për mëngjesin, mysafirët e veçantë që vijnë, dhe dorëzimin e turnit. Raportet e korrikut 2026 janë shembuj të kësaj mënyre pune.
+Në hotel e kam bërë këtë strukturë vetë. Raporti që i lë turnit të mëngjesit ka gjithmonë të njëjtat pjesë: përmbledhjen e auditimit të natës, kontrollin e mysafirëve që nuk u paraqitën dhe të gabimeve, statistikat e ditës, parashikimin për ditën tjetër dhe për mëngjesin, mysafirët e veçantë që vijnë, dhe dorëzimin e turnit. Raportet e korrikut 2026 janë shembuj të kësaj mënyre pune. E lexon kryesisht ekipi i mëngjesit në recepsion. Informacioni për mëngjesin i shërben edhe kuzhinës, dhe statusi i dhomave ndihmon organizimin e shërbimit të katit. Nuk kam një rast të dokumentuar ku një koleg të ketë kërkuar një informacion që mungonte.
 
 Qëllimi nuk është të tregoj sa punova natën. Është që turni i mëngjesit të kuptojë tri gjëra pa më thirrur: çfarë ndodhi, çfarë është mbyllur dhe çfarë kërkon ende vëmendje. Rreshti i tretë është ai që e bën raportin të lexohet.
-
-## Kur raporti është i gjeneruar
-
-Te [Raporti që e shkroi një makinë](/sq/insights/the-report-a-machine-wrote/) shkrova për raportet që prodhon sistemi ose një mjet AI, dhe pse përgjegjësia për përmbajtjen mbetet te njeriu. Ajo ese është për saktësinë. Kjo është për lexuesin. Të dyja pyetjet duhen bërë: a është e vërtetë ajo që shkruhet, dhe a ia thotë dikujt atë që i duhet për të vendosur.
 
 ## Raporti në një faqe
 
@@ -123,11 +121,15 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Asnjë rast keqkuptimi; përqindja pa vëllim, periudhë dhe shkak | Përgjigja 2.5 (6 dhjetor 2026): reflektim, i shënuar si i tillë |
 | Rreshti që mungonte (çfarë i kërkohet lexuesit) | Interpretim: "nuk kam asgjë që tregon"; rekomandim për sot |
 | Ndarja i konfirmuar / i supozuar, karta me gjashtë rreshta | "Sot do ta bëja kështu": rekomandim, jo praktikë e zbatuar |
+| Raportimi i 12 qershorit 2025: vonesat 2,8% me 58 raste; trafiku 17, performanca e shoferëve 16, ngarkimi 4; koha mesatare e ngarkimit 19 minuta | Përgjigja e 7 dhjetorit, 4 |
+| Masat e propozuara të 12 qershorit: kontrolle cilësie në rampë, përgjegjësia për skanerët, postera me procedurat, trajnim për produktet delikate dhe të rënda, ndjekja e partnerëve të transportit; lidhje analizë–rekomandim, jo miratim | Përgjigjet e 7 dhjetorit, 1 dhe 4 |
+| Raporti përfshinte rezultatet, shkaqet dhe veprimet e propozuara; një fushë e veçantë për vendimet nuk konfirmohet | Përgjigja e 7 dhjetorit, 2.1 |
+| Raporti i natës: e lexon kryesisht ekipi i mëngjesit në recepsion; mëngjesi i shërben kuzhinës, statusi i dhomave housekeeping-ut; asnjë rast i dokumentuar i një informacioni që mungonte | Përgjigja e 7 dhjetorit, 2.2 |
+| Seksioni "Kur raporti është i gjeneruar" u hoq për gjatësinë | Redaktim |
 
 Kufiri i esesë (rregulli 7): raportet pa rresht për vendimin e lexuesit; asnjë provë se lexoheshin mirë. Asnjë emër sistemi (as Power BI, as SAP).
 
-Pyetjet e hapura (pas përgjigjeve të 6 dhjetorit 2026)
-1. A ka një vendim më lart (një masë, një ndryshim procesi) që mund ta lidhësh drejtpërdrejt me një raport ose një analizë tënde?
-2. A kishte raporti ditor një rresht për atë që u kërkohej drejtuesve, apo vendimet kërkoheshin veçmas?
-3. Kush e lexon raportin e natës në mëngjes, dhe a të ka kthyer ndonjëherë një pyetje që tregon se diçka mungonte?
+Pyetjet e hapura (pas përgjigjeve të 7 dhjetorit 2026)
+1. Një vendim më lart që lidhet drejtpërdrejt me një raport ose analizë (ende pa dokumentim; masat e 12 qershorit janë rekomandime, jo vendime të miratuara).
+2. A u zbatua ndonjë nga masat e propozuara të 12 qershorit 2025, dhe kur?
 -->

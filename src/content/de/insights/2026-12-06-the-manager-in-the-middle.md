@@ -46,17 +46,22 @@ Nach diesem Essay folgen: Der Bericht, der gelesen wird; Wenn alles dringend ist
 
 ## Was ich habe und was nicht
 
-Wie überall auf dieser Seite trenne ich, was ich getan habe, von dem, was ich heute tun würde.
-
-Was ich habe: das Jahr 2025, von Januar bis Mai als Team Leader und von Juni bis Oktober als Area Manager. Die Ziele wurden über Kennzahlen und betriebliche Besprechungen verfolgt, mit vier Hauptkennzahlen: Verspätungen, unvollständige Aufträge, Schäden und Ladezeit. Die Ziele änderten sich je nach Leistung und Bedarf des Betriebs. Ich habe einige dokumentierte Zahlen, die ich auch in anderen Essays verwendet habe. Und ich habe die Jahre in Albanien, in denen ich als Gesamtvertriebsleiter und Cluster Manager ebenfalls in der Mitte stand: zwischen denen, die das Ziel festlegten, und den Geschäften, die es erreichen mussten.
+Was ich habe: das Jahr 2025, von Januar bis Mai als Team Leader und von Juni bis Oktober als Area Manager. Die Ziele wurden über Kennzahlen und betriebliche Besprechungen verfolgt, mit vier Hauptkennzahlen: Verspätungen, unvollständige Aufträge, Schäden und Ladezeit. Die Ziele änderten sich je nach Leistung und Bedarf des Betriebs. Ich habe die Ausgangsziele einer Phase der Arbeit, mit den Werten, von denen wir ausgingen, und einen Vorschlag für die Kühlzone. Und ich habe die Jahre in Albanien, in denen ich als Gesamtvertriebsleiter und Cluster Manager ebenfalls in der Mitte stand: zwischen denen, die das Ziel festlegten, und den Geschäften, die es erreichen mussten.
 
 Was ich nicht habe: Ich kann nicht bestätigen, wie oft sich die Ziele änderten oder wer jedes einzelne genehmigte. Ich habe Bedenken dazu geäußert, wie der Betrieb funktionierte, aber ich habe keinen dokumentierten Fall, in dem ein Ziel wegen meines Eingreifens geändert wurde. Dazu werde ich nichts erfinden.
 
 ## Die erste Übersetzung: von der Zahl zur Schicht
 
-Im April 2025 lag die Schadensquote bei 1,06 %, bei einem Ziel von 0,8 %. In einem Bericht vom Juni 2025 waren es 0,97 %. Das Ziel haben wir in einigen Monaten erreicht, nicht in jedem Monat. Darüber habe ich in [Wie wir mit Schäden gearbeitet haben](/de/insights/how-we-worked-with-damage/) geschrieben.
+Für eine Phase der Arbeit habe ich die Ausgangsziele dokumentiert, für alle vier Kennzahlen:
 
-So eine Zahl, wie sie von oben kommt, sagt einem Schichtleiter nicht, was er heute anders machen soll. „Senken Sie die Schäden“ ist keine Aufgabe. Eine Aufgabe ist: welche Trolleys wir prüfen, an welcher Stelle des Prozesses, wer es tut und wann wir das Ergebnis sehen.
+- **Ladezeit:** von 24 Minuten, Ziel 20.
+- **Verspätungen:** von 2,2 %, Ziel 2,0 %.
+- **Unvollständige Aufträge:** von 1,18 %, Ziel 0,8 %.
+- **Schäden:** von 1,06 %, Ziel 0,8 %.
+
+Sie gehören zu dieser Phase und sind nicht unbedingt die Ziele des ganzen Jahres. Für die Schäden habe ich außerdem 0,97 % in einem Bericht vom Juni 2025; das Ziel haben wir in einigen Monaten erreicht, nicht in jedem, wie ich in [Wie wir mit Schäden gearbeitet haben](/de/insights/how-we-worked-with-damage/) geschrieben habe.
+
+Keine dieser Zahlen, wie sie von oben kommt, sagt einem Schichtleiter nicht, was er heute anders machen soll. „Senken Sie die Schäden“ ist keine Aufgabe. Eine Aufgabe ist: welche Trolleys wir prüfen, an welcher Stelle des Prozesses, wer es tut und wann wir das Ergebnis sehen.
 
 Das ist die erste Übersetzung, die der Führungskraft in der Mitte gehört. Das Ziel muss so weit heruntergebrochen werden, bis es etwas ist, das ein Mensch innerhalb einer Schicht tun kann. Bleibt es bei der Zahl, reicht jede Ebene der nächsten dieselbe Zahl weiter, mit etwas mehr Druck, bis hinunter zum Fahrer, der sie allein auf keine Weise ändern kann.
 
@@ -68,6 +73,8 @@ Eine Zeit lang lag die Ladezeit bei etwa 24 Minuten, bei einem Ziel von etwa 20.
 
 Die Bedenken, die ich äußerte, betrafen vor allem das: Probleme, die in den Lagerprozessen entstanden und sich in der Leistung der Last Mile zeigten. Ich gab sie schriftlich, mit Kennzahlenanalysen und in betrieblichen Besprechungen nach oben weiter. Ich versuchte, die Ursache zu finden, bevor ich Verantwortung zuwies, denn eine Verspätung des Fahrers konnte von einem Trolley kommen, der im Lager nicht vorbereitet worden war.
 
+Eines dieser Bedenken habe ich in einen Vorschlag verwandelt. Ich analysierte die Kapazität der Kühlzone und schlug vor, die Stellplätze anders zu organisieren: von fünf auf sieben pro Ebene. Ich habe keine Bestätigung, dass er umgesetzt wurde, deshalb schreibe ich ihn als Vorschlag, nicht als Änderung.
+
 Oben kommt die Zahl an: 24. Schickt die Führungskraft in der Mitte nur diese nach oben, oder eine allgemeine Erklärung wie „die Fahrer laden langsam“, dann werden die Entscheidungen oben auf einem falschen Bild aufgebaut. Ihre Aufgabe ist, die Rampe in Tatsachen zu verwandeln, die auch jemand lesen kann, der nicht dort war: wo das Problem entsteht, wie viele Fälle es gibt, welcher Teil in unserer Hand liegt und welcher nicht.
 
 **Die Führungskraft in der Mitte ist kein Briefträger. Wer nur die Zahl nach unten und die Erklärung nach oben weiterreicht, hat nichts übersetzt.**
@@ -76,9 +83,7 @@ Oben kommt die Zahl an: 24. Schickt die Führungskraft in der Mitte nur diese na
 
 In [Menschen führen, ohne den Menschen zu verlieren](/de/insights/leading-people-without-losing-the-person/) habe ich geschrieben, dass ich versuchte, den Druck auf die Kennzahlen in ein betriebliches Problem zu verwandeln: was passiert ist, wo es passiert ist, welche Fälle sich wiederholen, was wir heute prüfen, wer die Maßnahme übernimmt.
 
-So verstehe ich heute auch die Position in der Mitte. Druck von oben kann berechtigt sein. Kommt er aber unten so an, wie er oben losging, ohne in Fragen und Aufgaben verwandelt zu werden, erzeugt er Menschen, die beschäftigt aussehen wollen, keine gelösten Ursachen.
-
-Auch hier gibt es eine Grenze, und ich habe sie dort offen genannt: Ich werde nicht behaupten, dass ich das Team immer vor dem Druck geschützt habe. Die Wirklichkeit des Betriebs ist komplizierter. Ich lasse es so stehen, wie ich es geschrieben habe, ohne es zu beschönigen.
+So verstehe ich heute auch die Position in der Mitte. Druck von oben kann berechtigt sein. Kommt er aber unten so an, wie er oben losging, ohne in Fragen und Aufgaben verwandelt zu werden, erzeugt er Menschen, die beschäftigt aussehen wollen, keine gelösten Ursachen. Auch hier gibt es eine Grenze, die ich dort offen genannt habe: Ich werde nicht behaupten, dass ich das Team immer vor dem Druck geschützt habe.
 
 ## Wenn Sie es nicht selbst lösen können
 
@@ -86,11 +91,9 @@ Als Area Manager konnte ich nicht jedes Problem selbst lösen. Mit vier Schichtl
 
 Das war die wichtigste Veränderung nach fünf Monaten als Team Leader. Damals kümmerte ich mich direkt um den Betrieb, die Fahrer und die Probleme des Augenblicks. Als Area Manager ging ich vom Steuern einzelner Probleme zum Steuern des Systems über, das sie hervorbrachte.
 
-Eine Führungskraft, die weiterhin jedes Problem selbst löst, wie in der vorherigen Rolle, wird zu dem Punkt, an dem alles hängen bleibt. Ein schneller Wechsel birgt dieses Risiko: Man übernimmt die neue Rolle mit den Gewohnheiten der alten. Ich habe keinen dokumentierten Fall, in dem mir das passiert ist. Ich schreibe es als Risiko, das ich heute sehe, nicht als Erinnerung.
-
 ## In den Geschäften in Albanien
 
-In der Mitte zu stehen habe ich nicht erst in der Last Mile gelernt. Als Cluster Manager in Albanien koordinierte ich ein Netz von Geschäften und ein Team von 13 Personen. Eine der Entscheidungen war, die schwächeren Verkaufsstellen mit der Hauptverkaufsstelle zusammenzulegen. Auch das war eine Übersetzung: Wenn ein Ziel an einem Ort nicht erreichbar ist, ändert sich manchmal die Struktur, nicht nur der Druck. Die genaue Formel, nach der die Ziele auf die einzelnen Geschäfte verteilt wurden, habe ich nicht dokumentiert, deshalb beschreibe ich sie nicht.
+In der Mitte zu stehen habe ich nicht erst in der Last Mile gelernt. Als Cluster Manager in Albanien koordinierte ich ein Netz von Geschäften und ein Team von 13 Personen. Eine der Entscheidungen war, die schwächeren Verkaufsstellen mit der Hauptverkaufsstelle zusammenzulegen. Auch das war eine Übersetzung: Wenn ein Ziel an einem Ort nicht erreichbar ist, ändert sich manchmal die Struktur, nicht nur der Druck. Die Formel, nach der die Ziele auf die einzelnen Geschäfte verteilt wurden, habe ich nicht dokumentiert, deshalb beschreibe ich sie nicht. Heute würde ich sie nach der Verkaufshistorie, der Saison, dem Potenzial des Gebiets, der Zahl der Mitarbeitenden und der Verkaufskapazität jedes Geschäfts verteilen. Ich schreibe das als heutige Methode, nicht als die damalige Formel.
 
 ## Heute würde ich es so machen
 
