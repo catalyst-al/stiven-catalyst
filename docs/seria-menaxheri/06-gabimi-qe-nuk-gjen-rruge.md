@@ -41,9 +41,9 @@ Kjo ese merret me pyetjen tjetër: si e ndërton procesin që gabimi të mos gje
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Ajo që kam: rregullat e miljes së fundit, për të cilat kam shkruar në disa ese. Rregullin e karrocës kur mungonte një çantë. Skanimin e produkteve të ftohura dhe të ngrira brenda zonave të tyre. Problemet që kishim me karroca të përziera dhe ngarkesa të organizuara gabim. Dy gabime që përsëriteshin me njerëz të ndryshëm: vendosja e gabuar e çantave dhe e produkteve gjatë ngarkimit, sidomos e vezëve dhe e produkteve të furrës, dhe mosrespektimi i procedurave të zinxhirit të ftohtë. U trajtuan me standarde operative dhe me analiza të shkaqeve. Faktin që, kur shkeleshin standardet, kërkohej ritrajnim, dhe një katalog masash për shkeljet, me paralajmërime, pezullime të përkohshme dhe ritrajnim, mbi të cilin kam punuar. Dhe nga hoteli, atë që mësova si Night Auditor: shumë gabime nuk lindin nga mungesa e aftësisë, por nga ndërprerjet, komunikimi i paplotë dhe fjalia “do ta bëjmë më vonë”.
+Ajo që kam: rregullat e miljes së fundit, për të cilat kam shkruar në disa ese. Rregullin e karrocës kur mungonte një çantë. Skanimin e produkteve të ftohura dhe të ngrira brenda zonave të tyre. Problemet që kishim me karroca të përziera dhe ngarkesa të organizuara gabim. Dy gabime që përsëriteshin me njerëz të ndryshëm: vendosja e gabuar e çantave dhe e produkteve gjatë ngarkimit, sidomos e vezëve dhe e produkteve të furrës, dhe mosrespektimi i procedurave të zinxhirit të ftohtë. U trajtuan me standarde operative dhe me analiza të shkaqeve. Faktin që, kur shkeleshin standardet, kërkohej ritrajnim, dhe një katalog masash për shkeljet, me paralajmërime progresive, kufizime të përkohshme, ritrajnim dhe largim të mundshëm nga operacioni për shkelje të përsëritura, mbi të cilin kam punuar. Dhe nga hoteli, atë që mësova si Night Auditor: shumë gabime nuk lindin nga mungesa e aftësisë, por nga ndërprerjet, komunikimi i paplotë dhe fjalia “do ta bëjmë më vonë”.
 
-Ajo që nuk kam: një projekt poka-yoke që e kam drejtuar vetë, dhe asnjë matje se cili rregull parandaloi sa gabime. Katalogu i masave që përgatita parashikonte ritrajnim për shkeljet, por nuk di të them nëse ai i pakësoi gabimet që përsëriteshin, sa zgjaste, nëse testohej pas tij apo si ndiqej njeriu në ditët pas. Dhe katalogun e masave nuk mund ta paraqes si politikë të miratuar dhe të zbatuar plotësisht: është diçka mbi të cilën punova, jo një rregull që e di se u zbatua kudo. Prandaj këtu ndaj qartë atë që ekzistonte nga ajo që do të bëja sot.
+Ajo që nuk kam: një projekt poka-yoke që e kam drejtuar vetë, dhe asnjë matje se cili rregull parandaloi sa gabime. Katalogu i masave që përgatita parashikonte ritrajnim për shkeljet, por nuk di të them nëse ai i pakësoi gabimet që përsëriteshin, sa zgjaste, nëse testohej pas tij, si ndiqej njeriu në ditët pas, apo cila masë dha efekt më të qëndrueshëm. Dhe katalogun e masave nuk mund ta paraqes si politikë të miratuar dhe të zbatuar plotësisht: është diçka mbi të cilën punova, jo një rregull që e di se u zbatua kudo. Prandaj këtu ndaj qartë atë që ekzistonte nga ajo që do të bëja sot.
 
 ## Ritrajnimi ndreq një njeri
 
@@ -61,13 +61,13 @@ Kjo nuk e heq përgjegjësinë individuale. E vendos në vendin e vet: pyetja e 
 
 Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/) përshkrova rregullin: kur mungonte një çantë, shoferi njoftonte Team Leader-in dhe karroca qëndronte brenda zonës së caktuar derisa të zgjidhej problemi.
 
-Unë e lexoj sot si një shembull të vogël poka-yoke, edhe pse askush nuk e quante kështu. Rregulli nuk e bën mungesën të pamundur. Bën diçka tjetër: e ndal gabimin aty ku u zbulua, që të mos udhëtojë më tej në furgon dhe te dera e klientit. Dhe duke e mbajtur karrocën në vend, ruan gjurmën për pyetjen “ku humbi?”.
+Unë e lexoj sot si një shembull të vogël poka-yoke, edhe pse nuk kam asnjë dokument ku quhet kështu. Rregulli nuk e bën mungesën të pamundur. Bën diçka tjetër: e ndal gabimin aty ku u zbulua, që të mos udhëtojë më tej në furgon dhe te dera e klientit. Dhe duke e mbajtur karrocën në vend, ruan gjurmën për pyetjen “ku humbi?”.
 
 Edhe rregulli për produktet e ftohura dhe të ngrira bën të njëjtën gjë me një mjet tjetër: vendin. Skanimi bëhet brenda zonës së temperaturës, jo kudo. Kur standardi thotë edhe ku, jo vetëm çfarë, ka më pak hapësirë për improvizim në çastin e nxituar.
 
 ## Rekomandimet që mbetën në letër
 
-Këtu është kufiri që dua ta them hapur, sepse më përket mua. Në materialin e mbledhjes operative të 12 qershorit 2025, pranë analizës së vonesave, figuronin si masa të propozuara: kontrolle cilësie në rampë, përcaktimi i përgjegjësisë për skanerët, postera me procedurat standarde, trajnim për trajtimin e produkteve delikate dhe të rënda, dhe ndjekja e performancës së partnerëve të transportit. Për problemet e ngarkimit rekomandova edhe afrimin e skanerëve te rampat, paraskanimin dhe kontrolle përfundimtare të plotësisë para nisjes. Këto të fundit mbetën rekomandime, jo masa të zbatuara.
+Këtu është kufiri që dua ta them hapur, sepse më përket mua. Në materialin e mbledhjes operative të 12 qershorit 2025, pranë analizës së vonesave, figuronin si masa të propozuara: kontrolle cilësie në rampë, përcaktimi i përgjegjësisë për skanerët, postera me procedurat standarde, trajnim për trajtimin e produkteve delikate dhe të rënda, dhe ndjekja e performancës së partnerëve të transportit. Për problemet e ngarkimit rekomandova edhe afrimin e skanerëve te rampat, paraskanimin dhe kontrolle përfundimtare të plotësisë para nisjes, për të ulur kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve. Këto të fundit mbetën rekomandime, jo masa të zbatuara.
 
 Fjala që ka rëndësi është “të propozuara”. Materiali tregon që analiza çoi në propozime. Nuk tregon kush i miratoi, cilat u zbatuan dhe deri ku.
 
@@ -124,12 +124,16 @@ Eseja u shkrua më 6 dhjetor 2026 me faktet e About-it dhe të eseve të botuara
 | Asnjë projekt poka-yoke i drejtuar, asnjë matje e efektit të ritrajnimit ose të rregullave | Kufiri i esesë; e thënë hapur |
 | Gabime që përsëriteshin: vendosja e gabuar e çantave dhe produkteve, sidomos vezët dhe produktet e furrës; mosrespektimi i zinxhirit të ftohtë; trajtuar me standarde dhe analiza shkaqesh | Përgjigja 6.1 (6 dhjetor 2026) |
 | Për rekomandimet: nuk dihet marrësi, përgjigjja apo arsyeja; asnjë akuzë | Përgjigjet 6.2 dhe 9.1 (6 dhjetor 2026) |
-| Katalogu i masave (paralajmërime, pezullime të përkohshme, ritrajnim): punova mbi të; jo politikë e miratuar dhe e zbatuar plotësisht; kohëzgjatja dhe verifikimi i ritrajnimit nuk konfirmohen | Përgjigja 6.3 (6 dhjetor 2026) |
+| Katalogu i masave (paralajmërime progresive, kufizime të përkohshme, ritrajnim, largim i mundshëm nga operacioni; Raundi i tretë, 6): punova mbi të; jo politikë e miratuar dhe e zbatuar plotësisht; kohëzgjatja dhe verifikimi i ritrajnimit nuk konfirmohen | Përgjigja 6.3 (6 dhjetor 2026) |
 | Auditimi i natës: rezervimet e pambyllura dhe mysafirët që nuk u paraqitën dalin për kontroll para mbylljes së ditës; gabimi bëhet i dukshëm, jo i pamundur | Përgjigja 6.4 (6 dhjetor 2026); pa emër sistemi, pa detaje pagesash |
 | Standardet e dukshme dhe kontrollet brenda rrjedhës së punës mbijetojnë më gjatë | Përgjigja 6.5 (6 dhjetor 2026): mendim, jo matje |
 | Katër nivelet, 5 Pse para masës, "emri dhe data" për çdo rekomandim, karta | "Sot do ta bëja kështu": rekomandim, jo praktikë e zbatuar |
 | Shembulli "karroca mbërrin te shoferi pa asnjë mënyrë..." | Shembull hipotetik, i shënuar si "një përgjigje si" |
 | Kufiri (rregulli 7): rekomandimet e mia që nuk u zbatuan | Shih më lart |
+| Korniza korrigjuese: paralajmërime progresive, kufizime të përkohshme, ritrajnim, largim i mundshëm nga operacioni për shkelje të përsëritura | Raundi i tretë, 6 |
+| Kohëzgjatja, testimi, ndjekja dhe cila masë zgjati më shumë: nuk mund të dokumentohen | Raundi i tretë, 6 |
+| Qëllimi i rekomandimeve (paraskanimi, skanerët pranë rampës, kontrolli final): të ulnin kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve | Raundi i tretë, 6 |
+| Formulimi "nuk kam dokument" në vend të "nuk ndodhi" / "askush nuk" | Raundi i tretë, udhëzimi përfundimtar: mungesa e dokumentit nuk provon që diçka nuk ndodhi |
 
 Asnjë emër kompanie, kolegu apo sistemi. Asnjë detaj sigurie i hotelit.
 
@@ -137,6 +141,6 @@ Boshllëqet që mbeten pas përgjigjeve të 6 dhe 7 dhjetorit 2026:
 
 1. Kush i mori rekomandimet për paraskanimin dhe kontrollin përfundimtar, dhe a u mor ndonjë vendim, edhe me gojë.
 2. Cilat nga masat e propozuara më 12 qershor 2025 u zbatuan, kush i miratoi dhe kur.
-3. Kohëzgjatja e ritrajnimit, testimi pas tij dhe ndjekja e njeriut në ditët pas.
-4. Një analizë që krahason sa u mbajt secila masë.
+3. Kohëzgjatja e ritrajnimit, testimi pas tij dhe ndjekja e njeriut në ditët pas. (Raundi i tretë: nuk mund të dokumentohen.)
+4. Një analizë që krahason sa u mbajt secila masë. (Raundi i tretë: nuk mund të dokumentohet.)
 -->

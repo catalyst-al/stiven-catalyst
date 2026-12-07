@@ -41,8 +41,6 @@ firstMove:
 
 In last mile, pressure comes from many directions at once. I wrote it in [What last mile taught me](/insights/what-last-mile-taught-me/): the departure time, customers waiting, targets, drivers, the warehouse, missing bags, one route running late while another has just created a problem. And the operation does not stop so that you can analyse the problem calmly.
 
-At night in the hotel it differs in form, not in substance. In [What a Night Auditor learns](/insights/what-a-night-auditor-learns/) I wrote that at night many situations come to you first: late arrivals, guest requests, reservations and the audit itself can collide in the same hour.
-
 ## What I have and what I do not have
 
 I have the pressure from many directions in last mile, as Team Leader and Area Manager. I have one concrete day on paper: the delay analysis of 21 August 2025, with its cases one by one. From the hotel I have one concrete night: 25 July 2026. I have the daily KPI review, which had to end with a concrete action, and the open actions, which we kept in the daily reporting and in the operational communication with the teams. I have my work as a remote dispatcher since January 2026, where a problem can be reported and then left hanging, because nobody sees it any more.
@@ -55,7 +53,7 @@ The delay analysis of 21 August 2025 had recorded 21 drivers with different prob
 
 The report of that day also has the cases one by one. One driver was waiting for two missing bags. Another had trolleys that were unorganised and unnumbered. Another had bags mixed together in the same box. Another had to look for a bag that had been loaded wrongly. This is what “everything is urgent” looks like when it is written down: names, each with its own delay, and a departure time that does not move for anyone.
 
-I will not reconstruct that day. I do not know the order of that day, and I will not invent one. What I read in that analysis today is something else: twenty-one drivers were not twenty-one problems. They were five kinds of problem, and part of the delays did not start with the driver's behaviour. It started earlier, in the preparation of the load: trolleys that arrived without being put in order, bags that were not where they should be.
+I have no record of the order of that day, and I will not invent one. What I read in that analysis today is something else: twenty-one drivers were not twenty-one problems. They were five kinds of problem, and part of the delays did not start with the driver's behaviour. It started earlier, in the preparation of the load: trolleys that arrived without being put in order, bags that were not where they should be.
 
 That is the distinction this essay keeps to the end: the list of names tells you how many people are waiting. The list of kinds tells you where the problem starts.
 
@@ -78,19 +76,19 @@ Today I would put every request that arrives at the same time as others through 
 
 ## 25 July 2026: the car park
 
-On the night of 25 July 2026 the hotel was almost full, and it was an extremely busy night. A vehicle was blocking the guests' access to the car park, and some of them waited more than 20 minutes. The vehicle's owner had to be contacted, while assistance to the guests and the tasks of the night audit went on. The situation was resolved, the audit was completed and the information for the next day was prepared.
+On 25 July 2026 I worked the night shift from 22:30 to 07:00. The hotel had an occupancy of 99.46%, with only one room available. A vehicle was blocking the guests' access to the parking garage, and some of them waited more than 20 minutes. The owner was contacted, the vehicle was moved and access was restored, while assistance to the guests and the night audit went on. The same night six reservations of guests who did not show up, with eleven guests, were processed, the breakfast forecast and the forecast of VIP arrivals were prepared, and the night audit was closed at 04:07. All of this comes from the report of that night.
 
-I do not have a full timeline of every request that night, and I will not build one now. But when I read it today with the four questions, I see why that night was hard. The guests at the car park had a time that was running out, and every car that arrived made the queue longer. The audit had its own time, the close of the day, but it could go on alongside. That is my reading today, not the order I followed minute by minute.
+The report does not give the order of every intervention, and I will not build one now. But when I read it today with the four questions, I see why that night was hard. The guests at the car park had a time that was running out, and every car that arrived made the queue longer. The audit had its own time, the close of the day, but it could go on alongside. That is my reading today, not the order I followed minute by minute.
 
 ## Today's fire and tomorrow's cause
 
 What urgency eats most easily is the fourth question.
 
-Bags missing at loading, unprepared trolleys and damage to delicate products were problems that kept coming back. They appeared with different drivers and different teams. That is the clearest sign that stepping in with the person is not enough: when the problem changes its name every day and stays the same, the process has to be analysed.
+Bags missing at loading, unprepared trolleys and damage to delicate products were problems that kept coming back. They appeared with different drivers and different teams.
 
 When a bag was missing, the rule was clear: the process stops and the Team Leader is informed. That is today's fire, and it has to be put out. But if the same shortage shows up again at the same point, the second fire is the cause that was not written down the first time.
 
-We kept the open actions in the daily reporting and in the operational communication. What I cannot say is how many of them were really closed, because we had no single place where every action had its name, its deadline and its final check.
+We kept the open actions in the daily reporting and in the operational communication. What I cannot say is how many of them were really closed, because I have no record of a single place where every action had its name, its deadline and its final check.
 
 In one case, the wrong loading was attributed to the warehouse loading team. The cause was written down. What I do not have documented is the deadline for correcting it and the check that verified it. Today I would say that a cause with a name, but without a deadline and without a check, is half the work.
 
@@ -108,7 +106,7 @@ The four questions carry a risk. They can become a new way of putting off everyt
 
 Take the unprepared trolleys. Today's trolley has a time: the departure. But the question of why trolleys leave the warehouse unprepared has no time, does not touch safety today and does not depend on the ramp shift. By the first three questions, it waits. And it can wait forever, while the same fire is put out every morning.
 
-That is why the fourth question is not decoration. What will happen again tomorrow needs its own place, even when it has no time. Otherwise the manager in the middle becomes very good at putting out fires and very weak at making them rarer.
+That is why the fourth question is not decoration. What will happen again tomorrow needs its own place, even when it has no time.
 
 ## Ranking the requests of the shift
 

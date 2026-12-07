@@ -55,8 +55,6 @@ I do not have a formal Lean or Six Sigma certificate, and I will not list course
 
 From 2012 to 2015 I studied Business Administration at the University of Durrës, in a dual study programme, on a scholarship, and finished with a final grade of 9.38 out of 10. At the same time I worked in the shops of a telecommunications company.
 
-The two ran at the same time: theory and work in the same week, not one after the other. It is a way of learning I have kept without choosing it.
-
 The most concrete link I see between my studies and my work is managing commercial performance. As a store manager in Albania I was responsible for sales, inventory, cash flow and costs. Later, as general sales manager, I built a network of 61 active resellers, which I wrote about in [61 resellers](/insights/61-resellers/). I cannot single out one university subject as the source of these skills, and I will not.
 
 One case worth looking at from this side comes from my time as cluster manager. I consolidated the weaker points of sale into the main one. The decision connects with what you learn in business administration: operational efficiency, and putting resources where they give the most. But I cannot confirm that it came directly from a theory or a particular course. Today I read it as a connection, not as the memory of a decision taken from a book.
@@ -73,9 +71,11 @@ What I learned from these jobs was not in any management book. It was the proces
 
 ## A language built while working
 
-When I arrived, German was not my working language. I had to build it while I worked. In 2025 I took the B1 exam: 45 out of 45 in listening and reading, 15 out of 20 in writing, 97 out of 100 in speaking.
+When I arrived, German was not my working language. Its path is the only part of this essay I have with dates, from my emails and the certificate. On 31 May 2022 I registered for an integration course, which started on 4 July. On 3 December 2022 I took the A1 exam. On 28 December 2022 I confirmed in writing that I could not continue the course because of work. On 24 January 2025 my registration for the B1 exam was confirmed; I took it on 15 February 2025, and the certificate was issued on 9 March. The results: 45 out of 45 in listening and reading, 15 out of 20 in writing, 97 out of 100 in speaking.
 
-Writing is the weakest of these figures, and I say so openly. I have English and Italian at C1, German at B1. I did not wait for my German to become perfect before moving forward. I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/). Work in logistics and in hotels has kept putting me in work conversations in German. Exactly how I learned it, through a course, at work or on my own, and how long it took, is not fully documented, and I will not reconstruct it from memory.
+From the start of the course to the B1 exam, two years, seven months and eleven days went by. They were not two and a half years of regular study. The course stopped after six months, because work left me no time for it.
+
+I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/). That the step from A1 to B1 came mostly from work is my reading of this timeline, not something I have a document for: for that period I have no course registration and no recorded hours of study. That is also the limit of this lesson. What is learned at work stays without proof until someone measures it.
 
 ## Methods you learn by using them
 
@@ -102,8 +102,6 @@ In all of them the manager in the middle does the same thing: translates. The ta
 In [The operations manager I want to be](/insights/the-operations-manager-i-want-to-be/) I wrote where I want to learn further: data analysis, how operations connect to the P&L and to forecasts, and leading operations with a larger reach. That has not changed.
 
 What I am learning now, in December 2026, is to connect running operations with technology: artificial intelligence, standardising processes and reporting that builds itself. I practise it with small tools I have built for my work: for the breakfast check at the hotel, for the shift handover and for organising the night audit. I have also worked on a model of the [Last-Mile CX Control Tower](/tools/cx-control-tower/), which links KPIs, incidents, causes and corrective actions. It is a model with demonstration data, not a system I claim was put in place at a company.
-
-Today I would add something I learned while writing this series: learning does not only mean taking in something new. It also means leaving what you know in a form someone else can use.
 
 ## The learning plan
 

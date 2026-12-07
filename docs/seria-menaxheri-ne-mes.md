@@ -95,3 +95,18 @@ ngarkimit të magazinës, pa afat të dokumentuar); standardet me të cilat puno
 
 Nuk u përdorën: emri i kompanisë në Shqipëri dhe i institutit të provimit B1, "rezultatet në CV", asnjë vendim i
 miratuar që nuk është dokumentuar. Katër pyetjet kryesore mbeten pjesërisht ose plotësisht të hapura.
+
+## Përgjigjet e 7 dhjetorit 2026, raundi i tretë
+
+Stiveni kontrolloi sërish arkivin dhe dy llogaritë e email-it. Burimi te draftet: "Raundi i tretë, N". Të reja: raporti
+i Night Audit i 25 korrikut 2026 (turni 22:30–07:00, zënia 99,46%, një dhomë e lirë, automjeti te garazhi, gjashtë
+rezervime no-show me njëmbëdhjetë mysafirë, parashikimet e mëngjesit dhe të mbërritjeve VIP, Night Audit i mbyllur në
+04:07); kronologjia e gjermanishtes (regjistrimi në kursin e integrimit 31.05.2022, fillimi 04.07.2022, provimi A1
+03.12.2022, ndërprerja për shkak të punës 28.12.2022, regjistrimi për B1 24.01.2025, provimi 15.02.2025, certifikata
+09.03.2025; 45/45, 15/20, 97/100); standardet e rampës (portat mbyllen pas ngarkimit, kapakë për kontejnerët e
+ngrirë, objektivi 20 minuta); korniza korrigjuese (paralajmërime progresive, kufizime të përkohshme, ritrajnim, largim
+i mundshëm nga operacioni për shkelje të përsëritura); zona e ftohtë (+40% kapacitet teorik).
+
+Nuk u përdorën: oraret e rondeve të sigurisë (rregulli 6), emrat e kompanisë, të institutit të provimit dhe të qytetit
+të kursit. Udhëzimi i Stivenit: mungesa e dokumentit nuk është provë se diçka nuk ndodhi; esetë thonë "nuk kam
+dokument", jo "nuk ndodhi".

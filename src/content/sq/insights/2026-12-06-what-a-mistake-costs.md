@@ -37,7 +37,7 @@ firstMove:
 
 Kështu dukeshin dëmet në raportin e prillit 2025, dhe këtë shifër e kam përdorur edhe te [Si punonim me dëmet](/sq/insights/how-we-worked-with-damage/). Atje pyeta ku lind dëmi. Këtu dua të bëj një pyetje tjetër, që një menaxher në mes e dëgjon shpesh nga lart dhe rrallë e ka të përgatitur: sa kushton?
 
-Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja ishte e saktë, por kostoja e atyre dëmeve ishte shpërndarë në minutat e shumë njerëzve, dhe askush nuk i mblidhte në një vend.
+Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja ishte e saktë, por kostoja e atyre dëmeve ishte shpërndarë në minutat e shumë njerëzve, dhe nuk kam asnjë dokument ku të jenë mbledhur në një vend.
 
 ## Çfarë kam dhe çfarë nuk kam
 

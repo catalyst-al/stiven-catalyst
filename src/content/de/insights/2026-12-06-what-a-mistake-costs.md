@@ -38,7 +38,7 @@ firstMove:
 
 So sah die Schadensquote im Bericht vom April 2025 aus, und diese Zahl habe ich auch in [Wie wir mit Schäden gearbeitet haben](/de/insights/how-we-worked-with-damage/) verwendet. Dort habe ich gefragt, wo ein Schaden entsteht. Hier möchte ich eine andere Frage stellen, eine, die eine Führungskraft in der Mitte oft von oben hört und selten vorbereitet hat: Was kostet das?
 
-Der Bericht sagte es nicht. Er zeigte einen Prozentsatz und ein Ziel. Der Prozentsatz stimmte, aber die Kosten dieser Schäden verteilten sich auf die Minuten vieler Menschen, und niemand zählte sie an einer Stelle zusammen.
+Der Bericht sagte es nicht. Er zeigte einen Prozentsatz und ein Ziel. Der Prozentsatz stimmte, aber die Kosten dieser Schäden verteilten sich auf die Minuten vieler Menschen, und ich habe kein Dokument, in dem sie an einer Stelle zusammengezählt wurden.
 
 ## Was ich habe und was ich nicht habe
 

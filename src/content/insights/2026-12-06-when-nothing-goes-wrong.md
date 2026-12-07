@@ -61,7 +61,7 @@ It is built on the quiet day. And the quiet day is exactly the one most easily s
 
 That is how I see my own work in 2025 too. Analysing the indicators, the weak points of the process and the operational standards are work that is done better when the operation is not under pressure.
 
-Throughout my time in last mile I worked with standards and materials on the safety and organisation of the ramp, the loading and scanning procedures, missing bags, the cold chain, delicate products, the catalogue of breaches with its corrective measures and retraining, and KPI reporting. Some of them go back to my time as Team Leader. I cannot say when each one was put in place or formally approved. But today I would say that standards like these cannot be written on a day when the ramp is on fire.
+Throughout my time in last mile I worked with standards and materials on the safety and organisation of the ramp, the loading and scanning procedures, missing bags, the cold chain, delicate products, the catalogue of breaches with its corrective measures and retraining, and KPI reporting. Among the ramp standards: drivers close the loading gates after loading; chilled and frozen products are scanned inside their temperature-controlled areas; a missing bag is reported to the responsible Team Leader; the driver waits in the designated area while it is checked; frozen containers need lids; the loading time target is 20 minutes. Some of them go back to my time as Team Leader. I cannot say when each one was put in place or formally approved, or whether any of them started as a team practice before it was written down. But today I would say that standards like these cannot be written on a day when the ramp is on fire.
 
 **The day without problems is not a reward for the heavy days. It is the only day on which you can prepare for them.**
 
@@ -103,7 +103,7 @@ In [A bad day or a problem?](/insights/a-bad-day-or-a-problem/) I wrote that not
 
 There is a risk in all of this that I see clearly. A written routine can become a list to tick. The manager walks past at the same time, looks at the same things, writes “fine” and no longer sees anything. The routine stays, the attention goes.
 
-I have no case where I saw this happen to my own routine, because what I checked every day was not written down as a routine. But I have seen it as a risk with the team's standards, which I wrote about in [6S without a poster](/insights/6s-without-a-poster/): order is not proven by a poster, but by how the workplace runs when the day is hard.
+I have no case where I saw this happen to my own routine, because I have no written version of the routine I checked every day. But I have seen it as a risk with the team's standards, which I wrote about in [6S without a poster](/insights/6s-without-a-poster/): order is not proven by a poster, but by how the workplace runs when the day is hard.
 
 So today I would add one line to the routine: what I took out this week. A routine that only grows is no longer work. And there is a second limit: a quiet day can be quiet only on the surface. Some problems show only later. The routine does not uncover them all. It only gives you one more chance.
 

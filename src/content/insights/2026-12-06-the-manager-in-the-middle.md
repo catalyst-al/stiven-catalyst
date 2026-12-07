@@ -78,7 +78,7 @@ For a period, loading time was about 24 minutes, against a target of about 20. I
 
 The concerns I raised were mostly about this: problems that started in the warehouse processes and showed up in last mile performance. I took them upwards in writing, with KPI analyses and in operational discussions. I tried to find the cause before assigning responsibility, because a driver's delay could have been caused by a trolley that had not been prepared in the warehouse.
 
-I turned one of these concerns into a proposal. I analysed the capacity of the cold zone and proposed organising the positions differently: from five to seven per level. I have no confirmation that it was put in place, so I write it as a proposal, not as a change.
+I turned one of these concerns into a proposal. I analysed the capacity of the cold zone and proposed organising the positions differently: from five to seven per level. In theory, that would have meant 40% more capacity. I have no confirmation that it was put in place, so I write it as a proposal, not as a change.
 
 What arrives above is the number: 24. If the manager in the middle sends up only that, or a general explanation such as “the drivers load slowly”, the decisions taken above are built on the wrong picture. Their job is to turn the ramp into facts that someone who was not there can read: where the problem starts, how many cases there are, which part is in our hands and which is not.
 

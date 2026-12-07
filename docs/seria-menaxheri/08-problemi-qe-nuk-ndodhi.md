@@ -72,7 +72,7 @@ Sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron s
 
 ## Rekomandimi pa emër
 
-Ky është kufiri im, ai që sot do ta bëja ndryshe. Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se rekomandova afrimin e skanerëve te rampat, paraskanimin dhe kontrollet përfundimtare të plotësisë. Ishin rekomandime, jo masa të zbatuara. Në materialin e takimit operativ të 12 qershorit 2025 figuronin si masa të propozuara kontrolle cilësie në rampë dhe përcaktimi i përgjegjësisë për skanerët, bashkë me posterat e procedurave dhe trajnimin për produktet delikate dhe të rënda. Ky është dokumenti ku propozimet kanë një datë. Kush i mori rekomandimet për paraskanimin dhe kontrollin përfundimtar, dhe nëse u mor një vendim qoftë edhe me gojë, nuk mund ta konfirmoj. I kërkova në email-et e mia dhe nuk gjeta asnjë përgjigje të shkruar, as një vendim të dokumentuar. Nuk e di nëse u shqyrtuan, u shtynë apo u refuzuan, dhe nuk do ta them asnjërën.
+Ky është kufiri im, ai që sot do ta bëja ndryshe. Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se rekomandova afrimin e skanerëve te rampat, paraskanimin dhe kontrollet përfundimtare të plotësisë, për të ulur kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve. Ishin rekomandime, jo masa të zbatuara. Në materialin e takimit operativ të 12 qershorit 2025 figuronin si masa të propozuara kontrolle cilësie në rampë dhe përcaktimi i përgjegjësisë për skanerët, bashkë me posterat e procedurave dhe trajnimin për produktet delikate dhe të rënda. Ky është dokumenti ku propozimet kanë një datë. Kush i mori rekomandimet për paraskanimin dhe kontrollin përfundimtar, dhe nëse u mor një vendim qoftë edhe me gojë, nuk mund ta konfirmoj. I kërkova në email-et e mia: nuk kam asnjë përgjigje të shkruar, as një vendim të dokumentuar. Nuk e di nëse u shqyrtuan, u shtynë apo u refuzuan, dhe nuk do ta them asnjërën.
 
 Siç e shoh sot, një rekomandim pa një person që e merr përsipër dhe pa një datë kur kontrollohet nuk është ende parandalim. Është një mendim i mirë që pret dikë. Dhe një menaxher në mes që e çon lart një rekomandim e ka bërë vetëm gjysmën e punës. Gjysma tjetër është të dijë kush e mban, deri kur, dhe si do ta mësojë nëse nuk u bë.
 
@@ -130,6 +130,8 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | 12 qershor 2025: masat e propozuara (kontrolle cilësie në rampë, përgjegjësi për skanerët, postera, trajnim për produktet delikate dhe të rënda); propozime, jo vendime | Përgjigja e 7 dhjetorit, 1 |
 | Marrësi i rekomandimeve për paraskanimin dhe kontrollin përfundimtar, dhe një vendim me gojë: nuk konfirmohen | Përgjigja e 7 dhjetorit, 1 |
 | Natën: kontrolli i rezervimeve, i mysafirëve që nuk u paraqitën, i parashikimeve të ditës tjetër, dorëzim turni i strukturuar | Përgjigja 8.5 (6 dhjetor 2026); pagesat lihen jashtë (rregulli 6) |
+| Qëllimi i rekomandimeve (paraskanimi, skanerët pranë rampës, kontrolli final): të ulnin kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve | Raundi i tretë, 8 |
+| Formulimi "nuk kam dokument" në vend të "nuk ndodhi" / "askush nuk" | Raundi i tretë, udhëzimi përfundimtar: mungesa e dokumentit nuk provon që diçka nuk ndodhi |
 
 Kufiri i esesë (rregulli 7): rekomandimet pa përgjigje të dokumentuar; asnjë rast i dokumentuar parandalimi. Asnjë emër kompanie apo sistemi.
 

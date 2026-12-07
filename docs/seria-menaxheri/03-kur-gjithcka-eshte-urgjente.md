@@ -32,13 +32,11 @@ firstMove:
 
 Presioni në miljen e fundit vjen nga shumë drejtime njëkohësisht. E kam shkruar te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/): orari i nisjes, klientët që presin, objektivat, shoferët, magazina, çantat që mungojnë, një itinerar që po vonohet ndërsa një tjetër sapo ka krijuar problem. Dhe operacioni nuk ndalet që ta analizosh problemin me qetësi.
 
-Natën në hotel është ndryshe nga forma, jo nga thelbi. Te [Çfarë mëson një Night Auditor](/sq/insights/what-a-night-auditor-learns/) shkrova se natën shumë situata vijnë së pari te ti: mbërritjet e vona, kërkesat e mysafirëve, rezervimet dhe vetë auditimi mund të përplasen në të njëjtën orë.
-
 ## Çfarë kam dhe çfarë nuk kam
 
 Kam presionin nga shumë drejtime në miljen e fundit, si Team Leader dhe Area Manager, me katër shefa turni, tetë dispeçerë dhe rreth 250 shoferë. Kam një ditë konkrete në letër: analizën e vonesave të 21 gushtit 2025, me rastet një nga një. Nga hoteli kam një natë konkrete: 25 korrikun 2026. Kam rishikimin ditor të KPI-ve, që duhej të mbyllej me një veprim konkret, dhe veprimet e hapura që i mbanim te raportimi ditor dhe te komunikimi operativ me ekipet. Kam punën si dispeçer në distancë që nga janari 2026, ku një problem mund të raportohet dhe pastaj të mbetet pezull, sepse askush nuk e sheh më.
 
-Nuk kam rendin e saktë të ndërhyrjeve të 21 gushtit. Nuk mund të konfirmoj që në atë periudhë kishim një listë të vetme veprimesh, ku secili të kishte përgjegjës, afat dhe një kontroll që e mbyllte. Nuk kam asnjë matje se sa kohë shkonte te zjarret dhe sa te shkaqet. Për natën në hotel nuk kam një kronologji të plotë të çdo kërkese, as matje se cila përplasje kërkesash ndodh më shpesh. Parimi i renditjes është i imi: siguria, ndikimi te klienti, dhe mundësia që problemi të përhapet në pjesën tjetër të operacionit. Katër pyetjet më poshtë janë mënyra si do ta zbatoja sot, jo një procedurë që e kam përdorur.
+Nuk kam rendin e saktë të ndërhyrjeve të 21 gushtit. Nuk mund të konfirmoj që në atë periudhë kishim një listë të vetme veprimesh, ku secili të kishte përgjegjës, afat dhe një kontroll që e mbyllte. Nuk kam asnjë matje se sa kohë shkonte te zjarret dhe sa te shkaqet. Për natën në hotel raporti nuk e jep radhën e çdo ndërhyrjeje, dhe nuk kam as matje se cila përplasje kërkesash ndodh më shpesh. Parimi i renditjes është i imi: siguria, ndikimi te klienti, dhe mundësia që problemi të përhapet në pjesën tjetër të operacionit. Katër pyetjet më poshtë janë mënyra si do ta zbatoja sot, jo një procedurë që e kam përdorur.
 
 ## 21 gusht 2025: njëzet e një shoferë
 
@@ -46,7 +44,7 @@ Në analizën e vonesave të 21 gushtit 2025 ishin evidentuar 21 shoferë me pro
 
 Raporti i asaj dite i ka edhe rastet një nga një. Një shofer priste dy çanta që mungonin. Një tjetër kishte karroca të paorganizuara dhe të panumëruara. Një tjetër kishte çanta të përziera në të njëjtën kuti. Një tjetër duhej të kërkonte një çantë të ngarkuar gabim. Kështu duket “gjithçka është urgjente” kur shkruhet në letër: emra, secili me vonesën e vet, dhe një orar nisjeje që nuk lëviz për askënd.
 
-Nuk do ta rindërtoj atë ditë. Nuk e di nga cili shofer filluam dhe me çfarë radhe, dhe nuk do të shpik një radhë që sot do të dukej e zgjuar. Ajo që e lexoj sot në atë analizë është tjetër: njëzet e një shoferë nuk ishin njëzet e një probleme. Ishin pesë lloje problemesh, dhe një pjesë e vonesave nuk lindte te sjellja e shoferit. Lindte më herët, te përgatitja e ngarkesës: karroca që vinin pa u rregulluar, çanta që nuk ishin aty ku duhej.
+Nuk kam asnjë shënim nga cili shofer filluam dhe me çfarë radhe, dhe nuk do të shpik një radhë që sot do të dukej e zgjuar. Ajo që e lexoj sot në atë analizë është tjetër: njëzet e një shoferë nuk ishin njëzet e një probleme. Ishin pesë lloje problemesh, dhe një pjesë e vonesave nuk lindte te sjellja e shoferit. Lindte më herët, te përgatitja e ngarkesës: karroca që vinin pa u rregulluar, çanta që nuk ishin aty ku duhej.
 
 Ky është dallimi që kjo ese do ta mbajë deri në fund: lista e emrave të thotë sa njerëz po presin. Lista e llojeve të thotë ku lind problemi.
 
@@ -69,9 +67,9 @@ Sot çdo kërkesë që vjen njëkohësisht me të tjera do ta kaloja nëpër kat
 
 ## 25 korrik 2026: parkimi
 
-Natën e 25 korrikut 2026 hoteli ishte pothuajse plot, dhe ishte një natë jashtëzakonisht e ngarkuar. Një automjet pengonte hyrjen e mysafirëve në parkim, dhe disa prej tyre pritën më shumë se 20 minuta. Duhej kontaktuar pronari i automjetit, ndërkohë që asistenca për mysafirët dhe detyrat e auditimit të natës vazhdonin. Situata u zgjidh, auditimi u përfundua dhe informacioni për ditën pasardhëse u përgatit.
+Më 25 korrik 2026 isha në turnin e natës, nga ora 22:30 deri në 07:00. Hoteli kishte zënie 99,46%, me vetëm një dhomë të lirë. Një automjet pengonte hyrjen e mysafirëve në garazhin e parkimit, dhe disa prej tyre pritën më shumë se 20 minuta. Pronari u kontaktua, automjeti u lëviz dhe hyrja u rikthye, ndërkohë që asistenca për mysafirët dhe auditimi i natës vazhdonin. Po atë natë u trajtuan gjashtë rezervime të mysafirëve që nuk u paraqitën, me njëmbëdhjetë mysafirë, u përgatitën parashikimi i mëngjesit dhe ai i mbërritjeve VIP, dhe auditimi i natës u mbyll në orën 04:07. Të gjitha këto i kam nga raporti i asaj nate.
 
-Nuk kam një kronologji të plotë të çdo kërkese të asaj nate, dhe nuk do ta ndërtoj tani. Por kur e lexoj sot me katër pyetjet, shoh pse ajo natë ishte e vështirë. Mysafirët te parkimi kishin një orë që po kalonte, dhe çdo makinë që mbërrinte e zgjaste radhën. Auditimi kishte orën e vet, mbylljen e ditës, por mund të vazhdonte krahas. Ky është leximi im i sotëm, jo rendi që e ndoqa minutë pas minute.
+Raporti nuk e jep radhën e çdo ndërhyrjeje, dhe nuk do ta ndërtoj tani. Por kur e lexoj sot me katër pyetjet, shoh pse ajo natë ishte e vështirë. Mysafirët te parkimi kishin një orë që po kalonte, dhe çdo makinë që mbërrinte e zgjaste radhën. Auditimi kishte orën e vet, mbylljen e ditës, por mund të vazhdonte krahas. Ky është leximi im i sotëm, jo rendi që e ndoqa minutë pas minute.
 
 ## Zjarri i sotëm dhe shkaku i nesërm
 
@@ -81,7 +79,7 @@ Ajo që urgjenca e ha më lehtë është pyetja e katërt.
 
 Kur një çantë mungonte, rregulli ishte i qartë: procesi ndalet dhe njoftohet Team Leader-i. Ky është zjarri i sotëm, dhe duhet shuar. Por nëse e njëjta mungesë del sërish në të njëjtën pikë, zjarri i dytë është shkaku që nuk u shkrua herën e parë.
 
-Veprimet e hapura i mbanim te raportimi ditor dhe te komunikimi operativ. Ajo që nuk mund ta them është sa prej tyre u mbyllën vërtet, sepse nuk kishim një vend të vetëm ku çdo veprim të kishte emrin, afatin dhe kontrollin përfundimtar.
+Veprimet e hapura i mbanim te raportimi ditor dhe te komunikimi operativ. Ajo që nuk mund ta them është sa prej tyre u mbyllën vërtet, sepse nuk kam asnjë shënim për një vend të vetëm ku çdo veprim të kishte emrin, afatin dhe kontrollin përfundimtar.
 
 Në një rast, ngarkimi i gabuar iu atribua ekipit të ngarkimit të magazinës. Shkaku u shkrua. Ajo që nuk e kam të dokumentuar është afati për korrigjimin dhe kontrolli që e verifikonte. Sot do të thoja që një shkak me emër, por pa afat dhe pa kontroll, është gjysma e punës.
 
@@ -99,7 +97,7 @@ Katër pyetjet kanë një rrezik. Mund të bëhen një mënyrë e re për të sh
 
 Merr karrocat e papërgatitura. Karroca e sotme ka orë: nisjen. Por pyetja pse karrocat dalin të papërgatitura nga magazina nuk ka orë, nuk prek sigurinë sot dhe nuk varet nga turni i rampës. Sipas tri pyetjeve të para, pret. Dhe mund të presë përgjithmonë, ndërsa çdo mëngjes e shuan të njëjtin zjarr.
 
-Prandaj pyetja e katërt nuk është zbukurim. Ajo që do të ndodhë sërish nesër duhet të ketë vendin e vet, edhe kur nuk ka orë. Përndryshe menaxheri në mes bëhet shumë i mirë në shuarjen e zjarreve dhe shumë i dobët në pakësimin e tyre.
+Prandaj pyetja e katërt nuk është zbukurim. Ajo që do të ndodhë sërish nesër duhet të ketë vendin e vet, edhe kur nuk ka orë.
 
 ## Renditja e kërkesave të turnit
 
@@ -123,7 +121,14 @@ KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
 | Një pjesë e vonesave nuk lindte te sjellja e shoferit, por te përgatitja e ngarkesës | Përgjigja e 7 dhjetorit, 3.1 |
 | Në një rast ngarkimi i gabuar iu atribua ekipit të ngarkimit të magazinës; asnjë afat korrigjimi ose verifikim i dokumentuar | Përgjigja e 7 dhjetorit, 3.2 |
 | "Një shkak me emër, pa afat dhe pa kontroll, është gjysma e punës" | Mendim i sotëm, i shënuar si i tillë |
-| Nata e 25 korrikut 2026: hoteli pothuajse plot, natë jashtëzakonisht e ngarkuar, një automjet pengonte hyrjen në parkim, disa mysafirë pritën mbi 20 minuta, u kontaktua pronari ndërsa asistenca dhe auditimi vazhdonin; u zgjidh, auditimi u përfundua, informacioni për ditën tjetër u përgatit; asnjë kronologji e plotë | Përgjigja e 7 dhjetorit, 3.3; raporti i auditimit të natës, 25.07.2026 |
+| Nata e 25 korrikut 2026: një automjet pengonte hyrjen, disa mysafirë pritën mbi 20 minuta, asistenca dhe auditimi vazhdonin | Përgjigja e 7 dhjetorit, 3.3; raporti i auditimit të natës, 25.07.2026 |
+| Turni 22:30–07:00 | Raundi i tretë, 3 (raporti i Night Audit, 25.07.2026) |
+| Zënia 99,46%, vetëm një dhomë e lirë | Raundi i tretë, 3 |
+| Automjeti pengonte hyrjen në garazhin e parkimit; pronari u kontaktua, automjeti u lëviz, hyrja u rikthye | Raundi i tretë, 3 |
+| Gjashtë rezervime të mysafirëve që nuk u paraqitën, me njëmbëdhjetë mysafirë, të trajtuara | Raundi i tretë, 3 |
+| Parashikimi i mëngjesit dhe i mbërritjeve VIP të përgatitura | Raundi i tretë, 3 |
+| Auditimi i natës u mbyll në 04:07 | Raundi i tretë, 3 |
+| Raporti nuk e jep radhën e çdo ndërhyrjeje | Raundi i tretë, 3 |
 | Leximi i natës me katër pyetjet (ora e mysafirëve, radha që zgjatej, auditimi krahas) | Lexim i sotëm, i shënuar si i tillë, jo rend i ndjekur |
 | "21 shoferë ishin pesë lloje problemesh" | Lexim i sotëm, i shënuar si i tillë; karroca e papërgatitur në magazinë si shkak vonese: përgjigja 1.3 |
 | Parimi i renditjes: siguria, ndikimi te klienti, përhapja | Përgjigja 3.1 (parim, jo rend i dokumentuar) |
@@ -137,11 +142,11 @@ KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
 | Shembulli i karrocave të papërgatitura te kufiri | Analizë e rastit të dokumentuar, jo ngjarje |
 
 Shembulli i menduar i draftit të parë (kërkesa për organizimin e rampës) u zëvendësua me analizën e 21 gushtit 2025.
-Asnjë emër kompanie, sistemi ose kolegu. Për natën e 25 korrikut nuk përshkruhet si u gjet pronari as ndonjë procedurë sigurie (rregulli 6). Rishikimi i dytë: 7 dhjetor 2026.
+Asnjë emër kompanie, sistemi ose kolegu. Për natën e 25 korrikut nuk përshkruhet si u gjet pronari as ndonjë procedurë sigurie (rregulli 6). Rondet e sigurisë dhe oraret e tyre që janë në raport nuk përfshihen (rregulli 6). Mungesa e një dokumenti shkruhet "nuk kam shënim", jo "nuk ndodhi". Rishikimi i tretë: 7 dhjetor 2026.
 -->
 
 ## Pyetjet që mbeten të hapura
 
 1. Si e rendite punën më 21 gusht 2025: nga cili problem nisët dhe pse? (Edhe pas përgjigjeve të 7 dhjetorit: nuk dihet.)
 2. A pati afat dhe kontroll për korrigjimin e ngarkimit të gabuar që iu atribua magazinës?
-3. Natën e 25 korrikut 2026, me çfarë radhe u trajtuan kërkesat? (Nuk ka kronologji të plotë.)
+3. Natën e 25 korrikut 2026, me çfarë radhe u trajtuan ndërhyrjet? (Raporti nuk e jep radhën.)

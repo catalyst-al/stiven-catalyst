@@ -34,7 +34,7 @@ firstMove:
 
 Kështu dukeshin dëmet në raportin e prillit 2025, dhe këtë shifër e kam përdorur edhe te [Si punonim me dëmet](/sq/insights/how-we-worked-with-damage/). Atje pyeta ku lind dëmi. Këtu dua të bëj një pyetje tjetër, që një menaxher në mes e dëgjon shpesh nga lart dhe rrallë e ka të përgatitur: sa kushton?
 
-Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja ishte e saktë, por kostoja e atyre dëmeve ishte shpërndarë në minutat e shumë njerëzve, dhe askush nuk i mblidhte në një vend.
+Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja ishte e saktë, por kostoja e atyre dëmeve ishte shpërndarë në minutat e shumë njerëzve, dhe nuk kam asnjë dokument ku të jenë mbledhur në një vend.
 
 ## Çfarë kam dhe çfarë nuk kam
 
@@ -135,6 +135,7 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | 12 qershor 2025: koha mesatare e ngarkimit 19 minuta; masat e propozuara (kontrolle cilësie në rampë, përgjegjësi për skanerët, trajnim për produktet delikate dhe të rënda) në të njëjtin raportim; asnjë procesverbal për kompromisin | Përgjigjet e 7 dhjetorit, 4 dhe 7.2 |
 | Masat e 12 qershorit: propozime, jo vendime të miratuara | Përgjigja e 7 dhjetorit, 1 dhe 4 |
 | Asnjë dokument për ridorëzimet ose kompensimet në materialet e disponueshme | Përgjigja e 7 dhjetorit, 7.3 |
+| Formulimi "nuk kam dokument" në vend të "nuk ndodhi" / "askush nuk" | Raundi i tretë, udhëzimi përfundimtar: mungesa e dokumentit nuk provon që diçka nuk ndodhi |
 
 Kufiri i esesë (rregulli 7): asnjë shifër kostoje; mënyra e leximit kundrejt objektivit si gjë që sot do të bëhej ndryshe. Asnjë emër kompanie apo sistemi.
 

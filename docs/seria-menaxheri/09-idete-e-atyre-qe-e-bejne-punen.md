@@ -38,7 +38,7 @@ Kjo ese pyet çfarë ndodh me këtë dije kur kthehet në ide. Dhe çfarë mund 
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Kam katër gjëra të dokumentuara. Ndryshimin e gushtit 2025 në sistemin e planifikimit të rrugëve në miljen e fundit, që parashikonte përdorimin e informacionit nga terreni. Masat e propozuara në materialin e takimit operativ të 12 qershorit 2025. Rekomandimet e mia për paraskanimin, për skanerët pranë rampës dhe për një kontroll final para nisjes. Dhe një mjet që e ndërtova vetë për punën në recepsion.
+Kam katër gjëra të dokumentuara. Ndryshimin e gushtit 2025 në sistemin e planifikimit të rrugëve në miljen e fundit, që parashikonte përdorimin e informacionit nga terreni. Masat e propozuara në materialin e takimit operativ të 12 qershorit 2025. Rekomandimet e mia për paraskanimin, për skanerët pranë rampës dhe për një kontroll final para nisjes, që synonin të ulnin kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve. Dhe një mjet që e ndërtova vetë për punën në recepsion.
 
 Kam edhe vendet ku idetë mund të thuheshin. Në miljen e fundit kishte grupe komunikimi operativ dhe diskutime me shefat e turnit, dispeçerët dhe partnerët e transportit. Por nuk mund të konfirmoj një sistem formal për idetë, ku çdo propozim shënohej, vlerësohej, merrte një vendim dhe një përgjigje.
 
@@ -58,7 +58,7 @@ Rasti më i qartë që kam nuk është ideja e dikujt tjetër. Është e imja.
 
 Në materialin e takimit operativ të 12 qershorit 2025, analiza e vonesave tregonte 2,8%, me 58 raste: trafiku 17, performanca e shoferëve 16, ngarkimi 4. Pranë saj ishin masat e propozuara: kontrolle të cilësisë në rampë, një përgjegjës për skanerët, postera me procedurat standarde, trajnim për produktet delikate dhe të rënda, dhe ndjekja e performancës së partnerëve të transportit. Ky material dokumenton lidhjen mes analizës dhe propozimit. Nuk dokumenton që propozimet u miratuan, as nga kush.
 
-Për paraskanimin, skanerët pranë rampës dhe kontrollin final para nisjes, gjurma është edhe më e hollë. Ishin rekomandime, jo masa të zbatuara. Nuk mund të konfirmoj kush i mori dhe nëse u dha ndonjë vendim me gojë. Për këtë ese kontrollova komunikimet që kam, dhe nuk gjeta një përgjigje të shkruar ose një vendim përfundimtar të dokumentuar. Nuk mund të them nëse u shqyrtuan, u shtynë apo u refuzuan. Mund të them vetëm se nuk kam asnjë gjurmë dokumentare se si mbaroi vlerësimi i tyre.
+Për paraskanimin, skanerët pranë rampës dhe kontrollin final para nisjes, gjurma është edhe më e hollë. Ishin rekomandime, jo masa të zbatuara. Nuk mund të konfirmoj kush i mori dhe nëse u dha ndonjë vendim me gojë. Për këtë ese kontrollova komunikimet që kam: në to nuk kam një përgjigje të shkruar ose një vendim përfundimtar të dokumentuar. Nuk mund të them nëse u shqyrtuan, u shtynë apo u refuzuan. Mund të them vetëm se nuk kam asnjë gjurmë dokumentare se si mbaroi vlerësimi i tyre.
 
 Ky është kufiri i rastit, dhe mësimi që nxjerr prej tij nuk ka të bëjë me askënd tjetër. Një propozim pa përgjigje të shkruar nuk i lë asgjë as atij që e bëri, as atij që vjen pas tij. Sot do të kërkoja që çdo propozim, edhe i imi, të merrte një përgjigje me shkrim, cilado qoftë ajo.
 
@@ -104,7 +104,7 @@ Një ide që mbetet brenda standardit të turnit dhe që mund të kthehet mbraps
 
 Kur një shef turni sjell diçka që e kalon autoritetin tim, sot do të veproja kështu. Së pari do të shihja problemin që propozimi do të zgjidhë. Pastaj do të kërkoja argumentet operative. Dhe do ta çoja te niveli që ka autoritetin për të vendosur. Nuk do ta refuzoja një ide vetëm sepse nuk kam kompetencën ta miratoj.
 
-Pjesa e fundit është ajo që u mungon rekomandimeve të mia: një përgjigje e shkruar, që i kthehet atij që e solli idenë.
+Pjesa e fundit është ajo për të cilën nuk kam asnjë dokument te rekomandimet e mia: një përgjigje e shkruar, që i kthehet atij që e solli idenë.
 
 ## Rruga e një ideje
 
@@ -135,6 +135,8 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Asnjë numër idesh | Asnjë burim nuk e përmend; e thënë hapur si mungesë |
 | Tri arsyet pse heshtin njerëzit | Mendim, i shënuar si i tillë |
 | Pesë hapat e rrugës së një ideje; çfarë mund të provojë menaxheri në mes | "Sot do ta bëja kështu"; lidhje me "Kur ta zgjidhësh vetë..." dhe "Kur përmirësimi shuhet" |
+| Qëllimi i rekomandimeve (paraskanimi, skanerët pranë rampës, kontrolli final): të ulnin kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve | Raundi i tretë, 9 |
+| Formulimi "nuk kam dokument" në vend të "nuk ndodhi" / "askush nuk" | Raundi i tretë, udhëzimi përfundimtar: mungesa e dokumentit nuk provon që diçka nuk ndodhi |
 
 Kufiri i esesë (rregulli 7): asnjë sistem formal idesh i konfirmuar; rekomandimet e mia pa përgjigje të shkruar të dokumentuar, pa pohuar që dikush i refuzoi ose i injoroi.
 
