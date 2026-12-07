@@ -11,10 +11,5 @@
   { title: downloads[lang or "en"].heading, summary: downloads[lang or "en"].lede, url: "/downloads.html" },
   { title: "Contact" | t(lang), summary: "Questions, ideas or a conversation about leadership, operations and systems. Messages are read personally." | t(lang), url: "/contact.html" }
 ] -%}
-{#- The two books, each with its editions by language: "Longing for Durrës" (src/_data/books) and "The Good Man"
-    (src/_data/library, the Albanian original without a suffix), as pages/book.njk reads them. -#}
-{%- set bookList = [
-  { slug: "mall-per-durresin", editions: { sq: books.sq, en: books.en, de: books.de } },
-  { slug: "njeriu-i-urte", editions: { sq: library["njeriu-i-urte"], en: library["njeriu-i-urte-en"], de: library["njeriu-i-urte-de"] } }
-] -%}
-{{ lang | searchIndex(collections, toolList, pages, { weekly: weekly, treatise: treatise, magazine: magazine, review: review, toolsGuide: toolsGuide, podcast: podcast, books: bookList }) | safe }}
+{#- The books come from their data files (src/_data/books, src/_data/library): lib/catalogue.js reads their editions. -#}
+{{ lang | searchIndex(collections, toolList, pages, { weekly: weekly, treatise: treatise, magazine: magazine, review: review, toolsGuide: toolsGuide, podcast: podcast, bookSources: [books, library] }) | safe }}

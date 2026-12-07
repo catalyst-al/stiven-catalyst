@@ -9,7 +9,8 @@ import { fitTitles } from "./lib/title-fit.js";
 import { softHyphens } from "./lib/soft-hyphens.js";
 import { essayBody, essayContents } from "./lib/essay-body.js";
 import { withDiagram } from "./lib/diagrams.js";
-import { searchIndex, publicationEntries } from "./lib/search-index.js";
+import { searchIndex } from "./lib/search-index.js";
+import { catalogue } from "./lib/catalogue.js";
 import { feedEntries } from "./lib/feed-entries.js";
 import { LIVE_PAGES, livePagesCss, clearLivePages } from "./lib/live-pages.js";
 import { writingLinks } from "./lib/writing-links.js";
@@ -369,19 +370,23 @@ export default function (eleventyConfig) {
     const file = slug && `/media/social/${TRANSLATED.has(lang) ? lang : "en"}/${slug}.jpg`;
     return file && fs.existsSync(`src${file}`) ? file : null;
   });
-  // The search index of a language, as JSON (lib/search-index.js, read by js/search.js).
-  eleventyConfig.addFilter("searchIndex", (lang, collections, tools, pages, publications) => {
+  // The catalogue of a language (lib/catalogue.js): everything published to read, once, from the collections of the
+  // language and the data of the publications.
+  const catalogueOf = (lang, collections, publications) => {
     const suffix = TRANSLATED.has(lang) ? lang[0].toUpperCase() + lang.slice(1) : "";
-    return JSON.stringify(searchIndex({
+    return catalogue({
       essays: collections[`insights${suffix}`],
       reflections: collections[`reflections${suffix}`],
       notes: collections[`notes${suffix}`],
-      tools,
-      pages,
-      publications: publicationEntries(publications, lang),
+      publications,
       local: (url) => localUrl(url, lang),
-    }));
-  });
+    }, TRANSLATED.has(lang) ? lang : "en");
+  };
+  eleventyConfig.addFilter("catalogue", catalogueOf);
+  // The search index of a language, as JSON (lib/search-index.js, read by js/search.js): the catalogue, the tools and
+  // the main pages.
+  eleventyConfig.addFilter("searchIndex", (lang, collections, tools, pages, publications) =>
+    JSON.stringify(searchIndex({ entries: catalogueOf(lang, collections, publications), tools, pages, local: (url) => localUrl(url, lang) })));
   // The pieces of a collection that carry a correction made after publication (corrections in their front matter).
   eleventyConfig.addFilter("corrected", (items = []) => items.filter((item) => item.data.corrections?.length));
   // The entries of a language's feed, essays and publications together, newest first (lib/feed-entries.js).
