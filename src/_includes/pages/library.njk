@@ -25,10 +25,10 @@
 <section class="shell library-head">
   <p class="eyebrow">{{ "Everything published to read" | t(lang) }}</p>
   <h1>{{ "Library" | t(lang) }}</h1>
-  <p class="lede">{{ "Books, publications, essays and reflections in one place. Start with a format, or type a title." | t(lang) }}</p>
+  <p class="lede">{{ "Books, publications, essays and reflections in one place." | t(lang) }}</p>
 </section>
 <section class="shell library" data-library data-page="24" data-search-url="{{ '/search.html' | local(lang) }}"
-  data-count-label="{{ '{a} of {b} entries' | t(lang) }}" data-all-label="{{ '{b} entries' | t(lang) }}" data-shown-label="{{ 'Showing {a} of {b}' | t(lang) }}"
+  data-count-label="{{ '{a} of {b} entries' | t(lang) }}" data-all-label="{{ '{b} entries · a collection counts as one' | t(lang) }}" data-shown-label="{{ 'Showing {a} of {b}' | t(lang) }}"
   data-issues-label="{{ '{n} matching' | t(lang) }}">
   <div class="library-controls" data-library-controls>
     <div class="library-find">
@@ -48,7 +48,7 @@
       {%- endfor %}
     </div>
     <details class="library-narrow" data-library-narrow>
-      <summary>{{ "Narrow the essays" | t(lang) }}</summary>
+      <summary>{{ "Filter the essays" | t(lang) }}</summary>
       <div class="library-narrow-fields">
         <label><span>{{ "Series" | t(lang) }}</span>
           <select class="library-select" data-library-series>
@@ -69,7 +69,7 @@
       <button type="button" class="library-clear" data-library-clear hidden>{{ "Clear filters" | t(lang) }}</button>
       <label class="library-sort"><span>{{ "Order" | t(lang) }}</span>
         <select class="library-select" data-library-sort>
-          <option value="">{{ "As arranged" | t(lang) }}</option>
+          <option value="">{{ "Editorial order" | t(lang) }}</option>
           <option value="newest">{{ "Newest first" | t(lang) }}</option>
           <option value="title">{{ "By title" | t(lang) }}</option>
         </select>
@@ -100,7 +100,7 @@
         <summary><span data-library-issues-label data-all="{{ 'All' | t(lang) }} · {{ countText }}">{{ "All" | t(lang) }} · {{ countText }}</span></summary>
         <div class="library-issue-list">
           {%- for issue in collection.issues %}
-          <a class="library-issue" href="{{ issue.url }}" data-library-issue data-id="{{ issue.id }}">
+          <a class="library-issue" href="{{ issue.url }}" data-library-issue data-id="{{ issue.id }}"{% if issue.summary %} data-summary="{{ issue.summary }}"{% endif %}>
             <span class="library-issue-no">{{ (issue.number | pad) if issue.number else "·" }}</span>
             <span class="library-issue-title">{{ issue.title }}</span>
             <span class="library-issue-date">{{ issue.date | monthLabel(lang) }}</span>

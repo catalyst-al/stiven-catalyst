@@ -52,9 +52,11 @@ html:not(.js) .library-controls { display: none; }
 .library-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 .library-bar .filter-count { margin-right: auto; }
 .library-sort { display: flex; align-items: center; gap: 10px; }
-.library-sort .library-select { width: auto; min-height: 38px; padding: 6px 10px; font-size: 14px; }
+.library-sort .library-select { width: auto; min-height: 36px; padding: 4px 6px; border-color: transparent; background: transparent; color: var(--muted); font-size: 13px; }
+.library-sort .library-select:hover, .library-sort .library-select:focus { border-color: var(--line); color: var(--ink); }
+.library-sort span { font-weight: 700; }
 .library-clear { padding: 6px 0; border: 0; background: none; color: var(--blue); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-.library-clear[hidden], .library-list [hidden], .library-empty[hidden] { display: none; }
+.library-clear[hidden], .library-list [hidden], .library-empty[hidden], .library-narrow[hidden] { display: none; }
 
 .library-group {
   margin: 46px 0 0;
@@ -110,22 +112,37 @@ html:not(.js) .library-controls { display: none; }
 .library-empty p { margin: 0 0 12px; color: var(--muted); font-family: var(--serif); font-size: 22px; }
 .library-more { margin-top: 34px; }
 @media (max-width: 760px) {
-  .library-head { padding: 40px 0 18px; }
-  .library-head .lede { font-size: 16px; }
-  /* The formats in one line that scrolls sideways, so the list starts on the first screen. */
-  .library-formats { flex-wrap: nowrap; margin: 0 -14px; padding: 2px 14px; overflow-x: auto; scrollbar-width: none; }
-  .library-formats::-webkit-scrollbar { display: none; }
-  .library-formats .chip { flex: 0 0 auto; }
-  .library-narrow-fields { grid-template-columns: minmax(0, 1fr); }
-  .library-row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 16px 0; }
+  /* A fifth less air than on a wide screen, so the list starts sooner. */
+  .library-head { padding: 30px 0 14px; }
+  .library-head .lede { margin-top: 12px; font-size: 16px; }
+  .library { padding-bottom: 96px; }
+  .library-controls { gap: 12px; padding: 4px 0 14px; }
+  .library-find { gap: 8px 22px; }
+  /* All six formats in sight: smaller chips that wrap, however long the words of the language. */
+  .library-formats { gap: 6px; }
+  .library-formats .chip { padding: 7px 10px; font-size: 11px; letter-spacing: .05em; }
+  .library-formats .chip .weekly-n { margin-left: 5px; }
+  .library-narrow-fields { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 10px; }
+  /* The count on a line of its own; the order under it at the left, where the share button never is. */
+  .library-bar { gap: 6px 16px; }
+  .library-bar .filter-count { flex: 1 1 100%; margin-right: 0; }
+  .library-sort { order: 1; }
+  .library-clear { order: 2; }
+  .library-sort span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .library-sort .library-select { margin-left: -6px; max-width: 250px; }
+  .library-group { margin-top: 34px; padding-bottom: 10px; }
+  .library-list > .library-group:first-child, .library-list > .library-group[hidden] + .library-group { margin-top: 22px; }
+  .library-row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 13px 0; }
   .library-row.has-cover { grid-template-columns: 64px minmax(0, 1fr); gap: 4px 16px; }
   .library-row.has-cover.is-book { grid-template-columns: 84px minmax(0, 1fr); }
   .library-cover, .library-row.is-book .library-cover { width: 100%; grid-row: span 2; }
   .library-kind { padding-top: 0; }
   .library-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-items: start; padding-top: 4px; text-align: left; white-space: normal; }
-  .library-issues { margin-left: 0; }
+  .library-collection > .library-row { padding-bottom: 8px; }
+  .library-issues { margin: 0 0 12px; }
   .library-issue { grid-template-columns: 30px minmax(0, 1fr); }
   .library-issue-date { grid-column: 2; }
+  .library-more { margin-top: 26px; }
 }
 /* The way in from Writing and Publications, under their line. */
 .library-entry { max-width: 670px; margin: 22px 0 0 auto; }

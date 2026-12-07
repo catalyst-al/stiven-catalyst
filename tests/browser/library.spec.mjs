@@ -136,6 +136,109 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     await expect.poll(() => page.evaluate(() => Math.round(scrollY))).toBeGreaterThan(before - 80);
   });
 
+  test(`the filters of the essays never empty another format, by a click or by an address (${lang})`, async ({ page }) => {
+    await page.goto(`${prefix}/library.html`);
+    await page.locator("[data-library-narrow] summary").click();
+    await page.locator("[data-library-series]").selectOption("ten-years");
+    await page.locator("[data-library-situation]").selectOption("handover");
+    // Another format: its rows show, the filters of the essays are let go and put away, the address says so.
+    for (const [format, least] of [["book", 2], ["publication", 5], ["reflection", 24], ["notes", 1]]) {
+      await page.locator(`[data-format="${format}"]`).click();
+      await expect(rows(page), format).toHaveCount(least);
+      await expect(page.locator("[data-library-narrow]")).toBeHidden();
+      await expect(page).toHaveURL(new RegExp(`library\\.html\\?format=${format}$`));
+    }
+    // Back to the essays: the filters are offered again, empty.
+    await page.locator('[data-format="essay"]').click();
+    await expect(page.locator("[data-library-narrow]")).toBeVisible();
+    await expect(page.locator("[data-library-series]")).toHaveValue("");
+    await expect(page.locator("[data-library-situation]")).toHaveValue("");
+    expect(await rows(page).count()).toBe(24);
+    // An address that names a format and the filters of the essays: the format wins and the address is put right.
+    await page.goto(`${prefix}/library.html?format=book&series=ten-years&situation=handover`);
+    await expect(rows(page)).toHaveCount(2);
+    await expect(page.locator("[data-library-empty]")).toBeHidden();
+    await expect(page).toHaveURL(/library\.html\?format=book$/);
+    // With every format, the filters narrow to the essays that match, and say how many.
+    await page.goto(`${prefix}/library.html?situation=handover`);
+    expect(await rows(page).count()).toBeGreaterThan(0);
+    expect(await rows(page).evaluateAll((list) => list.every((row) => row.dataset.kind === "essay"))).toBe(true);
+    await expect(page.locator("[data-library-situation]")).toBeVisible();
+  });
+
+  test(`an issue is found by its summary, and a collection opened by hand is open again on the way back (${lang})`, async ({ page }) => {
+    // The way back is made by loading the page again, not from the browser's memory of it.
+    await page.addInitScript(() => { addEventListener("unload", () => {}); addEventListener("pageshow", (event) => { window.libraryFromCache = event.persisted; }); });
+    await page.goto(`${prefix}/library.html`);
+    const collection = page.locator('[data-library-item][data-id="collection:management-review"]');
+    // The summary of an issue is not shown, and still finds it.
+    const issue = collection.locator("[data-library-issue][data-summary]").nth(5);
+    const summary = await issue.getAttribute("data-summary");
+    const title = (await issue.locator(".library-issue-title").textContent()).trim();
+    const words = summary.split(/\s+/).filter((word) => word.length > 3 && !title.toLowerCase().includes(word.toLowerCase())).slice(0, 4).join(" ");
+    expect(words.length, "the summary says something the title does not").toBeGreaterThan(3);
+    await page.locator("[data-library-search]").fill(words);
+    await expect(issue).toBeVisible();
+    await expect(issue).not.toContainText(summary);
+    await page.locator("[data-library-clear]").click();
+    await expect(issue).toBeHidden();
+    // Opened by hand, an issue far down read, and back: the collection is open and the issue is where it was.
+    await collection.locator("summary").click();
+    const far = collection.locator("[data-library-issue]").nth(60);
+    const address = await far.getAttribute("href");
+    await far.scrollIntoViewIfNeeded();
+    const before = await page.evaluate(() => Math.round(scrollY));
+    expect(before).toBeGreaterThan(1000);
+    await far.click();
+    await expect(page).toHaveURL(new RegExp(address.replace(/[.]/g, "\\.") + "$"));
+    await page.goBack();
+    await expect(page).toHaveURL(new RegExp(`${prefix}/library\\.html$`));
+    expect(await page.evaluate(() => window.libraryFromCache), "the page was loaded again").toBe(false);
+    await expect(collection.locator("[data-library-issues]")).toHaveAttribute("open", "");
+    await expect(far).toBeInViewport();
+    await expect.poll(() => page.evaluate(() => Math.round(scrollY))).toBeGreaterThan(before - 80);
+    // Closed by hand, it stays closed on the next return.
+    await collection.locator("summary").click();
+    await page.locator('[data-library-item][data-kind="book"]').first().click();
+    await page.goBack();
+    await expect(far).toBeHidden();
+  });
+
+  test(`at 360 and 1024 px: every format in sight, nothing wider than the screen, the share button over no control (${lang})`, async ({ page }) => {
+    for (const [width, height] of [[360, 740], [1024, 768]]) {
+      await page.setViewportSize({ width, height });
+      await page.goto(`${prefix}/library.html`);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `${width}px: no sideways scroll`).toBeLessThanOrEqual(0);
+      // All six formats are on the screen at once, whole, without scrolling sideways.
+      const chips = await page.locator("[data-format]").evaluateAll((list) => list.map((chip) => chip.getBoundingClientRect().toJSON()));
+      expect(chips).toHaveLength(6);
+      for (const box of chips) {
+        expect(box.left, `${width}px: chip inside the screen`).toBeGreaterThanOrEqual(0);
+        expect(box.right).toBeLessThanOrEqual(width);
+        expect(box.bottom).toBeLessThan(height);
+      }
+      // The list begins on the first screen.
+      expect((await page.locator("[data-library-list]").boundingBox()).y, `${width}px: the list begins on the first screen`).toBeLessThan(height);
+      // The share button covers no control: at the top with the filters open, and at the end of the list.
+      const covered = () => page.evaluate(() => {
+        const orb = document.querySelector("[data-share-toggle]").getBoundingClientRect();
+        return [...document.querySelectorAll("[data-library-controls] :is(input, button, select, summary, a), [data-library-more] button")]
+          .filter((node) => node.getClientRects().length)
+          .filter((node) => { const box = node.getBoundingClientRect(); return box.left < orb.right && box.right > orb.left && box.top < orb.bottom && box.bottom > orb.top; })
+          .map((node) => node.outerHTML.slice(0, 80));
+      });
+      await page.locator("[data-library-narrow] summary").click();
+      expect(await covered(), `${width}px: controls at the top`).toEqual([]);
+      await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+      await expect(page.locator("[data-library-more] button")).toBeInViewport();
+      expect(await covered(), `${width}px: "show more" at the end`).toEqual([]);
+      // Typed at this width, the list answers.
+      await page.evaluate(() => scrollTo(0, 0));
+      await page.locator("[data-library-search]").fill(word);
+      await expect(page.locator('[data-library-item][data-id="book:mall-per-durresin"]')).toBeVisible();
+    }
+  });
+
   test(`the Library stores nothing, asks for nothing, and reads whole without scripts (${lang})`, async ({ page, browser }, testInfo) => {
     const requests = [];
     await page.goto(`${prefix}/library.html`);

@@ -14,7 +14,8 @@ const attr = (tag, name) => (tag.match(new RegExp(`\\s${name}="([^"]*)"`)) || []
 const rowsOf = (page) => [...page.matchAll(/<(?:a|div) class="library-(?:row|collection)[^"]*"[^>]*\sdata-library-item[^>]*>/g)].map(([tag]) => ({
   id: attr(tag, 'data-id'), kind: attr(tag, 'data-kind'), group: attr(tag, 'data-group'), series: attr(tag, 'data-series'), situations: attr(tag, 'data-situations'), date: attr(tag, 'data-date'),
 }));
-const issuesOf = (page) => [...page.matchAll(/<a class="library-issue"[^>]*>/g)].map(([tag]) => ({ id: attr(tag, 'data-id'), url: attr(tag, 'href') }));
+const decode = (text) => text.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const issuesOf = (page) => [...page.matchAll(/<a class="library-issue"[^>]*>/g)].map(([tag]) => ({ id: attr(tag, 'data-id'), url: attr(tag, 'href'), summary: decode(attr(tag, 'data-summary') || '') }));
 
 test('the view of the Library: collections hold their issues, the notes are counted, nothing is listed twice', async () => {
   const { libraryView } = await import('../lib/library.js');
@@ -67,6 +68,10 @@ test('the Library of each language lists the catalogue of the build once, in the
     // The addresses are those of the catalogue.
     const urls = Object.fromEntries(catalogue.map((item) => [item.id, item.url]));
     for (const issue of issues) assert.equal(issue.url, urls[issue.id], `${lang}: ${issue.id}`);
+    // An issue carries the summary of the catalogue for the field, without showing it.
+    const summaries = Object.fromEntries(catalogue.map((item) => [item.id, item.summary]));
+    for (const issue of issues) assert.equal(issue.summary, summaries[issue.id], `${lang}: summary of ${issue.id}`);
+    assert.ok(issues.filter((issue) => issue.summary).length > issues.length / 2, `${lang}: the issues have summaries`);
     for (const item of single) assert.ok(page.includes(`href="${item.url}" data-library-item data-id="${item.id}"`), `${lang}: ${item.id} leads to ${item.url}`);
     // The order: books, publications, the essays series by series and by number, the reflections the newest first, the notes.
     const groups = rows.map((row) => row.group).filter((group, i, all) => group !== all[i - 1]);
@@ -113,7 +118,7 @@ test('the Library is a page of its own in each language: named, canonical, linke
     const menu = (html) => (html.match(/<nav[\s\S]*?<\/nav>/) || [''])[0];
     assert.ok(!menu(page).includes('library.html'), `${lang}: the menu does not change`);
     // Without scripts the whole list is there and the controls are not: nothing of the list is hidden in the page.
-    const list = page.slice(page.indexOf('data-library-list'), page.indexOf('data-library-empty'));
+    const list = page.slice(page.indexOf('data-library-list'), page.indexOf('data-library-empty')).replace(/="[^"]*"/g, '=""');
     assert.ok(!/<[a-z0-9]+(?:\s[^<>]*)?\shidden(?:[\s>]|=)/.test(list), `${lang}: no row hidden in the page itself`);
     assert.match(fs.readFileSync('src/css/66-library.css', 'utf8'), /html:not\(\.js\) \.library-controls \{ display: none; \}/);
     // One script of the site's own, no storage, no request.

@@ -28,9 +28,10 @@
 
   // Letters without their accents, so "durres" finds "Durrës", "fuhrung" finds "Führung" and "strasse" finds "Straße".
   const fold = (text) => text.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").toLowerCase();
-  // What a word is looked for in: the words of the row itself (its kind, title, line, category and date), and for a
-  // collection only its own row, not the issues folded under it.
-  const textOf = (node) => (node.libraryText ??= fold((node.matches("[data-library-issue]") ? node : node.querySelector(".library-row") || node).textContent));
+  // What a word is looked for in: the words of the row itself (its kind, title, line, category and date); for a
+  // collection only its own row, not the issues folded under it; for an issue its title and its summary, which the
+  // page carries without showing it.
+  const textOf = (node) => (node.libraryText ??= fold((node.matches("[data-library-issue]") ? `${node.textContent} ${node.dataset.summary || ""}` : (node.querySelector(".library-row") || node).textContent)));
   const titleOf = (row) => (row.libraryTitle ??= row.querySelector("h3").textContent);
   const issuesOf = (row) => (row.libraryIssues ??= [...row.querySelectorAll("[data-library-issue]")]);
   const has = (select, value) => !!value && [...select.options].some((option) => option.value === value);
@@ -45,6 +46,15 @@
     sort: has(sort, params.get("sort")) ? params.get("sort") : "",
     limit: Math.max(page, Number(history.state?.libraryLimit) || 0),
   };
+  // The series and the situations belong to the essays. With another format chosen they do not apply: the format
+  // wins, here and in an address that names both.
+  const essaysOnly = () => state.format === "" || state.format === "essay";
+  if (!essaysOnly()) state.series = state.situation = "";
+  // The collections the reader opened by hand, kept with the history entry so the way back finds them open.
+  const boxes = [...list.querySelectorAll("[data-library-issues]")];
+  const idOf = (box) => box.closest("[data-library-item]").dataset.id;
+  const opened = new Set(Array.isArray(history.state?.libraryOpen) ? history.state.libraryOpen : []);
+  boxes.forEach((box) => { if (opened.has(idOf(box))) box.open = true; });
   search.value = state.q;
   series.value = state.series;
   situation.value = state.situation;
@@ -91,6 +101,7 @@
 
     const filtered = !!(words.length || state.format || state.series || state.situation);
     chips.forEach((chip) => chip.setAttribute("aria-pressed", String(chip.dataset.format === state.format)));
+    narrow.hidden = !essaysOnly();
     count.textContent = label(filtered ? root.dataset.countLabel : root.dataset.allLabel, { a: matches.length, b: rows.length });
     clear.hidden = !filtered && !state.sort;
     empty.hidden = matches.length > 0;
@@ -102,13 +113,21 @@
     const next = new URLSearchParams();
     for (const key of ["q", "format", "series", "situation", "sort"]) if (state[key].trim()) next.set(key, state[key].trim());
     const query = next.toString();
-    history.replaceState({ ...history.state, libraryLimit: state.limit }, "", `${location.pathname}${query ? `?${query}` : ""}${location.hash}`);
+    history.replaceState({ ...history.state, libraryLimit: state.limit, libraryOpen: boxes.filter((box) => box.open && !box.libraryOpened).map(idOf) }, "", `${location.pathname}${query ? `?${query}` : ""}${location.hash}`);
   };
 
   // A change of what is asked starts the list from its first page again.
   const change = (values) => { Object.assign(state, values, { limit: page }); apply(); };
   search.addEventListener("input", () => change({ q: search.value }));
-  chips.forEach((chip) => chip.addEventListener("click", () => change({ format: chip.dataset.format })));
+  chips.forEach((chip) => chip.addEventListener("click", () => {
+    const format = chip.dataset.format;
+    if (format && format !== "essay") series.value = situation.value = "";
+    change(format && format !== "essay" ? { format, series: "", situation: "" } : { format });
+  }));
+  // A collection opened or closed by hand is remembered with this entry of the history.
+  boxes.forEach((box) => box.addEventListener("toggle", () => {
+    history.replaceState({ ...history.state, libraryOpen: boxes.filter((other) => other.open && !other.libraryOpened).map(idOf) }, "");
+  }));
   series.addEventListener("change", () => change({ series: series.value }));
   situation.addEventListener("change", () => change({ situation: situation.value }));
   sort.addEventListener("change", () => change({ sort: sort.value }));
