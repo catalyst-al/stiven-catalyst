@@ -64,7 +64,7 @@ Në gusht 2025, disponueshmëria e automjeteve u bë problem: një DSP nuk po i 
 
 Ky është kufiri që dua ta them hapur. Një rezervë që askush nuk e ka kontrolluar së fundi nuk është rezervë. Është një rresht në plan që të jep qetësi deri në mëngjesin kur të duhet. Me njerëzit ndodh e njëjta gjë: kolegu që e shënon si zëvendësues mund të jetë tashmë në turn tjetër, ose mund të mos e ketë bërë kurrë atë detyrë.
 
-Nuk kam të dhëna se si u mbyll ajo ditë, prandaj nuk do ta përshkruaj. Por sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por që është tashmë në përdorim, nuk është kapacitet rezervë. Para nisjes së operacionit do të kërkoja një verifikim të disponueshmërisë, dhe një alternativë të menduar më parë për rastin kur rezerva konsumohet.
+Si u mbyll ajo ditë nuk është e dokumentuar: nuk e di nëse u realizuan të gjitha turet, nëse u gjetën automjete të tjera apo nëse pati vonesa shtesë. Prandaj nuk do ta përshkruaj. Por sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por që është tashmë në përdorim, nuk është kapacitet rezervë. Para nisjes së operacionit do të kërkoja një verifikim të disponueshmërisë, dhe një alternativë të menduar më parë për rastin kur rezerva konsumohet.
 
 ## Kur dija jeton te një person
 

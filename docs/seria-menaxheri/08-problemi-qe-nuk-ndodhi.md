@@ -5,7 +5,7 @@ series: in-the-middle
 summary: "Askush nuk shkruan raport për çantën që nuk humbi. Parandalimi punon pa u parë, dhe pikërisht për këtë rrezikon të braktiset."
 teaser: Suksesi i parandalimit është që nuk ndodh asgjë. Dhe një rregull pas të cilit nuk ndodh asgjë duket shpejt i panevojshëm.
 description: "Pse parandalimi nuk shihet, rezerva që ishte zënë, rekomandimi pa emër dhe datë, tri pyetje para çdo rreziku dhe një kartë për rrezikun para se të ndodhë."
-deck: "Eseja e tetë e serisë “Menaxheri në mes”: pse rregullat që parandalojnë nuk shihen në raport, rezerva që në letër ekzistonte dhe në praktikë ishte zënë, pse një rekomandim pa emër nuk është parandalim, dhe një kartë për rrezikun para se të ndodhë."
+deck: "Eseja e tetë e serisë “Menaxheri në mes”: pse rregullat që parandalojnë nuk shihen në raport, mungesat e gjetura para nisjes më 21 gusht 2025 dhe pse gjetja nuk provon parandalimin, rezerva që në letër ekzistonte dhe në praktikë ishte zënë, pse një rekomandim pa emër nuk është parandalim, dhe një kartë për rrezikun para se të ndodhë."
 relatedTools:
   - /tools/risk-assessment/
   - /tools/fmea/
@@ -27,7 +27,7 @@ checklist:
 firstMove:
   - "Zgjidh një rregull që të duket i tepërt në një ditë të qetë dhe pyet çfarë ndalon ai në një ditë të rëndë."
   - "Para ditës së radhës me shumë volum, verifiko që rezerva jote ekziston vërtet, jo vetëm në plan."
-  - "Shëno këtë javë çdo problem që u ndal para se të ndodhte. Ato janë dëshmia që parandalimi po punon."
+  - "Shëno këtë javë çdo mungesë të gjetur para nisjes, pastaj kontrollo nëse porosia arriti e plotë. Vetëm të dyja bashkë tregojnë që parandalimi punoi."
 ---
 
 Askush nuk shkruan raport për çantën që nuk humbi.
@@ -40,7 +40,7 @@ Kjo ese është për atë pjesë të punës, që nuk duket.
 
 Kam rregulla që ekzistonin dhe që i kam përshkruar në esetë e tjera. Kur mungonte një çantë, procesi ndalej, njoftohej Team Leader-i dhe karroca qëndronte në zonën e vet. Produktet e ftohura dhe të ngrira skanoheshin brenda zonave të tyre me temperaturë të kontrolluar. Për dëmet dhe për zinxhirin e ftohtë kishte standarde dhe kontrolle të qarta.
 
-Kam edhe dy gjëra që nuk shkuan si në plan, dhe i tregoj më poshtë: rezervën e automjeteve në gusht 2025, dhe disa rekomandime të miat.
+Kam një ditë të dokumentuar ku mospërputhjet u gjetën para nisjes: raportin e 21 gushtit 2025. Dhe kam dy gjëra që nuk shkuan si në plan, të cilat i tregoj më poshtë: rezervën e automjeteve në gusht 2025, dhe disa rekomandime të miat.
 
 Ajo që nuk kam: asnjë numër për problemet që u parandaluan, dhe asnjë rast të dokumentuar ku parashikova një problem dhe e ndala para se të ndodhte. Nuk kam as një porosi të vetme të dokumentuar ku mund të provoj se pikërisht skanimi brenda zonës së temperaturës ose kontrolli i çantave para nisjes ndali një ankesë. Di vetëm që këto kontrolle ekzistonin për këtë qëllim. Kjo nuk është modesti; është natyra e temës. Problemi që nuk ndodhi rrallë lë gjurmë.
 
@@ -54,17 +54,27 @@ Te [Kur përmirësimi shuhet](/sq/insights/when-improvement-fades/) dhe te [6S p
 
 **Suksesi i parandalimit është që nuk ndodh asgjë. Prandaj duhet mbrojtur pikërisht në ditët kur duket i panevojshëm.**
 
+## Gjetur para nisjes
+
+Raporti i 21 gushtit 2025 analizonte vonesat e asaj dite. Dy rastet e tij janë pikërisht të llojit që zakonisht nuk shihet. Një shofer priste dy çanta që mungonin. Një tjetër duhej të kërkonte një çantë që ishte ngarkuar gabim. Në të dy rastet, mospërputhja u gjet në rampë, para nisjes, dhe jo te dera e klientit.
+
+Kjo duket si parandalim, dhe ndoshta ishte. Por nuk e di nëse të gjitha çantat u gjetën, as nëse porositë arritën të plota te klientët. Raporti i shënoi rastet sepse shkaktuan vonesë. Si mbaroi secili, nuk e shënoi.
+
+**Ta gjesh një gabim para nisjes nuk provon që pasoja e tij u parandalua. Provon vetëm që u gjet në kohë për t'u parandaluar.**
+
+Dallimi ka rëndësi për atë që lexon raportin. Nëse rasti mbyllet te “u gjet në rampë”, parandalimi supozohet. Nëse ndiqet deri te porosia që arriti, parandalimi provohet.
+
 ## Rezerva që ishte zënë
 
 Në gusht 2025, siç e shkrova te [Ditët me volum të lartë](/sq/insights/high-volume-days/), disponueshmëria e automjeteve u bë problem. Një DSP nuk po i përdorte automjetet e veta, dhe kapaciteti rezervë ishte planifikuar tashmë. Në letër kishte rezervë. Në praktikë, rezerva ishte zënë.
 
-Siç e shoh sot, kjo është një nga format më të zakonshme të një problemi që nuk duhej të ndodhte. Plani ekzistonte, dhe dikush kishte menduar për rrezikun. Por masa nuk ishte më e lirë në ditën kur u desh. Si u mbyll ajo ditë nuk e kam të dokumentuar, prandaj nuk e tregoj.
+Siç e shoh sot, kjo është një nga format më të zakonshme të një problemi që nuk duhej të ndodhte: plani ekzistonte, por masa nuk ishte më e lirë në ditën kur u desh. Si u mbyll ajo ditë nuk e kam të dokumentuar: nuk e di nëse u realizuan të gjitha turet, nëse u gjetën automjete të tjera apo nëse pati vonesa shtesë.
 
-Sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por është tashmë në përdorim, nuk është kapacitet rezervë. Do ta ndaja në dy pyetje: a ekziston në plan, dhe a ekziston sot? Pyetja e dytë bëhet para nisjes së operacionit, jo në mëngjesin e ditës së rëndë, dhe ka nevojë për një vazhdim: çfarë bëjmë nëse rezerva konsumohet. E njëjta gjë vlen për çdo masë që ekziston për rastin kur diçka shkon keq: një shofer zëvendësues, një kontakt për Mirëmbajtjen natën, një udhëzim për turnin tjetër. Masa që nuk është kontrolluar prej kohësh është vetëm një supozim i vjetër.
+Sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por është tashmë në përdorim, nuk është kapacitet rezervë. Do ta ndaja në dy pyetje: a ekziston në plan, dhe a ekziston sot? Pyetja e dytë bëhet para nisjes së operacionit, jo në mëngjesin e ditës së rëndë, dhe ka nevojë për një vazhdim: çfarë bëjmë nëse rezerva konsumohet. Masa që nuk është kontrolluar prej kohësh është vetëm një supozim i vjetër.
 
 ## Rekomandimi pa emër
 
-Ky është kufiri im, ai që sot do ta bëja ndryshe. Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se rekomandova afrimin e skanerëve te rampat, paraskanimin dhe kontrollet përfundimtare të plotësisë. Ishin rekomandime, jo masa të zbatuara. Nuk mund të konfirmoj kush i mori dhe çfarë u përgjigj. I kërkova në email-et e mia dhe nuk gjeta asnjë përgjigje të shkruar, as një vendim të dokumentuar. Nuk e di nëse u shqyrtuan, u shtynë apo u refuzuan, dhe nuk do ta them asnjërën.
+Ky është kufiri im, ai që sot do ta bëja ndryshe. Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se rekomandova afrimin e skanerëve te rampat, paraskanimin dhe kontrollet përfundimtare të plotësisë. Ishin rekomandime, jo masa të zbatuara. Në materialin e takimit operativ të 12 qershorit 2025 figuronin si masa të propozuara kontrolle cilësie në rampë dhe përcaktimi i përgjegjësisë për skanerët, bashkë me posterat e procedurave dhe trajnimin për produktet delikate dhe të rënda. Ky është dokumenti ku propozimet kanë një datë. Kush i mori rekomandimet për paraskanimin dhe kontrollin përfundimtar, dhe nëse u mor një vendim qoftë edhe me gojë, nuk mund ta konfirmoj. I kërkova në email-et e mia dhe nuk gjeta asnjë përgjigje të shkruar, as një vendim të dokumentuar. Nuk e di nëse u shqyrtuan, u shtynë apo u refuzuan, dhe nuk do ta them asnjërën.
 
 Siç e shoh sot, një rekomandim pa një person që e merr përsipër dhe pa një datë kur kontrollohet nuk është ende parandalim. Është një mendim i mirë që pret dikë. Dhe një menaxher në mes që e çon lart një rekomandim e ka bërë vetëm gjysmën e punës. Gjysma tjetër është të dijë kush e mban, deri kur, dhe si do ta mësojë nëse nuk u bë.
 
@@ -84,7 +94,7 @@ Natën në hotel, parandalimi që mund ta përshkruaj është më i thjeshtë: k
 
 ## Si e bën të dukshëm atë që nuk ndodhi
 
-Ka një mënyrë për t'i dhënë parandalimit një gjurmë. Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/), pika e fundit e kontrollit para nisjes që propozova atje ishte: çdo mungesë e zbuluar para nisjes regjistrohet me shkakun e saj. Kam raste ku çantat që mungonin dalin si shkak i vonesave. Nuk e di nëse çdo mungesë e korrigjuar para nisjes regjistrohej, edhe kur nuk shkaktonte vonesë. Një mungesë që gjendet në rampë nuk del kurrë në raportin e porosive të paplota. Nëse nuk shënohet askund, procesi nuk mëson asgjë prej saj.
+Ka një mënyrë për t'i dhënë parandalimit një gjurmë. Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/), pika e fundit e kontrollit para nisjes që propozova atje ishte: çdo mungesë e zbuluar para nisjes regjistrohet me shkakun e saj. Rastet e 21 gushtit janë në raport sepse shkaktuan vonesë. Nuk e di nëse çdo mungesë e korrigjuar para nisjes regjistrohej, edhe kur nuk shkaktonte vonesë. Një mungesë që gjendet në rampë nuk del kurrë në raportin e porosive të paplota. Nëse nuk shënohet askund, procesi nuk mëson asgjë prej saj.
 
 Kjo është mënyra si do ta bëja parandalimin të dukshëm sot: duke numëruar rastet që u ndalën. Jo për ta zbukuruar raportin, por që në ditën kur dikush pyet pse duhet ende ai kontroll, të ketë një përgjigje që nuk është vetëm “sepse kështu thotë rregulli”.
 
@@ -114,15 +124,20 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Mungesa e gjetur para nisjes regjistrohet me shkakun: pika e kontrollit të propozuar | Eseja "Ku humbet një pjesë e porosisë" (pika 5 e kontrollit) |
 | Çantat që mungonin dalin si shkak vonesash; nuk dihet nëse çdo mungesë e korrigjuar para nisjes regjistrohej | Përgjigja 8.4 (6 dhjetor 2026) |
 | "Një rregull provohet në ditën e vështirë" | Esetë "6S pa poster" dhe "Kur përmirësimi shuhet" |
-| Shembujt "shofer zëvendësues, kontakt për Mirëmbajtjen natën, udhëzim për turnin tjetër" | Shembuj të përgjithshëm masash, jo rregulla të përshkruara; problemet teknike shkonin te Mirëmbajtja (eseja "Kur ta zgjidhësh vetë") |
 | Asnjë rregull sigurie i hotelit | Rregulli 6; eseja e thotë hapur |
+| 21 gusht 2025: një shofer priste dy çanta që mungonin, një tjetër kërkonte një çantë të ngarkuar gabim; mospërputhjet u gjetën para nisjes | Përgjigja e 7 dhjetorit, 8 |
+| Nuk dihet nëse të gjitha çantat u gjetën dhe nëse porositë arritën të plota; gjetja nuk provon parandalimin | Përgjigja e 7 dhjetorit, 8 (dallimi që duhet ruajtur) |
+| Rastet u shënuan sepse shkaktuan vonesë | Përgjigja e 7 dhjetorit, 8 dhe 3 (raporti i vonesave) |
+| Dita e rezervës: nuk dihet nëse u realizuan të gjitha turet, nëse u gjetën automjete të tjera apo nëse pati vonesa shtesë | Përgjigja e 7 dhjetorit, 2 |
+| 12 qershor 2025: masat e propozuara (kontrolle cilësie në rampë, përgjegjësi për skanerët, postera, trajnim për produktet delikate dhe të rënda); propozime, jo vendime | Përgjigja e 7 dhjetorit, 1 |
+| Marrësi i rekomandimeve për paraskanimin dhe kontrollin përfundimtar, dhe një vendim me gojë: nuk konfirmohen | Përgjigja e 7 dhjetorit, 1 |
 | Natën: kontrolli i rezervimeve, i mysafirëve që nuk u paraqitën, i parashikimeve të ditës tjetër, dorëzim turni i strukturuar | Përgjigja 8.5 (6 dhjetor 2026); pagesat lihen jashtë (rregulli 6) |
 
 Kufiri i esesë (rregulli 7): rekomandimet pa përgjigje të dokumentuar; asnjë rast i dokumentuar parandalimi. Asnjë emër kompanie apo sistemi.
 
-Pyetjet e hapura për Stivenin (pas përgjigjeve të 6 dhjetorit 2026)
+Pyetjet e hapura për Stivenin (pas përgjigjeve të 7 dhjetorit 2026)
 
-1. Si u mbyll dita e gushtit 2025 kur rezerva e automjeteve ishte zënë? (Ende pa të dhëna.)
-2. Kush i mori rekomandimet për skanerët pranë rampës dhe paraskanimin, dhe a ka ndonjë përgjigje jashtë email-eve (në takim, me gojë)?
-3. A ka ndonjë rast, edhe pa porosi individuale, ku kontrolli në rampë gjeti një mungesë ose një produkt të ftohtë jashtë zonës para nisjes?
+1. A u gjetën çantat e 21 gushtit 2025 dhe a arritën porositë të plota te klientët?
+2. Si u mbyll dita e gushtit 2025 kur rezerva e automjeteve ishte zënë? (Përgjigja e 7 dhjetorit: nuk ka përfundim të dokumentuar.)
+3. Kush i mori rekomandimet për paraskanimin dhe kontrollin përfundimtar, dhe a u mor ndonjë vendim, edhe me gojë? (Përgjigja e 7 dhjetorit: nuk konfirmohet.)
 -->

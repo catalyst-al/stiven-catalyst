@@ -8,7 +8,7 @@ featured: true
 summary: "Raporti e tregon gabimin si përqindje. Kostoja e tij shpërndahet në minutat e shumë njerëzve, dhe askush nuk e mbledh në një vend."
 teaser: Përqindja të thotë sa gabime ke. Nuk të thotë sa të kushtojnë, as ku kushtojnë më shumë.
 description: "Pse përqindja e dëmeve nuk tregon koston, ku shkon kostoja e një gabimi, katër kutitë e kostos së cilësisë dhe një kartë për çdo gabim."
-deck: "Eseja e shtatë e serisë “Menaxheri në mes”: çfarë tregon një përqindje dëmesh dhe çfarë jo, pse i njëjti gabim kushton më pak në rampë se te dera e klientit, katër kutitë e kostos dhe një kartë që e kthen gabimin në minuta dhe në vende."
+deck: "Eseja e shtatë e serisë “Menaxheri në mes”: çfarë tregon një përqindje dëmesh dhe çfarë jo, një minutë vonesë në raport që fsheh një kërkim, pse i njëjti gabim kushton më pak në rampë se te dera e klientit, katër kutitë e kostos dhe një kartë që e kthen gabimin në minuta dhe në vende."
 relatedTools:
   - /tools/cost-of-quality/
   - /tools/damage-control/
@@ -20,7 +20,7 @@ checklist:
     - label: "Ku u zbulua gabimi?"
       hint: "Në përgatitje, në rampë, në rrugë, te klienti. Sa më vonë, aq më shtrenjtë."
     - label: "Kush humbi kohë për të, dhe rreth sa?"
-      hint: "Shoferi, dispeçeri, Team Leader-i, recepsioni, departamenti tjetër. Një vlerësim për secilin."
+      hint: "Shoferi, dispeçeri, Team Leader-i, recepsioni, departamenti tjetër. Një vlerësim për secilin, jo vetëm minutat e vonesës në raport."
     - label: "Çfarë u desh ribërë?"
       hint: "Një dorëzim i dytë, një kërkim, një telefonatë, një dhomë e pastruar sërish."
     - label: "Çfarë pa klienti ose mysafiri?"
@@ -30,7 +30,7 @@ checklist:
 firstMove:
   - "Merr gabimin e fundit nga raporti dhe numëro sa njerëz humbën kohë për të, nga zbulimi deri te mbyllja."
   - "Në rishikimin e radhës, pyet jo vetëm sa raste kishim, por ku u zbulua secili: në rampë apo te klienti."
-  - "Shkruaj një vlerësim kohe për një gabim të vetëm dhe shëno qartë që është vlerësim, jo matje."
+  - "Për një vonesë të vogël në raport, pyet çfarë ndodhi para saj: kush kërkoi, kush priti, sa kohë iku realisht."
 ---
 
 1,06%. Objektivi ishte 0,8%.
@@ -41,19 +41,27 @@ Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja is
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Kam shifrat e dokumentuara: dëmet 1,06% në prill 2025 dhe 0,97% në një raport të qershorit 2025; porositë e paplota 1,18% në prill 2025, kundrejt objektivit 0,8%, dhe 0,63% me 13 raste në një raport të qershorit. Kam edhe kohën e ngarkimit: rreth 24 minuta për një periudhë, kundrejt një objektivi prej rreth 20.
+Kam shifrat e dokumentuara: dëmet 1,06% në prill 2025 dhe 0,97% në një raport të qershorit 2025; porositë e paplota 1,18% në prill 2025, kundrejt objektivit 0,8%, dhe 0,63% me 13 raste në një raport të qershorit. Kam edhe kohën e ngarkimit: rreth 24 minuta për një periudhë, kundrejt një objektivi prej rreth 20, dhe 19 minuta mesatarisht në raportimin e 12 qershorit 2025. Dhe kam një rast të dokumentuar nga raporti i 21 gushtit 2025, për të cilin shkruaj më poshtë.
 
-Nuk kam asnjë shifër kostoje. Nuk kam asnjë llogaritje të dokumentuar, as në euro, as në orë pune: unë punoja kryesisht me përqindjet dhe me numrin e rasteve. Dëmet dhe porositë e paplota raportoheshin si përqindje dhe si numër rastesh, bashkë me shkaqet operative që gjenim: ngarkim i gabuar, produkte delikate, probleme me temperaturën. Nuk kam asnjë provë që raporti ditor të mbante sistematikisht edhe koston e ridorëzimeve ose të kompensimeve. Nga hoteli nuk kam një gabim të dokumentuar ku të mund të numëroj njerëzit e përfshirë, kohën e humbur dhe koston përfundimtare. Nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
+Nuk kam asnjë shifër kostoje. Nuk kam asnjë llogaritje të dokumentuar, as në euro, as në orë pune: unë punoja kryesisht me përqindjet dhe me numrin e rasteve. Dëmet dhe porositë e paplota raportoheshin si përqindje dhe si numër rastesh, bashkë me shkaqet operative që gjenim: ngarkim i gabuar, produkte delikate, probleme me temperaturën. Nuk kam asnjë provë që raporti ditor të mbante sistematikisht edhe koston e ridorëzimeve ose të kompensimeve, dhe në materialet që kam nuk gjeta asnjë dokument për to. Nga hoteli nuk kam një gabim të dokumentuar ku të mund të numëroj njerëzit e përfshirë, kohën e humbur dhe koston përfundimtare. Nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
 
 ## Ku shkon kostoja
 
 Një porosi e paplotë në raport është një rresht. Në operacion është një varg njerëzish.
 
-Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/) shkrova rregullin për një çantë që mungonte: shoferi njoftonte Team Leader-in dhe karroca qëndronte në zonën e vet derisa të zgjidhej problemi. Kjo do të thotë që një çantë që mungon ndal të paktën dy njerëz dhe një karrocë. Sipas problemit, mund të përfshihej edhe magazina. Sa zgjaste kjo nga zbulimi deri te zgjidhja, nuk e di: nuk kam një mesatare të dokumentuar. Nëse çanta nuk gjendet në rampë, puna vazhdon në rrugë dhe te klienti, ku i shtohen dispeçeri, një telefonatë dhe ndoshta një dorëzim i dytë.
+Te [Ku humbet një pjesë e porosisë](/sq/insights/where-part-of-the-order-goes-missing/) shkrova rregullin për një çantë që mungonte: shoferi njoftonte Team Leader-in dhe karroca qëndronte në zonën e vet derisa të zgjidhej problemi. Kjo do të thotë që një çantë që mungon ndal të paktën dy njerëz dhe një karrocë. Sipas problemit, mund të përfshihej edhe magazina. Sa zgjaste kjo nga zbulimi deri te zgjidhja, nuk e di: nuk kam një mesatare të besueshme. Nëse çanta nuk gjendet në rampë, puna vazhdon në rrugë dhe te klienti, ku i shtohen dispeçeri, një telefonatë dhe ndoshta një dorëzim i dytë.
 
 Asnjë nga këto minuta nuk del në përqindje. Përqindja numëron rastin një herë. Kostoja e numëron sa herë dikush ndalet për të.
 
 **Një gabim nuk kushton një herë. Kushton sa herë dikush duhet të ndalet për të.**
+
+## Një minutë në raport
+
+Kam një rast që e tregon këtë mirë. Në raportin e 21 gushtit 2025, një shofer duhej të kërkonte një çantë që ishte ngarkuar gabim. Nisja e tij ishte planifikuar në orën 14:28 dhe u bë në 14:29.
+
+Në raport, ky rast është një minutë vonesë në nisje. Sa kohë iku për ta kërkuar çantën, kush tjetër u ndal për të dhe ku u gjet, raporti nuk e tregon, dhe as unë nuk e di. Minuta nuk është e gabuar. Është vetëm pjesa e kostos që ra në kolonën që matej.
+
+Siç e lexoj sot, vonesa e dukshme e zvogëlon koston e fshehur. Një gabim mund të duket i lirë në raport pikërisht sepse dikush e përthithi koston para nisjes, me kohën e vet, me një kërkim, me ndihmën e një kolegu. Nëse menaxheri në mes lexon vetëm minutën, problemi duket i vogël. Nëse pyet çfarë ndodhi para minutës, sheh punën që nuk u numërua.
 
 ## I njëjti gabim, në dy vende
 
@@ -61,7 +69,7 @@ Te porositë e paplota kishte një dallim që e shkrova në esenë e tyre: një 
 
 Siç e shoh sot, ky dallim është gjithashtu dallim kostoje. Në rampë, gabimi kushton një kërkim dhe disa minuta. Te klienti kushton një dorëzim që nuk u bë siç duhej, një ankesë të mundshme dhe besimin e dikujt që nuk e di dhe nuk ka pse ta dijë se çfarë ndodhi në magazinë.
 
-Një ilustrim, jo të dhëna: nëse një mungesë e gjetur në rampë merr dhjetë minuta nga dy njerëz, kjo bën njëzet minuta. Nëse e njëjta mungesë zbulohet te klienti dhe kërkon telefonata, kërkim dhe një dorëzim të dytë, lehtë bëhet një orë e më shumë, nga më shumë njerëz, pa llogaritur atë që humbet te klienti. Numrat e saktë ndryshojnë nga operacioni në operacion. Drejtimi zakonisht jo: sa më vonë zbulohet, aq më shtrenjtë kushton.
+Një ilustrim, jo të dhëna: dhjetë minuta nga dy njerëz në rampë bëjnë njëzet minuta. E njëjta mungesë te klienti, me telefonata, kërkim dhe një dorëzim të dytë, lehtë bëhet një orë e më shumë. Numrat ndryshojnë nga operacioni në operacion. Drejtimi zakonisht jo: sa më vonë zbulohet, aq më shtrenjtë kushton.
 
 ## Katër kutitë
 
@@ -79,6 +87,8 @@ Kutia e katërt është ajo që del në raport. E para është ajo që nuk del a
 Kutia e parë kishte në operacionin tonë një kosto me emër: kohën.
 
 Koha e ngarkimit ishte një nga KPI-të kryesore, me objektiv rreth 20 minuta. Në të njëjtën kohë duhej respektuar çdo kontroll cilësie dhe skanimi. Produktet e ftohura dhe të ngrira skanoheshin brenda zonës së temperaturës, dhe vezët dhe produktet e furrës duhej të vendoseshin aty ku nuk dëmtoheshin. Vendosja e gabuar e tyre dhe mosrespektimi i zinxhirit të ftohtë ishin pikërisht gabimet që përsëriteshin me njerëz të ndryshëm.
+
+Të dyja ishin në të njëjtin material. Në raportimin e takimit të shkurtër të 12 qershorit 2025, koha mesatare e ngarkimit ishte 19 minuta, dhe pranë saj ishin masat e propozuara për cilësinë: kontrolle cilësie në rampë, përgjegjësi e përcaktuar për skanerët, trajnim për produktet delikate dhe të rënda. Ishin propozime, jo masa që di se u miratuan. Pra të dyja çështjet trajtoheshin në raportim. Procesverbalin e një diskutimi për kompromisin mes tyre nuk e kam.
 
 Ky është leximi im, jo një takim që e kam të dokumentuar: çdo kontroll që e ndal një dëm në rampë i shton minuta ngarkimit, dhe çdo minutë e kursyer në ngarkim mund ta shtyjë një dëm deri te klienti. Dy KPI, të ndjekura çdo ditë, që tërhiqnin në drejtime të kundërta. Nuk kam asnjë rast ku ky tension të jetë përkthyer në kosto financiare. Sot, kur do të kërkohej më shumë shpejtësi, do të thoja lart edhe cilin kontroll prek ajo, dhe çfarë kushton ai kontroll kur mungon.
 

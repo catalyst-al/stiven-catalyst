@@ -61,6 +61,8 @@ Një raport i shkruar ndryshe çdo ditë, sipas kohës dhe humorit të atij që 
 
 Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se, nëse kishe 58 vonesa, “2,8% vonesa” ishte vetëm fillimi. Duhej të kuptoje nga cilat itinerare vinin, cilat shkaqe përsëriteshin dhe cila pjesë e problemit ishte në dorën tonë.
 
+Ato 58 raste janë nga raportimi i 12 qershorit 2025, dhe raporti nuk ndalej te përqindja. Ndër shkaqet figuronin trafiku me 17 raste, performanca e shoferëve me 16 dhe ngarkimi me 4. Koha mesatare e ngarkimit atë ditë ishte 19 minuta. Me këtë ndarje, lexuesi sheh menjëherë se pjesa më e madhe e shkaqeve të listuara nuk ishte e njëjta gjë, dhe se secila kërkonte një bisedë tjetër.
+
 Kjo vlen edhe për raportin. Një raport që thotë vetëm “2,8%” i lë lexuesit të gjithë punën. Ai duhet ta krahasojë vetë me objektivin, të gjejë vetë periudhën, të pyesë vetë për shkakun. Dhe nëse nuk ka kohë, siç ndodh shpesh, e lexon numrin, e krahason me ngjyrën dhe kalon te raporti tjetër.
 
 Numri duhet të vijë me kontekstin e vet: cila periudhë, kundrejt cilit objektiv, sa raste ka pas përqindjes. “Porositë e paplota 0,63%, me 13 raste, në një raport të qershorit 2025” thotë më shumë se “0,63%”, sepse lexuesi e kupton menjëherë që bëhet fjalë për trembëdhjetë klientë, jo për një abstraksion.
@@ -83,17 +85,13 @@ Ky është kufiri im, dhe e shoh vetëm tani. Raportet ditore që përshkruaj is
 
 Rishikimi ditor i KPI-ve duhej të mbyllej me një veprim konkret: kush e merr përsipër problemin, çfarë ndryshojmë dhe çfarë kontrollojmë ditën tjetër. Përndryshe mbledhja mbetej vetëm raportim. E njëjta gjë vlen për raportin e shkruar. Nëse një problem ka nevojë për një vendim që nuk më takon mua, ai vendim duhet të jetë rreshti më i dukshëm i raportit, jo një fjali e fundit që lexuesi mund ta mos e arrijë kurrë.
 
-Analizat me Pareto dhe 5 Why që dilnin nga këto të dhëna u përdorën për të gjetur problemet dhe për të zbatuar masa cilësie. Por nuk mund ta lidh një vendim të caktuar më lart me një raport të vetëm. Një raport pa rreshtin e vendimit mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë që dikush mund ta tregojë.
+Raportimi i 12 qershorit shoqërohej me masa të propozuara: kontrolle cilësie në rampë, përcaktimin e përgjegjësisë për skanerët, postera me procedurat standarde, trajnim për trajtimin e produkteve delikate dhe të rënda, dhe ndjekjen e performancës së partnerëve të transportit. Kjo e tregon lidhjen mes analizës dhe rekomandimeve. Nuk tregon që ndonjë drejtues i miratoi, dhe nuk mund ta lidh një vendim të caktuar më lart me një raport të vetëm. Një raport pa rreshtin e vendimit mund të jetë i saktë, i plotë dhe i strukturuar mirë, dhe prapë të mos ndryshojë asgjë që dikush mund ta tregojë.
 
 ## Raporti i natës
 
-Në hotel e kam bërë këtë strukturë vetë. Raporti që i lë turnit të mëngjesit ka gjithmonë të njëjtat pjesë: përmbledhjen e auditimit të natës, kontrollin e mysafirëve që nuk u paraqitën dhe të gabimeve, statistikat e ditës, parashikimin për ditën tjetër dhe për mëngjesin, mysafirët e veçantë që vijnë, dhe dorëzimin e turnit. Raportet e korrikut 2026 janë shembuj të kësaj mënyre pune.
+Në hotel e kam bërë këtë strukturë vetë. Raporti që i lë turnit të mëngjesit ka gjithmonë të njëjtat pjesë: përmbledhjen e auditimit të natës, kontrollin e mysafirëve që nuk u paraqitën dhe të gabimeve, statistikat e ditës, parashikimin për ditën tjetër dhe për mëngjesin, mysafirët e veçantë që vijnë, dhe dorëzimin e turnit. Raportet e korrikut 2026 janë shembuj të kësaj mënyre pune. E lexon kryesisht ekipi i mëngjesit në recepsion. Informacioni për mëngjesin i shërben edhe kuzhinës, dhe statusi i dhomave ndihmon organizimin e shërbimit të katit. Nuk kam një rast të dokumentuar ku një koleg të ketë kërkuar një informacion që mungonte.
 
 Qëllimi nuk është të tregoj sa punova natën. Është që turni i mëngjesit të kuptojë tri gjëra pa më thirrur: çfarë ndodhi, çfarë është mbyllur dhe çfarë kërkon ende vëmendje. Rreshti i tretë është ai që e bën raportin të lexohet.
-
-## Kur raporti është i gjeneruar
-
-Te [Raporti që e shkroi një makinë](/sq/insights/the-report-a-machine-wrote/) shkrova për raportet që prodhon sistemi ose një mjet AI, dhe pse përgjegjësia për përmbajtjen mbetet te njeriu. Ajo ese është për saktësinë. Kjo është për lexuesin. Të dyja pyetjet duhen bërë: a është e vërtetë ajo që shkruhet, dhe a ia thotë dikujt atë që i duhet për të vendosur.
 
 ## Raporti në një faqe
 

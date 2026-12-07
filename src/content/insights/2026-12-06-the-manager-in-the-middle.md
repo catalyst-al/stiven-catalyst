@@ -51,17 +51,22 @@ After this essay come: The report that gets read; When everything is urgent; Whe
 
 ## What I have and what I do not have
 
-As everywhere on this site, I keep what I did apart from what I would do today.
-
-What I have: the year 2025, from January to May as Team Leader and from June to October as Area Manager. Targets were followed through KPIs and operational discussions, with four main indicators: delays, incomplete orders, damage and loading time. The targets changed with performance and with the needs of the operation. I have a few documented figures, which I have used in other essays too. And I have the years in Albania, where as general sales manager and cluster manager I was also in the middle: between those who set the target and the shops that had to reach it.
+What I have: the year 2025, from January to May as Team Leader and from June to October as Area Manager. Targets were followed through KPIs and operational discussions, with four main indicators: delays, incomplete orders, damage and loading time. The targets changed with performance and with the needs of the operation. I have the initial targets of one phase of the work, with the values we started from, and a proposal for the cold zone. And I have the years in Albania, where as general sales manager and cluster manager I was also in the middle: between those who set the target and the shops that had to reach it.
 
 What I do not have: I cannot confirm how often the targets changed, or who approved each one. I raised concerns about how the operation worked, but I have no documented case where a target was changed because of my intervention. I will not invent anything about these.
 
 ## The first translation: from the number to the shift
 
-In April 2025 damage was at 1.06%, against a target of 0.8%. In a June 2025 report it was 0.97%. We reached the target in some months, not in every month. I wrote about this in [How we worked with damage](/insights/how-we-worked-with-damage/).
+For one phase of the work I have the initial targets documented, for all four indicators:
 
-A number like that, as it comes from above, does not tell a shift leader what to do differently today. “Reduce damage” is not a task. A task is: which trolleys we check, at which point in the process, who does it and when we see the result.
+- **Loading time:** from 24 minutes, target 20.
+- **Delays:** from 2.2%, target 2.0%.
+- **Incomplete orders:** from 1.18%, target 0.8%.
+- **Damage:** from 1.06%, target 0.8%.
+
+They belong to that phase and are not necessarily the targets for the whole year. For damage I also have 0.97% in a June 2025 report; we reached the target in some months, not in every month, as I wrote in [How we worked with damage](/insights/how-we-worked-with-damage/).
+
+None of these numbers, as they come from above, tells a shift leader what to do differently today. “Reduce damage” is not a task. A task is: which trolleys we check, at which point in the process, who does it and when we see the result.
 
 That is the first translation that belongs to the manager in the middle. The target has to be broken down until it becomes something one person can do within one shift. If it stops at the number, every level hands the next the same number, with a little more pressure, down to the driver, who has no way of changing it alone.
 
@@ -73,6 +78,8 @@ For a period, loading time was about 24 minutes, against a target of about 20. I
 
 The concerns I raised were mostly about this: problems that started in the warehouse processes and showed up in last mile performance. I took them upwards in writing, with KPI analyses and in operational discussions. I tried to find the cause before assigning responsibility, because a driver's delay could have been caused by a trolley that had not been prepared in the warehouse.
 
+I turned one of these concerns into a proposal. I analysed the capacity of the cold zone and proposed organising the positions differently: from five to seven per level. I have no confirmation that it was put in place, so I write it as a proposal, not as a change.
+
 What arrives above is the number: 24. If the manager in the middle sends up only that, or a general explanation such as “the drivers load slowly”, the decisions taken above are built on the wrong picture. Their job is to turn the ramp into facts that someone who was not there can read: where the problem starts, how many cases there are, which part is in our hands and which is not.
 
 **The manager in the middle is not a postman. If you only pass the number down and the explanation up, you have translated nothing.**
@@ -81,9 +88,7 @@ What arrives above is the number: 24. If the manager in the middle sends up only
 
 In [Leading people without losing the person](/insights/leading-people-without-losing-the-person/) I wrote that I tried to turn the pressure on KPIs into an operational problem: what happened, where it happened, which cases repeat, what we check today, who takes on the action.
 
-That is also how I understand the position in the middle today. Pressure from above can be fair. But if it comes down just as it arrived, without being turned into questions and tasks, it produces people trying to look busy, not causes that get solved.
-
-There is a limit here too, and I wrote it openly there: I will not claim that I always shielded the team from pressure. The reality of operations is more complicated. I leave it as I wrote it, without dressing it up.
+That is also how I understand the position in the middle today. Pressure from above can be fair. But if it comes down just as it arrived, without being turned into questions and tasks, it produces people trying to look busy, not causes that get solved. There is a limit here too, which I wrote openly there: I will not claim that I always shielded the team from pressure.
 
 ## When you cannot solve it yourself
 
@@ -95,7 +100,7 @@ A manager who keeps solving every problem personally, as in the previous role, b
 
 ## In the shops in Albania
 
-I did not learn to be in the middle in last mile. As cluster manager in Albania I coordinated a network of shops and a team of 13 people. One of the decisions was to merge the weaker points of sale into the main one. That was a translation too: when a target cannot be reached in one place, sometimes the structure changes, not only the pressure. I have no documentation of the exact formula by which the targets were split between the shops, so I do not describe it.
+I did not learn to be in the middle in last mile. As cluster manager in Albania I coordinated a network of shops and a team of 13 people. One of the decisions was to merge the weaker points of sale into the main one. That was a translation too: when a target cannot be reached in one place, sometimes the structure changes, not only the pressure. I have no documentation of the formula by which the targets were split between the shops, so I do not describe it. Today I would split them by looking at the sales history, the season, the potential of the area, the number of staff and the trading capacity of each shop. I write it as today's method, not as the formula of the time.
 
 ## How I would do it today
 

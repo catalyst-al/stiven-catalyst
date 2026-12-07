@@ -53,6 +53,8 @@ Nuk do të shpik këtu ndonjë moment kur një leksion u bë papritur i dobishë
 
 Lidhja më konkrete që shoh mes studimeve dhe punës është menaxhimi i performancës tregtare. Si menaxher dyqani në Shqipëri isha përgjegjës për shitjet, inventarin, rrjedhën e parasë dhe kostot. Më vonë, si menaxher i përgjithshëm shitjesh, ndërtova një rrjet me 61 rishitës aktivë, për të cilin kam shkruar te [61 rishitës](/sq/insights/61-resellers/). Nuk mund të veçoj një lëndë universitare si burimin e këtyre aftësive, dhe nuk do ta bëj.
 
+Një rast që ia vlen ta shoh nga kjo anë është nga koha si cluster manager. Pikat e shitjes me performancë më të dobët i konsolidova në pikën kryesore. Vendimi lidhet me ato që mëson në administrimin e biznesit: efikasitetin operativ dhe ndarjen e burimeve aty ku japin më shumë. Por nuk mund të konfirmoj se erdhi drejtpërdrejt nga një teori ose nga një lëndë e caktuar. E lexoj sot si lidhje, jo si kujtim i një vendimi të marrë nga libri.
+
 ## Të mësosh nga poshtë
 
 Në Gjermani nisa nga e para. Siç shkrova te [Të fillosh nga zero](/sq/insights/starting-from-zero/), puna e parë ishte shpërndarja e pakove, pastaj dispeçimi, pastaj hoteli si steward dhe si night auditor, pastaj kujdesi. Në janar 2025 u ktheva në miljen e fundit si Team Leader, deri në maj, dhe nga qershori u bëra Area Manager.
@@ -67,7 +69,7 @@ Ajo që mësova nga këto punë nuk ishte në asnjë libër menaxhimi. Ishte pro
 
 Kur erdha, gjermanishtja nuk ishte gjuha ime e punës. M'u desh ta ndërtoja ndërsa punoja. Në vitin 2025 dhashë provimin e nivelit B1: 45 nga 45 në dëgjim dhe lexim, 15 nga 20 në shkrim, 97 nga 100 në të folur.
 
-Shkrimi është pika më e dobët e këtyre shifrave, dhe e them hapur. Anglishten dhe italishten i kam në nivelin C1, gjermanishten në B1. Nuk prita që gjermanishtja të bëhej e përsosur për të ecur përpara. Punoja, komunikoja dhe mësoja njëkohësisht, në operacione ku udhëzimet dhe rregullat ishin në gjermanisht dhe në anglisht, siç e përshkrova te [Ekipe me shumë gjuhë dhe shumë vende](/sq/insights/teams-with-many-languages/). Puna në logjistikë dhe në hoteleri më ka vënë vazhdimisht në biseda pune në gjermanisht. Si e ndava saktësisht kohën mes studimit dhe punës, nuk e kam të shënuar dhe nuk do ta rindërtoj nga kujtesa.
+Shkrimi është pika më e dobët e këtyre shifrave, dhe e them hapur. Anglishten dhe italishten i kam në nivelin C1, gjermanishten në B1. Nuk prita që gjermanishtja të bëhej e përsosur për të ecur përpara. Punoja, komunikoja dhe mësoja njëkohësisht, në operacione ku udhëzimet dhe rregullat ishin në gjermanisht dhe në anglisht, siç e përshkrova te [Ekipe me shumë gjuhë dhe shumë vende](/sq/insights/teams-with-many-languages/). Puna në logjistikë dhe në hoteleri më ka vënë vazhdimisht në biseda pune në gjermanisht. Si e mësova saktësisht, me kurs, në punë apo vetë, dhe sa kohë më mori, nuk e kam të dokumentuar plotësisht dhe nuk do ta rindërtoj nga kujtesa.
 
 ## Metodat që mësohen duke i përdorur
 

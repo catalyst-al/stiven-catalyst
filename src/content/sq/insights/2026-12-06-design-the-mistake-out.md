@@ -46,7 +46,7 @@ Kjo ese merret me pyetjen tjetër: si e ndërton procesin që gabimi të mos gje
 
 Ajo që kam: rregullat e miljes së fundit, për të cilat kam shkruar në disa ese. Rregullin e karrocës kur mungonte një çantë. Skanimin e produkteve të ftohura dhe të ngrira brenda zonave të tyre. Problemet që kishim me karroca të përziera dhe ngarkesa të organizuara gabim. Dy gabime që përsëriteshin me njerëz të ndryshëm: vendosja e gabuar e çantave dhe e produkteve gjatë ngarkimit, sidomos e vezëve dhe e produkteve të furrës, dhe mosrespektimi i procedurave të zinxhirit të ftohtë. U trajtuan me standarde operative dhe me analiza të shkaqeve. Faktin që, kur shkeleshin standardet, kërkohej ritrajnim, dhe një katalog masash për shkeljet, me paralajmërime, pezullime të përkohshme dhe ritrajnim, mbi të cilin kam punuar. Dhe nga hoteli, atë që mësova si Night Auditor: shumë gabime nuk lindin nga mungesa e aftësisë, por nga ndërprerjet, komunikimi i paplotë dhe fjalia “do ta bëjmë më vonë”.
 
-Ajo që nuk kam: një projekt poka-yoke që e kam drejtuar vetë, dhe asnjë matje se cili rregull parandaloi sa gabime. Nuk di të them nëse ritrajnimi i pakësoi gabimet që përsëriteshin, sa zgjaste ai, apo si verifikohej pas çdo rasti. Dhe katalogun e masave nuk mund ta paraqes si politikë të miratuar dhe të zbatuar plotësisht: është diçka mbi të cilën punova, jo një rregull që e di se u zbatua kudo. Prandaj këtu ndaj qartë atë që ekzistonte nga ajo që do të bëja sot.
+Ajo që nuk kam: një projekt poka-yoke që e kam drejtuar vetë, dhe asnjë matje se cili rregull parandaloi sa gabime. Katalogu i masave që përgatita parashikonte ritrajnim për shkeljet, por nuk di të them nëse ai i pakësoi gabimet që përsëriteshin, sa zgjaste, nëse testohej pas tij apo si ndiqej njeriu në ditët pas. Dhe katalogun e masave nuk mund ta paraqes si politikë të miratuar dhe të zbatuar plotësisht: është diçka mbi të cilën punova, jo një rregull që e di se u zbatua kudo. Prandaj këtu ndaj qartë atë që ekzistonte nga ajo që do të bëja sot.
 
 ## Ritrajnimi ndreq një njeri
 
@@ -70,11 +70,13 @@ Edhe rregulli për produktet e ftohura dhe të ngrira bën të njëjtën gjë me
 
 ## Rekomandimet që mbetën në letër
 
-Këtu është kufiri që dua ta them hapur, sepse më përket mua. Për problemet e ngarkimit rekomandova edhe afrimin e skanerëve te rampat, paraskanimin dhe kontrolle përfundimtare të plotësisë para nisjes. Mbetën rekomandime, jo masa të zbatuara.
+Këtu është kufiri që dua ta them hapur, sepse më përket mua. Në materialin e mbledhjes operative të 12 qershorit 2025, pranë analizës së vonesave, figuronin si masa të propozuara: kontrolle cilësie në rampë, përcaktimi i përgjegjësisë për skanerët, postera me procedurat standarde, trajnim për trajtimin e produkteve delikate dhe të rënda, dhe ndjekja e performancës së partnerëve të transportit. Për problemet e ngarkimit rekomandova edhe afrimin e skanerëve te rampat, paraskanimin dhe kontrolle përfundimtare të plotësisë para nisjes. Këto të fundit mbetën rekomandime, jo masa të zbatuara.
 
-Nuk kam dokumente që tregojnë kujt saktësisht iu paraqitën, çfarë përgjigje morën apo pse nuk u zbatuan. Nuk e di nëse u shqyrtuan, u shtynë apo u refuzuan, dhe pa këto të dhëna nuk do të ishte korrekte të them se dikush i refuzoi apo i injoroi. Por mësimi është i qartë: një masë që ekziston vetëm si propozim nuk ndal asnjë gabim. Mund të jetë ideja më e mirë në takim; në rampë nuk ka asnjë efekt deri ditën kur dikush e zbaton dhe dikush kontrollon që mbahet.
+Fjala që ka rëndësi është “të propozuara”. Materiali tregon që analiza çoi në propozime. Nuk tregon kush i miratoi, cilat u zbatuan dhe deri ku.
 
-Sot nuk do ta lija një rekomandim pa dy gjëra: një emër që e zbaton dhe një datë kur e shohim nëse po funksionon. Dhe kur dëgjoj për një masë kundër një gabimi, pyetja ime e parë nuk është nëse është e mirë. Është kush e zbaton dhe kur kontrollohet.
+Për paraskanimin dhe kontrollin përfundimtar nuk kam dokumente që tregojnë kujt saktësisht iu paraqitën, nëse u mor ndonjë vendim, qoftë edhe me gojë, apo pse nuk u zbatuan. Nuk e di nëse u shqyrtuan, u shtynë apo u refuzuan, dhe pa këto të dhëna nuk do të ishte korrekte të them se dikush i refuzoi apo i injoroi. Por mësimi është i qartë: një masë që ekziston vetëm si propozim nuk ndal asnjë gabim.
+
+Sot nuk do ta lija një rekomandim pa dy gjëra: një emër që e zbaton dhe një datë kur e shohim nëse po funksionon.
 
 ## Katër nivele
 
@@ -87,9 +89,7 @@ Ja si do ta ndërtoja sot mbrojtjen ndaj një gabimi që përsëritet, nga më e
 
 Ritrajnimi nuk është në këtë listë si nivel. Është plotësim i secilit prej tyre: njerëzit duhet të dinë pse ekziston rregulli. Por nëse e vetmja mbrojtje është që njerëzit të kujtohen, je në nivelin më të dobët pa e kuptuar.
 
-Nuk kam të dhëna për të krahasuar sa zgjatën masat e ndryshme. Mendimi im është që mbahen më gjatë ato që shihen dhe janë brenda rrjedhës së punës, jo ato që varen nga kujtesa.
-
-Natën në hotel e pashë këtë nga një anë tjetër. Te [Çfarë mëson një Night Auditor](/sq/insights/what-a-night-auditor-learns/) shkrova se një listë kontrolli mund të plotësohet mekanikisht. Një hap i shënuar si i bërë nuk do të thotë se ajo që ai hap duhej të kontrollonte është vërtet në rregull. Një listë që mbështetet vetëm te kujtesa dhe te shenja është niveli i tretë që rrëshqet drejt të katërtit.
+Nuk kam asnjë analizë historike që krahason sa zgjatën masat e ndryshme. Mendimi im është që mbahen më gjatë ato që shihen dhe janë brenda rrjedhës së punës, jo ato që varen nga kujtesa.
 
 Ka edhe anën tjetër. Gjatë auditimit të natës, rezervimet e pambyllura dhe mysafirët që nuk u paraqitën dalin për t'u kontrolluar para se të mbyllet dita. Ky është niveli i dytë: gabimi bëhet i dukshëm në kohë, edhe pse sistemi nuk garanton që çdo gabim njerëzor të parandalohet.
 

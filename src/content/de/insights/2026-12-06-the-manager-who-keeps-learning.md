@@ -53,6 +53,8 @@ Ich werde hier keinen Moment erfinden, in dem eine Vorlesung im Laden plötzlich
 
 Die konkreteste Verbindung, die ich zwischen Studium und Arbeit sehe, ist die Steuerung der kaufmännischen Leistung. Als Filialleiter in Albanien war ich für Umsatz, Bestand, Liquidität und Kosten verantwortlich. Später habe ich als Vertriebsleiter ein Netz mit 61 aktiven Wiederverkäufern aufgebaut, über das ich in [61 Wiederverkäufer](/de/insights/61-resellers/) geschrieben habe. Ein einzelnes Studienfach als Quelle dieser Fähigkeiten kann ich nicht benennen, und ich werde es nicht tun.
 
+Ein Fall, den man von dieser Seite betrachten kann, stammt aus meiner Zeit als Cluster Manager. Die schwächeren Verkaufsstellen habe ich in der Hauptfiliale zusammengelegt. Die Entscheidung hängt mit dem zusammen, was man in der Betriebswirtschaft lernt: betriebliche Effizienz und Ressourcen dort einsetzen, wo sie am meisten bringen. Ich kann aber nicht bestätigen, dass sie direkt aus einer Theorie oder einem bestimmten Fach kam. Heute lese ich sie als Verbindung, nicht als Erinnerung an eine Entscheidung aus dem Lehrbuch.
+
 ## Von unten lernen
 
 In Deutschland habe ich von vorn angefangen. Wie ich in [Bei null anfangen](/de/insights/starting-from-zero/) geschrieben habe, war die erste Arbeit die Paketzustellung, dann die Disposition, dann das Hotel als Steward und als Night Auditor, dann die Pflege. Im Januar 2025 bin ich als Team Leader in die Last Mile zurückgekehrt, bis Mai, und ab Juni war ich Area Manager.
@@ -67,7 +69,7 @@ Was ich in diesen Jobs gelernt habe, stand in keinem Managementbuch. Es war der 
 
 Als ich ankam, war Deutsch nicht meine Arbeitssprache. Ich musste sie aufbauen, während ich arbeitete. 2025 habe ich die Prüfung auf Niveau B1 abgelegt: 45 von 45 in Hören und Lesen, 15 von 20 im Schreiben, 97 von 100 im Sprechen.
 
-Das Schreiben ist die schwächste dieser Zahlen, und das sage ich offen. Englisch und Italienisch habe ich auf C1, Deutsch auf B1. Ich habe nicht gewartet, bis mein Deutsch perfekt war, um weiterzukommen. Ich habe gleichzeitig gearbeitet, kommuniziert und gelernt, in Betrieben, in denen Anleitungen und Regeln auf Deutsch und auf Englisch waren, wie ich in [Teams mit vielen Sprachen und vielen Herkunftsländern](/de/insights/teams-with-many-languages/) beschrieben habe. Die Arbeit in der Logistik und in Hotels hat mich immer wieder in Arbeitsgespräche auf Deutsch gebracht. Wie genau ich meine Zeit zwischen Lernen und Arbeit aufgeteilt habe, habe ich nicht festgehalten, und ich werde es nicht aus der Erinnerung nachbauen.
+Das Schreiben ist die schwächste dieser Zahlen, und das sage ich offen. Englisch und Italienisch habe ich auf C1, Deutsch auf B1. Ich habe nicht gewartet, bis mein Deutsch perfekt war, um weiterzukommen. Ich habe gleichzeitig gearbeitet, kommuniziert und gelernt, in Betrieben, in denen Anleitungen und Regeln auf Deutsch und auf Englisch waren, wie ich in [Teams mit vielen Sprachen und vielen Herkunftsländern](/de/insights/teams-with-many-languages/) beschrieben habe. Die Arbeit in der Logistik und in Hotels hat mich immer wieder in Arbeitsgespräche auf Deutsch gebracht. Wie genau ich es gelernt habe, im Kurs, bei der Arbeit oder allein, und wie lange es gedauert hat, ist nicht vollständig dokumentiert, und ich werde es nicht aus der Erinnerung nachbauen.
 
 ## Methoden, die man lernt, indem man sie anwendet
 

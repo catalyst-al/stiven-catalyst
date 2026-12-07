@@ -59,6 +59,8 @@ I will not invent a moment here when a lecture suddenly became useful in the sho
 
 The most concrete link I see between my studies and my work is managing commercial performance. As a store manager in Albania I was responsible for sales, inventory, cash flow and costs. Later, as general sales manager, I built a network of 61 active resellers, which I wrote about in [61 resellers](/insights/61-resellers/). I cannot single out one university subject as the source of these skills, and I will not.
 
+One case worth looking at from this side comes from my time as cluster manager. I consolidated the weaker points of sale into the main one. The decision connects with what you learn in business administration: operational efficiency, and putting resources where they give the most. But I cannot confirm that it came directly from a theory or a particular course. Today I read it as a connection, not as the memory of a decision taken from a book.
+
 ## Learning from below
 
 In Germany I started from the beginning. As I wrote in [Starting from zero](/insights/starting-from-zero/), the first job was delivering parcels, then dispatch, then the hotel as a steward and as a night auditor, then care work. In January 2025 I went back to last mile as a Team Leader, until May, and from June I was Area Manager.
@@ -73,7 +75,7 @@ What I learned from these jobs was not in any management book. It was the proces
 
 When I arrived, German was not my working language. I had to build it while I worked. In 2025 I took the B1 exam: 45 out of 45 in listening and reading, 15 out of 20 in writing, 97 out of 100 in speaking.
 
-Writing is the weakest of these figures, and I say so openly. I have English and Italian at C1, German at B1. I did not wait for my German to become perfect before moving forward. I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/). Work in logistics and in hotels has kept putting me in work conversations in German. Exactly how I divided my time between studying and working I have not written down, and I will not reconstruct it from memory.
+Writing is the weakest of these figures, and I say so openly. I have English and Italian at C1, German at B1. I did not wait for my German to become perfect before moving forward. I worked, communicated and learned at the same time, in operations where the instructions and rules were in German and in English, as I described in [Teams with many languages and many countries](/insights/teams-with-many-languages/). Work in logistics and in hotels has kept putting me in work conversations in German. Exactly how I learned it, through a course, at work or on my own, and how long it took, is not fully documented, and I will not reconstruct it from memory.
 
 ## Methods you learn by using them
 
