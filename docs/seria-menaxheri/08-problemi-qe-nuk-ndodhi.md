@@ -48,8 +48,6 @@ Ajo që nuk kam: asnjë numër për problemet që u parandaluan, dhe asnjë rast
 
 Rregulli i karrocës është shembulli më i mirë që kam. Në një ditë të qetë, ndalimi i një karroce për një çantë që mungon mund të duket si humbje kohe. Çanta ndoshta do të gjendej gjithsesi. Por rregulli nuk është shkruar për ditën e qetë. Është shkruar për ditën kur karroca lëviz, gjërat ngatërrohen dhe pyetjes “ku humbi?” nuk i përgjigjet më njeri.
 
-Kështu ndodh me çdo rregull parandalues: dobia e tij shihet vetëm në ditën kur mungon. Në të gjitha ditët e tjera, kushton pak kohë dhe nuk tregon asgjë në këmbim.
-
 Te [Kur përmirësimi shuhet](/sq/insights/when-improvement-fades/) dhe te [6S pa poster](/sq/insights/6s-without-a-poster/) shkrova se një rregull provohet në ditën e vështirë. Këtu shtoj anën tjetër: në ditët e lehta, rregulli parandalues është ai që rrezikon i pari të braktiset, sepse askush nuk sheh çfarë po ndalon.
 
 **Suksesi i parandalimit është që nuk ndodh asgjë. Prandaj duhet mbrojtur pikërisht në ditët kur duket i panevojshëm.**

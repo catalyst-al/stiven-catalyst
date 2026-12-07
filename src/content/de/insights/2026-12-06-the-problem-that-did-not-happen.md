@@ -52,8 +52,6 @@ Was ich nicht habe: eine Zahl für die Probleme, die verhindert wurden, und kein
 
 Die Trolley-Regel ist das beste Beispiel, das ich habe. An einem ruhigen Tag kann es wie Zeitverschwendung wirken, einen Trolley wegen einer fehlenden Tasche anzuhalten. Die Tasche wäre wahrscheinlich ohnehin aufgetaucht. Aber die Regel wurde nicht für den ruhigen Tag geschrieben. Sie wurde für den Tag geschrieben, an dem der Trolley bewegt wird, Dinge durcheinandergeraten und niemand mehr die Frage beantworten kann: „Wo ist sie verloren gegangen?“
 
-So ist es mit jeder vorbeugenden Regel: Ihr Nutzen zeigt sich nur an dem Tag, an dem sie fehlt. An allen anderen Tagen kostet sie ein wenig Zeit und zeigt nichts dafür.
-
 In [Wenn Verbesserung verblasst](/de/insights/when-improvement-fades/) und in [6S ohne Plakat](/de/insights/6s-without-a-poster/) habe ich geschrieben, dass sich eine Regel am schweren Tag bewährt. Hier ergänze ich die andere Seite: An den leichten Tagen ist die vorbeugende Regel die erste, die aufgegeben zu werden droht, weil niemand sieht, was sie verhindert.
 
 **Der Erfolg der Vorbeugung ist, dass nichts passiert. Deshalb muss sie gerade an den Tagen geschützt werden, an denen sie überflüssig wirkt.**

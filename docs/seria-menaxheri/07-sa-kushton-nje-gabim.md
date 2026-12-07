@@ -40,7 +40,7 @@ Raporti nuk e thoshte. Tregonte një përqindje dhe një objektiv. Përqindja is
 
 Kam shifrat e dokumentuara: dëmet 1,06% në prill 2025 dhe 0,97% në një raport të qershorit 2025; porositë e paplota 1,18% në prill 2025, kundrejt objektivit 0,8%, dhe 0,63% me 13 raste në një raport të qershorit. Kam edhe kohën e ngarkimit: rreth 24 minuta për një periudhë, kundrejt një objektivi prej rreth 20, dhe 19 minuta mesatarisht në raportimin e 12 qershorit 2025. Dhe kam një rast të dokumentuar nga raporti i 21 gushtit 2025, për të cilin shkruaj më poshtë.
 
-Nuk kam asnjë shifër kostoje. Nuk kam asnjë llogaritje të dokumentuar, as në euro, as në orë pune: unë punoja kryesisht me përqindjet dhe me numrin e rasteve. Dëmet dhe porositë e paplota raportoheshin si përqindje dhe si numër rastesh, bashkë me shkaqet operative që gjenim: ngarkim i gabuar, produkte delikate, probleme me temperaturën. Nuk kam asnjë provë që raporti ditor të mbante sistematikisht edhe koston e ridorëzimeve ose të kompensimeve, dhe në materialet që kam nuk gjeta asnjë dokument për to. Nga hoteli nuk kam një gabim të dokumentuar ku të mund të numëroj njerëzit e përfshirë, kohën e humbur dhe koston përfundimtare. Nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
+Nuk kam asnjë shifër kostoje. Nuk kam asnjë llogaritje të dokumentuar, as në euro, as në orë pune: unë punoja kryesisht me përqindjet dhe me numrin e rasteve. Dëmet dhe porositë e paplota raportoheshin si përqindje dhe si numër rastesh, bashkë me shkaqet operative që gjenim: ngarkim i gabuar, produkte delikate, probleme me temperaturën. Nuk kam asnjë provë që raporti ditor të mbante sistematikisht edhe koston e ridorëzimeve ose të kompensimeve, dhe në materialet që kam nuk gjeta asnjë dokument për to. Nuk do ta shpik një shumë për ta bërë esenë më bindëse. Kur më poshtë përdor numra kostoje, janë një ilustrim me numra të rrumbullakët, i shënuar si i tillë, jo të dhëna nga puna ime.
 
 ## Ku shkon kostoja
 
@@ -91,17 +91,11 @@ Ky është leximi im, jo një takim që e kam të dokumentuar: çdo kontroll që
 
 ## Gabimi i leximit
 
-Ja kufiri im, ai që sot do ta bëja ndryshe. Dëmet dhe porositë e paplota i ndiqnim si KPI çdo ditë, kundrejt objektivit. Ky lexim pyet nëse jemi mbi apo nën vijë. Nuk pyet sa na kushton të jemi mbi të, as sa do të kushtonte të zbrisnim poshtë saj.
-
-Pa këtë pyetje, një menaxher në mes ka vetëm dy fjali për të thënë lart: “jemi mbi objektiv” dhe “po punojmë për ta ulur”. Asnjëra nuk e ndihmon atë që duhet të vendosë nëse ia vlen një kontroll më shumë para nisjes, një trajnim tjetër për të porsaardhurit ose më shumë kohë për ngarkimin.
-
-Ka edhe një kosto që nuk shkruhet në asnjë kuti. Te [KPI-të nuk përmirësohen në Excel](/sq/insights/kpis-do-not-improve-in-excel/) shkrova që, kur e trajton numrin si përgjigje, e ndëshkon shoferin për një çantë që nuk ka qenë kurrë në karrocën e tij. Edhe kjo kushton: besimin e njerëzve te numri, dhe gatishmërinë e tyre për ta thënë gabimin kur e shohin.
+Ja kufiri im, ai që sot do ta bëja ndryshe. Dëmet dhe porositë e paplota i ndiqnim si KPI çdo ditë, kundrejt objektivit. Ky lexim pyet nëse jemi mbi apo nën vijë. Nuk pyet sa na kushton të jemi mbi të, as sa do të kushtonte të zbrisnim poshtë saj. Pa këtë pyetje, menaxheri në mes nuk ka çfarë t'i thotë atij që vendos nëse ia vlen një kontroll më shumë para nisjes.
 
 ## Si do ta numëroja sot
 
 Nuk do të nisja me një model të plotë kostoje. Do të nisja me një gabim të vetëm, të zakonshëm, dhe do ta ndiqja nga zbulimi deri te mbyllja.
-
-Ku u zbulua? Kush ndaloi për të, dhe rreth sa? Çfarë u desh ribërë? Çfarë pa klienti? Dhe çfarë do të kushtonte ta kishim parandaluar?
 
 Përgjigjet do të ishin vlerësime, dhe do t'i shënoja si vlerësime. Por pas dhjetë rastesh, një menaxher në mes ka diçka që përqindja nuk ia jep: një gjuhë për të folur lart. Jo “jemi në 1,06%”, por “këto gabime na marrin kaq orë në javë, dhe pjesa më e madhe e tyre shkon te rastet që zbulohen vonë”. Kjo është gjuha me të cilën merret një vendim, dhe përkthimi mes numrit poshtë dhe vendimit lart është pjesa e punës që i takon menaxherit në mes, siç e shkrova te [Menaxheri në mes](/sq/insights/the-manager-in-the-middle/).
 
@@ -123,7 +117,6 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Koha e ngarkimit rreth 24 minuta kundrejt rreth 20 | Eseja "Çfarë më mësoi milja e fundit" |
 | Asnjë llogaritje e dokumentuar në euro ose orë; punoja me përqindje dhe numër rastesh | Përgjigja 7.1 (6 dhjetor 2026) |
 | Raportim në përqindje dhe numër rastesh, me shkaqet (ngarkim i gabuar, produkte delikate, temperatura); asnjë provë për koston e ridorëzimeve/kompensimeve | Përgjigja 7.3 (6 dhjetor 2026) |
-| Asnjë gabim i dokumentuar në hotel me njerëz, kohë dhe kosto | Përgjigja 7.4 (6 dhjetor 2026) |
 | Asnjë mesatare e dokumentuar për kohën e zgjidhjes së një çante që mungon; mund të përfshihej edhe magazina | Përgjigja 7.2 (6 dhjetor 2026) |
 | Koha e ngarkimit si KPI kryesore, objektivi rreth 20 minuta, kontrollet e cilësisë dhe skanimit duheshin respektuar | Përgjigja 7.5 (6 dhjetor 2026) |
 | Vezët dhe produktet e furrës të vendosura gabim; mosrespektimi i zinxhirit të ftohtë, gabime që përsëriteshin me njerëz të ndryshëm | Përgjigja 6.1 (6 dhjetor 2026) |
@@ -135,7 +128,6 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Katër kutitë (parandalim, kontroll, dështim i brendshëm, i jashtëm) | Modeli PAF i mjetit Kostoja e cilësisë (`src/_data/sq/costOfQuality.json`) |
 | Dëmet dhe porositë e paplota të ndjekura çdo ditë si KPI kundrejt objektivit | About; eseja "Si punonim me dëmet" |
 | "Gabimi i leximit": leximi mbi/nën vijë nuk pyet për koston | Mësim i sotëm ("sot do ta bëja ndryshe"), jo fakt i ndodhur |
-| "E ndëshkon shoferin për një çantë që nuk ka qenë kurrë në karrocën e tij" | Eseja "KPI-të nuk përmirësohen në Excel" |
 | Si do ta numëroja sot | Rekomandim për sot, jo praktikë e zbatuar |
 | 21 gusht 2025: një shofer kërkoi një çantë të ngarkuar gabim; nisja e planifikuar 14:28, e realizuar 14:29; raporti nuk tregon kohën e kërkimit | Përgjigja e 7 dhjetorit, 7.1 dhe 8 |
 | "Vonesa e dukshme e zvogëlon koston e fshehur" | Lexim i sotëm, i shënuar si i tillë; jo fakt |

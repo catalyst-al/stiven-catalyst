@@ -57,8 +57,6 @@ What I do not have: any number for the problems that were prevented, and no docu
 
 The trolley rule is the best example I have. On a quiet day, stopping a trolley for one missing bag can look like a waste of time. The bag would probably have turned up anyway. But the rule was not written for the quiet day. It was written for the day when the trolley moves, things get mixed up and nobody can answer the question “where did it go missing?” any more.
 
-That is how it goes with every preventive rule: its use is only seen on the day it is missing. On every other day it costs a little time and shows nothing in return.
-
 In [When improvement fades](/insights/when-improvement-fades/) and [6S without a poster](/insights/6s-without-a-poster/) I wrote that a rule is tested on the hard day. Here I add the other side: on the easy days, the preventive rule is the first one at risk of being dropped, because nobody sees what it is stopping.
 
 **The success of prevention is that nothing happens. That is why it has to be protected precisely on the days when it looks unnecessary.**

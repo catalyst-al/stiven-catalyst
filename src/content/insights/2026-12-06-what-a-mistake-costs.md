@@ -49,7 +49,7 @@ The report did not say. It showed a percentage and a target. The percentage was 
 
 I have the documented figures: damage at 1.06% in April 2025 and 0.97% in a June 2025 report; incomplete orders at 1.18% in April 2025, against a target of 0.8%, and 0.63% with 13 cases in a June report. I also have loading time: around 24 minutes for a period, against a target of around 20, and 19 minutes on average in the reporting of 12 June 2025. And I have one documented case from the report of 21 August 2025, which I come to below.
 
-I do not have a single cost figure. I have no documented calculation, not in euros, not in working hours: I worked mainly with percentages and the number of cases. Damage and incomplete orders were reported as percentages and as case counts, together with the operational causes we found: wrong loading, delicate products, temperature problems. I have no evidence that the daily report systematically included the cost of redeliveries or compensation as well, and in the material I have I found no document about them. From the hotel I have no documented mistake where I could count the people involved, the time lost and the final cost. I will not invent an amount to make the essay more convincing. Where I use cost numbers below, they are an illustration with round numbers, marked as such, not data from my work.
+I do not have a single cost figure. I have no documented calculation, not in euros, not in working hours: I worked mainly with percentages and the number of cases. Damage and incomplete orders were reported as percentages and as case counts, together with the operational causes we found: wrong loading, delicate products, temperature problems. I have no evidence that the daily report systematically included the cost of redeliveries or compensation as well, and in the material I have I found no document about them. I will not invent an amount to make the essay more convincing. Where I use cost numbers below, they are an illustration with round numbers, marked as such, not data from my work.
 
 ## Where the cost goes
 
@@ -100,17 +100,11 @@ This is my reading, not a meeting I have documented: every check that stops a da
 
 ## The reading mistake
 
-Here is my limit, the thing I would do differently today. We followed damage and incomplete orders as KPIs every day, against the target. That reading asks whether we are above or below the line. It does not ask what it costs us to be above it, or what it would cost to get below it.
-
-Without that question, a manager in the middle has only two sentences to say upwards: “we are above target” and “we are working on bringing it down”. Neither helps the person who has to decide whether one more check before departure, another training for newcomers or more time for loading is worth it.
-
-There is also a cost that fits in no box. In [KPIs do not improve in Excel](/insights/kpis-do-not-improve-in-excel/) I wrote that when you treat the number as the answer, you punish the driver for a bag that was never on their trolley. That costs too: people's trust in the number, and their willingness to name a mistake when they see it.
+Here is my limit, the thing I would do differently today. We followed damage and incomplete orders as KPIs every day, against the target. That reading asks whether we are above or below the line. It does not ask what it costs us to be above it, or what it would cost to get below it. Without that question, the manager in the middle has nothing to tell whoever decides whether one more check before departure is worth it.
 
 ## How I would count it today
 
 I would not start with a complete cost model. I would start with a single, ordinary mistake and follow it from discovery to close.
-
-Where was it found? Who stopped for it, and for roughly how long? What had to be done again? What did the customer see? And what would it have cost to prevent it?
 
 The answers would be estimates, and I would mark them as estimates. But after ten cases, a manager in the middle has something the percentage does not give them: a language for talking upwards. Not “we are at 1.06%”, but “these mistakes take us this many hours a week, and most of that goes to the cases found late”. That is the language in which a decision gets made, and translating between the number below and the decision above is the part of the work that belongs to the manager in the middle, as I wrote in [The manager in the middle](/insights/the-manager-in-the-middle/).
 
