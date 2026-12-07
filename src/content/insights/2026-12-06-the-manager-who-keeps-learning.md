@@ -55,7 +55,7 @@ I do not have a formal Lean or Six Sigma certificate, and I will not list course
 
 From 2012 to 2015 I studied Business Administration at the University of Durrës, in a dual study programme, on a scholarship, and finished with a final grade of 9.38 out of 10. At the same time I worked in the shops of a telecommunications company.
 
-I will not invent a moment here when a lecture suddenly became useful in the shop. What I can say is that the two ran at the same time, and that is a way of learning I have kept without choosing it: theory and work, not one after the other, but in the same week.
+The two ran at the same time: theory and work in the same week, not one after the other. It is a way of learning I have kept without choosing it.
 
 The most concrete link I see between my studies and my work is managing commercial performance. As a store manager in Albania I was responsible for sales, inventory, cash flow and costs. Later, as general sales manager, I built a network of 61 active resellers, which I wrote about in [61 resellers](/insights/61-resellers/). I cannot single out one university subject as the source of these skills, and I will not.
 

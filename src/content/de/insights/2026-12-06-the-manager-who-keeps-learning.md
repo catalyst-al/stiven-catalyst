@@ -49,7 +49,7 @@ Ich habe kein formales Lean- oder Six-Sigma-Zertifikat, und ich werde keine Kurs
 
 Von 2012 bis 2015 habe ich an der Universität Durrës Betriebswirtschaft studiert, in einem dualen Studiengang, mit einem Stipendium, und mit einer Abschlussnote von 9,38 von 10 abgeschlossen. Zur selben Zeit habe ich in den Läden eines Telekommunikationsunternehmens gearbeitet.
 
-Ich werde hier keinen Moment erfinden, in dem eine Vorlesung im Laden plötzlich nützlich wurde. Was ich sagen kann: Beides lief gleichzeitig, und das ist eine Art zu lernen, die ich beibehalten habe, ohne sie zu wählen. Theorie und Arbeit, nicht nacheinander, sondern in derselben Woche.
+Beides lief gleichzeitig: Theorie und Arbeit in derselben Woche, nicht nacheinander. Es ist eine Art zu lernen, die ich beibehalten habe, ohne sie zu wählen.
 
 Die konkreteste Verbindung, die ich zwischen Studium und Arbeit sehe, ist die Steuerung der kaufmännischen Leistung. Als Filialleiter in Albanien war ich für Umsatz, Bestand, Liquidität und Kosten verantwortlich. Später habe ich als Vertriebsleiter ein Netz mit 61 aktiven Wiederverkäufern aufgebaut, über das ich in [61 Wiederverkäufer](/de/insights/61-resellers/) geschrieben habe. Ein einzelnes Studienfach als Quelle dieser Fähigkeiten kann ich nicht benennen, und ich werde es nicht tun.
 

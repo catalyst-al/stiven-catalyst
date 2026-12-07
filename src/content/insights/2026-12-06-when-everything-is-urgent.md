@@ -55,7 +55,7 @@ The delay analysis of 21 August 2025 had recorded 21 drivers with different prob
 
 The report of that day also has the cases one by one. One driver was waiting for two missing bags. Another had trolleys that were unorganised and unnumbered. Another had bags mixed together in the same box. Another had to look for a bag that had been loaded wrongly. This is what “everything is urgent” looks like when it is written down: names, each with its own delay, and a departure time that does not move for anyone.
 
-I will not reconstruct that day. I do not know which driver we started with or in what order, and I will not invent an order that would look clever today. What I read in that analysis today is something else: twenty-one drivers were not twenty-one problems. They were five kinds of problem, and part of the delays did not start with the driver's behaviour. It started earlier, in the preparation of the load: trolleys that arrived without being put in order, bags that were not where they should be.
+I will not reconstruct that day. I do not know the order of that day, and I will not invent one. What I read in that analysis today is something else: twenty-one drivers were not twenty-one problems. They were five kinds of problem, and part of the delays did not start with the driver's behaviour. It started earlier, in the preparation of the load: trolleys that arrived without being put in order, bags that were not where they should be.
 
 That is the distinction this essay keeps to the end: the list of names tells you how many people are waiting. The list of kinds tells you where the problem starts.
 
@@ -76,8 +76,6 @@ Today I would put every request that arrives at the same time as others through 
 3. **How many people or customers does it affect, and does it spread?** One driver with a problem or a whole shift; one guest or a whole floor. And does it stay where it started, or does it move on to the rest of the operation.
 4. **Will it happen again tomorrow?** This question does not change today's order. It changes what you write down once you have solved it.
 
-In [When to solve it yourself and when to take it higher](/insights/solve-it-or-escalate-it/) I wrote five questions about the boundary of a decision. They say who decides. These four say what comes first.
-
 ## 25 July 2026: the car park
 
 On the night of 25 July 2026 the hotel was almost full, and it was an extremely busy night. A vehicle was blocking the guests' access to the car park, and some of them waited more than 20 minutes. The vehicle's owner had to be contacted, while assistance to the guests and the tasks of the night audit went on. The situation was resolved, the audit was completed and the information for the next day was prepared.
@@ -90,7 +88,7 @@ What urgency eats most easily is the fourth question.
 
 Bags missing at loading, unprepared trolleys and damage to delicate products were problems that kept coming back. They appeared with different drivers and different teams. That is the clearest sign that stepping in with the person is not enough: when the problem changes its name every day and stays the same, the process has to be analysed.
 
-When a bag was missing, the rule was clear: the process stops, the Team Leader is informed and the trolley stays in the zone until the problem is solved. That is today's fire, and it has to be put out. But if the same shortage shows up again at the same point, the second fire is not chance. It is the cause that was not written down the first time.
+When a bag was missing, the rule was clear: the process stops and the Team Leader is informed. That is today's fire, and it has to be put out. But if the same shortage shows up again at the same point, the second fire is the cause that was not written down the first time.
 
 We kept the open actions in the daily reporting and in the operational communication. What I cannot say is how many of them were really closed, because we had no single place where every action had its name, its deadline and its final check.
 
@@ -102,7 +100,7 @@ In one case, the wrong loading was attributed to the warehouse loading team. The
 
 From a distance, as a dispatcher, I see more clearly the reported problem that nobody follows any more. From home, if it is not written down somewhere, it disappears. Today I have a rule for this: a problem is not solved just because it has been communicated. It needs a confirmed change of status, a concrete solution, or a person who has taken on what comes next.
 
-So today I would keep one list of open items for the whole shift. Not one on the phone, one in a notebook and one in my head. One, with three columns: what, who, by when. [Action Tracker](/tools/action-tracker/) is built for this: every action with its owner and its deadline, and the overdue ones rise to the top by themselves.
+So today I would keep one list of open items for the whole shift. One, with three columns: what, who, by when. [Action Tracker](/tools/action-tracker/) is built for this: every action with its owner and its deadline, and the overdue ones rise to the top by themselves.
 
 ## The limit of this approach
 

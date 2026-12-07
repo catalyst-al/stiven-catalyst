@@ -70,8 +70,6 @@ Sot çdo kërkesë që vjen njëkohësisht me të tjera do ta kaloja nëpër kat
 3. **Sa njerëz ose klientë prek, dhe a përhapet?** Një shofer me një problem apo një turn i tërë; një mysafir apo një kat. Dhe a mbetet aty ku lindi, apo kalon te pjesa tjetër e operacionit.
 4. **A do të ndodhë sërish nesër?** Kjo pyetje nuk e ndryshon radhën e sotme. E ndryshon atë që shkruan pasi ta kesh zgjidhur.
 
-Te [Kur ta zgjidhësh vetë dhe kur ta çosh lart](/sq/insights/solve-it-or-escalate-it/) shkrova pesë pyetje për kufirin e vendimit. Ato thonë kush vendos. Këto katër thonë çfarë vjen e para.
-
 ## 25 korrik 2026: parkimi
 
 Natën e 25 korrikut 2026 hoteli ishte pothuajse plot, dhe ishte një natë jashtëzakonisht e ngarkuar. Një automjet pengonte hyrjen e mysafirëve në parkim, dhe disa prej tyre pritën më shumë se 20 minuta. Duhej kontaktuar pronari i automjetit, ndërkohë që asistenca për mysafirët dhe detyrat e auditimit të natës vazhdonin. Situata u zgjidh, auditimi u përfundua dhe informacioni për ditën pasardhëse u përgatit.
@@ -84,7 +82,7 @@ Ajo që urgjenca e ha më lehtë është pyetja e katërt.
 
 Çantat që mungonin gjatë ngarkimit, karrocat e papërgatitura dhe dëmtimi i produkteve delikate ishin probleme që përsëriteshin. Dilnin me shoferë të ndryshëm dhe me ekipe të ndryshme. Kjo është shenja më e qartë që ndërhyrja te personi nuk mjafton: kur problemi ndryshon emër çdo ditë dhe mbetet i njëjti, duhet analizuar procesi.
 
-Kur një çantë mungonte, rregulli ishte i qartë: procesi ndalet, njoftohet Team Leader-i dhe karroca qëndron në zonë derisa të zgjidhet problemi. Ky është zjarri i sotëm, dhe duhet shuar. Por nëse e njëjta mungesë del sërish në të njëjtën pikë, zjarri i dytë nuk është rast. Është shkaku që nuk u shkrua herën e parë.
+Kur një çantë mungonte, rregulli ishte i qartë: procesi ndalet dhe njoftohet Team Leader-i. Ky është zjarri i sotëm, dhe duhet shuar. Por nëse e njëjta mungesë del sërish në të njëjtën pikë, zjarri i dytë është shkaku që nuk u shkrua herën e parë.
 
 Veprimet e hapura i mbanim te raportimi ditor dhe te komunikimi operativ. Ajo që nuk mund ta them është sa prej tyre u mbyllën vërtet, sepse nuk kishim një vend të vetëm ku çdo veprim të kishte emrin, afatin dhe kontrollin përfundimtar.
 
@@ -96,7 +94,7 @@ Në një rast, ngarkimi i gabuar iu atribua ekipit të ngarkimit të magazinës.
 
 Nga distanca, si dispeçer, e shoh më qartë problemin e raportuar që askush nuk e ndjek më. Nga shtëpia, nëse nuk është shkruar diku, zhduket. Sot kam një rregull për këtë: një problem nuk është i zgjidhur vetëm sepse është komunikuar. Duhet një ndryshim i konfirmuar i statusit, një zgjidhje konkrete, ose një person që e ka marrë përsipër vazhdimin.
 
-Prandaj sot do të mbaja një listë të vetme të të hapurave për gjithë turnin. Jo një në telefon, një në fletore dhe një në kokë. Një, me tri kolona: çfarë, kush, deri kur. [Action Tracker](/sq/tools/action-tracker/) është ndërtuar për këtë: çdo veprim me përgjegjësin dhe afatin, dhe ato që kanë kaluar afatin dalin vetë në krye.
+Prandaj sot do të mbaja një listë të vetme të të hapurave për gjithë turnin. Një, me tri kolona: çfarë, kush, deri kur. [Action Tracker](/sq/tools/action-tracker/) është ndërtuar për këtë: çdo veprim me përgjegjësin dhe afatin, dhe ato që kanë kaluar afatin dalin vetë në krye.
 
 ## Kufiri i kësaj mënyre
 

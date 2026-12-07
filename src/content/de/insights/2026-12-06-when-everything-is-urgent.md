@@ -70,8 +70,6 @@ Heute würde ich jede Anfrage, die gleichzeitig mit anderen kommt, durch vier Fr
 3. **Wie viele Menschen oder Kunden betrifft es, und breitet es sich aus?** Ein Fahrer mit einem Problem oder eine ganze Schicht; ein Gast oder eine ganze Etage. Und bleibt es, wo es entstanden ist, oder wandert es in den restlichen Betrieb.
 4. **Wird es morgen wieder passieren?** Diese Frage ändert die Reihenfolge von heute nicht. Sie ändert, was Sie aufschreiben, wenn Sie es gelöst haben.
 
-In [Wann Sie es selbst lösen und wann Sie es nach oben weitergeben](/de/insights/solve-it-or-escalate-it/) habe ich fünf Fragen zur Grenze einer Entscheidung geschrieben. Sie sagen, wer entscheidet. Diese vier sagen, was zuerst kommt.
-
 ## 25. Juli 2026: der Parkplatz
 
 In der Nacht des 25. Juli 2026 war das Hotel fast voll, und es war eine außergewöhnlich volle Nacht. Ein Fahrzeug versperrte den Gästen die Zufahrt zum Parkplatz, und einige von ihnen warteten mehr als 20 Minuten. Der Halter des Fahrzeugs musste kontaktiert werden, während die Betreuung der Gäste und die Aufgaben des Night Audit weiterliefen. Die Situation wurde gelöst, der Night Audit abgeschlossen und die Informationen für den nächsten Tag vorbereitet.
@@ -84,7 +82,7 @@ Was die Dringlichkeit am leichtesten frisst, ist die vierte Frage.
 
 Fehlende Taschen beim Beladen, nicht vorbereitete Trolleys und Schäden an empfindlichen Produkten waren Probleme, die immer wiederkamen. Sie traten bei verschiedenen Fahrern und verschiedenen Teams auf. Das ist das deutlichste Zeichen dafür, dass ein Eingreifen bei der Person nicht reicht: Wenn das Problem jeden Tag den Namen wechselt und dasselbe bleibt, muss der Prozess analysiert werden.
 
-Wenn eine Tasche fehlte, war die Regel klar: Der Prozess hält an, der Team Leader wird informiert, und der Trolley bleibt in der Zone, bis das Problem gelöst ist. Das ist der Brand von heute, und er muss gelöscht werden. Aber wenn dieselbe Lücke an derselben Stelle wieder auftaucht, ist der zweite Brand kein Zufall. Er ist die Ursache, die beim ersten Mal nicht aufgeschrieben wurde.
+Wenn eine Tasche fehlte, war die Regel klar: Der Prozess hält an, und der Team Leader wird informiert. Das ist der Brand von heute, und er muss gelöscht werden. Aber wenn dieselbe Lücke an derselben Stelle wieder auftaucht, ist der zweite Brand die Ursache, die beim ersten Mal nicht aufgeschrieben wurde.
 
 Die offenen Maßnahmen hielten wir in der täglichen Berichterstattung und in der operativen Kommunikation fest. Was ich nicht sagen kann, ist, wie viele davon wirklich abgeschlossen wurden, denn wir hatten keinen einzigen Ort, an dem jede Maßnahme ihren Namen, ihre Frist und ihre abschließende Prüfung hatte.
 
@@ -96,7 +94,7 @@ In einem Fall wurde die falsche Beladung dem Beladeteam des Lagers zugeordnet. D
 
 Aus der Ferne, als Disponent, sehe ich deutlicher das gemeldete Problem, dem niemand mehr nachgeht. Von zu Hause verschwindet es, wenn es nirgends aufgeschrieben ist. Heute habe ich dafür eine Regel: Ein Problem ist nicht gelöst, nur weil es mitgeteilt wurde. Es braucht eine bestätigte Änderung des Status, eine konkrete Lösung oder eine Person, die das Weitere übernommen hat.
 
-Deshalb würde ich heute eine einzige Liste der offenen Punkte für die ganze Schicht führen. Nicht eine im Telefon, eine im Notizbuch und eine im Kopf. Eine, mit drei Spalten: was, wer, bis wann. [Action Tracker](/de/tools/action-tracker/) ist dafür gebaut: jede Maßnahme mit ihrer verantwortlichen Person und Frist, und die überfälligen steigen von selbst nach oben.
+Deshalb würde ich heute eine einzige Liste der offenen Punkte für die ganze Schicht führen. Eine, mit drei Spalten: was, wer, bis wann. [Action Tracker](/de/tools/action-tracker/) ist dafür gebaut: jede Maßnahme mit ihrer verantwortlichen Person und Frist, und die überfälligen steigen von selbst nach oben.
 
 ## Die Grenze dieses Vorgehens
 

@@ -61,7 +61,7 @@ Një raport i shkruar ndryshe çdo ditë, sipas kohës dhe humorit të atij që 
 
 Te [Çfarë më mësoi milja e fundit](/sq/insights/what-last-mile-taught-me/) shkrova se, nëse kishe 58 vonesa, “2,8% vonesa” ishte vetëm fillimi. Duhej të kuptoje nga cilat itinerare vinin, cilat shkaqe përsëriteshin dhe cila pjesë e problemit ishte në dorën tonë.
 
-Ato 58 raste janë nga raportimi i 12 qershorit 2025, dhe raporti nuk ndalej te përqindja. Ndër shkaqet figuronin trafiku me 17 raste, performanca e shoferëve me 16 dhe ngarkimi me 4. Koha mesatare e ngarkimit atë ditë ishte 19 minuta. Me këtë ndarje, lexuesi sheh menjëherë se pjesa më e madhe e shkaqeve të listuara nuk ishte e njëjta gjë, dhe se secila kërkonte një bisedë tjetër.
+Ato 58 raste janë nga raportimi i 12 qershorit 2025, dhe raporti nuk ndalej te përqindja. Ndër shkaqet figuronin trafiku me 17 raste, performanca e shoferëve me 16 dhe ngarkimi me 4. Koha mesatare e ngarkimit atë ditë ishte 19 minuta. Me këtë ndarje, lexuesi sheh menjëherë se shkaqet nuk ishin e njëjta gjë, dhe se secili kërkonte një bisedë tjetër.
 
 Kjo vlen edhe për raportin. Një raport që thotë vetëm “2,8%” i lë lexuesit të gjithë punën. Ai duhet ta krahasojë vetë me objektivin, të gjejë vetë periudhën, të pyesë vetë për shkakun. Dhe nëse nuk ka kohë, siç ndodh shpesh, e lexon numrin, e krahason me ngjyrën dhe kalon te raporti tjetër.
 

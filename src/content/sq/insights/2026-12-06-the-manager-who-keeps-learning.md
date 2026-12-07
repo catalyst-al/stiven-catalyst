@@ -49,7 +49,7 @@ Nuk kam një certifikatë formale Lean ose Six Sigma, dhe nuk do të rendis kurs
 
 Nga viti 2012 deri në 2015 studiova Administrim Biznesi në Universitetin e Durrësit, në një program studimi dual, me bursë, dhe e mbarova me notë përfundimtare 9,38 nga 10. Në të njëjtën kohë punoja në dyqanet e një kompanie telekomunikacioni.
 
-Nuk do të shpik këtu ndonjë moment kur një leksion u bë papritur i dobishëm në dyqan. Ajo që mund të them është se të dyja ecnin njëkohësisht, dhe kjo është një mënyrë mësimi që e kam ruajtur pa e zgjedhur: teoria dhe puna, jo njëra pas tjetrës, por në të njëjtën javë.
+Të dyja ecnin njëkohësisht: teoria dhe puna në të njëjtën javë, jo njëra pas tjetrës. Është një mënyrë mësimi që e kam ruajtur pa e zgjedhur.
 
 Lidhja më konkrete që shoh mes studimeve dhe punës është menaxhimi i performancës tregtare. Si menaxher dyqani në Shqipëri isha përgjegjës për shitjet, inventarin, rrjedhën e parasë dhe kostot. Më vonë, si menaxher i përgjithshëm shitjesh, ndërtova një rrjet me 61 rishitës aktivë, për të cilin kam shkruar te [61 rishitës](/sq/insights/61-resellers/). Nuk mund të veçoj një lëndë universitare si burimin e këtyre aftësive, dhe nuk do ta bëj.
 
