@@ -49,8 +49,6 @@ Ich habe kein formales Lean- oder Six-Sigma-Zertifikat, und ich werde keine Kurs
 
 Von 2012 bis 2015 habe ich an der Universität Durrës Betriebswirtschaft studiert, in einem dualen Studiengang, mit einem Stipendium, und mit einer Abschlussnote von 9,38 von 10 abgeschlossen. Zur selben Zeit habe ich in den Läden eines Telekommunikationsunternehmens gearbeitet.
 
-Beides lief gleichzeitig: Theorie und Arbeit in derselben Woche, nicht nacheinander. Es ist eine Art zu lernen, die ich beibehalten habe, ohne sie zu wählen.
-
 Die konkreteste Verbindung, die ich zwischen Studium und Arbeit sehe, ist die Steuerung der kaufmännischen Leistung. Als Filialleiter in Albanien war ich für Umsatz, Bestand, Liquidität und Kosten verantwortlich. Später habe ich als Vertriebsleiter ein Netz mit 61 aktiven Wiederverkäufern aufgebaut, über das ich in [61 Wiederverkäufer](/de/insights/61-resellers/) geschrieben habe. Ein einzelnes Studienfach als Quelle dieser Fähigkeiten kann ich nicht benennen, und ich werde es nicht tun.
 
 Ein Fall, den man von dieser Seite betrachten kann, stammt aus meiner Zeit als Cluster Manager. Die schwächeren Verkaufsstellen habe ich in der Hauptfiliale zusammengelegt. Die Entscheidung hängt mit dem zusammen, was man in der Betriebswirtschaft lernt: betriebliche Effizienz und Ressourcen dort einsetzen, wo sie am meisten bringen. Ich kann aber nicht bestätigen, dass sie direkt aus einer Theorie oder einem bestimmten Fach kam. Heute lese ich sie als Verbindung, nicht als Erinnerung an eine Entscheidung aus dem Lehrbuch.
@@ -67,9 +65,11 @@ Was ich in diesen Jobs gelernt habe, stand in keinem Managementbuch. Es war der 
 
 ## Eine Sprache, die beim Arbeiten wächst
 
-Als ich ankam, war Deutsch nicht meine Arbeitssprache. Ich musste sie aufbauen, während ich arbeitete. 2025 habe ich die Prüfung auf Niveau B1 abgelegt: 45 von 45 in Hören und Lesen, 15 von 20 im Schreiben, 97 von 100 im Sprechen.
+Als ich ankam, war Deutsch nicht meine Arbeitssprache. Dieser Weg ist der einzige Teil dieses Essays, den ich mit Daten belegen kann, aus meinen E-Mails und dem Zertifikat. Am 31. Mai 2022 habe ich mich für einen Integrationskurs angemeldet, der am 4. Juli begann. Am 3. Dezember 2022 habe ich die A1-Prüfung abgelegt. Am 28. Dezember 2022 habe ich schriftlich bestätigt, dass ich den Kurs wegen der Arbeit nicht fortsetzen konnte. Am 24. Januar 2025 wurde meine Anmeldung zur B1-Prüfung bestätigt; ich habe sie am 15. Februar 2025 abgelegt, das Zertifikat wurde am 9. März ausgestellt. Die Ergebnisse: 45 von 45 in Hören und Lesen, 15 von 20 im Schreiben, 97 von 100 im Sprechen.
 
-Das Schreiben ist die schwächste dieser Zahlen, und das sage ich offen. Englisch und Italienisch habe ich auf C1, Deutsch auf B1. Ich habe nicht gewartet, bis mein Deutsch perfekt war, um weiterzukommen. Ich habe gleichzeitig gearbeitet, kommuniziert und gelernt, in Betrieben, in denen Anleitungen und Regeln auf Deutsch und auf Englisch waren, wie ich in [Teams mit vielen Sprachen und vielen Herkunftsländern](/de/insights/teams-with-many-languages/) beschrieben habe. Die Arbeit in der Logistik und in Hotels hat mich immer wieder in Arbeitsgespräche auf Deutsch gebracht. Wie genau ich es gelernt habe, im Kurs, bei der Arbeit oder allein, und wie lange es gedauert hat, ist nicht vollständig dokumentiert, und ich werde es nicht aus der Erinnerung nachbauen.
+Vom Beginn des Kurses bis zur B1-Prüfung vergingen zwei Jahre, sieben Monate und elf Tage. Es waren keine zweieinhalb Jahre regelmäßiges Lernen. Der Kurs endete nach sechs Monaten, weil mir die Arbeit keine Zeit dafür ließ.
+
+Ich habe gleichzeitig gearbeitet, kommuniziert und gelernt, in Betrieben, in denen Anleitungen und Regeln auf Deutsch und auf Englisch waren, wie ich in [Teams mit vielen Sprachen und vielen Herkunftsländern](/de/insights/teams-with-many-languages/) beschrieben habe. Dass der Schritt von A1 zu B1 vor allem aus der Arbeit kam, ist meine Lesart dieser Zeitleiste, nicht etwas, das ich belegen kann: Für diese Zeit habe ich keine Kursanmeldung und keine erfassten Lernstunden. Das ist auch die Grenze dieser Lektion. Was man bei der Arbeit lernt, bleibt ohne Beleg, bis es jemand misst.
 
 ## Methoden, die man lernt, indem man sie anwendet
 
@@ -96,8 +96,6 @@ In allen tut die Führungskraft in der Mitte dasselbe: Sie übersetzt. Das Ziel 
 In [Der Operations Manager, der ich sein will](/de/insights/the-operations-manager-i-want-to-be/) habe ich geschrieben, wo ich weiterlernen will: Datenanalyse, wie der Betrieb mit der GuV und mit Prognosen zusammenhängt, und die Führung von Betrieben mit größerer Reichweite. Daran hat sich nichts geändert.
 
 Was ich jetzt, im Dezember 2026, lerne, ist, die Führung von Betrieben mit Technologie zu verbinden: künstliche Intelligenz, die Standardisierung von Prozessen und ein Berichtswesen, das sich selbst erstellt. Ich übe es mit kleinen Werkzeugen, die ich für meine Arbeit gebaut habe: für die Frühstückskontrolle im Hotel, für die Schichtübergabe und für die Organisation des Night Audit. Außerdem habe ich an einem Modell des [Last-Mile CX Control Tower](/de/tools/cx-control-tower/) gearbeitet, das Kennzahlen, Vorfälle, Ursachen und Korrekturmaßnahmen verbindet. Es ist ein Modell mit Demonstrationsdaten, kein System, von dem ich behaupte, es sei in einem Unternehmen eingeführt worden.
-
-Heute würde ich etwas hinzufügen, das ich beim Schreiben dieser Reihe gelernt habe: Lernen heißt nicht nur, etwas Neues aufzunehmen. Es heißt auch, das, was man weiß, in einer Form zu hinterlassen, die jemand anderes nutzen kann.
 
 ## Der Lernplan
 

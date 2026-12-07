@@ -41,7 +41,7 @@ Dieser Essay fragt, was mit diesem Wissen geschieht, wenn es zur Idee wird. Und 
 
 ## Was ich habe und was nicht
 
-Ich habe vier dokumentierte Dinge. Die Änderung vom August 2025 am System der Tourenplanung in der Last Mile, die vorsah, Informationen von vor Ort zu nutzen. Die Maßnahmen, die im Material der operativen Besprechung vom 12. Juni 2025 vorgeschlagen wurden. Meine Empfehlungen für den Pre-Scan, für Scanner an der Rampe und für eine abschließende Kontrolle vor der Abfahrt. Und ein Werkzeug, das ich selbst für die Arbeit an der Rezeption gebaut habe.
+Ich habe vier dokumentierte Dinge. Die Änderung vom August 2025 am System der Tourenplanung in der Last Mile, die vorsah, Informationen von vor Ort zu nutzen. Die Maßnahmen, die im Material der operativen Besprechung vom 12. Juni 2025 vorgeschlagen wurden. Meine Empfehlungen für den Pre-Scan, für Scanner an der Rampe und für eine abschließende Kontrolle vor der Abfahrt, die die Ladezeit, die Unvollständigkeitsquote und unnötige Wege der Fahrer verringern sollten. Und ein Werkzeug, das ich selbst für die Arbeit an der Rezeption gebaut habe.
 
 Ich habe auch die Orte, an denen Ideen ausgesprochen werden konnten. In der Last Mile gab es Gruppen für die operative Kommunikation und Gespräche mit Schichtleitern, Disponenten und Transportpartnern. Ein formales System für Ideen, in dem jeder Vorschlag festgehalten, bewertet, entschieden und beantwortet wurde, kann ich aber nicht bestätigen.
 
@@ -61,7 +61,7 @@ Der klarste Fall, den ich habe, ist nicht die Idee eines anderen. Es ist meine.
 
 Im Material der operativen Besprechung vom 12. Juni 2025 zeigte die Analyse der Verspätungen 2,8 %, mit 58 Fällen: Verkehr 17, Fahrerleistung 16, Beladung 4. Daneben standen die vorgeschlagenen Maßnahmen: Qualitätskontrollen an der Rampe, eine Verantwortung für die Scanner, Poster mit den Standardabläufen, Schulung für empfindliche und schwere Produkte und die Verfolgung der Leistung der Transportpartner. Dieses Material dokumentiert die Verbindung zwischen Analyse und Vorschlag. Es dokumentiert nicht, dass die Vorschläge genehmigt wurden, und auch nicht, von wem.
 
-Für den Pre-Scan, die Scanner an der Rampe und die abschließende Kontrolle vor der Abfahrt ist die Spur noch dünner. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich kann nicht bestätigen, wer sie erhalten hat oder ob mündlich eine Entscheidung fiel. Für diesen Essay habe ich die Kommunikation durchgesehen, die mir vorliegt, und weder eine schriftliche Antwort noch eine dokumentierte endgültige Entscheidung gefunden. Ich kann nicht sagen, ob sie geprüft, verschoben oder abgelehnt wurden. Ich kann nur sagen, dass ich keine dokumentarische Spur davon habe, wie ihre Bewertung endete.
+Für den Pre-Scan, die Scanner an der Rampe und die abschließende Kontrolle vor der Abfahrt ist die Spur noch dünner. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich kann nicht bestätigen, wer sie erhalten hat oder ob mündlich eine Entscheidung fiel. Für diesen Essay habe ich die Kommunikation durchgesehen, die mir vorliegt: Darin habe ich weder eine schriftliche Antwort noch eine dokumentierte endgültige Entscheidung. Ich kann nicht sagen, ob sie geprüft, verschoben oder abgelehnt wurden. Ich kann nur sagen, dass ich keine dokumentarische Spur davon habe, wie ihre Bewertung endete.
 
 Das ist die Grenze dieses Falls, und die Lehre, die ich daraus ziehe, betrifft niemand anderen. Ein Vorschlag ohne schriftliche Antwort hinterlässt nichts, weder für den, der ihn gemacht hat, noch für den, der danach kommt. Heute würde ich verlangen, dass jeder Vorschlag, auch meiner, eine schriftliche Antwort bekommt, wie immer sie ausfällt.
 
@@ -107,7 +107,7 @@ Eine Idee, die innerhalb des Standards der Schicht bleibt und sich ohne Schaden 
 
 Wenn ein Schichtleiter etwas bringt, das über meine Befugnis hinausgeht, würde ich heute so vorgehen. Zuerst würde ich mir das Problem ansehen, das der Vorschlag lösen soll. Dann würde ich nach den operativen Argumenten fragen. Und ich würde ihn an die Ebene weitergeben, die die Befugnis zur Entscheidung hat. Ich würde eine Idee nicht nur deshalb ablehnen, weil ich nicht befugt bin, sie zu genehmigen.
 
-Der letzte Teil ist der, der meinen eigenen Empfehlungen fehlt: eine schriftliche Antwort, die zu der Person zurückgeht, die die Idee hatte.
+Der letzte Teil ist der, von dem ich bei meinen eigenen Empfehlungen keinen Beleg habe: eine schriftliche Antwort, die zu der Person zurückgeht, die die Idee hatte.
 
 ## Der Weg einer Idee
 

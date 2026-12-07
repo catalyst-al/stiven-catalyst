@@ -46,8 +46,6 @@ Nuk kam një certifikatë formale Lean ose Six Sigma, dhe nuk do të rendis kurs
 
 Nga viti 2012 deri në 2015 studiova Administrim Biznesi në Universitetin e Durrësit, në një program studimi dual, me bursë, dhe e mbarova me notë përfundimtare 9,38 nga 10. Në të njëjtën kohë punoja në dyqanet e një kompanie telekomunikacioni.
 
-Të dyja ecnin njëkohësisht: teoria dhe puna në të njëjtën javë, jo njëra pas tjetrës. Është një mënyrë mësimi që e kam ruajtur pa e zgjedhur.
-
 Lidhja më konkrete që shoh mes studimeve dhe punës është menaxhimi i performancës tregtare. Si menaxher dyqani në Shqipëri isha përgjegjës për shitjet, inventarin, rrjedhën e parasë dhe kostot. Më vonë, si menaxher i përgjithshëm shitjesh, ndërtova një rrjet me 61 rishitës aktivë, për të cilin kam shkruar te [61 rishitës](/sq/insights/61-resellers/). Nuk mund të veçoj një lëndë universitare si burimin e këtyre aftësive, dhe nuk do ta bëj.
 
 Një rast që ia vlen ta shoh nga kjo anë është nga koha si cluster manager. Pikat e shitjes me performancë më të dobët i konsolidova në pikën kryesore. Vendimi lidhet me ato që mëson në administrimin e biznesit: efikasitetin operativ dhe ndarjen e burimeve aty ku japin më shumë. Por nuk mund të konfirmoj se erdhi drejtpërdrejt nga një teori ose nga një lëndë e caktuar. E lexoj sot si lidhje, jo si kujtim i një vendimi të marrë nga libri.
@@ -64,9 +62,11 @@ Ajo që mësova nga këto punë nuk ishte në asnjë libër menaxhimi. Ishte pro
 
 ## Gjuha që ndërtohet duke punuar
 
-Kur erdha, gjermanishtja nuk ishte gjuha ime e punës. M'u desh ta ndërtoja ndërsa punoja. Në vitin 2025 dhashë provimin e nivelit B1: 45 nga 45 në dëgjim dhe lexim, 15 nga 20 në shkrim, 97 nga 100 në të folur.
+Kur erdha, gjermanishtja nuk ishte gjuha ime e punës. Rruga e saj është e vetmja pjesë e kësaj eseje që e kam me data, nga email-et dhe certifikata. Më 31 maj 2022 u regjistrova në një kurs integrimi, që nisi më 4 korrik. Më 3 dhjetor 2022 dhashë provimin A1. Më 28 dhjetor 2022 konfirmova me shkrim që nuk mund ta vazhdoja kursin për shkak të punës. Më 24 janar 2025 u konfirmua regjistrimi për provimin B1, që e dhashë më 15 shkurt 2025; certifikata doli më 9 mars. Rezultatet: 45 nga 45 në dëgjim dhe lexim, 15 nga 20 në shkrim, 97 nga 100 në të folur.
 
-Shkrimi është pika më e dobët e këtyre shifrave, dhe e them hapur. Anglishten dhe italishten i kam në nivelin C1, gjermanishten në B1. Nuk prita që gjermanishtja të bëhej e përsosur për të ecur përpara. Punoja, komunikoja dhe mësoja njëkohësisht, në operacione ku udhëzimet dhe rregullat ishin në gjermanisht dhe në anglisht, siç e përshkrova te [Ekipe me shumë gjuhë dhe shumë vende](/sq/insights/teams-with-many-languages/). Puna në logjistikë dhe në hoteleri më ka vënë vazhdimisht në biseda pune në gjermanisht. Si e mësova saktësisht, me kurs, në punë apo vetë, dhe sa kohë më mori, nuk e kam të dokumentuar plotësisht dhe nuk do ta rindërtoj nga kujtesa.
+Nga fillimi i kursit deri te provimi B1 kaluan dy vite, shtatë muaj dhe njëmbëdhjetë ditë. Nuk ishin dy vite e gjysmë studim i rregullt. Kursi u ndërpre pas gjashtë muajsh, sepse puna nuk ma linte kohën.
+
+Punoja, komunikoja dhe mësoja njëkohësisht, në operacione ku udhëzimet dhe rregullat ishin në gjermanisht dhe në anglisht, siç e përshkrova te [Ekipe me shumë gjuhë dhe shumë vende](/sq/insights/teams-with-many-languages/). Që pjesa nga A1 te B1 erdhi kryesisht nga puna është leximi im i kësaj kronologjie, jo diçka që e kam me dokument: për atë periudhë nuk kam regjistrim kursi, as orë studimi të shënuara. Ky është edhe kufiri i këtij mësimi. Ajo që mësohet në punë mbetet pa provë derisa dikush e mat.
 
 ## Metodat që mësohen duke i përdorur
 
@@ -94,8 +94,6 @@ Te [Operations Manager-i që dua të jem](/sq/insights/the-operations-manager-i-
 
 Ajo që po mësoj tani, në dhjetor 2026, është ta lidh drejtimin e operacioneve me teknologjinë: inteligjencën artificiale, standardizimin e proceseve dhe raportimin që bëhet vetë. E praktikoj me mjete të vogla që i kam ndërtuar për punën: për kontrollin e mëngjesit në hotel, për dorëzimin e turnit dhe për organizimin e auditimit të natës. Kam punuar edhe mbi një model të [Last-Mile CX Control Tower](/sq/tools/cx-control-tower/), që lidh KPI-të, incidentet, shkaqet dhe veprimet korrigjuese. Është një model me të dhëna demonstruese, jo një sistem që pretendoj se është zbatuar në një kompani.
 
-Sot do t'i shtoja diçka që e mësova duke shkruar këtë seri: të mësosh nuk do të thotë vetëm të marrësh diçka të re. Do të thotë edhe ta lësh atë që di në një formë që e përdor dikush tjetër.
-
 ## Plani i mësimit
 
 Karta më poshtë është për një aftësi në një kohë, për tre muajt e ardhshëm. Plotësoje sot dhe rishikoje pas tre muajsh. Pyetja më e rëndësishme nuk është sa mësove, por çfarë bën ndryshe në punë, dhe ku e ke shkruar që ta gjejë edhe dikush tjetër.
@@ -108,17 +106,18 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 | Pohimi në ese | Burimi |
 |---|---|
 | Konsolidimi i pikave të shitjes me performancë më të dobët në pikën kryesore, si cluster manager; lidhje me efikasitetin dhe ndarjen e burimeve, pa konfirmim që erdhi nga një lëndë | Përgjigja 1.5 (6 dhjetor 2026); Përgjigja e 7 dhjetorit, 10.2; leximi "sot", jo kujtim |
-| Metoda dhe koha e mësimit të gjermanishtes nuk janë të dokumentuara plotësisht | Përgjigja e 7 dhjetorit, 10.1 |
+| Kronologjia e gjermanishtes: regjistrimi 31.05.2022, fillimi i kursit 04.07.2022, A1 03.12.2022, ndërprerja me shkrim për shkak të punës 28.12.2022, regjistrimi B1 24.01.2025, provimi 15.02.2025, certifikata 09.03.2025; 2 vite, 7 muaj, 11 ditë, jo studim i pandërprerë | Raundi i tretë, 10 (email-et dhe certifikata); qyteti dhe instituti nuk emërtohen |
+| "Nga A1 te B1 kryesisht nga puna": lexim i kronologjisë; asnjë dokument për kurs ose orë studimi në atë periudhë | Raundi i tretë, 10; leximi i autorit, i shënuar si i tillë |
 | BBA 2012–2015, Universiteti i Durrësit, 9,38/10, me bursë, krahas punës në dyqanet e një kompanie telekomunikacioni | Faqja About |
 | Program studimi dual | Përgjigja 10.1 (6 dhjetor 2026) |
 | Menaxher dyqani: shitjet, inventari, rrjedha e parasë, kostot; 61 rishitës aktivë; asnjë lëndë e veçantë si burim | Përgjigja 10.2 (6 dhjetor 2026); About |
 | Puna e parë në Gjermani shpërndarja e pakove, pastaj dispeçim, steward, night auditor, kujdes (Pflegehelfer) | Eseja "Të fillosh nga zero" |
 | Team Leader janar–maj 2025, Area Manager nga qershori | Përgjigja 1.4 (6 dhjetor 2026); About |
 | Në pesë muajt: ngarkimi, shoferët, koordinimi me partnerët e transportit, vonesat; kalimi nga problemet individuale te sistemi | Përgjigjet 10.4 dhe 1.4 (6 dhjetor 2026) |
-| Provimi B1 në 2025: 45/45 dëgjim e lexim, 15/20 shkrim, 97/100 të folur | Eseja "Të fillosh nga zero" |
+| Provimi B1 në 2025: 45/45 dëgjim e lexim, 15/20 shkrim, 97/100 të folur | Eseja "Të fillosh nga zero"; Raundi i tretë, 10 |
 | Anglisht C1, italisht C1, gjermanisht B1 | Faqja About |
 | Udhëzimet dhe rregullat në gjermanisht dhe anglisht | Eseja "Ekipe me shumë gjuhë dhe shumë vende" |
-| Puna në logjistikë dhe hoteleri, biseda pune në gjermanisht; metoda dhe kohëzgjatja e studimit nuk dihen | Përgjigja 10.3 (6 dhjetor 2026) |
+| Puna në logjistikë dhe hoteleri, biseda pune në gjermanisht | Përgjigja 10.3 (6 dhjetor 2026) |
 | Lean, 6S, Gemba, Pareto, 5 Whys, ndjekja e KPI-ve; asnjë certifikatë formale Lean Six Sigma | About; Përgjigja 10.1 (6 dhjetor 2026) |
 | Çfarë po mëson tani: teknologjia, IA, standardizimi, raportimi automatik; mjetet për mëngjesin, dorëzimin e turnit, auditimin e natës; CX Control Tower si model me të dhëna demonstruese, jo sistem i zbatuar | Përgjigja 10.5 (6 dhjetor 2026) |
 | Mjetet e faqes i ndërtova vetë; mjeti varet nga unë | About; "Lista e vogël pranë sistemit" |
@@ -129,7 +128,7 @@ KONTROLLI I FAKTEVE (nuk publikohet)
 
 Kufiri i esesë (rregulli 7): gabimi: dija e mbajtur në kokë, jo e dokumentuar.
 
-Boshllëqet që mbeten pas përgjigjeve të 6 dhe 7 dhjetorit 2026:
-1. Si u mësua gjermanishtja (kurs, punë, vetë) dhe sa kohë mori: ende pa të dhëna të plota.
-2. Një vendim në punë që mund të lidhet drejtpërdrejt me një lëndë ose teori universitare; konsolidimi i pikave të shitjes mbetet lidhje, jo provë.
+Boshllëqet që mbeten pas raundit të tretë (7 dhjetor 2026); mungesa e dokumentit nuk do të thotë që diçka nuk ndodhi:
+1. Asnjë dokument që lidh drejtpërdrejt një lëndë ose teori universitare me një vendim të caktuar në punë; konsolidimi i pikave të shitjes mbetet lidhje, jo provë.
+2. Asnjë dokument për kurse ose orë studimi të gjermanishtes mes janarit 2023 dhe janarit 2025.
 -->

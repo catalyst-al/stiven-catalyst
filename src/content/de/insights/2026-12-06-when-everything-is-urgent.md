@@ -35,8 +35,6 @@ firstMove:
 
 In der Last Mile kommt der Druck aus vielen Richtungen gleichzeitig. Ich habe es in [Was mir die Last Mile beigebracht hat](/de/insights/what-last-mile-taught-me/) geschrieben: die Abfahrtszeit, wartende Kunden, Ziele, Fahrer, das Lager, fehlende Taschen, eine Tour, die sich verspätet, während eine andere gerade ein Problem verursacht hat. Und der Betrieb hält nicht an, damit Sie das Problem in Ruhe analysieren können.
 
-Nachts im Hotel ist es anders in der Form, nicht im Kern. In [Was ein Night Auditor lernt](/de/insights/what-a-night-auditor-learns/) habe ich geschrieben, dass nachts viele Situationen zuerst bei Ihnen ankommen: späte Anreisen, Wünsche der Gäste, Reservierungen und der Night Audit selbst können in derselben Stunde aufeinandertreffen.
-
 ## Was ich habe und was nicht
 
 Ich habe den Druck aus vielen Richtungen in der Last Mile, als Team Leader und Area Manager. Ich habe einen konkreten Tag auf Papier: die Analyse der Verspätungen vom 21. August 2025, mit den Fällen einzeln. Aus dem Hotel habe ich eine konkrete Nacht: den 25. Juli 2026. Ich habe die tägliche Durchsicht der Kennzahlen, die mit einer konkreten Maßnahme enden musste, und die offenen Maßnahmen, die wir in der täglichen Berichterstattung und in der operativen Kommunikation mit den Teams festhielten. Ich habe meine Arbeit als Disponent aus der Ferne seit Januar 2026, wo ein Problem gemeldet werden und dann liegen bleiben kann, weil es niemand mehr sieht.
@@ -49,7 +47,7 @@ In der Analyse der Verspätungen vom 21. August 2025 waren 21 Fahrer mit untersc
 
 Der Bericht dieses Tages enthält auch die Fälle einzeln. Ein Fahrer wartete auf zwei fehlende Taschen. Ein anderer hatte Trolleys, die nicht geordnet und nicht nummeriert waren. Ein anderer hatte Taschen, die in derselben Kiste gemischt waren. Ein anderer musste eine falsch verladene Tasche suchen. So sieht „alles ist dringend“ aus, wenn es aufgeschrieben ist: Namen, jeder mit seiner eigenen Verspätung, und eine Abfahrtszeit, die sich für niemanden verschiebt.
 
-Ich werde diesen Tag nicht rekonstruieren. Ich weiß nicht, mit welchem Fahrer wir angefangen haben und in welcher Reihenfolge, und ich werde keine Reihenfolge erfinden, die heute klug aussähe. Was ich heute in dieser Analyse lese, ist etwas anderes: Einundzwanzig Fahrer waren nicht einundzwanzig Probleme. Es waren fünf Arten von Problemen, und ein Teil der Verspätungen begann nicht beim Verhalten des Fahrers. Er begann früher, bei der Vorbereitung der Ladung: Trolleys, die nicht geordnet ankamen, Taschen, die nicht dort waren, wo sie sein sollten.
+Ich habe keine Aufzeichnung darüber, mit welchem Fahrer wir angefangen haben und in welcher Reihenfolge, und ich werde keine Reihenfolge erfinden, die heute klug aussähe. Was ich heute in dieser Analyse lese, ist etwas anderes: Einundzwanzig Fahrer waren nicht einundzwanzig Probleme. Es waren fünf Arten von Problemen, und ein Teil der Verspätungen begann nicht beim Verhalten des Fahrers. Er begann früher, bei der Vorbereitung der Ladung: Trolleys, die nicht geordnet ankamen, Taschen, die nicht dort waren, wo sie sein sollten.
 
 Das ist die Unterscheidung, die dieser Essay bis zum Ende behält: Die Liste der Namen sagt Ihnen, wie viele Menschen warten. Die Liste der Arten sagt Ihnen, wo das Problem entsteht.
 
@@ -72,9 +70,9 @@ Heute würde ich jede Anfrage, die gleichzeitig mit anderen kommt, durch vier Fr
 
 ## 25. Juli 2026: der Parkplatz
 
-In der Nacht des 25. Juli 2026 war das Hotel fast voll, und es war eine außergewöhnlich volle Nacht. Ein Fahrzeug versperrte den Gästen die Zufahrt zum Parkplatz, und einige von ihnen warteten mehr als 20 Minuten. Der Halter des Fahrzeugs musste kontaktiert werden, während die Betreuung der Gäste und die Aufgaben des Night Audit weiterliefen. Die Situation wurde gelöst, der Night Audit abgeschlossen und die Informationen für den nächsten Tag vorbereitet.
+Am 25. Juli 2026 hatte ich Nachtschicht von 22:30 bis 07:00 Uhr. Das Hotel war zu 99,46 % belegt, nur ein Zimmer war frei. Ein Fahrzeug versperrte den Gästen die Zufahrt zur Tiefgarage, und einige von ihnen warteten mehr als 20 Minuten. Der Halter wurde kontaktiert, das Fahrzeug wurde weggefahren und die Zufahrt wieder frei, während die Betreuung der Gäste und der Night Audit weiterliefen. In derselben Nacht wurden sechs Reservierungen mit No-Show und elf Gästen bearbeitet, die Frühstücksprognose und die Prognose der VIP-Anreisen vorbereitet, und der Night Audit wurde um 04:07 Uhr abgeschlossen. All das stammt aus dem Bericht dieser Nacht.
 
-Einen vollständigen zeitlichen Ablauf jeder Anfrage dieser Nacht habe ich nicht, und ich werde ihn jetzt nicht bauen. Aber wenn ich sie heute mit den vier Fragen lese, sehe ich, warum diese Nacht schwer war. Die Gäste am Parkplatz hatten eine Uhrzeit, die ablief, und jedes ankommende Auto verlängerte die Schlange. Der Night Audit hatte seine eigene Uhrzeit, den Tagesabschluss, konnte aber nebenher weiterlaufen. Das ist meine Lesart von heute, nicht die Reihenfolge, der ich Minute für Minute gefolgt bin.
+Der Bericht nennt nicht die Reihenfolge jedes Eingriffs, und ich werde sie jetzt nicht bauen. Aber wenn ich sie heute mit den vier Fragen lese, sehe ich, warum diese Nacht schwer war. Die Gäste am Parkplatz hatten eine Uhrzeit, die ablief, und jedes ankommende Auto verlängerte die Schlange. Der Night Audit hatte seine eigene Uhrzeit, den Tagesabschluss, konnte aber nebenher weiterlaufen. Das ist meine Lesart von heute, nicht die Reihenfolge, der ich Minute für Minute gefolgt bin.
 
 ## Der Brand von heute und die Ursache von morgen
 
@@ -84,7 +82,7 @@ Fehlende Taschen beim Beladen, nicht vorbereitete Trolleys und Schäden an empfi
 
 Wenn eine Tasche fehlte, war die Regel klar: Der Prozess hält an, und der Team Leader wird informiert. Das ist der Brand von heute, und er muss gelöscht werden. Aber wenn dieselbe Lücke an derselben Stelle wieder auftaucht, ist der zweite Brand die Ursache, die beim ersten Mal nicht aufgeschrieben wurde.
 
-Die offenen Maßnahmen hielten wir in der täglichen Berichterstattung und in der operativen Kommunikation fest. Was ich nicht sagen kann, ist, wie viele davon wirklich abgeschlossen wurden, denn wir hatten keinen einzigen Ort, an dem jede Maßnahme ihren Namen, ihre Frist und ihre abschließende Prüfung hatte.
+Die offenen Maßnahmen hielten wir in der täglichen Berichterstattung und in der operativen Kommunikation fest. Was ich nicht sagen kann, ist, wie viele davon wirklich abgeschlossen wurden, denn ich habe keine Aufzeichnung über einen einzigen Ort, an dem jede Maßnahme ihren Namen, ihre Frist und ihre abschließende Prüfung hatte.
 
 In einem Fall wurde die falsche Beladung dem Beladeteam des Lagers zugeordnet. Die Ursache wurde aufgeschrieben. Was ich nicht dokumentiert habe, ist die Frist für die Korrektur und die Prüfung, die sie bestätigte. Heute würde ich sagen: Eine Ursache mit Namen, aber ohne Frist und ohne Prüfung, ist die halbe Arbeit.
 
@@ -102,7 +100,7 @@ Die vier Fragen bergen ein Risiko. Sie können zu einer neuen Art werden, alles 
 
 Nehmen Sie die nicht vorbereiteten Trolleys. Der Trolley von heute hat eine Uhrzeit: die Abfahrt. Aber die Frage, warum Trolleys unvorbereitet aus dem Lager kommen, hat keine Uhrzeit, betrifft heute nicht die Sicherheit und hängt nicht von der Schicht an der Rampe ab. Nach den ersten drei Fragen wartet sie. Und sie kann für immer warten, während jeden Morgen derselbe Brand gelöscht wird.
 
-Deshalb ist die vierte Frage keine Verzierung. Was morgen wieder passieren wird, braucht seinen eigenen Platz, auch wenn es keine Uhrzeit hat. Sonst wird die Führungskraft in der Mitte sehr gut im Löschen von Bränden und sehr schwach darin, sie seltener zu machen.
+Deshalb ist die vierte Frage keine Verzierung. Was morgen wieder passieren wird, braucht seinen eigenen Platz, auch wenn es keine Uhrzeit hat.
 
 ## Die Anfragen der Schicht ordnen
 

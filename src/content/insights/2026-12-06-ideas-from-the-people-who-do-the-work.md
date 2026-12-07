@@ -47,7 +47,7 @@ This essay asks what happens to that knowledge when it becomes an idea. And what
 
 ## What I have and what I do not have
 
-I have four documented things. The change of August 2025 to the route planning system in last mile, which foresaw using information from the floor. The measures proposed in the material of the operational meeting of 12 June 2025. My recommendations for pre-scanning, for scanners near the ramp and for a final check before departure. And a tool I built myself for the work at the front desk.
+I have four documented things. The change of August 2025 to the route planning system in last mile, which foresaw using information from the floor. The measures proposed in the material of the operational meeting of 12 June 2025. My recommendations for pre-scanning, for scanners near the ramp and for a final check before departure, meant to reduce loading time, incomplete orders and unnecessary driver movements. And a tool I built myself for the work at the front desk.
 
 I also have the places where ideas could be said. In last mile there were operational communication groups and discussions with shift leaders, dispatchers and transport partners. But I cannot confirm a formal system for ideas, where every proposal was written down, assessed, and given a decision and an answer.
 
@@ -67,7 +67,7 @@ The clearest case I have is not someone else's idea. It is mine.
 
 In the material of the operational meeting of 12 June 2025, the analysis of delays showed 2.8%, with 58 cases: traffic 17, driver performance 16, loading 4. Next to it were the proposed measures: quality checks at the ramp, someone responsible for the scanners, posters with the standard procedures, training for delicate and heavy products, and following the performance of the transport partners. This material documents the link between the analysis and the proposal. It does not document that the proposals were approved, or by whom.
 
-For pre-scanning, scanners near the ramp and the final check before departure, the trace is even thinner. They were recommendations, not measures that were put in place. I cannot confirm who received them, or whether a decision was given verbally. For this essay I went through the communications I have, and I found no written answer and no documented final decision. I cannot say whether they were reviewed, postponed or turned down. I can only say that I have no documentary trace of how their assessment ended.
+For pre-scanning, scanners near the ramp and the final check before departure, the trace is even thinner. They were recommendations, not measures that were put in place. I cannot confirm who received them, or whether a decision was given verbally. For this essay I went through the communications I have: in them I have no written answer and no documented final decision. I cannot say whether they were reviewed, postponed or turned down. I can only say that I have no documentary trace of how their assessment ended.
 
 That is the limit of this case, and the lesson I draw from it is not about anyone else. A proposal without a written answer leaves nothing, neither for the person who made it nor for whoever comes after. Today I would ask for every proposal, mine included, to get a written answer, whatever that answer is.
 
@@ -113,7 +113,7 @@ An idea that stays within the standard of the shift and can be reversed without 
 
 When a shift leader brings something that goes beyond my authority, today I would do this. First I would look at the problem the proposal is meant to solve. Then I would ask for the operational arguments. And I would take it to the level that has the authority to decide. I would not turn an idea down only because I do not have the power to approve it.
 
-The last part is the one my own recommendations lack: a written answer that goes back to the person who brought the idea.
+The last part is the one I have no record of for my own recommendations: a written answer that goes back to the person who brought the idea.
 
 ## The road of an idea
 
