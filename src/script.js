@@ -115,7 +115,7 @@
   });
 
   // Writing and Publications pulse in the menu when something came out there since the reader last opened them. Each
-  // menu item carries a stamp of what its part of the site holds (data-stamp, made when the site is built); the
+  // of the two carries a stamp of what its part of the site holds (data-stamp, made when the site is built); the
   // browser keeps the stamp it last saw (nothing leaves it). A first visit only notes the stamps; opening the part
   // notes its new stamp, and the pulse stops.
   const nav = document.querySelector(".main-nav");
@@ -131,6 +131,8 @@
   document.querySelectorAll("a[data-news]").forEach((link) => {
     if (!fresh.has(link.dataset.news)) return;
     link.classList.add("has-news");
+    // Writing and Publications sit in the little menu under Library: the place above them calls as well.
+    link.closest(".nav-item")?.querySelector(":scope > a")?.classList.add("has-news");
     const note = document.createElement("span");
     note.className = "visually-hidden";
     note.textContent = ` (${nav.dataset.newLabel || "New"})`;

@@ -65,6 +65,7 @@ body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-ring { animatio
 body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-button { box-shadow: 0 8px 22px rgba(0, 0, 0, .35); opacity: .78; transition: opacity .3s ease, transform .2s ease, box-shadow .3s ease; }
 body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-button:is(:hover, :focus-visible) { opacity: 1; }
 body:has([data-article]) :is(.main-nav, .mobile-panel) a.has-news .nav-orb,
+body:has([data-article]) .nav-menu-link.has-news i,
 body:has([data-article]) .main-nav a.has-news::after,
 body:has([data-article]) .menu-button.has-news::after { animation: none; }
 body:has([data-article]) :is(.essay-tools, .essay-notes, .essay-feedback) { background: transparent; }

@@ -238,7 +238,7 @@ button, input, select { font: inherit; }
   box-shadow: 0 0 22px -6px color-mix(in srgb, var(--blue) 75%, transparent), inset 0 0 12px -6px color-mix(in srgb, var(--blue) 60%, transparent);
   pointer-events: none;
 }
-/* The little menu under Writing, Tools, Publications and About: what is inside, shown on hover or keyboard focus
+/* The little menu under Library, Tools and About: what is inside, shown on hover or keyboard focus
    without opening the page. A card in the site's glass, its links as rows with a small planet (a role's planet in
    its own colour); the gap above it belongs to it, so the pointer can travel from the chip to the card. */
 .nav-item { position: relative; display: flex; }
@@ -342,6 +342,10 @@ button, input, select { font: inherit; }
    name, and the menu button carries a dot. */
 .main-nav a.has-news .nav-orb { background: var(--blue); animation: news-beat 1.8s ease-in-out infinite; }
 .main-nav a.has-news::after { animation: news-ring 2.6s ease-out infinite; }
+/* The two sit in the little menu under Library: there the point of the line beats, without a ring of its own, and
+   Library above them carries the call (script.js). */
+.main-nav .nav-menu-link.has-news::after { content: none; }
+.nav-menu-link.has-news i { background: var(--blue); animation: news-beat 1.8s ease-in-out infinite; }
 .mobile-panel .nav-orb { display: none; }
 .mobile-panel a.has-news .nav-orb { --point: 7px; display: inline-block; margin-left: 12px; vertical-align: .12em; background: var(--blue); animation: news-beat 1.8s ease-in-out infinite; }
 .menu-button { position: relative; }
@@ -385,6 +389,7 @@ button, input, select { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .main-nav a.has-news,
   .main-nav a.has-news .nav-orb,
+  .nav-menu-link.has-news i,
   .mobile-panel a.has-news .nav-orb,
   .menu-button.has-news::after { animation: none; box-shadow: 0 0 10px var(--blue); }
   .main-nav a.has-news { box-shadow: none; }
@@ -4740,14 +4745,6 @@ a.list-row:hover .number { text-shadow: 0 0 18px color-mix(in srgb, var(--blue) 
 
 .mobile-panel { display: none; }
 
-/* "Home" and "Start here" open the menu: they give way first when the header narrows, Home first (the brand leads
-   home too), then Start here, before the five places have to squeeze (the phone menu always lists them). */
-@media (max-width: 1300px) {
-  .main-nav .nav-home { display: none; }
-}
-@media (max-width: 1150px) {
-  .main-nav .nav-start { display: none; }
-}
 /* Narrow desktops: the longer Albanian and German labels still fit on one line. */
 @media (max-width: 1100px) {
   .header-inner { gap: 18px; }
@@ -7922,6 +7919,7 @@ body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-ring { animatio
 body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-button { box-shadow: 0 8px 22px rgba(0, 0, 0, .35); opacity: .78; transition: opacity .3s ease, transform .2s ease, box-shadow .3s ease; }
 body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-button:is(:hover, :focus-visible) { opacity: 1; }
 body:has([data-article]) :is(.main-nav, .mobile-panel) a.has-news .nav-orb,
+body:has([data-article]) .nav-menu-link.has-news i,
 body:has([data-article]) .main-nav a.has-news::after,
 body:has([data-article]) .menu-button.has-news::after { animation: none; }
 body:has([data-article]) :is(.essay-tools, .essay-notes, .essay-feedback) { background: transparent; }
@@ -15015,6 +15013,7 @@ details[open] > .rs-setup-summary::after { content: "−"; }
 :root[data-motion="paused"] .nav-menu-link:is(:hover, :focus-visible) i.is-planet::after,
 :root[data-motion="paused"] .main-nav a.has-news,
 :root[data-motion="paused"] .main-nav a.has-news .nav-orb,
+:root[data-motion="paused"] .nav-menu-link.has-news i,
 :root[data-motion="paused"] .main-nav a.has-news::after,
 :root[data-motion="paused"] .mobile-panel a.has-news .nav-orb,
 :root[data-motion="paused"] .menu-button.has-news::after,
@@ -15061,6 +15060,7 @@ details[open] > .rs-setup-summary::after { content: "−"; }
 :root[data-motion="paused"] .contact-card-orb::after { animation: none !important; }
 /* Where reduced motion puts a still light in place of a moving one, so does the pause. */
 :root[data-motion="paused"] .main-nav a.has-news .nav-orb,
+:root[data-motion="paused"] .nav-menu-link.has-news i,
 :root[data-motion="paused"] .mobile-panel a.has-news .nav-orb,
 :root[data-motion="paused"] .menu-button.has-news::after { box-shadow: 0 0 10px var(--blue); }
 :root[data-motion="paused"] .sky-lumen .lumen-dust i { opacity: .6; }

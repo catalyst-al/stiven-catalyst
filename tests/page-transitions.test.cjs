@@ -25,14 +25,34 @@ test('pages move into each other only for readers who have not asked for less mo
   }
 });
 
-test('the menu item of the page carries the piece that slides, and Writing lists its four kinds', { skip: !hasSite }, () => {
-  for (const [file, item] of [['publications.html', '/publications.html'], ['de/tools.html', '/de/tools.html'], ['sq/reflections.html', '/sq/writing.html']]) {
+test('the menu has four places; the place of the page carries the piece that slides, and Writing lists its four kinds', { skip: !hasSite }, () => {
+  for (const [file, item, lit] of [['publications.html', '/library.html', '/publications.html'], ['de/tools.html', '/de/tools.html', '/de/tools.html'], ['sq/reflections.html', '/sq/library.html', '/sq/writing.html'], ['downloads.html', '/library.html', '/downloads.html'], ['de/library.html', '/de/library.html', '/de/library.html'], ['sq/projects.html', '/sq/about.html', '/sq/projects.html']]) {
     const html = built(file);
     const nav = html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0];
     assert.equal(nav.match(/class="nav-pill"/g)?.length, 1, `${file}: one line under the menu`);
-    assert.match(nav, new RegExp(`aria-current="page" href="${item}"[^>]*><span class="nav-orb" aria-hidden="true"></span>[^<]+<span class="nav-pill" aria-hidden="true"></span></a>`), file);
-    assert.equal(nav.match(/class="nav-orb"/g)?.length, 7, `${file}: every menu item has its planet (Homepage, Start here and the five places)`);
+    assert.match(nav, new RegExp(`<a aria-current="page" href="${item}"><span class="nav-orb" aria-hidden="true"></span>[^<]+<span class="nav-pill" aria-hidden="true"></span></a>`), file);
+    assert.equal(nav.match(/class="nav-orb"/g)?.length, 4, `${file}: four places, each with its planet (Start here, Library, Tools, About)`);
+    assert.equal(nav.match(/<a class="nav-menu-link" [^>]*aria-current="page"/g)?.length, 1, `${file}: one line lit in the little menus`);
+    assert.match(nav, new RegExp(`<a class="nav-menu-link" href="${lit}" aria-current="page"`), `${file}: ${lit}`);
     assert.doesNotMatch(html.match(/<nav id="mobile-menu"[\s\S]*?<\/nav>/)[0], /nav-pill/, `${file}: the name stays unique`);
+  }
+  // The four places in order, in the menu and in the phone menu, in every language; the brand leads home.
+  for (const prefix of ['', '/de', '/sq']) {
+    const html = built(`${prefix.slice(1)}${prefix ? '/' : ''}about.html`);
+    const places = ['start', 'library', 'tools', 'about'].map((name) => `${prefix}/${name}.html`);
+    const top = [...html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0].matchAll(/<a(?: aria-current="page")? href="([^"]+)"><span class="nav-orb"/g)].map((m) => m[1]);
+    assert.deepEqual(top, places, `${prefix || 'en'}: the menu`);
+    const phone = html.match(/<nav id="mobile-menu"[\s\S]*?<\/nav>/)[0];
+    assert.deepEqual([...phone.matchAll(/\n    <a(?: aria-current="page")? href="([^"]+)">/g)].map((m) => m[1]), places, `${prefix || 'en'}: the phone menu`);
+    assert.match(html, new RegExp(`<a class="brand" href="${prefix}/"`), `${prefix || 'en'}: the brand leads home`);
+    // What left the first row is one step under a place, in both menus: Writing, Publications and Downloads under
+    // Library; the CV under Tools; Projects and Contact under About.
+    for (const menu of [html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0], phone]) {
+      for (const inner of ['writing.html', 'publications.html', 'downloads.html', 'cv.html', 'projects.html', 'contact.html']) assert.ok(menu.includes(`href="${prefix}/${inner}"`), `${prefix || 'en'}: ${inner}`);
+    }
+    // The controls beside the menu stay: languages, the shelf, the search, the theme.
+    const actions = html.match(/<div class="header-actions">[\s\S]*?<\/div>\s*<\/div>\s*<nav id="mobile-menu"/)[0];
+    for (const piece of ['class="lang-switch"', `href="${prefix}/shelf.html"`, `href="${prefix}/search.html"`, 'data-theme-toggle', 'data-menu-toggle']) assert.ok(actions.includes(piece), `${prefix || 'en'}: ${piece}`);
   }
   // No tabs above the lists any more: the Writing page lists the four kinds as rows, the way Reflections lists its pieces.
   assert.doesNotMatch(built('reflections.html'), /writing-tabs|tab-pill/);
@@ -40,14 +60,13 @@ test('the menu item of the page carries the piece that slides, and Writing lists
     const list = built(`${prefix.slice(1)}${prefix ? '/' : ''}writing.html`).match(/<section class="shell listing reflection-list writing-list">[\s\S]*?<\/section>/)[0];
     for (const page of ['insights', 'challenges', 'reflections', 'field-notes']) assert.match(list, new RegExp(`<a class="list-row" href="${prefix}/${page}.html">`), `${prefix || 'en'}: ${page}`);
   }
-  // The CV has its own place: on a career tool it is the item marked, with the tool lit in its little menu.
+  // The CV is under Tools: on a career tool Tools is the place marked, with the CV lit in its little menu.
   const cv = built('sq/tools/ats-cv/index.html').match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0];
-  assert.match(cv, /aria-current="page" class="nav-cv" href="\/sq\/cv.html">/, "the item opens the CV page, like Writing");
-  assert.match(cv, /<a class="nav-menu-link" href="\/sq\/tools\/ats-cv\/" aria-current="page">/);
-  assert.doesNotMatch(cv, /aria-current="page" href="\/sq\/tools.html"/, 'Tools is not marked as well');
+  assert.match(cv, /<a aria-current="page" href="\/sq\/tools.html">/);
+  assert.match(cv, /<a class="nav-menu-link" href="\/sq\/cv.html" aria-current="page">/);
+  // The homepage is none of the four places: nothing is marked, and the brand is the way back to it.
   const home = built('index.html').match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0];
-  assert.equal(home.match(/class="nav-pill"/g)?.length, 1, 'the homepage marks one menu item');
-  assert.match(home, /aria-current="page" class="nav-start nav-home" href="\/"><span class="nav-orb" aria-hidden="true"><\/span>Homepage<span class="nav-pill"/, 'and it is Homepage');
+  assert.doesNotMatch(home, /nav-pill|aria-current/, 'the homepage marks no place');
 });
 
 test('links are fetched ahead, and the Content Security Policy allows exactly those rules', { skip: !hasSite }, () => {
@@ -183,6 +202,17 @@ test('a returning reader sees the pulse where the stamp changed; opening the par
   const back = visit('', { 'sc-seen-writing': 'w1', 'sc-seen-publications': 'p1' });
   assert.deepEqual(back.news, ['nav:writing', 'menu', 'phone:writing']);
   assert.equal(back.label, ' (Neu)');
+  // In the menu of four places the two sit under Library, which calls with them.
+  const under = new JSDOM(`<html><body><header class="site-header"><nav class="main-nav" data-new-label="New">
+    <div class="nav-item"><a href="/library.html" id="library">Library</a><div class="nav-menu"><div class="nav-menu-inner">
+    <a class="nav-menu-link" href="/writing.html" data-news="writing" data-stamp="w2">Writing</a>
+    <a class="nav-menu-link" href="/publications.html" data-news="publications" data-stamp="p1">Publications</a></div></div></div>
+    <div class="nav-item"><a href="/tools.html" id="tools">Tools</a><div class="nav-menu"><a class="nav-menu-link" href="/cv.html">CV</a></div></div></nav></header></body></html>`, { url: 'https://example.test/', runScripts: 'outside-only', pretendToBeVisual: true });
+  under.window.localStorage.setItem('sc-seen-writing', 'w1');
+  under.window.localStorage.setItem('sc-seen-publications', 'p1');
+  under.window.eval(fs.readFileSync('src/script.js', 'utf8'));
+  assert.deepEqual([...under.window.document.querySelectorAll('.has-news')].map((el) => el.id || el.dataset.news), ['library', 'writing'], 'Library and Writing call; Publications and Tools do not');
+  assert.deepEqual(Object.keys(under.window.localStorage).filter((key) => key.startsWith('sc-seen-')).sort(), ['sc-seen-publications', 'sc-seen-writing'], 'the same two keys as before');
   const opened = visit('writing', { 'sc-seen-writing': 'w1', 'sc-seen-publications': 'p1' });
   assert.deepEqual(opened.news, [], 'on Writing itself nothing pulses');
   assert.equal(opened.seen.w, 'w2', 'and the new stamp is noted');
@@ -610,10 +640,12 @@ test('Homepage: the note of the day rises and its quotation mark drifts, the str
   for (const name of ['home-quote-drift', 'home-dot', 'home-heading']) assert.match(light, new RegExp(`@keyframes ${name}`));
 });
 
-test('the CV item opens a page that lists the three career tools, in every language', () => {
+test('the CV line under Tools opens a page that lists the three career tools, in every language', () => {
   for (const prefix of ['', '/sq', '/de']) {
     const html = built(`${prefix.slice(1)}${prefix ? '/' : ''}cv.html`);
-    assert.match(html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0], new RegExp(`aria-current="page" class="nav-cv" href="${prefix}/cv.html">`));
+    const menu = html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0];
+    assert.match(menu, new RegExp(`<a aria-current="page" href="${prefix}/tools.html">`), `${prefix || 'en'}: Tools is the place`);
+    assert.match(menu, new RegExp(`<a class="nav-menu-link" href="${prefix}/cv.html" aria-current="page">`), `${prefix || 'en'}: with the CV lit under it`);
     const list = html.match(/<section class="shell listing reflection-list writing-list cv-list">[\s\S]*?<\/section>/)[0];
     for (const tool of ['cv-builder', 'ats-cv', 'cover-letter']) assert.match(list, new RegExp(`<a class="list-row" href="${prefix}/tools/${tool}/">`), `${prefix || 'en'}: ${tool}`);
     // The CV card in the homepage hero opens the same page.
