@@ -41,11 +41,11 @@ Dieser Essay fragt, was mit diesem Wissen geschieht, wenn es zur Idee wird. Und 
 
 ## Was ich habe und was nicht
 
-Ich habe drei dokumentierte Dinge. Die Änderung vom August 2025 am System der Tourenplanung in der Last Mile, die vorsah, Informationen von vor Ort zu nutzen. Meine Empfehlungen für den Pre-Scan, für Scanner an der Rampe und für eine abschließende Vollständigkeitskontrolle. Und ein Werkzeug, das ich selbst für die Arbeit an der Rezeption gebaut habe.
+Ich habe vier dokumentierte Dinge. Die Änderung vom August 2025 am System der Tourenplanung in der Last Mile, die vorsah, Informationen von vor Ort zu nutzen. Die Maßnahmen, die im Material der operativen Besprechung vom 12. Juni 2025 vorgeschlagen wurden. Meine Empfehlungen für den Pre-Scan, für Scanner an der Rampe und für eine abschließende Kontrolle vor der Abfahrt. Und ein Werkzeug, das ich selbst für die Arbeit an der Rezeption gebaut habe.
 
 Ich habe auch die Orte, an denen Ideen ausgesprochen werden konnten. In der Last Mile gab es Gruppen für die operative Kommunikation und Gespräche mit Schichtleitern, Disponenten und Transportpartnern. Ein formales System für Ideen, in dem jeder Vorschlag festgehalten, bewertet, entschieden und beantwortet wurde, kann ich aber nicht bestätigen.
 
-Ich habe keine Zahl dazu, wie viele Ideen von Fahrern oder Kollegen kamen. Ich habe keinen dokumentierten Fall, in dem ich sagen kann, wer eine Idee hatte, wer sie genehmigt hat und wann sie zur Regel wurde. Und ich habe keinen Fall, den ich ehrlich erzählen kann, in dem ich eine Idee abgelehnt habe, die ich heute für richtig halte. Ich werde keinen davon erfinden. Der zweite Teil dieses Essays ist deshalb das, was ich heute tun würde, nicht das, was ich getan habe.
+Ich habe keine Zahl dazu, wie viele Ideen von Fahrern oder Kollegen kamen. Ich habe keinen dokumentierten Fall, in dem ich sagen kann, wer eine Idee hatte, wer sie genehmigt hat und wann sie zur Regel wurde. Und ich würde einer Mitarbeiterin oder einem Mitarbeiter keine Idee zuschreiben, ohne sicher zu sein, dass sie von ihnen stammt. Auch habe ich keinen Fall, den ich ehrlich erzählen kann, in dem ich eine Idee abgelehnt habe, die ich heute für richtig halte. Ich werde keinen davon erfinden. Der zweite Teil dieses Essays ist deshalb das, was ich heute tun würde, nicht das, was ich getan habe.
 
 ## Die Idee, die am Telefon bleibt
 
@@ -59,7 +59,9 @@ Beides ist Rohstoff für Verbesserung. Aber nur eines davon enthält schon einen
 
 Der klarste Fall, den ich habe, ist nicht die Idee eines anderen. Es ist meine.
 
-In der Last Mile habe ich den Pre-Scan, Scanner an der Rampe und eine abschließende Kontrolle vor der Abfahrt empfohlen. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Für diesen Essay habe ich die Kommunikation durchgesehen, die mir vorliegt, und weder eine schriftliche Antwort noch eine dokumentierte endgültige Entscheidung gefunden. Ich kann nicht sagen, ob sie geprüft, verschoben oder abgelehnt wurden. Ich kann nur sagen, dass ich keine dokumentarische Spur davon habe, wie ihre Bewertung endete.
+Im Material der operativen Besprechung vom 12. Juni 2025 zeigte die Analyse der Verspätungen 2,8 %, mit 58 Fällen: Verkehr 17, Fahrerleistung 16, Beladung 4. Daneben standen die vorgeschlagenen Maßnahmen: Qualitätskontrollen an der Rampe, eine Verantwortung für die Scanner, Poster mit den Standardabläufen, Schulung für empfindliche und schwere Produkte und die Verfolgung der Leistung der Transportpartner. Dieses Material dokumentiert die Verbindung zwischen Analyse und Vorschlag. Es dokumentiert nicht, dass die Vorschläge genehmigt wurden, und auch nicht, von wem.
+
+Für den Pre-Scan, die Scanner an der Rampe und die abschließende Kontrolle vor der Abfahrt ist die Spur noch dünner. Es waren Empfehlungen, keine umgesetzten Maßnahmen. Ich kann nicht bestätigen, wer sie erhalten hat oder ob mündlich eine Entscheidung fiel. Für diesen Essay habe ich die Kommunikation durchgesehen, die mir vorliegt, und weder eine schriftliche Antwort noch eine dokumentierte endgültige Entscheidung gefunden. Ich kann nicht sagen, ob sie geprüft, verschoben oder abgelehnt wurden. Ich kann nur sagen, dass ich keine dokumentarische Spur davon habe, wie ihre Bewertung endete.
 
 Das ist die Grenze dieses Falls, und die Lehre, die ich daraus ziehe, betrifft niemand anderen. Ein Vorschlag ohne schriftliche Antwort hinterlässt nichts, weder für den, der ihn gemacht hat, noch für den, der danach kommt. Heute würde ich verlangen, dass jeder Vorschlag, auch meiner, eine schriftliche Antwort bekommt, wie immer sie ausfällt.
 
@@ -73,7 +75,7 @@ Beide Fälle zeigen dasselbe von zwei Seiten. Die Idee von unten hatte Substanz.
 
 Die Änderung vom August 2025 zielte auf weniger unrealistische Pläne und sah vor, dass Informationen von vor Ort genutzt werden, um die Planung zu verbessern. Ich lese das als Eingeständnis, in der Sprache des Systems, dass das, was Fahrer wissen, einen Wert hat.
 
-Aber wie ich in [Das System ist schneller als Sie](/de/insights/the-system-is-faster-than-you/) geschrieben habe: Was sich danach verändert hat, habe ich nicht gemessen. Und ein Ziel beweist nicht, dass es den Weg gab. Informationen von vor Ort zu wollen und einen Weg zu haben, auf dem sie ankommen, geprüft werden und in den Plan eingehen, sind zwei verschiedene Dinge.
+Aber wie ich in [Das System ist schneller als Sie](/de/insights/the-system-is-faster-than-you/) geschrieben habe: Was sich danach verändert hat, habe ich nicht gemessen. Und ein Ziel beweist nicht, dass es für Informationen von vor Ort einen Weg gab.
 
 ## Warum Menschen verstummen
 

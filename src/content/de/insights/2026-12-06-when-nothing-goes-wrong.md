@@ -45,7 +45,7 @@ Die Frage wirkt leicht und ist es nicht. Die Führungskraft in der Mitte, die zw
 
 Ich habe, was ich in der Last Mile im Jahr 2025 jeden Tag geprüft habe, auch an den Tagen, an denen die Zahlen im Ziel lagen: Ladezeit, Verspätungen, Unvollständigkeitsquote, Schadensquote, die Leistung der Zustellpartner und ob die Standards an der Rampe und in der Kühlkette eingehalten wurden. Ich habe den Teil der Arbeit, der kein Löschen von Bränden war: die Analyse der Kennzahlen, das Finden der Schwachstellen im Prozess und die Vorbereitung operativer Standards. Ich habe die Nacht im Hotel, in der auch eine ruhige Nacht ihre eigene Arbeit hat, und einen schriftlichen Bericht über eine solche Nacht. Und ich habe die Woche der Führungskraft, die ich in [Der Operations Manager, der ich sein will](/de/insights/the-operations-manager-i-want-to-be/) beschrieben habe: jeden Tag ein kurzer Überblick, die Arbeit vor Ort, eine wöchentliche Durchsicht, Zeit für Menschen.
 
-Diese Woche ist ein Plan, keine Beschreibung. Ich habe keinen dokumentierten ruhigen Tag als Area Manager und keine schriftliche Routine als Führungskraft, die ich angewendet und gemessen habe. Ich habe Daten zu Monaten, in denen sich die Leistung verbessert hat, aber keine schriftliche Analyse eines guten Tages mit allen Faktoren, die ihn gut gemacht haben. Und ich habe keinen dokumentierten Fall, in dem eine Arbeitsweise des Teams eine schriftliche Regel ersetzt hat. Was folgt, außer der Nacht im Hotel, ist, wie ich es heute machen würde.
+Diese Woche ist ein Plan, keine Beschreibung. Ich habe keinen dokumentierten ruhigen Tag als Area Manager und keine schriftliche Routine als Führungskraft, die ich angewendet und gemessen habe. Ich habe einige Monatswerte, aber keine vollständige Reihe, mit der ich die Monate nach Leistung ordnen könnte, und keine schriftliche Analyse eines guten Tages mit allen Faktoren, die ihn gut gemacht haben. Und ich habe keinen dokumentierten Fall, in dem eine Arbeitsweise des Teams eine schriftliche Regel ersetzt hat. Was folgt, außer der Nacht im Hotel, ist, wie ich es heute machen würde.
 
 ## Der ruhige Tag als Arbeitstag
 
@@ -54,6 +54,8 @@ In [Wenn Verbesserung verblasst](/de/insights/when-improvement-fades/) habe ich 
 Sie wird am ruhigen Tag gebaut. Und gerade der ruhige Tag ist der, der am leichtesten für etwas anderes ausgegeben wird.
 
 So sehe ich auch meine eigene Arbeit im Jahr 2025. Die Analyse der Kennzahlen, die Schwachstellen des Prozesses und die operativen Standards sind Arbeit, die besser gelingt, wenn der Betrieb nicht unter Druck steht.
+
+Während meiner ganzen Zeit in der Last Mile habe ich mit Standards und Unterlagen gearbeitet: zur Sicherheit und Organisation der Rampe, zu den Verfahren für Beladung und Scannen, zu fehlenden Taschen, zur Kühlkette, zu empfindlichen Produkten, zum Katalog der Verstöße mit Korrekturmaßnahmen und Nachschulung und zur Berichterstattung über die Kennzahlen. Manche davon stammen aus meiner Zeit als Team Leader. Wann jeder einzelne eingeführt und formell freigegeben wurde, kann ich nicht sagen. Aber heute würde ich sagen: Solche Standards lassen sich nicht an einem Tag schreiben, an dem es an der Rampe brennt.
 
 **Der Tag ohne Probleme ist keine Belohnung für die schweren Tage. Er ist der einzige Tag, an dem Sie sich auf sie vorbereiten können.**
 
@@ -83,7 +85,7 @@ Manchmal ist die Abkürzung besser als die Regel. Ich habe keinen dokumentierten
 
 ## Drei Fragen für den guten Tag
 
-Über den schlechten Tag fragen wir viel: was passiert ist, warum, wer es übernimmt. Über den guten Tag fragen wir selten etwas. Ich auch nicht: Ich habe Monate mit besseren Zahlen, aber keine Seite, auf der steht, warum. Heute würde ich drei Fragen stellen.
+Über den schlechten Tag fragen wir viel: was passiert ist, warum, wer es übernimmt. Über den guten Tag fragen wir selten etwas. Ich auch nicht: Ich habe einige bessere Zahlen, aber keine Seite, auf der steht, warum. Heute würde ich drei Fragen stellen.
 
 1. **Was hat ihn gut gemacht?** Eine Ursache, kein Gefühl. Geringeres Aufkommen, ein vollständiges Team, eine Beladung, die pünktlich begann.
 2. **Ist das morgen noch da?** Wenn der Tag gut war, weil das Aufkommen gering war, haben Sie nichts für den Tag mit hohem Aufkommen gelernt.
@@ -95,7 +97,7 @@ In [Ein schlechter Tag oder ein Problem?](/de/insights/a-bad-day-or-a-problem/) 
 
 In all dem steckt ein Risiko, das ich deutlich sehe. Eine schriftliche Routine kann zu einer Liste zum Abhaken werden. Die Führungskraft kommt zur selben Zeit vorbei, schaut auf dieselben Dinge, schreibt „in Ordnung“ und sieht nichts mehr. Die Routine bleibt, die Aufmerksamkeit geht.
 
-Ich habe keinen Fall, in dem ich das bei meiner eigenen Routine gesehen habe, denn ich hatte keine schriftliche. Was ich jeden Tag prüfte, war nicht als Routine aufgeschrieben, mit einer Uhrzeit und einer Zeile für das, was wegfällt. Aber ich habe es als Risiko bei den Standards des Teams gesehen, über die ich in [6S ohne Plakat](/de/insights/6s-without-a-poster/) geschrieben habe: Ordnung wird nicht durch ein Plakat bewiesen, sondern dadurch, wie der Arbeitsplatz läuft, wenn der Tag schwer ist.
+Ich habe keinen Fall, in dem ich das bei meiner eigenen Routine gesehen habe, denn was ich jeden Tag prüfte, war nicht als Routine aufgeschrieben. Aber ich habe es als Risiko bei den Standards des Teams gesehen, über die ich in [6S ohne Plakat](/de/insights/6s-without-a-poster/) geschrieben habe: Ordnung wird nicht durch ein Plakat bewiesen, sondern dadurch, wie der Arbeitsplatz läuft, wenn der Tag schwer ist.
 
 Deshalb würde ich heute der Routine eine Zeile hinzufügen: was ich diese Woche gestrichen habe. Eine Routine, die nur wächst, ist keine Arbeit mehr. Und es gibt eine zweite Grenze: Ein ruhiger Tag kann nur an der Oberfläche ruhig sein. Manche Probleme zeigen sich erst später. Die Routine deckt nicht alle auf. Sie gibt Ihnen nur eine Chance mehr.
 

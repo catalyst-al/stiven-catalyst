@@ -45,17 +45,22 @@ Pas kësaj eseje vijnë: Raporti që lexohet; Kur gjithçka është urgjente; Ku
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Si kudo në këtë faqe, e ndaj atë që kam bërë nga ajo që do ta bëja sot.
-
-Ajo që kam: vitin 2025, nga janari deri në maj si Team Leader dhe nga qershori deri në tetor si Area Manager. Objektivat ndiqeshin përmes KPI-ve dhe diskutimeve operative, me katër tregues kryesorë: vonesat, porositë e paplota, dëmet dhe kohën e ngarkimit. Objektivat ndryshonin sipas performancës dhe nevojave të operacionit. Kam disa shifra të dokumentuara, që i kam përdorur edhe në ese të tjera. Dhe kam vitet në Shqipëri, ku si menaxher i përgjithshëm shitjesh dhe cluster manager isha gjithashtu në mes: mes atyre që caktonin objektivin dhe dyqaneve që duhej ta arrinin.
+Ajo që kam: vitin 2025, nga janari deri në maj si Team Leader dhe nga qershori deri në tetor si Area Manager. Objektivat ndiqeshin përmes KPI-ve dhe diskutimeve operative, me katër tregues kryesorë: vonesat, porositë e paplota, dëmet dhe kohën e ngarkimit. Objektivat ndryshonin sipas performancës dhe nevojave të operacionit. Kam objektivat fillestare të një faze të punës, me vlerat nga të cilat u nisëm, dhe një propozim për zonën e ftohtë. Dhe kam vitet në Shqipëri, ku si menaxher i përgjithshëm shitjesh dhe cluster manager isha gjithashtu në mes: mes atyre që caktonin objektivin dhe dyqaneve që duhej ta arrinin.
 
 Ajo që nuk kam: nuk mund ta konfirmoj sa shpesh ndryshonin objektivat, as kush e miratonte secilin. Kam ngritur shqetësime për mënyrën si punonte operacioni, por nuk kam asnjë rast të dokumentuar ku një objektiv ndryshoi për shkak të ndërhyrjes sime. Për këto nuk do të shpik asgjë.
 
 ## Përkthimi i parë: nga numri te turni
 
-Në prill 2025 dëmet ishin 1,06%, kundrejt një objektivi prej 0,8%. Në një raport të qershorit 2025 ishin 0,97%. Objektivin e arritëm në disa muaj, jo në çdo muaj. Këtë e kam shkruar te [Si punonim me dëmet](/sq/insights/how-we-worked-with-damage/).
+Për një fazë të punës i kam të dokumentuara objektivat fillestare, për të katër treguesit:
 
-Një numër i tillë, ashtu siç vjen nga lart, nuk i tregon drejtuesit të turnit çfarë të bëjë ndryshe sot. “Uli dëmet” nuk është detyrë. Detyrë është: cilat karroca kontrollojmë, në cilën pikë të procesit, kush e bën dhe kur e shohim rezultatin.
+- **Koha e ngarkimit:** nga 24 minuta, objektivi 20.
+- **Vonesat:** nga 2,2%, objektivi 2,0%.
+- **Porositë e paplota:** nga 1,18%, objektivi 0,8%.
+- **Dëmet:** nga 1,06%, objektivi 0,8%.
+
+Këto i përkasin asaj faze dhe nuk janë domosdoshmërisht objektivat e gjithë vitit. Për dëmet kam edhe 0,97% në një raport të qershorit 2025; objektivin e arritëm në disa muaj, jo në çdo muaj, siç e kam shkruar te [Si punonim me dëmet](/sq/insights/how-we-worked-with-damage/).
+
+Asnjë nga këta numra, ashtu siç vjen nga lart, nuk i tregon drejtuesit të turnit çfarë të bëjë ndryshe sot. “Uli dëmet” nuk është detyrë. Detyrë është: cilat karroca kontrollojmë, në cilën pikë të procesit, kush e bën dhe kur e shohim rezultatin.
 
 Ky është përkthimi i parë që i takon menaxherit në mes. Objektivi duhet zbërthyer derisa të bëhet diçka që një njeri mund ta bëjë brenda një turni. Nëse ndalet te numri, çdo nivel ia kalon tjetrit të njëjtin numër, me pak më shumë presion, deri te shoferi, që nuk ka asnjë mënyrë ta ndryshojë i vetëm.
 
@@ -67,6 +72,8 @@ Për një periudhë, koha e ngarkimit ishte rreth 24 minuta, kundrejt objektivit
 
 Shqetësimet që ngrija lidheshin sidomos me këtë: probleme që lindnin në proceset e magazinës dhe dilnin te performanca e miljes së fundit. I çoja lart me shkrim, me analiza të KPI-ve dhe në diskutimet operative. Përpiqesha ta gjeja shkakun para se të caktoja përgjegjësinë, sepse një vonesë e shoferit mund të ishte shkaktuar nga një karrocë e papërgatitur në magazinë.
 
+Një nga këto shqetësime e ktheva në propozim. Analizova kapacitetin e zonës së ftohtë dhe propozova që pozicionet të organizoheshin ndryshe: nga pesë në shtatë për nivel. Nuk kam konfirmim nëse u zbatua, prandaj e shkruaj si propozim, jo si ndryshim.
+
 Lart arrin numri: 24. Nëse menaxheri në mes çon lart vetëm atë, ose një shpjegim të përgjithshëm si “shoferët ngarkojnë ngadalë”, vendimet që merren lart ndërtohen mbi një fotografi të gabuar. Detyra e tij është ta kthejë rampën në fakte që i lexon edhe dikush që nuk ka qenë aty: ku lind problemi, sa raste ka, cila pjesë është në dorën tonë dhe cila jo.
 
 **Menaxheri në mes nuk është postier. Nëse vetëm e kalon numrin poshtë dhe shpjegimin lart, nuk ka përkthyer asgjë.**
@@ -75,9 +82,7 @@ Lart arrin numri: 24. Nëse menaxheri në mes çon lart vetëm atë, ose një sh
 
 Te [Të drejtosh njerëzit pa humbur njeriun](/sq/insights/leading-people-without-losing-the-person/) shkrova se presionin për KPI-të përpiqesha ta ktheja në problem operacional: çfarë ndodhi, ku ndodhi, cilat raste përsëriten, çfarë kontrollojmë sot, kush e merr përsipër veprimin.
 
-Kështu e kuptoj sot edhe pozicionin në mes. Presioni nga lart mund të jetë i drejtë. Por nëse zbret poshtë ashtu siç erdhi, pa u kthyer në pyetje dhe detyra, prodhon njerëz që përpiqen të duken të zënë, jo shkaqe të zgjidhura.
-
-Edhe këtu ka një kufi, dhe e kam shkruar hapur atje: nuk do të pretendoj se e kam mbrojtur gjithmonë ekipin nga presioni. Realiteti i operacioneve është më i ndërlikuar. E lë ashtu siç e shkrova, pa e zbukuruar.
+Kështu e kuptoj sot edhe pozicionin në mes. Presioni nga lart mund të jetë i drejtë. Por nëse zbret poshtë ashtu siç erdhi, pa u kthyer në pyetje dhe detyra, prodhon njerëz që përpiqen të duken të zënë, jo shkaqe të zgjidhura. Edhe këtu ka një kufi, që e kam shkruar hapur atje: nuk do të pretendoj se e kam mbrojtur gjithmonë ekipin nga presioni.
 
 ## Kur nuk mund ta zgjidhësh vetë
 
@@ -85,11 +90,9 @@ Si Area Manager nuk mund ta zgjidhja vetë çdo problem. Me katër drejtues turn
 
 Ky ishte ndryshimi kryesor pas pesë muajve si Team Leader. Atëherë merresha drejtpërdrejt me operacionin, me shoferët dhe me problemet e momentit. Si Area Manager kalova nga menaxhimi i problemeve një nga një te menaxhimi i sistemit që i prodhonte ato.
 
-Menaxheri që vazhdon ta zgjidhë vetë çdo problem, si në rolin e mëparshëm, bëhet pika ku ngec gjithçka. Një kalim i shpejtë e ka këtë rrezik: rolin e ri e merr me zakonet e të vjetrit. Nuk kam një rast të dokumentuar ku më ndodhi kjo. E shkruaj si rrezik që e shoh sot, jo si kujtim.
-
 ## Në dyqanet në Shqipëri
 
-Të qenit në mes nuk e mësova në miljen e fundit. Si cluster manager në Shqipëri koordinoja një rrjet dyqanesh dhe një ekip prej 13 vetash. Një nga vendimet ishte që pikat me performancë më të dobët të bashkoheshin me pikën kryesore të shitjes. Edhe ky ishte një përkthim: kur një objektiv nuk arrihet në një vend, ndonjëherë ndryshon struktura, jo vetëm presioni. Formulën e saktë me të cilën ndaheshin objektivat për çdo dyqan nuk e kam të dokumentuar, prandaj nuk e përshkruaj.
+Të qenit në mes nuk e mësova në miljen e fundit. Si cluster manager në Shqipëri koordinoja një rrjet dyqanesh dhe një ekip prej 13 vetash. Një nga vendimet ishte që pikat me performancë më të dobët të bashkoheshin me pikën kryesore të shitjes. Edhe ky ishte një përkthim: kur një objektiv nuk arrihet në një vend, ndonjëherë ndryshon struktura, jo vetëm presioni. Formulën me të cilën ndaheshin objektivat për çdo dyqan nuk e kam të dokumentuar, prandaj nuk e përshkruaj. Sot do t'i ndaja duke parë historikun e shitjeve, sezonin, potencialin e zonës, numrin e punonjësve dhe kapacitetin tregtar të çdo dyqani. E shkruaj si metodë të sotme, jo si formulën e atëhershme.
 
 ## Sot do ta bëja kështu
 

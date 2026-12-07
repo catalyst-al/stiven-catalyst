@@ -42,7 +42,7 @@ Pyetja duket e lehtë dhe nuk është. Menaxheri në mes, ai që është mes obj
 
 Kam atë që kontrolloja çdo ditë në miljen e fundit, në vitin 2025, edhe në ditët kur numrat ishin brenda objektivit: kohën e ngarkimit, vonesat, porositë e paplota, dëmet, performancën e partnerëve të transportit dhe respektimin e standardeve të rampës dhe të zinxhirit të ftohtë. Kam pjesën e punës që nuk ishte zjarr: analizën e treguesve, gjetjen e dobësive në proces dhe përgatitjen e standardeve operative. Kam natën në hotel, ku edhe nata e qetë ka punën e vet, dhe një raport të shkruar për një natë të tillë. Dhe kam javën e menaxherit që e përshkrova te [Operations Manager-i që dua të jem](/sq/insights/the-operations-manager-i-want-to-be/): një pasqyrë e shkurtër çdo ditë, terreni, një rishikim javor, kohë për njerëzit.
 
-Ajo javë është një plan, jo një përshkrim. Nuk kam një ditë të qetë të dokumentuar si Area Manager, as një rutinë të shkruar të menaxherit që e kam zbatuar dhe matur. Kam të dhëna për muaj kur performanca u përmirësua, por asnjë analizë të shkruar të një dite të mirë, me të gjithë faktorët që e bënë të mirë. Dhe nuk kam asnjë rast të dokumentuar ku një mënyrë pune e ekipit zëvendësoi një rregull të shkruar. Ajo që vjen më poshtë, përveç natës në hotel, është mënyra si do ta bëja sot.
+Ajo javë është një plan, jo një përshkrim. Nuk kam një ditë të qetë të dokumentuar si Area Manager, as një rutinë të shkruar të menaxherit që e kam zbatuar dhe matur. Kam disa shifra mujore, por asnjë seri të plotë që më lejon t'i rendis muajt sipas performancës, dhe asnjë analizë të shkruar të një dite të mirë, me të gjithë faktorët që e bënë të mirë. Dhe nuk kam asnjë rast të dokumentuar ku një mënyrë pune e ekipit zëvendësoi një rregull të shkruar. Ajo që vjen më poshtë, përveç natës në hotel, është mënyra si do ta bëja sot.
 
 ## Dita e qetë si ditë pune
 
@@ -51,6 +51,8 @@ Te [Kur përmirësimi shuhet](/sq/insights/when-improvement-fades/) shkrova se n
 Ndërtohet në ditën e qetë. Dhe pikërisht dita e qetë është ajo që shpenzohet më lehtë për diçka tjetër.
 
 Kështu e shoh edhe punën time të vitit 2025. Analiza e treguesve, dobësitë e procesit dhe standardet operative janë punë që bëhen më mirë kur operacioni nuk është nën presion.
+
+Gjatë gjithë kohës në miljen e fundit kam punuar me standarde dhe materiale për sigurinë dhe organizimin e rampës, procedurat e ngarkimit dhe të skanimit, çantat që mungojnë, zinxhirin e ftohtë, produktet delikate, katalogun e shkeljeve me masat korrigjuese dhe ritrajnimin, dhe raportimin e KPI-ve. Disa prej tyre nisin që kur isha Team Leader. Nuk mund të them kur u zbatua dhe u miratua zyrtarisht secili. Por sot do të thoja se standarde të tilla nuk shkruhen dot në një ditë kur rampa digjet.
 
 **Dita pa probleme nuk është shpërblim për ditët e rënda. Është dita e vetme kur mund të përgatitesh për to.**
 
@@ -80,7 +82,7 @@ Ndonjëherë shkurtorja është më e mirë se rregulli. Nuk kam një rast të d
 
 ## Tri pyetje për ditën e mirë
 
-Për ditën e keqe pyesim shumë: çfarë ndodhi, pse, kush e merr përsipër. Për ditën e mirë rrallë pyesim diçka. Edhe unë: kam muaj me numra më të mirë, por asnjë faqe ku shkruhet pse. Sot do t'i bëja tri pyetje.
+Për ditën e keqe pyesim shumë: çfarë ndodhi, pse, kush e merr përsipër. Për ditën e mirë rrallë pyesim diçka. Edhe unë: kam disa shifra më të mira, por asnjë faqe ku shkruhet pse. Sot do t'i bëja tri pyetje.
 
 1. **Çfarë e bëri të mirë?** Një shkak, jo një ndjesi. Volumi më i ulët, një ekip i plotë, një ngarkim që nisi në kohë.
 2. **A do të jetë aty edhe nesër?** Nëse dita ishte e mirë sepse volumi ishte i ulët, nesër nuk ke mësuar asgjë për ditën me volum të lartë.
@@ -92,7 +94,7 @@ Te [Një ditë e keqe apo një problem?](/sq/insights/a-bad-day-or-a-problem/) s
 
 Ka një rrezik që e shoh qartë në gjithë këtë. Një rutinë e shkruar mund të bëhet listë për t'u shënuar. Menaxheri kalon në të njëjtën orë, shikon të njëjtat gjëra, shënon “në rregull” dhe nuk sheh më asgjë. Rutina mbetet, vëmendja ikën.
 
-Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse nuk kisha një të shkruar. Ajo që kontrolloja çdo ditë nuk ishte e shkruar si rutinë, me orë dhe me një rresht për atë që hiqet. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, provohet nga si funksionon vendi i punës kur dita është e vështirë.
+Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse ajo që kontrolloja çdo ditë nuk ishte e shkruar si rutinë. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, por nga si funksionon vendi i punës kur dita është e vështirë.
 
 Prandaj sot do të shtoja një rresht te rutina: çfarë hoqa këtë javë. Një rutinë që vetëm rritet nuk është më punë. Dhe ka një kufi të dytë: dita e qetë mund të jetë e qetë vetëm në sipërfaqe. Disa probleme duken vetëm më vonë. Rutina nuk i zbulon të gjitha. I jep vetëm një shans më shumë.
 
@@ -111,8 +113,10 @@ KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
 | "Edhe në ditët kur numrat ishin brenda objektivit" | Përgjigja 4.2 (kontroll ditor); About ("të ndjekura çdo ditë") |
 | Puna jo-zjarr: analiza e treguesve, dobësitë e procesit, përgatitja e standardeve; bëhet më mirë pa presion | Përgjigja 4.1 (6 dhjetor 2026) |
 | Asnjë ditë e qetë e dokumentuar si Area Manager | Përgjigja 4.1 |
-| Muaj me performancë më të mirë, por asnjë analizë e shkruar e një dite të mirë | Përgjigja 4.3 (6 dhjetor 2026) |
-| Asnjë rast i dokumentuar ku një praktikë e ekipit zëvendësoi një rregull; mendimi që standardi duhet përmirësuar pa cenuar cilësinë dhe sigurinë | Përgjigja 4.5 (6 dhjetor 2026) |
+| Disa shifra mujore, asnjë seri e plotë për renditjen e muajve; asnjë analizë e shkruar e një dite të mirë | Përgjigja 4.3 (6 dhjetor 2026); Përgjigja e 7 dhjetorit, 4.1 |
+| Standardet me të cilat punoi në miljen e fundit: siguria dhe organizimi i rampës, ngarkimi dhe skanimi, çantat që mungojnë, zinxhiri i ftohtë, produktet delikate, katalogu i shkeljeve me masat korrigjuese dhe ritrajnimin, raportimi i KPI-ve; disa që nga koha si Team Leader; datat e zbatimit dhe të miratimit zyrtar nuk dihen | Përgjigja e 7 dhjetorit, 4.3 |
+| "Standarde të tilla nuk shkruhen dot në një ditë kur rampa digjet" | Mendim i sotëm, i shënuar si i tillë |
+| Asnjë rast i dokumentuar ku një praktikë e ekipit zëvendësoi një rregull; mendimi që standardi duhet përmirësuar pa cenuar cilësinë dhe sigurinë | Përgjigja 4.5 (6 dhjetor 2026); Përgjigja e 7 dhjetorit, 4.2 |
 | Nata e 26 korrikut 2026: zënie më e ulët, pa parregullsi të raportuara, kontrollet dhe përgatitjet u bënë | Përgjigja 4.4 (raporti i natës, 26.07.2026) |
 | Natën e qetë: rezervimet, statusi i dhomave, mysafirët që nuk u paraqitën, parashikimi i mëngjesit, dorëzimi i turnit, standardizimi i procedurave, mjetet për recepsionin | Përgjigja 4.4; pagesat nuk përmenden (rregulli 6) |
 | Java e menaxherit: pasqyrë ditore, terreni, rishikim javor, kohë për njerëzit | "Operations Manager-i që dua të jem" (plan, jo praktikë) |
@@ -124,11 +128,11 @@ KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
 | Rregulli provohet nga si funksionon vendi kur dita është e vështirë | "6S pa poster" |
 | Rutina si standard, tri pyetjet, vizita te standardi që funksionon, rreshti "çfarë hoqa" | "Sot do ta bëja kështu", i shënuar si i tillë |
 
-Asnjë emër kompanie, sistemi ose kolegu. Asnjë detaj pagesash ose sigurie i hotelit.
+Asnjë emër kompanie, sistemi ose kolegu. Asnjë detaj pagesash ose sigurie i hotelit. Rishikimi i dytë: 7 dhjetor 2026; "rezultatet në CV" nuk përdoren.
 -->
 
 ## Pyetjet që mbeten të hapura
 
-1. Cilët muaj të vitit 2025 ishin më të mirët, dhe a mund të thuhet sot, edhe pa analizë të shkruar, çfarë i dalloi?
-2. A ka pasur një rast, në miljen e fundit ose në hotel, kur një mënyrë pune e ekipit u bë rregull i shkruar?
-3. Cilat standarde operative i përgatite si Area Manager, dhe a u zbatuan?
+1. Një seri e plotë mujore e vitit 2025, që të thuhet cilët muaj ishin më të mirët dhe çfarë i dalloi.
+2. Një rast, në miljen e fundit ose në hotel, kur një mënyrë pune e ekipit u bë rregull i shkruar.
+3. Kur u zbatua dhe u miratua zyrtarisht secili nga standardet me të cilat punove.
