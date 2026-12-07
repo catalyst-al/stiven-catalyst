@@ -91,8 +91,6 @@ Als Area Manager konnte ich nicht jedes Problem selbst lösen. Mit vier Schichtl
 
 Das war die wichtigste Veränderung nach fünf Monaten als Team Leader. Damals kümmerte ich mich direkt um den Betrieb, die Fahrer und die Probleme des Augenblicks. Als Area Manager ging ich vom Steuern einzelner Probleme zum Steuern des Systems über, das sie hervorbrachte.
 
-Eine Führungskraft, die weiterhin jedes Problem selbst löst, wie in der vorherigen Rolle, wird zu dem Punkt, an dem alles hängen bleibt. Ein schneller Wechsel birgt dieses Risiko: Man übernimmt die neue Rolle mit den Gewohnheiten der alten. Ich habe keinen dokumentierten Fall, in dem mir das passiert ist. Ich schreibe es als Risiko, das ich heute sehe, nicht als Erinnerung.
-
 ## In den Geschäften in Albanien
 
 In der Mitte zu stehen habe ich nicht erst in der Last Mile gelernt. Als Cluster Manager in Albanien koordinierte ich ein Netz von Geschäften und ein Team von 13 Personen. Eine der Entscheidungen war, die schwächeren Verkaufsstellen mit der Hauptverkaufsstelle zusammenzulegen. Auch das war eine Übersetzung: Wenn ein Ziel an einem Ort nicht erreichbar ist, ändert sich manchmal die Struktur, nicht nur der Druck. Die Formel, nach der die Ziele auf die einzelnen Geschäfte verteilt wurden, habe ich nicht dokumentiert, deshalb beschreibe ich sie nicht. Heute würde ich sie nach der Verkaufshistorie, der Saison, dem Potenzial des Gebiets, der Zahl der Mitarbeitenden und der Verkaufskapazität jedes Geschäfts verteilen. Ich schreibe das als heutige Methode, nicht als die damalige Formel.

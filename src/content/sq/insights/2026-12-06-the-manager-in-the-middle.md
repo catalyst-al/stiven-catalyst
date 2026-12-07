@@ -90,8 +90,6 @@ Si Area Manager nuk mund ta zgjidhja vetë çdo problem. Me katër drejtues turn
 
 Ky ishte ndryshimi kryesor pas pesë muajve si Team Leader. Atëherë merresha drejtpërdrejt me operacionin, me shoferët dhe me problemet e momentit. Si Area Manager kalova nga menaxhimi i problemeve një nga një te menaxhimi i sistemit që i prodhonte ato.
 
-Menaxheri që vazhdon ta zgjidhë vetë çdo problem, si në rolin e mëparshëm, bëhet pika ku ngec gjithçka. Një kalim i shpejtë e ka këtë rrezik: rolin e ri e merr me zakonet e të vjetrit. Nuk kam një rast të dokumentuar ku më ndodhi kjo. E shkruaj si rrezik që e shoh sot, jo si kujtim.
-
 ## Në dyqanet në Shqipëri
 
 Të qenit në mes nuk e mësova në miljen e fundit. Si cluster manager në Shqipëri koordinoja një rrjet dyqanesh dhe një ekip prej 13 vetash. Një nga vendimet ishte që pikat me performancë më të dobët të bashkoheshin me pikën kryesore të shitjes. Edhe ky ishte një përkthim: kur një objektiv nuk arrihet në një vend, ndonjëherë ndryshon struktura, jo vetëm presioni. Formulën me të cilën ndaheshin objektivat për çdo dyqan nuk e kam të dokumentuar, prandaj nuk e përshkruaj. Sot do t'i ndaja duke parë historikun e shitjeve, sezonin, potencialin e zonës, numrin e punonjësve dhe kapacitetin tregtar të çdo dyqani. E shkruaj si metodë të sotme, jo si formulën e atëhershme.

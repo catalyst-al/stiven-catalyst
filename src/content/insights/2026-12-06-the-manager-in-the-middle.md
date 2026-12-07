@@ -96,8 +96,6 @@ As Area Manager I could not solve every problem myself. With four shift leaders 
 
 That was the main change after five months as Team Leader. Back then I dealt directly with the operation, the drivers and the problems of the moment. As Area Manager I moved from managing problems one by one to managing the system that produced them.
 
-A manager who keeps solving every problem personally, as in the previous role, becomes the point where everything gets stuck. A quick move carries this risk: you take on the new role with the habits of the old one. I have no documented case where this happened to me. I write it as a risk I see today, not as a memory.
-
 ## In the shops in Albania
 
 I did not learn to be in the middle in last mile. As cluster manager in Albania I coordinated a network of shops and a team of 13 people. One of the decisions was to merge the weaker points of sale into the main one. That was a translation too: when a target cannot be reached in one place, sometimes the structure changes, not only the pressure. I have no documentation of the formula by which the targets were split between the shops, so I do not describe it. Today I would split them by looking at the sales history, the season, the potential of the area, the number of staff and the trading capacity of each shop. I write it as today's method, not as the formula of the time.
