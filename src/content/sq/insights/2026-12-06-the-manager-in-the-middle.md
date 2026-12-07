@@ -72,7 +72,7 @@ Për një periudhë, koha e ngarkimit ishte rreth 24 minuta, kundrejt objektivit
 
 Shqetësimet që ngrija lidheshin sidomos me këtë: probleme që lindnin në proceset e magazinës dhe dilnin te performanca e miljes së fundit. I çoja lart me shkrim, me analiza të KPI-ve dhe në diskutimet operative. Përpiqesha ta gjeja shkakun para se të caktoja përgjegjësinë, sepse një vonesë e shoferit mund të ishte shkaktuar nga një karrocë e papërgatitur në magazinë.
 
-Një nga këto shqetësime e ktheva në propozim. Analizova kapacitetin e zonës së ftohtë dhe propozova që pozicionet të organizoheshin ndryshe: nga pesë në shtatë për nivel. Nuk kam konfirmim nëse u zbatua, prandaj e shkruaj si propozim, jo si ndryshim.
+Një nga këto shqetësime e ktheva në propozim. Analizova kapacitetin e zonës së ftohtë dhe propozova që pozicionet të organizoheshin ndryshe: nga pesë në shtatë për nivel. Në teori, kjo do të thoshte 40% më shumë kapacitet. Nuk kam konfirmim nëse u zbatua, prandaj e shkruaj si propozim, jo si ndryshim.
 
 Lart arrin numri: 24. Nëse menaxheri në mes çon lart vetëm atë, ose një shpjegim të përgjithshëm si “shoferët ngarkojnë ngadalë”, vendimet që merren lart ndërtohen mbi një fotografi të gabuar. Detyra e tij është ta kthejë rampën në fakte që i lexon edhe dikush që nuk ka qenë aty: ku lind problemi, sa raste ka, cila pjesë është në dorën tonë dhe cila jo.
 

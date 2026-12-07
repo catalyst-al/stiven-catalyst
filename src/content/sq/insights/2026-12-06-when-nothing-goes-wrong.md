@@ -55,7 +55,7 @@ Ndërtohet në ditën e qetë. Dhe pikërisht dita e qetë është ajo që shpen
 
 Kështu e shoh edhe punën time të vitit 2025. Analiza e treguesve, dobësitë e procesit dhe standardet operative janë punë që bëhen më mirë kur operacioni nuk është nën presion.
 
-Gjatë gjithë kohës në miljen e fundit kam punuar me standarde dhe materiale për sigurinë dhe organizimin e rampës, procedurat e ngarkimit dhe të skanimit, çantat që mungojnë, zinxhirin e ftohtë, produktet delikate, katalogun e shkeljeve me masat korrigjuese dhe ritrajnimin, dhe raportimin e KPI-ve. Disa prej tyre nisin që kur isha Team Leader. Nuk mund të them kur u zbatua dhe u miratua zyrtarisht secili. Por sot do të thoja se standarde të tilla nuk shkruhen dot në një ditë kur rampa digjet.
+Gjatë gjithë kohës në miljen e fundit kam punuar me standarde dhe materiale për sigurinë dhe organizimin e rampës, procedurat e ngarkimit dhe të skanimit, çantat që mungojnë, zinxhirin e ftohtë, produktet delikate, katalogun e shkeljeve me masat korrigjuese dhe ritrajnimin, dhe raportimin e KPI-ve. Disa standarde të rampës i mbaj mend qartë: shoferët i mbyllin portat e ngarkimit pas ngarkimit; produktet e ftohura dhe të ngrira skanohen brenda zonave të tyre të temperaturës; çanta që mungon i raportohet Team Leader-it përgjegjës; shoferi pret brenda zonës së caktuar sa kontrollohet çanta që mungon; kontejnerët e produkteve të ngrira duhet të kenë kapak; objektivi i kohës së ngarkimit është 20 minuta. Disa prej tyre nisin që kur isha Team Leader. Nuk mund të them kur u zbatua dhe u miratua zyrtarisht secili, as nëse ndonjëri lindi fillimisht si praktikë e ekipit para se të shkruhej. Por sot do të thoja se standarde të tilla nuk shkruhen dot në një ditë kur rampa digjet.
 
 **Dita pa probleme nuk është shpërblim për ditët e rënda. Është dita e vetme kur mund të përgatitesh për to.**
 
@@ -97,7 +97,7 @@ Te [Një ditë e keqe apo një problem?](/sq/insights/a-bad-day-or-a-problem/) s
 
 Ka një rrezik që e shoh qartë në gjithë këtë. Një rutinë e shkruar mund të bëhet listë për t'u shënuar. Menaxheri kalon në të njëjtën orë, shikon të njëjtat gjëra, shënon “në rregull” dhe nuk sheh më asgjë. Rutina mbetet, vëmendja ikën.
 
-Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse ajo që kontrolloja çdo ditë nuk ishte e shkruar si rutinë. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, por nga si funksionon vendi i punës kur dita është e vështirë.
+Nuk kam një rast ku e kam parë këtë të ndodhë me rutinën time, sepse nuk kam një version të shkruar të rutinës që kontrolloja çdo ditë. Por e kam parë si rrezik te standardet e ekipit, për të cilat shkrova te [6S pa poster](/sq/insights/6s-without-a-poster/): rregulli nuk provohet nga një poster, por nga si funksionon vendi i punës kur dita është e vështirë.
 
 Prandaj sot do të shtoja një rresht te rutina: çfarë hoqa këtë javë. Një rutinë që vetëm rritet nuk është më punë. Dhe ka një kufi të dytë: dita e qetë mund të jetë e qetë vetëm në sipërfaqe. Disa probleme duken vetëm më vonë. Rutina nuk i zbulon të gjitha. I jep vetëm një shans më shumë.
 

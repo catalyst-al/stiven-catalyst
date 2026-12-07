@@ -73,7 +73,7 @@ Eine Zeit lang lag die Ladezeit bei etwa 24 Minuten, bei einem Ziel von etwa 20.
 
 Die Bedenken, die ich äußerte, betrafen vor allem das: Probleme, die in den Lagerprozessen entstanden und sich in der Leistung der Last Mile zeigten. Ich gab sie schriftlich, mit Kennzahlenanalysen und in betrieblichen Besprechungen nach oben weiter. Ich versuchte, die Ursache zu finden, bevor ich Verantwortung zuwies, denn eine Verspätung des Fahrers konnte von einem Trolley kommen, der im Lager nicht vorbereitet worden war.
 
-Eines dieser Bedenken habe ich in einen Vorschlag verwandelt. Ich analysierte die Kapazität der Kühlzone und schlug vor, die Stellplätze anders zu organisieren: von fünf auf sieben pro Ebene. Ich habe keine Bestätigung, dass er umgesetzt wurde, deshalb schreibe ich ihn als Vorschlag, nicht als Änderung.
+Eines dieser Bedenken habe ich in einen Vorschlag verwandelt. Ich analysierte die Kapazität der Kühlzone und schlug vor, die Stellplätze anders zu organisieren: von fünf auf sieben pro Ebene. Theoretisch hätte das 40 % mehr Kapazität bedeutet. Ich habe keine Bestätigung, dass er umgesetzt wurde, deshalb schreibe ich ihn als Vorschlag, nicht als Änderung.
 
 Oben kommt die Zahl an: 24. Schickt die Führungskraft in der Mitte nur diese nach oben, oder eine allgemeine Erklärung wie „die Fahrer laden langsam“, dann werden die Entscheidungen oben auf einem falschen Bild aufgebaut. Ihre Aufgabe ist, die Rampe in Tatsachen zu verwandeln, die auch jemand lesen kann, der nicht dort war: wo das Problem entsteht, wie viele Fälle es gibt, welcher Teil in unserer Hand liegt und welcher nicht.
 

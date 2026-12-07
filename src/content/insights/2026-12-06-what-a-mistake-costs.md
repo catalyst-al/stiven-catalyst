@@ -43,7 +43,7 @@ firstMove:
 
 That is how damage looked in the April 2025 report, and I used that figure in [How we worked with damage](/insights/how-we-worked-with-damage/) too. There I asked where damage is born. Here I want to ask a different question, one that a manager in the middle often hears from above and rarely has ready: what does it cost?
 
-The report did not say. It showed a percentage and a target. The percentage was accurate, but the cost of that damage was spread across the minutes of many people, and nobody added them up in one place.
+The report did not say. It showed a percentage and a target. The percentage was accurate, but the cost of that damage was spread across the minutes of many people, and I have no document where they were added up in one place.
 
 ## What I have and what I do not have
 
