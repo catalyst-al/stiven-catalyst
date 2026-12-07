@@ -11,6 +11,7 @@ import { essayBody, essayContents } from "./lib/essay-body.js";
 import { withDiagram } from "./lib/diagrams.js";
 import { searchIndex } from "./lib/search-index.js";
 import { catalogue } from "./lib/catalogue.js";
+import { libraryView } from "./lib/library.js";
 import { feedEntries } from "./lib/feed-entries.js";
 import { LIVE_PAGES, livePagesCss, clearLivePages } from "./lib/live-pages.js";
 import { writingLinks } from "./lib/writing-links.js";
@@ -395,6 +396,13 @@ export default function (eleventyConfig) {
     for (const [code, list] of catalogues) fs.writeFileSync(`.cache/catalogue/${code}.json`, JSON.stringify(list.map(({ body, ...rest }) => rest)));
   });
   eleventyConfig.addFilter("catalogue", catalogueOf);
+  // The Library page's view of the catalogue (lib/library.js), and a month ("2026-10") in the words of a language.
+  eleventyConfig.addFilter("libraryView", (entries, options) => libraryView(entries, options));
+  eleventyConfig.addFilter("monthLabel", (id, lang) => {
+    if (!/^\d{4}-\d{2}/.test(id || "")) return "";
+    const name = new Date(`${id.slice(0, 7)}-01T00:00:00Z`).toLocaleDateString(LOCALES[lang] || LOCALES.en, { month: "long", year: "numeric", timeZone: "UTC" });
+    return name.charAt(0).toUpperCase() + name.slice(1);
+  });
   // The search index of a language, as JSON (lib/search-index.js, read by js/search.js): the catalogue, the tools and
   // the main pages.
   eleventyConfig.addFilter("searchIndex", (lang, collections, tools, pages, publications) =>

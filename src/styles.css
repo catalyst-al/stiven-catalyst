@@ -15061,3 +15061,141 @@ details[open] > .rs-setup-summary::after { content: "−"; }
 :root[data-motion="paused"] .in-family .scale-option input:checked + span::before,
 :root[data-motion="paused"] .in-family .chip[aria-pressed="true"]::before,
 :root[data-motion="paused"] .in-family .cv-theme:has(input:checked)::before { opacity: .85; }
+/* The Library (pages/library.njk): a compact heading, the field and the formats at once, and one quiet list. */
+.library-head { padding: 64px 0 26px; }
+.library-head h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(40px, 7vw, 76px);
+  font-weight: 900;
+  letter-spacing: -.05em;
+  line-height: .92;
+  text-transform: uppercase;
+}
+.library-head .lede { max-width: 56ch; margin: 18px 0 0; color: var(--muted); font-size: 18px; }
+.library { padding-bottom: 100px; }
+html:not(.js) .library-controls { display: none; }
+.library-controls { display: grid; gap: 16px; padding: 6px 0 20px; border-bottom: 1px solid var(--line); }
+.library-find { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.library-find .filter-search { flex: 1 1 320px; max-width: 560px; }
+.library-scope { margin: 0; color: var(--muted); font-size: 13px; }
+.library-scope a { color: var(--ink); text-underline-offset: 3px; }
+.library-scope a:hover { color: var(--blue); }
+.library-narrow summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.library-narrow summary::-webkit-details-marker { display: none; }
+.library-narrow summary::before { content: "+"; display: inline-block; width: 1em; color: var(--blue); font-weight: 800; text-align: center; }
+.library-narrow[open] summary::before { content: "−"; }
+.library-narrow summary:hover { color: var(--ink); }
+.library-narrow-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 14px; margin-top: 14px; }
+.library-narrow-fields label, .library-sort { display: grid; gap: 6px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.library-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.library-select:hover { border-color: color-mix(in srgb, var(--blue) 45%, var(--line)); }
+.library-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.library-bar .filter-count { margin-right: auto; }
+.library-sort { display: flex; align-items: center; gap: 10px; }
+.library-sort .library-select { width: auto; min-height: 38px; padding: 6px 10px; font-size: 14px; }
+.library-clear { padding: 6px 0; border: 0; background: none; color: var(--blue); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.library-clear[hidden], .library-list [hidden], .library-empty[hidden] { display: none; }
+
+.library-group {
+  margin: 46px 0 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.library-group small { margin-right: 8px; color: var(--blue); font-size: inherit; }
+.library-list > .library-group:first-child, .library-list > .library-group[hidden] + .library-group { margin-top: 30px; }
+.library-row {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr) minmax(0, auto);
+  gap: 6px 26px;
+  align-items: start;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+  text-decoration: none;
+}
+.library-kind { padding-top: 5px; color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.library-kind b { margin-left: 4px; color: var(--muted); font-weight: 800; }
+.library-text { display: block; min-width: 0; }
+.library-text .library-kind { display: block; padding: 0 0 6px; }
+.library-row h3 { margin: 0; font-family: var(--serif); font-size: clamp(21px, 2.3vw, 27px); font-weight: 400; letter-spacing: -.015em; line-height: 1.15; overflow-wrap: anywhere; }
+.library-row p { display: -webkit-box; margin: 6px 0 0; overflow: hidden; color: var(--muted); font-size: 15px; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.library-meta { display: grid; gap: 4px; justify-items: end; padding-top: 5px; color: var(--muted); font-size: 11px; letter-spacing: .08em; text-align: right; text-transform: uppercase; white-space: nowrap; }
+.library-row:hover h3, .library-issue:hover .library-issue-title { color: var(--blue); }
+.library-row h3, .library-issue-title { transition: color .25s ease; }
+.library-row:focus-visible, .library-issue:focus-visible, .library-narrow summary:focus-visible, .library-issues summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 6px; }
+/* A book and a publication carry their cover in the first column; a book's is larger. */
+.library-cover { display: block; width: 80px; }
+.library-cover img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .7), 0 0 0 1px var(--line); }
+.library-row.is-book .library-cover { width: 112px; }
+.library-row.is-book h3 { font-size: clamp(25px, 3vw, 36px); }
+.library-row.is-book p { -webkit-line-clamp: 3; }
+/* A numbered publication is one row with its issues folded under it. */
+.library-collection { border-bottom: 1px solid var(--line); }
+.library-collection > .library-row { border-bottom: 0; padding-bottom: 12px; }
+.library-issues { margin: 0 0 16px 158px; }
+.library-issues summary { display: inline-block; color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer; }
+.library-issues summary:hover { color: var(--ink); }
+.library-issue-list { margin-top: 10px; border-top: 1px solid var(--line); }
+.library-issue { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 14px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); color: inherit; font-size: 15px; text-decoration: none; }
+.library-issue-no { color: var(--blue); font-size: 12px; font-weight: 800; }
+.library-issue-title { overflow-wrap: anywhere; }
+.library-issue-date { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.library-empty { padding: 44px 0 10px; }
+.library-empty p { margin: 0 0 12px; color: var(--muted); font-family: var(--serif); font-size: 22px; }
+.library-more { margin-top: 34px; }
+@media (max-width: 760px) {
+  .library-head { padding: 40px 0 18px; }
+  .library-head .lede { font-size: 16px; }
+  /* The formats in one line that scrolls sideways, so the list starts on the first screen. */
+  .library-formats { flex-wrap: nowrap; margin: 0 -14px; padding: 2px 14px; overflow-x: auto; scrollbar-width: none; }
+  .library-formats::-webkit-scrollbar { display: none; }
+  .library-formats .chip { flex: 0 0 auto; }
+  .library-narrow-fields { grid-template-columns: minmax(0, 1fr); }
+  .library-row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 16px 0; }
+  .library-row.has-cover { grid-template-columns: 64px minmax(0, 1fr); gap: 4px 16px; }
+  .library-row.has-cover.is-book { grid-template-columns: 84px minmax(0, 1fr); }
+  .library-cover, .library-row.is-book .library-cover { width: 100%; grid-row: span 2; }
+  .library-kind { padding-top: 0; }
+  .library-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-items: start; padding-top: 4px; text-align: left; white-space: normal; }
+  .library-issues { margin-left: 0; }
+  .library-issue { grid-template-columns: 30px minmax(0, 1fr); }
+  .library-issue-date { grid-column: 2; }
+}
+/* The way in from Writing and Publications, under their line. */
+.library-entry { max-width: 670px; margin: 22px 0 0 auto; }
+/* On a wide screen the books stand side by side, while the list is in its own order. */
+@media (min-width: 900px) {
+  .library-list:not([data-sorted]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+  .library-list:not([data-sorted]) > * { grid-column: 1 / -1; }
+  .library-list:not([data-sorted]) > .is-book { grid-column: auto; grid-template-columns: 112px minmax(0, 1fr); }
+  .library-list:not([data-sorted]) > .is-book .library-meta { grid-column: 2; justify-items: start; padding-top: 0; }
+}
