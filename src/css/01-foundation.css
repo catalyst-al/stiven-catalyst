@@ -254,12 +254,18 @@ button, input, select { font: inherit; }
   transition: opacity .18s ease, translate .25s cubic-bezier(.22, 1, .36, 1), visibility 0s linear .25s;
 }
 .nav-item:hover .nav-menu,
-.nav-item:focus-within .nav-menu {
+.nav-item:focus-within .nav-menu,
+.nav-item.is-open .nav-menu {
   visibility: visible;
   opacity: 1;
   translate: -50% 0;
   transition: opacity .2s ease .06s, translate .3s cubic-bezier(.22, 1, .36, 1) .06s, visibility 0s linear .06s;
 }
+/* By keyboard or by a tap the lines are there at once, so the next Tab finds them: only the fade is left, and the
+   short wait stays for the pointer passing over. Escape puts an open menu away (script.js). */
+.nav-item:focus-within .nav-menu,
+.nav-item.is-open .nav-menu { transition: opacity .2s ease, translate .3s cubic-bezier(.22, 1, .36, 1), visibility 0s; }
+.main-nav .nav-item.is-dismissed .nav-menu { visibility: hidden; opacity: 0; transition: none; }
 .nav-menu-inner {
   display: grid;
   min-width: 250px;
@@ -271,6 +277,8 @@ button, input, select { font: inherit; }
   backdrop-filter: blur(14px);
   box-shadow: var(--shadow), 0 0 30px -12px color-mix(in srgb, var(--blue) 55%, transparent);
 }
+/* On the light paper the glass let large type behind it show through the lines: there the card is solid. */
+[data-theme="light"] .nav-menu-inner { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
 .main-nav .nav-menu a.nav-menu-link {
   display: flex;
   align-items: center;
@@ -336,7 +344,7 @@ button, input, select { font: inherit; }
 [data-theme="light"] .nav-menu-link i.is-planet { box-shadow: 0 0 0 1px rgba(11, 16, 21, .2), 0 0 8px color-mix(in srgb, var(--planet) 60%, transparent); }
 .nav-menu-link span { display: grid; gap: 1px; }
 .nav-menu-link small { color: var(--muted); font-size: 12px; font-weight: 500; }
-@media (prefers-reduced-motion: reduce) { .nav-menu, .nav-item:hover .nav-menu, .nav-item:focus-within .nav-menu { transition: none; translate: -50% 0; } }
+@media (prefers-reduced-motion: reduce) { .nav-menu, .nav-item:hover .nav-menu, .nav-item:focus-within .nav-menu, .nav-item.is-open .nav-menu { transition: none; translate: -50% 0; } }
 /* Something new in Writing or Publications since the reader last opened it (script.js): the point beats, in the
    accent, and a ring of light leaves the pill, the way the family chips call. In the phone menu the point follows the
    name, and the menu button carries a dot. */

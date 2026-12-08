@@ -37,10 +37,22 @@ for (const { lang, prefix } of LOCALES) {
       }
       await expect(page.locator(`.nav-menu-link[href="${prefix}/writing.html"]`)).toHaveAttribute("aria-current", "page");
       await expectAccessible(page);
-      // Tab from Tools walks down its little menu to the CV, its last line; Enter follows it.
+      // Tab from Tools walks down its little menu to the CV, its last line, with no wait for the menu to appear: its
+      // lines can take the focus the moment the place has it. Enter follows the line.
       await page.locator(`.main-nav > .nav-item > a[href="${prefix}/tools.html"]`).focus();
-      await expect(page.locator(`.nav-menu-link[href="${prefix}/tools.html"]`)).toBeVisible();
-      for (let step = 0; step < 8 && await page.evaluate(() => document.activeElement.getAttribute("href")) !== `${prefix}/cv.html`; step += 1) await page.keyboard.press("Tab");
+      await page.keyboard.press("Tab");
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/tools.html"]`)).toBeFocused();
+      for (let step = 0; step < 5; step += 1) await page.keyboard.press("Tab");
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeFocused();
+      // Escape puts the open menu away and leaves the focus where it is; it is back once the focus has left and returned.
+      await page.keyboard.press("Escape");
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeHidden();
+      await page.locator(`.main-nav > .nav-item > a[href="${prefix}/about.html"]`).focus();
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/contact.html"]`)).toBeVisible();
+      await page.keyboard.press("Escape");
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/contact.html"]`)).toBeHidden();
+      await page.locator(`.main-nav > .nav-item > a[href="${prefix}/tools.html"]`).focus();
+      for (let step = 0; step < 6; step += 1) await page.keyboard.press("Tab");
       await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeFocused();
       await page.keyboard.press("Enter");
       await expect(page).toHaveURL(new RegExp(`${prefix}/cv\\.html$`));
@@ -86,5 +98,48 @@ for (const { lang, prefix } of LOCALES) {
         expect(await overflow(page), `${path} at ${width}`).toBeLessThanOrEqual(0);
       }
     }
+  });
+
+  test(`menu: Contact lights About, the light card is solid, and a tablet without hover opens a place by a tap (${lang})`, async ({ page, browser, theme, baseURL }) => {
+    await page.setViewportSize({ width: 1024, height: 768 });
+    await page.goto(`${prefix}/contact.html`);
+    await expect(page.locator(".main-nav > .nav-item > a[aria-current='page']")).toHaveAttribute("href", `${prefix}/about.html`);
+    await expect(page.locator(".nav-menu-link[aria-current='page']")).toHaveAttribute("href", `${prefix}/contact.html`);
+    // Two menus at once, one under the pointer and one with the focus: Escape puts both away.
+    await page.locator(`.main-nav > .nav-item > a[href="${prefix}/library.html"]`).hover();
+    await page.locator(`.main-nav > .nav-item > a[href="${prefix}/tools.html"]`).focus();
+    await expect(page.locator(`.nav-menu-link[href="${prefix}/writing.html"]`)).toBeVisible();
+    await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeVisible();
+    // In the light theme nothing behind the card shows through it.
+    if (theme === "light") expect(await page.locator(".nav-menu-inner").first().evaluate((card) => getComputedStyle(card).backgroundColor)).toMatch(/^rgb\(/);
+    await page.keyboard.press("Escape");
+    await expect(page.locator(`.nav-menu-link[href="${prefix}/writing.html"]`)).toBeHidden();
+    await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeHidden();
+    // A tablet in landscape, touch only: the first tap on a place opens what is under it instead of leaving the
+    // page, each line there answers a tap, and a tap elsewhere closes it.
+    const tablet = await browser.newContext({ baseURL, viewport: { width: 1024, height: 768 }, hasTouch: true, isMobile: true, colorScheme: theme });
+    const touch = await tablet.newPage();
+    await touch.goto(`${prefix}/about.html`);
+    expect(await touch.evaluate(() => matchMedia("(hover: none)").matches)).toBe(true);
+    await expect(touch.locator(".main-nav")).toBeVisible();
+    for (const [place, inner] of Object.entries(UNDER)) {
+      await touch.locator(`.main-nav > .nav-item > a[href="${prefix}/${place}.html"]`).tap();
+      await expect(touch).toHaveURL(new RegExp(`${prefix}/about\\.html$`));
+      for (const name of [place, ...inner]) await expect(touch.locator(`.nav-menu-link[href="${prefix}/${name}.html"]`)).toBeVisible();
+      for (const [other, lines] of Object.entries(UNDER)) if (other !== place) await expect(touch.locator(`.nav-menu-link[href="${prefix}/${lines[0]}.html"]`)).toBeHidden();
+    }
+    await touch.locator("main h1").first().tap();
+    await expect(touch.locator(`.nav-menu-link[href="${prefix}/contact.html"]`)).toBeHidden();
+    await touch.locator(`.main-nav > .nav-item > a[href="${prefix}/library.html"]`).tap();
+    await touch.locator(`.nav-menu-link[href="${prefix}/writing.html"]`).tap();
+    await expect(touch).toHaveURL(new RegExp(`${prefix}/writing\\.html$`));
+    await touch.locator(`.main-nav > .nav-item > a[href="${prefix}/tools.html"]`).tap();
+    await touch.locator(`.nav-menu-link[href="${prefix}/cv.html"]`).tap();
+    await expect(touch).toHaveURL(new RegExp(`${prefix}/cv\\.html$`));
+    // A second tap on the open place goes to the place itself.
+    await touch.locator(`.main-nav > .nav-item > a[href="${prefix}/library.html"]`).tap();
+    await touch.locator(`.main-nav > .nav-item > a[href="${prefix}/library.html"]`).tap();
+    await expect(touch).toHaveURL(new RegExp(`${prefix}/library\\.html$`));
+    await tablet.close();
   });
 }

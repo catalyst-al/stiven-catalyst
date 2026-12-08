@@ -26,7 +26,7 @@ test('pages move into each other only for readers who have not asked for less mo
 });
 
 test('the menu has four places; the place of the page carries the piece that slides, and Writing lists its four kinds', { skip: !hasSite }, () => {
-  for (const [file, item, lit] of [['publications.html', '/library.html', '/publications.html'], ['de/tools.html', '/de/tools.html', '/de/tools.html'], ['sq/reflections.html', '/sq/library.html', '/sq/writing.html'], ['downloads.html', '/library.html', '/downloads.html'], ['de/library.html', '/de/library.html', '/de/library.html'], ['sq/projects.html', '/sq/about.html', '/sq/projects.html']]) {
+  for (const [file, item, lit] of [['publications.html', '/library.html', '/publications.html'], ['de/tools.html', '/de/tools.html', '/de/tools.html'], ['sq/reflections.html', '/sq/library.html', '/sq/writing.html'], ['downloads.html', '/library.html', '/downloads.html'], ['de/library.html', '/de/library.html', '/de/library.html'], ['sq/projects.html', '/sq/about.html', '/sq/projects.html'], ['contact.html', '/about.html', '/contact.html'], ['de/contact.html', '/de/about.html', '/de/contact.html'], ['sq/contact.html', '/sq/about.html', '/sq/contact.html']]) {
     const html = built(file);
     const nav = html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0];
     assert.equal(nav.match(/class="nav-pill"/g)?.length, 1, `${file}: one line under the menu`);

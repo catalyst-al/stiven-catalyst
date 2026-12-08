@@ -119,6 +119,30 @@
   // browser keeps the stamp it last saw (nothing leaves it). A first visit only notes the stamps; opening the part
   // notes its new stamp, and the pulse stops.
   const nav = document.querySelector(".main-nav");
+  // The little menus under the places open by hover or keyboard focus (styles.css). Escape puts away the ones that
+  // are open, until the pointer or the focus leaves their place. On a screen without hover (a tablet), the first
+  // tap on a place opens what is under it, where the place itself is the first line; a tap elsewhere closes it.
+  const places = nav ? [...nav.querySelectorAll(".nav-item")] : [];
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    places.forEach((item) => {
+      if (item.matches(":hover, :focus-within, .is-open")) item.classList.add("is-dismissed");
+      item.classList.remove("is-open");
+    });
+  });
+  places.forEach((item) => {
+    item.addEventListener("pointerleave", () => item.classList.remove("is-dismissed"));
+    item.addEventListener("focusout", (event) => { if (!item.contains(event.relatedTarget)) item.classList.remove("is-dismissed"); });
+  });
+  nav?.addEventListener("click", (event) => {
+    const place = event.target.closest?.(".nav-item > a");
+    if (!place || !matchMedia("(hover: none)").matches || place.parentElement.classList.contains("is-open")) return;
+    event.preventDefault();
+    places.forEach((item) => item.classList.toggle("is-open", item === place.parentElement));
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest?.(".nav-item")) places.forEach((item) => item.classList.remove("is-open"));
+  });
   const fresh = new Set();
   nav?.querySelectorAll("[data-news]").forEach((link) => {
     const key = `sc-seen-${link.dataset.news}`;
