@@ -84,8 +84,20 @@ for (const { lang, prefix, word, book } of LOCALES) {
     const href = await target.getAttribute("href");
     await target.scrollIntoViewIfNeeded();
     await untilSettled(target);
-    const top = (await target.boundingBox()).y;
+    // A real click, and the place read at the click itself: a listener in the page, ahead of the page's own, tells
+    // where the link is when the press arrives. A click from outside first waits for the row to be still and, when
+    // it is not, scrolls the page again before it presses, so a place measured before the click can be stale.
+    await page.evaluate(() => document.addEventListener("click", (event) => {
+      const link = event.target.closest?.("[data-search-results] a[href]");
+      if (link) console.log(`place-at-click ${link.getAttribute("href")} ${link.getBoundingClientRect().top}`);
+    }, { capture: true, once: true }));
+    const told = page.waitForEvent("console", (message) => message.text().startsWith("place-at-click "));
     await target.click();
+    const [, clicked, at] = (await told).text().split(" ");
+    expect(clicked, "the result that was pressed").toBe(href);
+    const top = Number(at);
+    expect(top).toBeGreaterThanOrEqual(0);
+    expect(top).toBeLessThan(page.viewportSize().height);
     await expect(page).toHaveURL(new RegExp(href.replace(/[.]/g, "\\.") + "$"));
     await page.goBack();
     await expect(page).toHaveURL(/search\.html\?q=.*&format=essay$/);
