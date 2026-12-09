@@ -43,7 +43,7 @@ test('the homepage shows the way in and the three essays with their sentences, i
       assert.ok(picks.includes(why), `${lang}: ${essay.slug} sentence shown`);
     }
     // "Start here" in the menu, and in the phone menu.
-    assert.match(html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0], new RegExp(`class="nav-start" href="/${prefix}start.html"`));
+    assert.match(html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/)[0], new RegExp(`<a href="/${prefix}start.html"><span class="nav-orb"`));
     assert.ok(html.match(/<nav id="mobile-menu"[\s\S]*?<\/nav>/)[0].includes(`href="/${prefix}start.html"`), `${lang}: phone menu`);
   }
 });

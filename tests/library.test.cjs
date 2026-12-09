@@ -112,11 +112,11 @@ test('the Library is a page of its own in each language: named, canonical, linke
     for (const [other, otherPrefix] of LANGS) assert.match(page, new RegExp(`<link rel="alternate" hreflang="${other}" href="https://stivencatalyst.com/${otherPrefix}library.html">`), `${lang}: hreflang ${other}`);
     assert.ok(!/<meta name="robots" content="[^"]*noindex/.test(page), `${lang}: indexable`);
     assert.ok(sitemap.includes(`<loc>${address}</loc>`), `${lang}: in the sitemap`);
-    // Reached from Writing and from Publications, and from the search; the menu is as it was.
+    // Reached from Writing and from Publications, and from the search; in the menu it is the place of everything to read.
     for (const from of ['writing.html', 'publications.html']) assert.ok(built(`${prefix}${from}`).includes(`class="library-entry"><a class="text-link" href="/${prefix}library.html"`), `${lang}: linked from ${from}`);
     assert.ok(JSON.parse(built(`${prefix}search-index.json`)).some((item) => item.k === 'page' && item.t === name && item.u === `/${prefix}library.html`), `${lang}: in the search`);
-    const menu = (html) => (html.match(/<nav[\s\S]*?<\/nav>/) || [''])[0];
-    assert.ok(!menu(page).includes('library.html'), `${lang}: the menu does not change`);
+    const menu = (html) => (html.match(/<nav class="main-nav"[\s\S]*?<\/nav>/) || [''])[0];
+    assert.ok(menu(page).includes(`<a aria-current="page" href="/${prefix}library.html">`), `${lang}: Library is lit in the menu on its own page`);
     // Without scripts the whole list is there and the controls are not: nothing of the list is hidden in the page.
     const list = page.slice(page.indexOf('data-library-list'), page.indexOf('data-library-empty')).replace(/="[^"]*"/g, '=""');
     assert.ok(!/<[a-z0-9]+(?:\s[^<>]*)?\shidden(?:[\s>]|=)/.test(list), `${lang}: no row hidden in the page itself`);
