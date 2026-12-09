@@ -126,6 +126,8 @@
   document.addEventListener("keydown", (event) => {
     if (event.key !== "Escape") return;
     places.forEach((item) => {
+      // The focus inside a menu that closes goes up to its place, so it is never left on a line that is hidden.
+      if (item.querySelector(".nav-menu")?.contains(document.activeElement)) item.querySelector(":scope > a").focus();
       if (item.matches(":hover, :focus-within, .is-open")) item.classList.add("is-dismissed");
       item.classList.remove("is-open");
     });

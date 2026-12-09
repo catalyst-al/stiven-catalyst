@@ -44,14 +44,31 @@ for (const { lang, prefix } of LOCALES) {
       await expect(page.locator(`.nav-menu-link[href="${prefix}/tools.html"]`)).toBeFocused();
       for (let step = 0; step < 5; step += 1) await page.keyboard.press("Tab");
       await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeFocused();
-      // Escape puts the open menu away and leaves the focus where it is; it is back once the focus has left and returned.
+      // Escape with the focus on a line of the menu: the menu closes and the focus is on its place, Tools, put there
+      // by the page (the test sets no focus from here on).
+      const place = (name) => page.locator(`.main-nav > .nav-item > a[href="${prefix}/${name}.html"]`);
       await page.keyboard.press("Escape");
       await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeHidden();
-      await page.locator(`.main-nav > .nav-item > a[href="${prefix}/about.html"]`).focus();
+      await expect(place("tools")).toBeFocused();
+      // Tab goes on to the next place, past the lines that are put away; its own menu opens.
+      await page.keyboard.press("Tab");
+      await expect(place("about")).toBeFocused();
       await expect(page.locator(`.nav-menu-link[href="${prefix}/contact.html"]`)).toBeVisible();
+      // Escape on a place itself keeps the focus there. Shift+Tab then goes back to Tools, the place before it (a
+      // closed menu is not walked through), and its menu, put away a moment ago, is there again.
       await page.keyboard.press("Escape");
       await expect(page.locator(`.nav-menu-link[href="${prefix}/contact.html"]`)).toBeHidden();
-      await page.locator(`.main-nav > .nav-item > a[href="${prefix}/tools.html"]`).focus();
+      await expect(place("about")).toBeFocused();
+      await page.keyboard.press("Shift+Tab");
+      await expect(place("tools")).toBeFocused();
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeVisible();
+      await page.keyboard.press("Shift+Tab");
+      await expect(place("library")).toBeFocused();
+      // Forward again: down the lines under Library, on to Tools, and down its lines to the CV.
+      for (let step = 0; step < 4; step += 1) await page.keyboard.press("Tab");
+      await expect(page.locator(`.nav-menu-link[href="${prefix}/downloads.html"]`)).toBeFocused();
+      await page.keyboard.press("Tab");
+      await expect(place("tools")).toBeFocused();
       for (let step = 0; step < 6; step += 1) await page.keyboard.press("Tab");
       await expect(page.locator(`.nav-menu-link[href="${prefix}/cv.html"]`)).toBeFocused();
       await page.keyboard.press("Enter");
@@ -83,13 +100,20 @@ for (const { lang, prefix } of LOCALES) {
     await expect(page.locator(".main-nav [aria-current='page']")).toHaveCount(0);
   });
 
-  test(`menu at 360 and 1024 px: nothing is wider than the screen (${lang})`, async ({ page }) => {
-    for (const [width, height] of [[360, 740], [1024, 768]]) {
+  test(`menu at 360, 900, 901, 920, 980 and 1024 px: the right menu for the width, nothing wider than the screen (${lang})`, async ({ page }) => {
+    for (const [width, height] of [[360, 740], [900, 768], [901, 768], [920, 768], [980, 768], [1024, 768]]) {
       await page.setViewportSize({ width, height });
       for (const path of ["/", "/library.html", "/tools.html", "/about.html"]) {
         await page.goto(`${prefix}${path}`);
-        if (width <= 900) await page.locator("[data-menu-toggle]").click();
-        else {
+        if (width <= 900) {
+          await expect(page.locator(".main-nav")).toBeHidden();
+          await page.locator("[data-menu-toggle]").click();
+          await expect(page.locator(`[data-mobile-panel] > a[href="${prefix}/library.html"]`)).toBeVisible();
+        } else {
+          await expect(page.locator("[data-menu-toggle]")).toBeHidden();
+          for (const link of await page.locator(".main-nav > a, .main-nav > .nav-item > a").all()) await expect(link).toBeVisible();
+          expect(await page.evaluate(() => { const brand = document.querySelector(".site-header .brand").getBoundingClientRect(); return brand.right <= document.querySelector(".main-nav").getBoundingClientRect().left && brand.width > 0; }), `${path}: clear of the brand at ${width}`).toBe(true);
+          expect(await page.locator(".header-actions > *:visible").evaluateAll((list) => list.every((el) => { const r = el.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; })), `${path}: the controls inside the screen at ${width}`).toBe(true);
           await page.locator(".main-nav > .nav-item > a").last().focus();
           const tops = await page.locator(".main-nav > a, .main-nav > .nav-item > a").evaluateAll((list) => list.map((a) => Math.round(a.getBoundingClientRect().top)));
           expect(new Set(tops).size, `${path}: one line at ${width}`).toBe(1);
