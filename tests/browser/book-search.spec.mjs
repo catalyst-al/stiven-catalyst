@@ -21,30 +21,33 @@ const QUERIES = [
   ["njeriu i urte", "urte"],
 ];
 
+// One test per book and language (A-019): the searches of both books in one test ran close to the 30 s budget on a
+// slow runner. Every search and every assertion is kept; each test now loads about half as many pages.
 for (const { lang, prefix, kind } of LOCALES) {
-  test(`both books are found in the search and open their page (${lang})`, async ({ page, theme }) => {
-    const queries = [...QUERIES, [BOOKS.durres.titles[lang], "durres"], [BOOKS.urte.titles[lang], "urte"]];
-    for (const [query, key] of queries) {
+  for (const key of Object.keys(BOOKS)) {
+    test(`the book "${BOOKS[key].titles.sq}" is found in the search and opens its page (${lang})`, async ({ page, theme }) => {
       const book = BOOKS[key];
       const address = `${prefix}/books/${book.slug}.html`;
-      await page.goto(`${prefix}/search.html?q=${encodeURIComponent(query)}`);
-      await expectTheme(page, theme);
-      await expect(page.locator("[data-search-input]")).toHaveValue(query);
-      // One result for the book, no more: named as a book in this language, with the title of this language.
-      const result = page.locator(`[data-search-results] > li > a[href="${address}"]`);
-      await expect(result, `${lang}: "${query}"`).toHaveCount(1);
-      await expect(result.locator(".search-kind")).toHaveText(kind);
-      await expect(result.locator("strong")).toHaveText(book.titles[lang]);
-      // No result leads to the book in another language.
-      await expect(page.locator(`[data-search-results] a[href$="/books/${book.slug}.html"]`)).toHaveCount(1);
-    }
-
-    // Open the first book from the search of its own title: the page of the book in this language.
-    const book = BOOKS.durres;
-    await page.goto(`${prefix}/search.html?q=${encodeURIComponent(book.titles[lang])}`);
-    await page.locator(`[data-search-results] > li > a[href="${prefix}/books/${book.slug}.html"]`).click();
-    await expect(page).toHaveURL(new RegExp(`${prefix}/books/${book.slug}\\.html$`));
-    await expect(page.locator("html")).toHaveAttribute("lang", lang);
-    await expect(page.locator("main h1").first()).toContainText(book.titles[lang]);
-  });
+      const queries = [...QUERIES.filter(([, found]) => found === key).map(([query]) => query), book.titles[lang]];
+      for (const query of queries) {
+        await page.goto(`${prefix}/search.html?q=${encodeURIComponent(query)}`);
+        await expectTheme(page, theme);
+        await expect(page.locator("[data-search-input]")).toHaveValue(query);
+        // One result for the book, no more: named as a book in this language, with the title of this language.
+        const result = page.locator(`[data-search-results] > li > a[href="${address}"]`);
+        await expect(result, `${lang}: "${query}"`).toHaveCount(1);
+        await expect(result.locator(".search-kind")).toHaveText(kind);
+        await expect(result.locator("strong")).toHaveText(book.titles[lang]);
+        // No result leads to the book in another language.
+        await expect(page.locator(`[data-search-results] a[href$="/books/${book.slug}.html"]`)).toHaveCount(1);
+      }
+      if (key !== "durres") return;
+      // Open the first book from the search of its own title: the page of the book in this language.
+      await page.goto(`${prefix}/search.html?q=${encodeURIComponent(book.titles[lang])}`);
+      await page.locator(`[data-search-results] > li > a[href="${address}"]`).click();
+      await expect(page).toHaveURL(new RegExp(`${prefix}/books/${book.slug}\\.html$`));
+      await expect(page.locator("html")).toHaveAttribute("lang", lang);
+      await expect(page.locator("main h1").first()).toContainText(book.titles[lang]);
+    });
+  }
 }
