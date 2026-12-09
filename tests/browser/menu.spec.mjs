@@ -100,8 +100,9 @@ for (const { lang, prefix } of LOCALES) {
     await expect(page.locator(".main-nav [aria-current='page']")).toHaveCount(0);
   });
 
-  test(`menu at 360, 900, 901, 920, 980 and 1024 px: the right menu for the width, nothing wider than the screen (${lang})`, async ({ page }) => {
-    for (const [width, height] of [[360, 740], [900, 768], [901, 768], [920, 768], [980, 768], [1024, 768]]) {
+  // One test for each width, so each has its own time: four pages are loaded in it, not twenty-four.
+  for (const [width, height] of [[360, 740], [900, 768], [901, 768], [920, 768], [980, 768], [1024, 768]]) {
+    test(`menu at ${width} px: the right menu for the width, nothing wider than the screen (${lang})`, async ({ page }) => {
       await page.setViewportSize({ width, height });
       for (const path of ["/", "/library.html", "/tools.html", "/about.html"]) {
         await page.goto(`${prefix}${path}`);
@@ -121,8 +122,8 @@ for (const { lang, prefix } of LOCALES) {
         }
         expect(await overflow(page), `${path} at ${width}`).toBeLessThanOrEqual(0);
       }
-    }
-  });
+    });
+  }
 
   test(`menu: Contact lights About, the light card is solid, and a tablet without hover opens a place by a tap (${lang})`, async ({ page, browser, theme, baseURL }) => {
     await page.setViewportSize({ width: 1024, height: 768 });
