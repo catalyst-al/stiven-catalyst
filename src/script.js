@@ -49,8 +49,21 @@
   };
   // The switches say "Pause" or "Play" by themselves, from the attribute (65-motion.css).
   const motionToggles = document.querySelectorAll("[data-motion-toggle]");
+  // The signature of the homepage headline (css/02-homepage.css) is drawn once: "mark-intro", set by the inline script
+  // of the head on a fresh arrival, goes when the ring is drawn or its drawing is given up, when the motion is paused
+  // (the mark is then whole at once, and playing the motion again does not draw it again), when reduced motion is
+  // asked of the system, and when the page comes back from the browser's memory.
+  const endSignature = () => root.classList.remove("mark-intro");
+  if (root.classList.contains("mark-intro")) {
+    const drawn = (event) => { if (event.animationName === "mark-ring") endSignature(); };
+    const stop = document.querySelector(".hero-stop");
+    stop?.addEventListener("animationend", drawn);
+    stop?.addEventListener("animationcancel", drawn);
+    window.addEventListener("pageshow", (event) => { if (event.persisted) endSignature(); });
+    if (!stop || reduceMotion?.matches) endSignature();
+  }
   const setMotion = (paused) => {
-    if (paused) root.dataset.motion = "paused";
+    if (paused) { root.dataset.motion = "paused"; endSignature(); }
     else delete root.dataset.motion;
   };
   const choiceOrSystem = () => {

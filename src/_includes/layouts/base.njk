@@ -58,8 +58,13 @@
     frame (65-motion.css). It also keeps a page transition the browser gives up from showing as an error: a key
     pressed while the page is still arriving makes Chrome show it at once, and the transition it had prepared (which
     no script was handed yet) is rejected with "Page already revealed" or a similar InvalidStateError; the page simply
-    appears without the movement (tests/browser/transitions.spec.mjs). -#}
-{%- set themeScript -%}(function(){var d=document.documentElement,m=null;d.classList.add("js");addEventListener("unhandledrejection",function(e){var r=e.reason;if(r&&/^(InvalidStateError|AbortError|TimeoutError)$/.test(r.name)&&/transition/i.test(r.message))e.preventDefault()});try{d.dataset.theme=localStorage.getItem("sc-theme")||"dark";if(location.pathname.indexOf("/tools/")>-1&&localStorage.getItem("sc-floor-mode-ui")==="on")d.dataset.floor="on";m=localStorage.getItem("sc-motion")}catch(e){d.dataset.theme="dark"}if(m==="paused"||(m!=="on"&&typeof matchMedia=="function"&&matchMedia("(prefers-reduced-motion: reduce)").matches))d.dataset.motion="paused"})(){%- endset -%}
+    appears without the movement (tests/browser/transitions.spec.mjs). Last, the signature of the homepage headline
+    (css/02-homepage.css): "mark-intro" is set only on a fresh arrival from outside the site, that is a navigation of
+    the type "navigate" whose referrer is not this site, and only where the browser can animate the sweep. A reload, the
+    way back, a link or the language switch of the site do not set it. Nothing is stored. Where the browser says
+    nothing about the navigation, the mark is simply there. A page opened from the site without a referrer (a link
+    marked noreferrer, or a browser set to send none) counts as a fresh arrival: the referrer is all there is to go by. -#}
+{%- set themeScript -%}(function(){var d=document.documentElement,m=null;d.classList.add("js");addEventListener("unhandledrejection",function(e){var r=e.reason;if(r&&/^(InvalidStateError|AbortError|TimeoutError)$/.test(r.name)&&/transition/i.test(r.message))e.preventDefault()});try{d.dataset.theme=localStorage.getItem("sc-theme")||"dark";if(location.pathname.indexOf("/tools/")>-1&&localStorage.getItem("sc-floor-mode-ui")==="on")d.dataset.floor="on";m=localStorage.getItem("sc-motion")}catch(e){d.dataset.theme="dark"}if(m==="paused"||(m!=="on"&&typeof matchMedia=="function"&&matchMedia("(prefers-reduced-motion: reduce)").matches))d.dataset.motion="paused";try{var n=performance.getEntriesByType("navigation")[0],r=document.referrer;if(n&&n.type==="navigate"&&r.indexOf(location.origin+"/")!==0&&r!==location.origin&&typeof CSS=="object"&&CSS.registerProperty&&CSS.supports("mask-composite","intersect"))d.classList.add("mark-intro")}catch(e){}})(){%- endset -%}
 {%- set toolPage = "/tools/" in (page.url or "") -%}
 {%- set coachingLoader -%}{% include "partials/coaching-loader.njk" %}{%- endset -%}
 {#- Links on this site are fetched while the pointer rests on them (or on touch), so the next page is usually there
