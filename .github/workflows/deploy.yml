@@ -18,7 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     # The browser tests (128, of them 78 axe checks) took 7 minutes on a shared four-core machine. On the runner the
     # whole job took 24 min 10 s (run 890) against a limit of 25, so the limit leaves room for a slow runner.
-    timeout-minutes: 35
+    # With 684 browser tests the job took 25.0 min (run 48206655254) and 33.5 min (run 48201536480); with 702 on a
+    # slower runner both attempts of run 48213788751 were stopped by the limit of 35, and not by a test. The limit
+    # is for a hung job, not for a slow runner: 50 leaves the slowest runner seen (1.6 times the usual) its room.
+    timeout-minutes: 50
     steps:
       # Pinned by commit; all run on Node 24 (the Node 20 runtime of v4 is deprecated on the runners).
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
