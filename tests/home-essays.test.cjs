@@ -78,6 +78,12 @@ test('the hero offers search and two ways in, the tools and the Library, in ever
     const links = [...actions.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
     assert.deepEqual(links, [`/${prefix}tools.html`, `/${prefix}library.html`], `${lang}: two ways in, and no more`);
     assert.doesNotMatch(html, /class="hero-cards"|class="hero-review/, `${lang}: no cards under the buttons`);
+    // The words in the field are short enough for a phone, in each language.
+    assert.match(form, new RegExp(`placeholder="${{ en: 'Search the site', de: 'Website durchsuchen', sq: 'Kërko në faqe' }[lang]}"`), `${lang}: the short words in the field`);
+    // The Reflections keep a direct way from the homepage: one quiet line in the featured writing, not a card.
+    const featured = html.match(/<section class="shell section">\s*<div class="section-heading">\s*<div>\s*<p class="kicker">[^<]+<\/p>\s*<h2[^>]*>[\s\S]*?<\/h2>[\s\S]*?<\/section>/)?.[0] || '';
+    assert.match(featured, /class="feature-grid"/, `${lang}: the featured writing`);
+    assert.equal((featured.match(new RegExp(`<a class="text-link home-families-link" href="/${prefix}reflections\\.html">`, 'g')) || []).length, 1, `${lang}: one line to the Reflections`);
     // The planets and the publications under the hero are untouched.
     assert.equal((html.match(/class="cosmos-chip"/g) || []).length, 4, `${lang}: four planets`);
     assert.match(html, /<div class="book-shelf hero-shelf">/, `${lang}: the publications under the hero`);

@@ -34,6 +34,22 @@ for (const { lang, prefix, words } of LOCALES) {
     expect(form.x).toBeGreaterThanOrEqual(0);
     expect(form.x + form.width).toBeLessThanOrEqual(page.viewportSize().width);
     expect(await overflow(page)).toBeLessThanOrEqual(0);
+    // The words in the field fit it: nothing of them is cut off, on a phone either.
+    expect(await field.evaluate((input) => {
+      const probe = document.createElement("span");
+      probe.style.cssText = `position:absolute;visibility:hidden;white-space:nowrap;font:${getComputedStyle(input).font}`;
+      probe.textContent = input.placeholder;
+      document.body.append(probe);
+      const style = getComputedStyle(input);
+      const room = input.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      const needed = probe.getBoundingClientRect().width;
+      probe.remove();
+      return needed <= room;
+    }), "the placeholder fits its field").toBe(true);
+    // The Reflections are one step from the homepage, by a quiet line under the featured writing.
+    const reflections = page.locator(`main a.text-link[href="${prefix}/reflections.html"]`);
+    await expect(reflections).toHaveCount(1);
+    await expect(reflections).toBeVisible();
     // The planets are still there.
     await expect(page.locator(".cosmos-chip")).toHaveCount(4);
     await expectAccessible(page);
