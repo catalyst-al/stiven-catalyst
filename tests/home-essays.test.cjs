@@ -60,3 +60,28 @@ test('Start here recommends the same three essays, in the same order and with th
     }
   }
 });
+
+// The hero: fewer decisions. The headline with the mark as its full stop, search in sight (a plain form to the search
+// page of the language, so it works without scripts), and two ways in, the tools and the Library; the planets stay.
+test('the hero offers search and two ways in, the tools and the Library, in every language', { skip: !hasSite }, () => {
+  for (const [lang, prefix] of [['en', ''], ['de', 'de/'], ['sq', 'sq/']]) {
+    const html = fs.readFileSync(path.join('_site', prefix, 'index.html'), 'utf8');
+    const hero = html.match(/<section class="cosmos" data-cosmos>[\s\S]*?<div class="cosmos-system">/)?.[0] || '';
+    assert.equal((hero.match(/<h1 /g) || []).length, 1, `${lang}: one headline`);
+    assert.match(hero, /<span class="hero-stop"><span class="visually-hidden">\.<\/span><\/span>/, `${lang}: the mark is the full stop`);
+    const form = hero.match(/<form class="search-form hero-search"[\s\S]*?<\/form>/)?.[0] || '';
+    assert.match(form, new RegExp(`action="/${prefix}search\\.html" method="get" role="search"`), `${lang}: the form leads to the search page`);
+    assert.match(form, /<label class="visually-hidden" for="hero-search-input">[^<]+<\/label>/, `${lang}: the field has a name`);
+    assert.match(form, /<input id="hero-search-input" type="search" name="q" placeholder="[^"]+" autocomplete="off" required>/, `${lang}: the words go as q`);
+    assert.match(form, /<button type="submit" class="hero-search-go"><span class="hero-search-go-text">[^<]+<\/span>/, `${lang}: a button with a name`);
+    const actions = hero.match(/<div class="hero-actions">[\s\S]*?<\/div>/)?.[0] || '';
+    const links = [...actions.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepEqual(links, [`/${prefix}tools.html`, `/${prefix}library.html`], `${lang}: two ways in, and no more`);
+    assert.doesNotMatch(html, /class="hero-cards"|class="hero-review/, `${lang}: no cards under the buttons`);
+    // The planets and the publications under the hero are untouched.
+    assert.equal((html.match(/class="cosmos-chip"/g) || []).length, 4, `${lang}: four planets`);
+    assert.match(html, /<div class="book-shelf hero-shelf">/, `${lang}: the publications under the hero`);
+  }
+  const css = fs.readFileSync('src/styles.css', 'utf8');
+  assert.match(css, /\.hero-search input \{[^}]*font-size: 16px;/, 'the field does not make a phone zoom in');
+});

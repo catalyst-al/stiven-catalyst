@@ -648,7 +648,7 @@ test('the CV line under Tools opens a page that lists the three career tools, in
     assert.match(menu, new RegExp(`<a class="nav-menu-link" href="${prefix}/cv.html" aria-current="page">`), `${prefix || 'en'}: with the CV lit under it`);
     const list = html.match(/<section class="shell listing reflection-list writing-list cv-list">[\s\S]*?<\/section>/)[0];
     for (const tool of ['cv-builder', 'ats-cv', 'cover-letter']) assert.match(list, new RegExp(`<a class="list-row" href="${prefix}/tools/${tool}/">`), `${prefix || 'en'}: ${tool}`);
-    // The CV card in the homepage hero opens the same page.
-    assert.match(built(`${prefix.slice(1)}${prefix ? '/' : ''}index.html`), new RegExp(`<a class="hero-review hero-cv" href="${prefix}/cv.html">`), `${prefix || 'en'}: hero card`);
+    // From the homepage the same page is reached by the CV line of the menu (the hero keeps two ways in: tools, Library).
+    assert.match(built(`${prefix.slice(1)}${prefix ? '/' : ''}index.html`), new RegExp(`<a class="nav-menu-link" href="${prefix}/cv.html">`), `${prefix || 'en'}: from the homepage`);
   }
 });
