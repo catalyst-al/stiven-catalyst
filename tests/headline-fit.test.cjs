@@ -6,8 +6,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 
 const css = fs.readFileSync('src/css/02-homepage.css', 'utf8');
-const built = fs.readFileSync('_site/styles.css', 'utf8');
-const RULE = /@media \(min-width: 901px\) \{\s*\.cosmos h1:lang\(de\) \{ font-size: min\(clamp\(34px, 12cqi, 108px\), var\(--fit-d, 1000px\), calc\(100cqi \/ ([\d.]+)\)\); \}\s*\}/;
+// The homepage has a stylesheet of its own, a part of the whole one.
+const built = ['_site/styles.css', '_site/styles-home.css'].map((file) => fs.readFileSync(file, 'utf8'));
+const RULE = /@media \(min-width: 901px\) \{\s*\.cosmos h1:lang\(de\) \{ font-size: min\(clamp\(34px, 12cqi, 108px\), calc\(100cqi \/ ([\d.]+)\), var\(--fit-d, 1000px\)\); \}\s*\}/;
 
 test('the German headline beside the planets is sized for the wider font, and only that headline', () => {
   const rule = RULE.exec(css);
@@ -15,7 +16,8 @@ test('the German headline beside the planets is sized for the wider font, and on
   // The line is 8.34em in the fallback (measured); the column must be wider than that, and the title at most 2% smaller.
   const em = Number(rule[1]);
   assert.ok(em > 8.34 && em <= 100 / 12 * 1.02, `the column is ${em}em of the title`);
-  assert.ok(built.replace(/\s+/g, '').includes(rule[0].replace(/\s+/g, '').replace(/;\}/g, '}')), 'and in the built stylesheet');
+  const flat = rule[0].replace(/\s+/g, '').replace(/;\}/g, '}');
+  for (const sheet of built) assert.ok(sheet.replace(/\s+/g, '').includes(flat), 'and in the built stylesheets');
   // One rule sizes a headline by language; the general one is as it was.
   assert.equal((css.match(/h1:lang\([a-z]+\)\s*\{[^}]*font-size/g) || []).length, 1);
   assert.match(css, /\.cosmos h1 \{[^}]*font-size: min\(clamp\(34px, 12cqi, 108px\), var\(--fit-d, 1000px\)\);/);
