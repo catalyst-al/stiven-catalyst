@@ -36,7 +36,7 @@ export default defineConfig({
   // Some specs run in one project or one width only, and the others leave them out (rather than skipping them), so a
   // run reports no skipped tests: the photo backup journey at one width, print in one project (dark theme, with
   // motion), the phone charts at the phone width, and the accessibility pages at 1440 px, once per theme (they check
-  // both widths themselves).
+  // both widths themselves), as do the planet panels at their own widths and heights.
   projects: widths.flatMap((width) => themes.map((theme) => ({
     name: `${width}px ${theme}`,
     testIgnore: [
@@ -44,7 +44,7 @@ export default defineConfig({
       ...(width === 1440 && theme === "dark" ? [] : [/tool-pages\.spec\.mjs$/, /download-all\.spec\.mjs$/]),
       ...(width === 390 ? [] : [/chart-labels\.spec\.mjs$/]),
       ...(width === 1440 && theme === "dark" ? [] : [/print\.spec\.mjs$/]),
-      ...(width === 1440 ? [] : [/a11y-pages\.spec\.mjs$/]),
+      ...(width === 1440 ? [] : [/a11y-pages\.spec\.mjs$/, /planet-panels-widths\.spec\.mjs$/]),
     ],
     use: {
       viewport: { width, height: width < 600 ? 844 : 900 },
