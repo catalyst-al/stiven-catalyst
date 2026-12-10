@@ -76,52 +76,71 @@ for (const { lang, prefix } of LOCALES) {
   });
 
   test(`planet panels: a tap on a planet opens its panel, a tap on a moon opens its tool (${lang})`, async ({ page }) => {
-    // The motion stopped, so that the planets and their moons wait where they are, the same after every load.
+    // The motion stopped: the planets and their moons wait where they are, the same after every load.
     await page.addInitScript(() => { try { localStorage.setItem("sc-motion", "paused"); } catch { /* not this page */ } });
-    const home = async () => {
-      await page.goto(`${prefix}/`);
-      await expect(page.locator(".cosmos")).toHaveClass(/is-live/);
-      await page.locator(".cosmos-anchor").scrollIntoViewIfNeeded();
-    };
-    await home();
+    await page.goto(`${prefix}/`);
+    await expect(page.locator(".cosmos")).toHaveClass(/is-live/);
+    await page.locator(".cosmos-anchor").scrollIntoViewIfNeeded();
     const closed = await geometry(page);
     const tools = await page.locator(".cosmos-family ul a").evaluateAll((list) => list.map((a) => a.href));
-    // Where the pointer turns into a hand: gathered by moving the real pointer across the system.
-    await page.evaluate(() => {
+    // Where the planets are: the places over which the system shows the hand, found in the page (the script draws on
+    // a canvas and tells nobody where). Only the finding is done this way; the taps below are the real pointer's.
+    const planets = () => page.evaluate(() => {
       const root = document.querySelector("[data-cosmos]");
-      window.__points = [];
-      root.addEventListener("pointermove", (event) => { if (root.classList.contains("is-pointing")) window.__points.push([event.clientX, event.clientY]); });
-    });
-    const box = await page.locator(".cosmos-anchor").boundingBox();
-    // The planets are smaller on a phone, so the steps are too.
-    const step = box.width < 420 ? 20 : 36;
-    for (let y = box.y + 8; y < box.y + box.height - 8; y += step) for (let x = box.x + 8; x < box.x + box.width - 8; x += step) await page.mouse.move(x, y);
-    const points = await page.evaluate(() => window.__points);
-    expect(points.length, "the pointer finds planets and moons").toBeGreaterThan(1);
-    // Tapped one by one, each from the page as it first is, until a planet has opened its panel and a moon its tool.
-    let planet = "";
-    let moon = "";
-    for (const [x, y] of points) {
-      if (planet && moon) break;
-      const here = page.url();
-      await page.mouse.click(x, y);
-      await page.waitForTimeout(150);
-      if (page.url() !== here) {
-        moon = moon || page.url();
-        await home();
-      } else if (await page.locator('.cosmos-chip[aria-expanded="true"]').count()) {
-        if (!planet) {
-          const panel = await openPanel(page);
-          planet = await panel.getAttribute("id");
-          expect(await page.locator('.cosmos-chip[aria-expanded="true"]').getAttribute("aria-controls")).toBe(planet);
-          const open = await geometry(page);
-          for (const part of COPY) expect(open[part], `${part} after the tap on the planet`).toEqual(closed[part]);
-        }
-        await home();
+      const box = document.querySelector(".cosmos-anchor").getBoundingClientRect();
+      const step = 6;
+      const hand = new Set();
+      for (let y = Math.ceil(box.top) + 3; y < box.bottom - 3; y += step) for (let x = Math.ceil(box.left) + 3; x < box.right - 3; x += step) {
+        const target = document.elementFromPoint(x, y);
+        if (!target) continue;
+        target.dispatchEvent(new PointerEvent("pointermove", { clientX: x, clientY: y, pointerType: "mouse", bubbles: true }));
+        if (root.classList.contains("is-pointing")) hand.add(`${x},${y}`);
       }
-    }
-    expect(planet, "a tap on a planet opens its panel").toMatch(/^family-/);
-    expect(tools, `a tap on a moon opens one of the tools of the planets (${moon})`).toContain(moon);
+      // Each patch of hand is one body: its middle and its height.
+      const seen = new Set();
+      const bodies = [];
+      for (const start of hand) {
+        if (seen.has(start)) continue;
+        const queue = [start];
+        seen.add(start);
+        let [x0, x1, y0, y1] = [Infinity, -Infinity, Infinity, -Infinity];
+        while (queue.length) {
+          const [x, y] = queue.pop().split(",").map(Number);
+          x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+          for (const [dx, dy] of [[step, 0], [-step, 0], [0, step], [0, -step]]) { const next = `${x + dx},${y + dy}`; if (hand.has(next) && !seen.has(next)) { seen.add(next); queue.push(next); } }
+        }
+        bodies.push({ x: (x0 + x1) / 2, y: (y0 + y1) / 2, height: y1 - y0 + step });
+      }
+      // The mark is in the middle of the system; the others are the planets.
+      const middle = { x: box.left + box.width / 2, y: box.top + box.height / 2 };
+      bodies.sort((a, b) => Math.hypot(a.x - middle.x, a.y - middle.y) - Math.hypot(b.x - middle.x, b.y - middle.y));
+      return bodies.slice(1);
+    });
+    const found = await planets();
+    expect(found, "four planets under the pointer").toHaveLength(4);
+    const planet = found[0];
+    // The moons go round the middle of a planet on a flat ring, so its upper edge is the planet's alone: a tap there
+    // opens its panel, and the words have not moved.
+    await page.mouse.move(planet.x, planet.y - planet.height * 0.4);
+    await expect(page.locator(".cosmos")).toHaveClass(/is-pointing/);
+    await page.mouse.click(planet.x, planet.y - planet.height * 0.4);
+    const panel = await openPanel(page);
+    expect(await page.locator('.cosmos-chip[aria-expanded="true"]').getAttribute("aria-controls")).toBe(await panel.getAttribute("id"));
+    const open = await geometry(page);
+    for (const part of COPY) expect(open[part], `${part} after the tap on the planet`).toEqual(closed[part]);
+    // Closed again by its chip. The system has turned to the planet it showed, so the planets are found anew.
+    await page.locator('.cosmos-chip[aria-expanded="true"]').click();
+    await expect(page.locator(".cosmos-family.is-open")).toHaveCount(0);
+    expect(await geometry(page)).toEqual(closed);
+    await page.locator(".cosmos-anchor").scrollIntoViewIfNeeded();
+    const again = await planets();
+    expect(again.length, "planets under the pointer again").toBeGreaterThanOrEqual(2);
+    // A tap in the middle of a planet meets one of its moons, and leaves for that tool. The planet farthest from the
+    // mark, so that nothing else is under the pointer.
+    const other = again[again.length - 1];
+    await page.mouse.click(other.x, other.y);
+    await expect.poll(() => page.url()).not.toBe(new URL(`${prefix}/`, page.url()).href);
+    expect(tools, `a tap on a moon opens one of the tools of the planets (${page.url()})`).toContain(page.url());
   });
 
   test(`planet panels: nothing of the words moves while a panel rises, with the motion playing or stopped (${lang})`, async ({ page }) => {

@@ -41,14 +41,22 @@ for (const { lang, prefix } of LOCALES) {
       await page.goto(`${prefix}/`);
       const panels = page.locator(".cosmos-family");
       await expect(panels).toHaveCount(4);
-      for (const panel of await panels.all()) {
-        await expect(panel).toBeVisible();
-        await expect(panel.locator(".cosmos-family-head")).toBeVisible();
-        for (const link of await panel.locator("a").all()) {
-          await expect(link).toBeVisible();
-          expect(await link.getAttribute("href")).toMatch(/^\//);
-          expect(await link.evaluate((a) => { const r = a.getBoundingClientRect(); a.scrollIntoView({ block: "center", behavior: "instant" }); const s = a.getBoundingClientRect(); return document.elementFromPoint(s.x + s.width / 2, s.y + s.height / 2)?.closest("a") === a && r.width > 0; }), "nothing lies over the link").toBe(true);
-        }
+      for (const panel of await panels.all()) await expect(panel).toBeVisible();
+      // Every link of every panel, looked at in the page in one go: it has a size and an address, and brought to the
+      // middle of the window nothing lies over it.
+      const links = await page.evaluate(() => [...document.querySelectorAll(".cosmos-family")].map((panel) => ({
+        head: Boolean(panel.querySelector(".cosmos-family-head")?.getClientRects().length),
+        links: [...panel.querySelectorAll("a")].map((a) => {
+          a.scrollIntoView({ block: "center", behavior: "instant" });
+          const r = a.getBoundingClientRect();
+          return { href: a.getAttribute("href"), shown: r.width > 0 && r.height > 0 && getComputedStyle(a).visibility === "visible", free: document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)?.closest("a") === a };
+        }),
+      })));
+      expect(links).toHaveLength(4);
+      for (const panel of links) {
+        expect(panel.head).toBe(true);
+        expect(panel.links.length, "tools and the way to the planet").toBeGreaterThanOrEqual(2);
+        for (const link of panel.links) expect(link, `the link to ${link.href}`).toEqual({ href: expect.stringMatching(/^\//), shown: true, free: true });
       }
       // One under the other, under the planets, none over another or over the shelf; the words stay beside the planets.
       const g = await page.evaluate(() => {
