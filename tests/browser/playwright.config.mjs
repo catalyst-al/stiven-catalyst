@@ -44,7 +44,7 @@ export default defineConfig({
       ...(width === 1440 && theme === "dark" ? [] : [/tool-pages\.spec\.mjs$/, /download-all\.spec\.mjs$/]),
       ...(width === 390 ? [] : [/chart-labels\.spec\.mjs$/]),
       ...(width === 1440 && theme === "dark" ? [] : [/print\.spec\.mjs$/]),
-      ...(width === 1440 ? [] : [/a11y-pages\.spec\.mjs$/, /planet-panels-widths\.spec\.mjs$/]),
+      ...(width === 1440 ? [] : [/a11y-pages\.spec\.mjs$/, /planet-panels-widths\.spec\.mjs$/, /headline-fit\.spec\.mjs$/]),
     ],
     use: {
       viewport: { width, height: width < 600 ? 844 : 900 },
