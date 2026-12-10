@@ -59,6 +59,20 @@
   min-width: 0;
 }
 
+/* The panels of the planets, in a row of their own under the system and in its column: the row of the words and the
+   planets keeps its height when a panel opens, so the words stay where they are (#462). The row is as far under the
+   chips as the panels were inside the system (14px, not the gap of the hero), and with no panel open it is not there
+   at all; a browser without :has() keeps an empty row, one gap higher than needed, and nothing else. */
+.cosmos-panels {
+  grid-column: 2;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  min-width: 0;
+  margin-top: calc(14px - clamp(24px, 4vw, 56px));
+}
+.js .cosmos-panels:not(:has(.is-open)) { display: none; }
+
 .cosmos-anchor {
   width: 100%;
   aspect-ratio: 1 / .8;
