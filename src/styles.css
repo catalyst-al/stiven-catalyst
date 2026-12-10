@@ -558,7 +558,9 @@ button, input, select { font: inherit; }
   padding: 5px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--paper) 72%, transparent);
+  /* The hero is a night stage in both themes (.cosmos sets its own ink): the button keeps a dark ground under its
+     light words in the light theme too, so they read at more than 4.5:1 (#454). */
+  background: color-mix(in srgb, #060a10 72%, transparent);
   color: var(--muted);
   font: inherit;
   font-size: 12px;
@@ -905,6 +907,30 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
   -webkit-mask: var(--mark-ring-display) center / contain no-repeat;
   mask: var(--mark-ring-display) center / contain no-repeat;
   pointer-events: none;
+}
+/* The signature (BRAND.md): on a fresh arrival from outside the site the mark writes itself where it stands. The
+   point appears (0 to .35 s), the ring is drawn round it by the hand that drew it, from its open end (.35 to 1.65 s),
+   and the mark settles as the full stop of the headline (to 2 s). Nothing else moves and nothing takes room: the point
+   only changes its opacity, and the ring is the one drawing, shown through a sweep that opens (a second mask). The
+   inline script of the head sets "mark-intro" (layouts/base.njk) only where the sweep can be animated; script.js
+   takes it away when the mark is drawn or the motion is paused, so it is never drawn twice. Without the class, with
+   reduced motion or with the motion paused, the mark is simply there. */
+@property --signature-sweep { syntax: "<angle>"; inherits: false; initial-value: 360deg; }
+@media (prefers-reduced-motion: no-preference) {
+  :root.mark-intro:not([data-motion="paused"]) .hero-stop::before { animation: mark-point .35s ease-out both; }
+  :root.mark-intro:not([data-motion="paused"]) .hero-stop::after {
+    -webkit-mask: var(--mark-ring-display) center / contain no-repeat, conic-gradient(from 345deg, transparent calc(360deg - var(--signature-sweep)), #000 0);
+    mask: var(--mark-ring-display) center / contain no-repeat, conic-gradient(from 345deg, transparent calc(360deg - var(--signature-sweep)), #000 0);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+    animation: mark-ring 2s linear both;
+  }
+}
+@keyframes mark-point { from { opacity: 0; } }
+@keyframes mark-ring {
+  0%, 17.5% { --signature-sweep: 0deg; opacity: .82; animation-timing-function: cubic-bezier(.45, 0, .2, 1); }
+  82.5% { --signature-sweep: 360deg; opacity: .82; animation-timing-function: ease-out; }
+  100% { --signature-sweep: 360deg; opacity: 1; }
 }
 /* Where the words take the whole width (one column), the ring keeps its room at the end of the line, so it is never cut
    at the edge of the screen: a line that is full ("OHNE THEATER.") lets its last word go to the next. */
