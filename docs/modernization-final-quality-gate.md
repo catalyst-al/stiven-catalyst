@@ -15,10 +15,11 @@ Severities: Critical, High, Medium, Low, Cosmetic.
 
 ## 1. Executive summary
 
-The modernization kept what it had to keep. Every one of the 1178 pages of the baseline still exists at the same
-address, with the same canonical address, hreflang set, title and robots rule. No storage key, cookie or outside
-request was added, and the Content-Security-Policy directives are the same. The three languages have the same pages
-and the same interface keys. Production serves the audited build byte for byte (14 files compared).
+The modernization kept what it had to keep. In the build, every one of the 1178 pages of the baseline still exists
+at the same address, with the same canonical address, hreflang set, title and robots rule; live, each of the 1164
+addresses of the sitemap answers 200. No storage key, cookie or outside request was added, and the
+Content-Security-Policy directives are the same. The three languages have the same pages and the same interface
+keys. Of the files production serves, 14 were compared with the audited build and all 14 are identical.
 
 In Chromium, the engine the project tests in, the audited state is clean: 1587 unit tests and 1026 browser tests
 pass on `main`, the SEO audit reports 0 errors and 0 warnings, and a scan of 22 pages in three languages at nine
@@ -38,9 +39,9 @@ suite could not:
 
 **Verdict: NO-GO for closing the phase as it stands**, because of FQG-01 alone. Nothing found calls for rolling
 anything back: the site is live, and everything else passes or is a known, bounded limitation. One focused
-correction of FQG-01, with its check in WebKit, turns the verdict into GO WITH ACCEPTED LIMITATIONS. If a check in a
-real Safari (section 13) shows that FQG-01 does not occur there, the same verdict follows without a code change.
-The reasoning is in section 12.
+correction of FQG-01, with its check in WebKit, turns the verdict into GO WITH ACCEPTED LIMITATIONS. A check in a
+real Safari (section 13) is a second, separate piece of evidence: whatever it shows, the defect measured in WebKit on
+Linux stays a measured defect of that environment. The reasoning is in section 12.
 
 ## 2. Method and environment
 
@@ -105,11 +106,11 @@ Merged in this phase, in order: #449, #450, #452, #453, #455, #456, #457, #460, 
 | 3 | Homepage, planets and visual identity | **PASS** | Signature, panels and planets behave the same in three engines |
 | 4 | Consistency of English, German and Albanian | **PASS** | Same pages, same keys, right `lang` on every page scanned |
 | 5 | Responsive behaviour | **PASS** | No lasting overflow at nine widths; one passing observation (FQG-07) |
-| 6 | Accessibility and the keyboard | **FAIL** | FQG-01; axe and structure checks pass; screen readers NOT VERIFIED |
+| 6 | Accessibility and the keyboard | **FAIL** | FQG-01; the automated axe rules and structure checks pass, which is not WCAG conformance; screen readers NOT VERIFIED |
 | 7 | Chromium, Firefox and WebKit | **PARTIAL** | 736 of 832 pass in Firefox, 726 of 832 in WebKit; every failure triaged |
 | 8 | Performance | **PARTIAL** | Homepages and reading pages level with the baseline; FQG-02; field data NOT VERIFIED |
 | 9 | SEO, sitemap, canonical, hreflang | **PASS** | Nothing removed or changed; three pages added |
-| 10 | Privacy and local storage | **PASS** | Nothing added; #412 stands as before |
+| 10 | Privacy and local storage | **PARTIAL** | The behaviour checked passes: nothing added by the phase. The wording of the privacy notes (#412) is an open problem |
 | 11 | Stability and duration of CI | **PARTIAL** | Green, but the browser step now takes 35–38 minutes on a slow runner |
 | 12 | Open issues | – | #467 answered (it predates the phase); the others unchanged |
 
@@ -234,7 +235,10 @@ See section 9. PASS.
 
 ### Area 10 — Privacy and local storage
 
-See section 9. PASS, with #412 standing as before.
+See section 9. PARTIAL. What was checked is behaviour, and it passes: the phase added no storage key, cookie or
+outside request, and left the Content-Security-Policy directives as they were. That is not a statement that the
+site's privacy notes are accurate: #412 is open, and team sync and the reader's own sharing were not exercised in
+this gate.
 
 ### Area 11 — CI
 
@@ -326,9 +330,14 @@ What the numbers say:
 
 ## 7. Accessibility report
 
+**This is not a statement of WCAG conformance.** axe-core tests the part of the success criteria that a program can
+test, on the 13 pages it was given. Conformance also needs what no program checks here: a person with a screen
+reader, the keyboard on every page, zoom and reflow, and judgement of names and alternatives. FQG-01 is itself a
+keyboard failure that axe did not and could not report.
+
 | | Result |
 |---|---|
-| axe-core, WCAG 2.0/2.1 A and AA, in Chromium, Firefox and WebKit | PASS, no violation (13 pages × 3 languages × 2 widths × 2 themes) |
+| axe-core, its rules tagged WCAG 2.0/2.1 A and AA, in Chromium, Firefox and WebKit | PASS: no violation of those automated rules (13 pages × 3 languages × 2 widths × 2 themes) |
 | Structure on 66 pages: one `h1`, one `main`, skip link, `alt`, `lang` | PASS |
 | Keyboard in Chromium and Firefox: menu, little menus, Escape, focus return, Library, search to a result, planet panels | PASS (the specs of the phase) |
 | Keyboard in WebKit without reduced motion | PASS: Tab walks the places and the lines under them in order |
@@ -372,7 +381,7 @@ English pages), so in this setting they can be opened only by typing the address
 | Planet panels: words do not move, keyboard, Escape | PASS | PASS | PASS |
 | German headline, display font present and absent, above 900 px | PASS | PASS | Present: PASS. Absent: NOT VERIFIED |
 | German headline at 900 px and below while the font arrives | PASS | **PARTIAL (FQG-05)** | **PARTIAL (FQG-05)** |
-| axe, WCAG A and AA | PASS | PASS | PASS |
+| axe, automated rules tagged WCAG A and AA | PASS | PASS | PASS |
 | Nothing leaves the site | PASS | PASS | PASS |
 
 ## 9. SEO and privacy verification
@@ -381,15 +390,19 @@ English pages), so in this setting they can be opened only by typing the address
 
 | Check | Result | Evidence |
 |---|---|---|
-| Addresses of the baseline kept | PASS | 0 of 1178 removed |
+| Addresses of the baseline kept, in the build | PASS | 0 of 1178 HTML files removed. A comparison of built files; live, only the 1164 addresses of the sitemap were requested (below) |
 | Canonical on existing pages | PASS | 0 changed; every indexable page has one that points to itself |
 | hreflang on existing pages | PASS | 0 changed; none points to a missing page |
 | Titles and robots rules on existing pages | PASS | 0 changed |
-| Sitemap | PASS | 1164 addresses, all built; 0 removed, 3 added (the Library) |
+| Sitemap, in the build | PASS | 1164 addresses, each of them a file of the build of `93519e4f`; 0 removed, 3 added (the Library). This is a check of built files, not of the live site |
+| Sitemap, live over HTTP | PASS | The sitemap served by production on 11 December 2026, 12:41 UTC, lists 1164 addresses; each was requested once and **1164 of 1164 answered 200**, none redirected. The other pages of the site (17 intended exclusions, redirects, feeds) were not requested live |
 | The repository's SEO audit on the audited build | PASS | 1181 pages, 1164 indexable, 17 intended exclusions, **0 errors, 0 warnings** |
 | Production is the audited build | PASS | 14 files compared with the local build of `93519e4f` by checksum, all identical: the three homepages, the Library, Search, `script.js`, `js/cosmos.js`, `js/library.js`, `js/search.js`, the two stylesheets, the sitemap, `robots.txt`, `sw.js` |
 
 **Privacy and storage**
+
+Every PASS below is about the behaviour named in its row, on the pages and builds named. None of them is a statement
+about the privacy of the site as a whole.
 
 | Check | Result | Evidence |
 |---|---|---|
@@ -401,7 +414,8 @@ English pages), so in this setting they can be opened only by typing the address
 | Library and Search store nothing | PASS | `library.spec.mjs:251`, `search-formats.spec.mjs:110` |
 | The signature stores nothing | PASS | `mark-signature.spec.mjs:53`, last assertion (Chromium, CI) |
 | Content-Security-Policy | PASS | The four directive forms are identical once the script hashes are set aside; the one hash that changed belongs to the inline script of the page head |
-| Wording of the privacy notes on the tools (#412) | Open, existing | "Nothing is sent or uploaded" stands on 50 English tool pages in both builds |
+| Wording of the privacy notes on the tools (#412) | **Open**, existing | "Nothing is sent or uploaded" stands on 50 English tool pages in both builds, while team sync and the reader's own sharing do send work. Not changed by the phase and not corrected here |
+| Team sync, sharing and work files | NOT VERIFIED | Outside this gate: the tools were not exercised |
 
 ## 10. CI reliability
 
@@ -441,7 +455,7 @@ separate proposal on dividing or trimming the suite. This gate adds no test.
 | **#412** privacy notes say "Nothing is sent or uploaded" | Unchanged: 50 English tool pages in both builds | Medium, existing, outside the phase |
 | **#451** Shift Handover transfer timed out once | Not seen again in 108 runs; cause still not known | Low, existing |
 | **#454** Library observations (share button over list rows, German digraphs, undated entries) | Unchanged. Its fourth point, other browsers, is answered by this gate | Low and Cosmetic |
-| **#458** duration of `book-search` and of the suite | The split holds (36 tests, longest 17 s in CI). The suite as a whole is FQG-11 | Low / Medium |
+| **#458** duration of `book-search` and of the suite | The split holds (36 tests, longest 17 s in CI): Low. The duration of the suite as a whole is FQG-11: Medium | Low (the test); Medium (FQG-11) |
 | Escape in the hero's search field | FQG-08, left as decided | Low |
 | Animated scroll on the way back from a search result (noted after #456) | Not measured again in this gate | Low, recorded |
 
@@ -465,16 +479,23 @@ separate proposal on dividing or trimming the suite. This gate adds no test.
   in WebKit who ask for reduced motion. It is confined (one engine, one setting, widths above 900 px), it has two
   ways round it, and it is not confirmed in a real Safari. It is still a keyboard failure introduced by this phase,
   and a quality gate should not pass that as a limitation without a decision.
-- Nothing else stands in the way. FQG-02 is Medium and older than the phase; FQG-03 to FQG-11 are Low or Cosmetic.
-  Every guarantee the phase was given (addresses, SEO, storage, privacy, languages, identity) holds.
+- Nothing else stands in the way. FQG-02 and FQG-11 are Medium: the first is older than the phase and the second is
+  a risk of the CI process, not a defect of the site. FQG-03 to FQG-10 are Low or Cosmetic.
+  Every guarantee the phase was given holds where it was checked: addresses, SEO, storage keys, cookies, outside
+  requests, languages and identity. The wording of the privacy notes (#412) is open, as it was before the phase.
 - **No rollback is suggested.** The live site is the audited build and is sound in Chromium and Firefox.
 
-What changes the verdict to **GO WITH ACCEPTED LIMITATIONS**, either of:
+What changes the verdict to **GO WITH ACCEPTED LIMITATIONS**: a focused correction of FQG-01 in its own small pull
+request, verified in WebKit with and without reduced motion and in the two other engines.
 
-1. a focused correction of FQG-01 in its own small pull request, verified in WebKit with and without reduced motion
-   and in the two other engines; or
-2. a check in a real Safari (section 13, step 3) that shows the Tab key walks the whole header with "Reduce motion"
-   on, in which case FQG-01 is an artefact of the Linux build and is recorded as such.
+The check in a real Safari (section 13, step 3) is kept apart from that, because the two environments are not the
+same thing:
+
+- *WebKit 27.2 on Linux* is where FQG-01 was measured. That result stands whatever Safari does; browsers built on
+  the same engine outside Apple's systems behave as this build does, not as Safari does.
+- *Safari on a Mac or an iPad* has not been tested. If the Tab key walks the whole header there with "Reduce motion"
+  on, that narrows who is affected; it does not show the Linux result to be an artefact, and it does not replace the
+  correction. If it fails there too, the finding reaches far more readers and its severity stands confirmed.
 
 The limitations that would then be accepted are FQG-02 to FQG-11, the open issues of section 11, and the three
 NOT VERIFIED items (screen readers, real devices, field data). FQG-02 is the one worth its own small proposal next.
