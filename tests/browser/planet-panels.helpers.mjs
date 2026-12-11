@@ -47,3 +47,37 @@ export const openPanel = async (page) => {
   await expect.poll(() => panel.evaluate((element) => element.getAnimations().filter((animation) => animation.playState === "running").length)).toBe(0);
   return panel;
 };
+
+// Where the planets are: the places over which the system shows the hand, found in the page (the script draws on a
+// canvas and tells nobody where), nearest the mark first. Each is the middle and the height of one body.
+export const findPlanets = (page) => page.evaluate(() => {
+    const root = document.querySelector("[data-cosmos]");
+    const box = document.querySelector(".cosmos-anchor").getBoundingClientRect();
+    const step = 6;
+    const hand = new Set();
+    for (let y = Math.ceil(box.top) + 3; y < box.bottom - 3; y += step) for (let x = Math.ceil(box.left) + 3; x < box.right - 3; x += step) {
+      const target = document.elementFromPoint(x, y);
+      if (!target) continue;
+      target.dispatchEvent(new PointerEvent("pointermove", { clientX: x, clientY: y, pointerType: "mouse", bubbles: true }));
+      if (root.classList.contains("is-pointing")) hand.add(`${x},${y}`);
+    }
+    // Each patch of hand is one body: its middle and its height.
+    const seen = new Set();
+    const bodies = [];
+    for (const start of hand) {
+      if (seen.has(start)) continue;
+      const queue = [start];
+      seen.add(start);
+      let [x0, x1, y0, y1] = [Infinity, -Infinity, Infinity, -Infinity];
+      while (queue.length) {
+        const [x, y] = queue.pop().split(",").map(Number);
+        x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+        for (const [dx, dy] of [[step, 0], [-step, 0], [0, step], [0, -step]]) { const next = `${x + dx},${y + dy}`; if (hand.has(next) && !seen.has(next)) { seen.add(next); queue.push(next); } }
+      }
+      bodies.push({ x: (x0 + x1) / 2, y: (y0 + y1) / 2, height: y1 - y0 + step });
+    }
+    // The mark is in the middle of the system; the others are the planets.
+    const middle = { x: box.left + box.width / 2, y: box.top + box.height / 2 };
+    bodies.sort((a, b) => Math.hypot(a.x - middle.x, a.y - middle.y) - Math.hypot(b.x - middle.x, b.y - middle.y));
+    return bodies.slice(1);
+  });
