@@ -147,7 +147,13 @@
   });
   places.forEach((item) => {
     item.addEventListener("pointerleave", () => item.classList.remove("is-dismissed"));
-    item.addEventListener("focusout", (event) => { if (!item.contains(event.relatedTarget)) item.classList.remove("is-dismissed"); });
+    // The place is marked for as long as the focus is inside it, and only un-marked when the focus goes somewhere
+    // else: its menu stays there while the focus passes from one line to the next (#472, see styles).
+    item.addEventListener("focusin", () => item.classList.add("is-within"));
+    item.addEventListener("focusout", (event) => {
+      if (item.contains(event.relatedTarget)) return;
+      item.classList.remove("is-dismissed", "is-within");
+    });
   });
   nav?.addEventListener("click", (event) => {
     const place = event.target.closest?.(".nav-item > a");
