@@ -4,7 +4,7 @@
 // the widths between, the heights, the page without scripts and a browser without :has() are in
 // planet-panels-widths.spec.mjs.
 import { test, expect, expectTheme } from "./fixtures.mjs";
-import { LOCALES, geometry, COPY, gaps, openPanel } from "./planet-panels.helpers.mjs";
+import { LOCALES, geometry, COPY, gaps, openPanel, findPlanets } from "./planet-panels.helpers.mjs";
 
 for (const { lang, prefix } of LOCALES) {
   test(`planet panels: the words stay where they are as panels open, change and close (${lang})`, async ({ page, theme }) => {
@@ -83,39 +83,9 @@ for (const { lang, prefix } of LOCALES) {
     await page.locator(".cosmos-anchor").scrollIntoViewIfNeeded();
     const closed = await geometry(page);
     const tools = await page.locator(".cosmos-family ul a").evaluateAll((list) => list.map((a) => a.href));
-    // Where the planets are: the places over which the system shows the hand, found in the page (the script draws on
-    // a canvas and tells nobody where). Only the finding is done this way; the taps below are the real pointer's.
-    const planets = () => page.evaluate(() => {
-      const root = document.querySelector("[data-cosmos]");
-      const box = document.querySelector(".cosmos-anchor").getBoundingClientRect();
-      const step = 6;
-      const hand = new Set();
-      for (let y = Math.ceil(box.top) + 3; y < box.bottom - 3; y += step) for (let x = Math.ceil(box.left) + 3; x < box.right - 3; x += step) {
-        const target = document.elementFromPoint(x, y);
-        if (!target) continue;
-        target.dispatchEvent(new PointerEvent("pointermove", { clientX: x, clientY: y, pointerType: "mouse", bubbles: true }));
-        if (root.classList.contains("is-pointing")) hand.add(`${x},${y}`);
-      }
-      // Each patch of hand is one body: its middle and its height.
-      const seen = new Set();
-      const bodies = [];
-      for (const start of hand) {
-        if (seen.has(start)) continue;
-        const queue = [start];
-        seen.add(start);
-        let [x0, x1, y0, y1] = [Infinity, -Infinity, Infinity, -Infinity];
-        while (queue.length) {
-          const [x, y] = queue.pop().split(",").map(Number);
-          x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
-          for (const [dx, dy] of [[step, 0], [-step, 0], [0, step], [0, -step]]) { const next = `${x + dx},${y + dy}`; if (hand.has(next) && !seen.has(next)) { seen.add(next); queue.push(next); } }
-        }
-        bodies.push({ x: (x0 + x1) / 2, y: (y0 + y1) / 2, height: y1 - y0 + step });
-      }
-      // The mark is in the middle of the system; the others are the planets.
-      const middle = { x: box.left + box.width / 2, y: box.top + box.height / 2 };
-      bodies.sort((a, b) => Math.hypot(a.x - middle.x, a.y - middle.y) - Math.hypot(b.x - middle.x, b.y - middle.y));
-      return bodies.slice(1);
-    });
+    // Where the planets are (planet-panels.helpers.mjs). Only the finding is done in the page; the taps below are the
+    // real pointer's.
+    const planets = () => findPlanets(page);
     const found = await planets();
     expect(found, "four planets under the pointer").toHaveLength(4);
     const planet = found[0];
