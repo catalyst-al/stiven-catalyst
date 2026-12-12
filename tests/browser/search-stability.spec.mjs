@@ -1,8 +1,8 @@
 // The Search page while a question waits for its answer (#473): the page fills the first screen, so the footer is not
-// in view to be pushed away, and the line "Or browse" is not shown until the list or "nothing found" is drawn. The
-// line is never left hidden: not when the question is cleared, not when the index is late, refused or never comes,
-// and not without scripts. The search itself (formats, order, "Show more", books, the address, the way back) is
-// tested in search-formats.spec.mjs and book-search.spec.mjs.
+// in view to be pushed away when the list arrives after the first paint. Nothing is hidden meanwhile: the line
+// "Or browse" and its links are there from the first paint on, whatever the index does, and without scripts. The
+// search itself (formats, order, "Show more", books, the address, the way back) is tested in search-formats.spec.mjs
+// and book-search.spec.mjs.
 import { test, expect } from "./fixtures.mjs";
 
 const LOCALES = [
@@ -23,9 +23,8 @@ const watchShifts = (page) => page.addInitScript(() => {
   }).observe({ type: "layout-shift", buffered: true });
 });
 const shift = (page) => page.evaluate(() => window.searchShift);
-// The line is back: drawn, in its place, and its links can be used.
+// The line is drawn, and its links can be used.
 const expectBrowse = async (page) => {
-  await expect(root(page)).not.toHaveClass(/is-answering/);
   await expect(browse(page)).toBeVisible();
   expect(await browse(page).locator("a").count()).toBe(5);
 };
@@ -82,41 +81,43 @@ for (const { lang, prefix, word, other } of LOCALES) {
     expect(await shift(page)).toBeLessThanOrEqual(0.1);
   });
 
-  test(`search while the index is late: the line waits, keeps its place, and is back when the question is cleared (${lang})`, async ({ page }) => {
+  test(`search while the index is late: the line stays, the question can be cleared or changed, and the list arrives without moving the page (${lang})`, async ({ page }) => {
     const release = await holdIndex(page, 15000);
+    await watchShifts(page);
     await page.goto(`${prefix}/search.html?q=${encodeURIComponent(word)}`);
-    await expect(root(page)).toHaveClass(/is-answering/);
-    // Not shown, and still in its place: nothing takes its room.
-    await expect(browse(page)).toBeHidden();
-    expect((await browse(page).boundingBox()).height).toBeGreaterThan(10);
+    // Nothing is hidden while the index is on its way.
+    await expectBrowse(page);
+    await expect(count(page)).toBeEmpty();
     // The question is cleared while the index is still on its way.
     await page.locator("[data-search-input]").fill("");
     await expectBrowse(page);
     await expect(count(page)).toBeEmpty();
-    // One question after another: the last one is answered, and the line is back with it.
+    // One question after another: the last one is answered.
     await page.locator("[data-search-input]").fill(word);
     await page.locator("[data-search-input]").fill(other);
-    await expect(root(page)).toHaveClass(/is-answering/);
+    await expectBrowse(page);
     release();
     await expect(results(page).first()).toBeVisible();
     await expect(page.locator("[data-search-input]")).toHaveValue(other);
     expect(new URL(page.url()).searchParams.get("q")).toBe(other);
     await expectBrowse(page);
+    await page.waitForTimeout(300);
+    expect(await shift(page), "layout shift with a late index").toBeLessThanOrEqual(0.1);
   });
 
-  test(`search when the index is refused, and when it never comes: the line is not left hidden (${lang})`, async ({ page }) => {
+  test(`search when the index is refused, and when it never comes: the line and its links are there (${lang})`, async ({ page }) => {
     // Refused: nothing is found, said in the page, and the line is there.
     await page.route(INDEX, (route) => route.abort());
     await page.goto(`${prefix}/search.html?q=${encodeURIComponent(word)}`);
     await expect(count(page)).not.toBeEmpty();
     await expect(results(page)).toHaveCount(0);
     await expectBrowse(page);
-    // Never answered: the line is back by itself after five seconds, and its link leads on.
+    // Never answered: the line is there all the same, and its link leads on.
     await page.unroute(INDEX);
     await holdIndex(page, 12000);
     await page.goto(`${prefix}/search.html?q=${encodeURIComponent(word)}`);
-    await expect(browse(page)).toBeHidden();
-    await expect(browse(page)).toBeVisible({ timeout: 8000 });
+    await expectBrowse(page);
+    await expect(count(page)).toBeEmpty();
     await browse(page).locator("a").first().click();
     await expect(page).toHaveURL(new RegExp(`${prefix}/library\\.html$`));
   });
