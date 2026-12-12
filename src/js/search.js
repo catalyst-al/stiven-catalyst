@@ -190,16 +190,6 @@
     history.replaceState({ ...history.state, searchLimit: limit }, "", url);
   };
 
-  // While a question waits for the index, the line under the list ("Or browse") is not shown (styles: is-answering):
-  // it would stand right under the field and be pushed away by the list (#473). It is back as soon as the list or
-  // "nothing found" is drawn, and after five seconds whatever the index does, so it never stays away.
-  let waiting;
-  const answering = (on) => {
-    clearTimeout(waiting);
-    root.classList.toggle("is-answering", on);
-    if (on) waiting = setTimeout(() => root.classList.remove("is-answering"), 5000);
-  };
-
   const render = async () => {
     const query = input.value.trim();
     address(query);
@@ -207,13 +197,11 @@
     found = [];
     if (formats) formats.hidden = true;
     if (more) more.hidden = true;
-    if (!query) { count.textContent = ""; answering(false); return; }
+    if (!query) { count.textContent = ""; return; }
     // Only signs ("?!"): there is nothing to look for, and the page says so.
     terms = termsOf(query);
-    if (!terms.length) { say(0); answering(false); return; }
-    answering(true);
+    if (!terms.length) { say(0); return; }
     const items = await load();
-    // The question has changed meanwhile: its own turn (already under way, or started by the field) finishes this.
     if (input.value.trim() !== query) return;
     found = items
       .map((item) => ({ item, points: score(item, terms) }))
@@ -223,7 +211,6 @@
     // A format the question has nothing in is let go, so a shared address never shows an empty list for it.
     if (format && !found.some((item) => formatOf(item) === format)) { format = ""; address(query); }
     draw();
-    answering(false);
   };
 
   let timer;
