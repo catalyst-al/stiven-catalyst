@@ -14,14 +14,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # The site is built once. It is tested here by the unit tests and the SEO audit, and by the browser tests in four
+  # shards beside each other; `build` at the end passes only when all of that passed, and only then is the very
+  # folder that was tested given to Pages. Until run 48989385858 one job did all of it: with 1098 browser tests it
+  # took 41 min 50 s on main and 46 min 23 s on a slow runner (run 48791737216), of a limit of 50 that is not to be
+  # raised again (#458).
+  site:
     runs-on: ubuntu-latest
-    # The browser tests (128, of them 78 axe checks) took 7 minutes on a shared four-core machine. On the runner the
-    # whole job took 24 min 10 s (run 890) against a limit of 25, so the limit leaves room for a slow runner.
-    # With 684 browser tests the job took 25.0 min (run 48206655254) and 33.5 min (run 48201536480); with 702 on a
-    # slower runner both attempts of run 48213788751 were stopped by the limit of 35, and not by a test. The limit
-    # is for a hung job, not for a slow runner: 50 leaves the slowest runner seen (1.6 times the usual) its room.
-    timeout-minutes: 50
+    # Build, unit tests and audits took 5.3 minutes of run 48791737216. The limit is for a hung job.
+    timeout-minutes: 15
+    outputs:
+      sha256: ${{ steps.pack.outputs.sha256 }}
     steps:
       # Pinned by commit; all run on Node 24 (the Node 20 runtime of v4 is deprecated on the runners).
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
@@ -52,20 +55,98 @@ jobs:
           node scripts/seo-audit.mjs --md seo-audit.md --json seo-audit.json > /dev/null || status=$?
           cat seo-audit.md >> "$GITHUB_STEP_SUMMARY"
           exit ${status:-0}
-      # The reader journeys in a real browser (tests/browser): the built site at three widths, in both themes, with
-      # the accessibility check. Only Chromium is installed, with the system libraries it needs: the Chrome for Testing
-      # that the pinned @playwright/test brings (1.64.1: Chrome 156), so the journeys run on a current browser; the log
-      # names its version. Keep @playwright/test current, or the tests drive a browser readers no longer use.
-      - run: npx playwright install --with-deps chromium
-      - name: Browser tests (no journey may fail or be skipped)
-        id: browser
+      # Every browser test of the suite by its identity (project, file and line, title), without running any: the
+      # shards' own lists are held against this one in `build`.
+      - name: List the browser tests of the suite
         shell: bash
         run: |
           set -o pipefail
+          npx playwright test -c tests/browser/playwright.config.mjs --list --reporter=json > browser-tests.json
+          node scripts/ci-browser-tests.mjs ids browser-tests.json > browser-tests-all.txt
+          echo "$(wc -l < browser-tests-all.txt) browser tests in the suite"
+      # The built site as one file, with the checksum of every file in it and of the whole. The shards and `build`
+      # check the whole against the checksum this job hands on (a job output, not a file of the artifact), so what
+      # is tested and what is published is this folder, byte for byte. It holds the public site and nothing else.
+      - name: Pack the built site
+        id: pack
+        shell: bash
+        run: |
+          set -o pipefail
+          (cd _site && find . -type f -print0 | sort -z | xargs -0 sha256sum) > site-files.sha256
+          tar -cf site.tar -C _site .
+          sha=$(sha256sum site.tar | cut -d' ' -f1)
+          echo "sha256=$sha" >> "$GITHUB_OUTPUT"
+          echo "site.tar: $(du -h site.tar | cut -f1), $(wc -l < site-files.sha256) files, sha256 $sha"
+      # Kept for one day: it is needed by the jobs of this run only. A job run again later than that finds it gone
+      # and fails; then the whole run is started again.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: |
+            site.tar
+            site-files.sha256
+            browser-tests-all.txt
+          retention-days: 1
+          if-no-files-found: error
+          overwrite: true
+
+  # The reader journeys in a real browser (tests/browser): the built site at three widths, in both themes, with the
+  # accessibility check, divided by Playwright itself (--shard) over four jobs. Every test runs in exactly one of
+  # them; the config, the projects, the timeouts and the tests are the same as in one job. One failing shard does
+  # not stop the others, so a run shows every failure.
+  browser:
+    needs: site
+    runs-on: ubuntu-latest
+    # A quarter of the suite took about 10 minutes on the slowest runner seen, and each shard has about 3 minutes
+    # of its own before it. The limit is for a hung job.
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+      - name: Unpack the built site (the checksum must be the one `site` made)
+        shell: bash
+        run: |
+          echo "${{ needs.site.outputs.sha256 }}  site.tar" | sha256sum -c -
+          mkdir _site && tar -xf site.tar -C _site
+          (cd _site && sha256sum -c --quiet ../site-files.sha256)
+      # Only Chromium is installed, with the system libraries it needs: the Chrome for Testing that the pinned
+      # @playwright/test brings (1.64.1: Chrome 156), so the journeys run on a current browser; the log names its
+      # version. Keep @playwright/test current, or the tests drive a browser readers no longer use.
+      - run: npx playwright install --with-deps chromium
+      # The list and github reporters are those of the config in CI; json is added for the identity of the tests
+      # that ran. No test of the shard may fail, be skipped, be flaky or not run, and every one must have passed at
+      # the first try (ci-browser-tests.mjs ran).
+      - name: Browser tests, shard ${{ matrix.shard }} of 4 (no journey may fail or be skipped)
+        id: browser
+        shell: bash
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_NAME: browser-report.json
+        run: |
+          set -o pipefail
           node -e "const { chromium } = require('@playwright/test'); chromium.launch().then(async (b) => { console.log('Chromium', b.version()); await b.close(); })"
-          npm run test:browser 2>&1 | tee browser-test.log
+          npm run test:browser -- --shard=${{ matrix.shard }}/4 --reporter=list,github,json 2>&1 | tee browser-test.log
           grep -qE '^ +[0-9]+ passed' browser-test.log
           if grep -qE '^ +[0-9]+ (skipped|flaky|did not run)' browser-test.log; then exit 1; fi
+          node scripts/ci-browser-tests.mjs ran browser-report.json > browser-tests-ran-${{ matrix.shard }}.txt
+          echo "$(wc -l < browser-tests-ran-${{ matrix.shard }}.txt) tests ran in shard ${{ matrix.shard }}"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: browser-tests-ran-${{ matrix.shard }}
+          path: browser-tests-ran-${{ matrix.shard }}.txt
+          retention-days: 1
+          if-no-files-found: error
+          overwrite: true
       # Only when the browser tests failed: the trace of each failed test (playwright.config.mjs keeps a trace only on
       # failure), for 7 days. The repository is public: treat every trace as accessible to others. The tests use
       # fictional data only. The standard fixture (fixtures.mjs) blocks every request outside the local test server, but
@@ -78,11 +159,46 @@ jobs:
         continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: playwright-traces-${{ github.run_id }}-${{ github.run_attempt }}
+          name: playwright-traces-${{ github.run_id }}-${{ github.run_attempt }}-shard-${{ matrix.shard }}
           path: test-results/browser/**/trace.zip
           retention-days: 7
           if-no-files-found: warn
           include-hidden-files: false
+
+  # The check that main requires is called `build`, and this job keeps the name: it passes only when `site` and all
+  # four shards succeeded and the shards together ran every test of the suite exactly once. It runs whatever the
+  # others did (always()), so a failed, cancelled or skipped job makes it fail and never leaves it skipped, which a
+  # required check would count as passed. Only after that is the tested folder given to Pages.
+  build:
+    needs: [site, browser]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: site and all four shards succeeded
+        shell: bash
+        run: |
+          echo "site: ${{ needs.site.result }}; browser: ${{ needs.browser.result }}"
+          test "${{ needs.site.result }}" = success
+          test "${{ needs.browser.result }}" = success
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: browser-tests-ran-*
+          merge-multiple: true
+      - name: Every browser test of the suite ran exactly once
+        shell: bash
+        run: node scripts/ci-browser-tests.mjs check browser-tests-all.txt browser-tests-ran-1.txt browser-tests-ran-2.txt browser-tests-ran-3.txt browser-tests-ran-4.txt
+      - name: Unpack the built site (the checksum must be the one `site` made)
+        shell: bash
+        run: |
+          echo "${{ needs.site.outputs.sha256 }}  site.tar" | sha256sum -c -
+          mkdir _site && tar -xf site.tar -C _site
+          (cd _site && sha256sum -c --quiet ../site-files.sha256)
+          echo "$(wc -l < site-files.sha256) files, each as built; site.tar sha256 ${{ needs.site.outputs.sha256 }}"
       # Only main is ever published: a run started by hand (workflow_dispatch) on another branch builds and tests
       # it, and stops here. Before, such a run went on to the deploy job, and only the branch rule of the github-pages
       # environment (a repository setting, not in this file) stood between any branch and the live site.
