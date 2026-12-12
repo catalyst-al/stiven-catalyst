@@ -2,13 +2,18 @@
 
 Prepared on 11 December 2026, under the proposal in issue #470 and the conditions set at its approval. This is a
 read-only audit: no production code, test, workflow, dependency or lockfile was changed for it, and no finding was
-corrected. This pull request adds this one document.
+corrected in it. This pull request adds this one document.
+
+Updated on 12 December 2026, after the independent audit of the report: the one High finding, FQG-01, was corrected
+in its own pull request (#474), merged and verified on the live site. Sections 1 to 13 remain the record of the
+audited state; what changed afterwards is in section 14, and the places it touches point there.
 
 | | Commit | What it is |
 |---|---|---|
 | Baseline | `3409bbaab0c6103893477a26007d13d6000b62f5` | `main` before PR #449 (first parent of its merge commit) |
 | Secondary baseline | `e48aa6a75f68f50121a4e1f845459fcbe9d466c0` | `main` before the Catalogue/Library work (#452) |
 | Audited state | `93519e4ff2501fb545cdfec91ae4233c827d5f1f` | `main` after PR #469 |
+| State after the correction | `4031db30548f8c95911ddb7ff171e1dcfc856757` | `main` after PR #474 (FQG-01); four files differ from the audited state (section 14) |
 
 Statuses: **PASS**, **FAIL**, **PARTIAL**, **NOT VERIFIED**. A status is PASS only where the evidence is named.
 Severities: Critical, High, Medium, Low, Cosmetic.
@@ -30,18 +35,21 @@ suite could not:
 
 - **One High finding, a regression of the modernization (FQG-01).** In WebKit with "reduce motion" on, at desktop
   widths, the Tab key cannot pass the first place of the new menu that has lines under it: the focus drops to the
-  page and starts again from the top, on every page. The baseline does not do this. Not yet checked in a real Safari.
+  page and starts again from the top, on every page. The baseline does not do this. Not checked in a real Safari.
+  **Corrected after the gate** (PR #474, section 14).
 - **One Medium finding, older than the modernization and made larger by it (FQG-02).** A search opened with a
   query draws the footer first and then pushes it away when the results arrive: layout shift 0.15–0.23 before,
   0.28–0.52 now.
 - Two Low findings in WebKit only (a little menu that stays open on a touch tablet, and the place in the Library
   on the way back), and a small number of Low and Cosmetic observations that were there before.
 
-**Verdict: NO-GO for closing the phase as it stands**, because of FQG-01 alone. Nothing found calls for rolling
-anything back: the site is live, and everything else passes or is a known, bounded limitation. One focused
-correction of FQG-01, with its check in WebKit, turns the verdict into GO WITH ACCEPTED LIMITATIONS. A check in a
-real Safari (section 13) is a second, separate piece of evidence: whatever it shows, the defect measured in WebKit on
-Linux stays a measured defect of that environment. The reasoning is in section 12.
+**Verdict at the audited state: NO-GO for closing the phase as it stood**, because of FQG-01 alone. Nothing found
+called for rolling anything back. The reasoning is in section 12.
+
+**Verdict after the correction of FQG-01: GO WITH ACCEPTED LIMITATIONS** (section 14). The correction is merged,
+published and verified live in Chromium, Firefox and WebKit on Linux, with and without reduced motion. A real Safari
+remains NOT VERIFIED; the owner's check there (section 13) is a separate piece of evidence about a separate
+environment.
 
 ## 2. Method and environment
 
@@ -101,12 +109,12 @@ Merged in this phase, in order: #449, #450, #452, #453, #455, #456, #457, #460, 
 
 | # | Area | Status | In one line |
 |---|---|---|---|
-| 1 | Navigation and information architecture | **PARTIAL** | Every destination kept and reachable; FQG-01 and FQG-03 in WebKit |
+| 1 | Navigation and information architecture | **PARTIAL** | Every destination kept and reachable; FQG-01 (corrected since, section 14) and FQG-03 in WebKit |
 | 2 | Library, Search and My Shelf | **PARTIAL** | Pass in Chromium and Firefox; FQG-02 (search layout shift); FQG-04 in WebKit |
 | 3 | Homepage, planets and visual identity | **PASS** | Signature, panels and planets behave the same in three engines |
 | 4 | Consistency of English, German and Albanian | **PASS** | Same pages, same keys, right `lang` on every page scanned |
 | 5 | Responsive behaviour | **PASS** | No lasting overflow at nine widths; one passing observation (FQG-07) |
-| 6 | Accessibility and the keyboard | **FAIL** | FQG-01; the automated axe rules and structure checks pass, which is not WCAG conformance; screen readers NOT VERIFIED |
+| 6 | Accessibility and the keyboard | **FAIL** at the audited state; **PARTIAL** after the correction (section 14) | FQG-01; the automated axe rules and structure checks pass, which is not WCAG conformance; screen readers NOT VERIFIED |
 | 7 | Chromium, Firefox and WebKit | **PARTIAL** | 736 of 832 pass in Firefox, 726 of 832 in WebKit; every failure triaged |
 | 8 | Performance | **PARTIAL** | Homepages and reading pages level with the baseline; FQG-02; field data NOT VERIFIED |
 | 9 | SEO, sitemap, canonical, hreflang | **PASS** | Nothing removed or changed; three pages added |
@@ -254,7 +262,7 @@ Everything found, in one list. "Regression" means the baseline does not show it.
 
 | ID | Severity | Finding | Where | Existing or regression | Status of the evidence |
 |---|---|---|---|---|---|
-| **FQG-01** (#472) | **High** | With reduced motion, Tab cannot go past a place of the menu that has lines under it. The focus falls to the page and the next Tab starts at the skip link again, so Tab alone never reaches Tools, About, the languages, My Shelf, Search, the theme or the page. Shift+Tab and the skip link still work; the lines under the places cannot be reached by the keyboard at all. Two of their pages, Writing (`/writing.html`) and the CV page (`/cv.html`), are linked from nowhere but the header, in any language, so in this setting the keyboard cannot open them from the site | WebKit 27.2, widths above 900 px, every page (the header is shared). Not at phone width | **Regression** (the menu of PR #457). Baseline and secondary baseline: focus never lost | Reproduced 3 of 3 pages on the audited build, 0 of 4 on the two baselines. Real Safari NOT VERIFIED |
+| **FQG-01** (#472) | **High** | With reduced motion, Tab cannot go past a place of the menu that has lines under it. The focus falls to the page and the next Tab starts at the skip link again, so Tab alone never reaches Tools, About, the languages, My Shelf, Search, the theme or the page. Shift+Tab and the skip link still work; the lines under the places cannot be reached by the keyboard at all. Two of their pages, Writing (`/writing.html`) and the CV page (`/cv.html`), are linked from nowhere but the header, in any language, so in this setting the keyboard cannot open them from the site | WebKit 27.2, widths above 900 px, every page (the header is shared). Not at phone width | **Regression** (the menu of PR #457). Baseline and secondary baseline: focus never lost | Reproduced 3 of 3 pages on the audited build, 0 of 4 on the two baselines. Real Safari NOT VERIFIED. **Corrected** in PR #474 and verified live (section 14) |
 | **FQG-02** (#473) | **Medium** | A search opened with `?q=` paints the footer and the "browse" line in the first screen, then moves them away when the results are drawn: one layout shift of 0.28–0.52 (before: 0.15–0.23). The field and the results themselves do not move. Without a query the shift is 0 | Search, three languages, Chromium | Existing; **larger since the compact field** (PR #455), because more of the footer is in the first screen | Measured 3 of 3 runs, identical values |
 | **FQG-03** | Low | On a touch tablet in landscape, a tap on the text of the page does not close a little menu that was opened by a tap. It closes on a tap on another place, or by going somewhere. Chromium and Firefox close it | WebKit 27.2 with touch, 1024 px | **Regression** (PR #457: the touch behaviour is new) | Reproduced; real iPad NOT VERIFIED |
 | **FQG-04** | Low | The Library's way back can end several hundred pixels from the row when the page above it changes height after the return (WebKit has no scroll anchoring). Seen only while the test intercepts requests: 3 of 4 with interception, 0 of 4 without; the repository's own test fails there 16 times. Search's way back passes | WebKit 27.2 | New with the Library (PR #453) | Partly reproduced; real Safari NOT VERIFIED |
@@ -341,7 +349,7 @@ keyboard failure that axe did not and could not report.
 | Structure on 66 pages: one `h1`, one `main`, skip link, `alt`, `lang` | PASS |
 | Keyboard in Chromium and Firefox: menu, little menus, Escape, focus return, Library, search to a result, planet panels | PASS (the specs of the phase) |
 | Keyboard in WebKit without reduced motion | PASS: Tab walks the places and the lines under them in order |
-| Keyboard in WebKit with reduced motion | **FAIL: FQG-01** |
+| Keyboard in WebKit with reduced motion | **FAIL: FQG-01** at the audited state; PASS after PR #474 (section 14) |
 | Reduced motion: the signature gives way; the motion switch stops the planets | PASS in three engines |
 | Reduced motion: a tool scrolling to its result | PARTIAL: FQG-06 (existing, Firefox and WebKit) |
 | Contrast of the hero's motion control, both themes, every state | PASS (4.5:1 or more) |
@@ -357,7 +365,7 @@ keyboard failure that axe did not and could not report.
   were reached, and the page was reached;
 - audited build without reduced motion: never lost; the places and their lines come in order.
 
-A plausible cause, not proven: under reduced motion the stylesheet removes every transition of the little menu, so
+The cause as it was understood at the audit, then a plausible one and since shown by experiment (section 14): under reduced motion the stylesheet removes every transition of the little menu, so
 it is hidden in the instant the focus leaves its place, which is before WebKit has settled on the next element; the
 other engines choose the next element first. With motion allowed, the menu's own 0.25 s delay hides this. Ways
 round it today: the skip link followed by Enter reaches the page, and Shift+Tab walks the header backwards; the
@@ -491,8 +499,9 @@ request, verified in WebKit with and without reduced motion and in the two other
 The check in a real Safari (section 13, step 3) is kept apart from that, because the two environments are not the
 same thing:
 
-- *WebKit 27.2 on Linux* is where FQG-01 was measured. That result stands whatever Safari does; browsers built on
-  the same engine outside Apple's systems behave as this build does, not as Safari does.
+- *WebKit 27.2 on Linux* (Playwright's build) is where FQG-01 was measured. That result stands for that build,
+  whatever Safari does. It is not a statement about every browser that uses this engine: other builds, versions and
+  platforms were not tested and may differ.
 - *Safari on a Mac or an iPad* has not been tested. If the Tab key walks the whole header there with "Reduce motion"
   on, that narrows who is affected; it does not show the Linux result to be an artefact, and it does not replace the
   correction. If it fails there too, the finding reaches far more readers and its severity stands confirmed.
@@ -514,14 +523,16 @@ About fifteen minutes, on https://stivencatalyst.com. A computer and a real phon
 2. The menu shows Start here, Library, Tools, About. The logo leads home. Under Library: Writing, Publications,
    Downloads. Under Tools: the four families and the CV. Under About: Projects and Contact.
 
-**Safari on a Mac — this is the check that decides FQG-01**
+**Safari on a Mac — a separate check of the keyboard in the menu (FQG-01 was measured in WebKit on Linux, not here)**
 
 3. System Settings → Accessibility → Display (or Motion) → turn on **Reduce motion**. In Safari → Settings → Advanced, turn on
    **Press Tab to highlight each item on a webpage**. Open the homepage and press Tab again and again.
    - *Expected:* Start here, Library, then Writing, Publications, Downloads, then Tools and its lines, About and
      its lines, the languages, My Shelf, Search, the theme, then the page.
-   - *FQG-01:* after Library the highlight disappears and the next Tab starts again at "Skip to content". Note also whether Writing (under
-     Library) and the CV (under Tools) can be reached at all.
+   - *What FQG-01 looked like in WebKit on Linux before its correction:* after Library the highlight disappears and
+     the next Tab starts again at "Skip to content". If Safari does this now, note it, and whether Writing (under
+     Library) and the CV (under Tools) can be reached at all. Whatever Safari shows is a result about Safari; it
+     neither confirms nor cancels the Linux measurement.
    Then turn Reduce motion off and try once more: it should walk through.
 
 **Phone**
@@ -545,3 +556,59 @@ About fifteen minutes, on https://stivencatalyst.com. A computer and a real phon
 
 11. Swipe through the homepage header and the first screen: every control has a name, and the headline is read as
     one heading. This is NOT VERIFIED until done.
+
+## 14. After the gate: the correction of FQG-01
+
+Added on 12 December 2026. Nothing in sections 1 to 13 was re-measured except where this section says so.
+
+| | |
+|---|---|
+| Pull request | #474, closes #472 |
+| Audited and merged commit | `7a1f38a5ca5a491b51da8e0c7f043e2caa630664`, approved by the independent audit and the owner |
+| `main` after the merge | `4031db30548f8c95911ddb7ff171e1dcfc856757` |
+| Files | `src/script.js` (+7/−1), `src/css/01-foundation.css` (+8/−2) and the generated `src/styles.css`, `tests/browser/menu-focus.spec.mjs` (new) |
+
+**Cause, shown by experiment in WebKit 27.2 on the audited build.** A little menu is shown by `:focus-within` and
+hidden by `visibility`. Between one line and the next, `:focus-within` lets go for an instant. Under reduced motion
+there is no transition, so the menu is hidden in that instant and the next line is gone when WebKit looks for it.
+With the build as it was: 8 focus losses. With motion allowed: 0. With a hide delay kept under reduced motion: 0
+losses but lines skipped, which is a mask and was not used. Never hiding by `visibility`: 0 losses, 23 stops.
+
+**Correction.** The script marks a place for as long as the focus is inside it and un-marks it only when the focus
+goes elsewhere; the styles show the menu for that mark as for `:focus-within`. No transition, delay or animation was
+added, the menu's structure and look are unchanged, and without scripts `:focus-within` remains.
+
+| Check | Environment | Status | Evidence |
+|---|---|---|---|
+| Tab forward and Shift+Tab back through the header, Escape with return of the focus, Enter on a line | `7a1f38a5` build against the audited build; Chromium 158, Firefox 157.0, WebKit 27.2; with and without reduced motion; EN, DE, SQ; dark and light | PASS | WebKit, reduced motion: 9 focus losses before, 0 after, 23 header stops, `main` reached. Every other cell: 0 before and after |
+| The repository's menu tests, unchanged, plus the new one (216) | Same build, three engines | PASS in Chromium and Firefox (216 of 216); PARTIAL in WebKit (198 of 216) | The 18 WebKit failures are FQG-03, at the same line as before the change; `menu.spec.mjs:15`, which failed 3 times in WebKit at the audit, passes |
+| CI on the merged commit and on `main` | `7a1f38a5` (run 48791737216), `4031db30` (run 48989385858) | PASS | 1587 unit tests, 1098 browser tests, first attempt both times; deploy success |
+| The live site serves the corrected files | https://stivencatalyst.com, 12 Dec 2026 | PASS | `script.js` and `styles.css` identical (md5) to the build of `4031db30` |
+| The same keyboard walk on the live site | Chromium 158, Firefox 157.0, WebKit 27.2; with and without reduced motion; EN, DE, SQ; 1440 px | PASS | 18 of 18: 0 focus losses, the six lines under the places reached, `main` reached, Escape and Enter as expected, 0 page errors. Before the deploy the same check showed the defect in WebKit with reduced motion in all three languages |
+| Real Safari (macOS, iPadOS), an iPad with a keyboard, screen readers | – | **NOT VERIFIED** | Section 13 |
+
+The new test runs in Chromium, the only engine of the project's CI. There it fails without the correction on the
+missing mark, not on a lost focus: the loss itself is WebKit behaviour and is shown only by the measurements above,
+made in the audit environment.
+
+**What this changes in the report.** Area 6 goes from FAIL to PARTIAL (screen readers, real devices and a real
+Safari remain NOT VERIFIED; the axe rules are not WCAG conformance). Area 1 stays PARTIAL for FQG-03. In the
+cross-browser matrix the menu row for WebKit with reduced motion passes; FQG-03 stays.
+
+**CI since the gate (FQG-11).** With 1098 browser tests the `build` job took 46 min 23 s on PR #474 and 41 min 50 s
+on `main`, of a limit of 50. A proposal to run the browser tests in parallel shards, with no test removed and no
+limit raised, is with the audit (#458); nothing of it is implemented.
+
+**Final release verdict after the correction: GO WITH ACCEPTED LIMITATIONS.**
+
+The limitations accepted with it:
+
+- **FQG-02** (Medium, #473): layout shift on a search opened with a query. A proposal is with the audit; not
+  corrected.
+- **FQG-11** (Medium, #458): the duration of the browser suite in CI. A proposal is with the audit; not corrected.
+- **FQG-03 to FQG-10** (Low and Cosmetic), as recorded in section 5, for prioritised maintenance.
+- **#412**: the wording of the privacy notes, for its own limited pull request.
+- **NOT VERIFIED:** a real Safari, real phones and tablets, screen readers, field data (CrUX).
+
+Nothing here is to be merged without independent audit and the owner's approval.
+
