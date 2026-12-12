@@ -1,6 +1,9 @@
 /* Search */
 .search-hero { padding-bottom: 10px; }
 .section.search-page { padding-top: 8px; }
+/* The search fills the first screen at least, so the footer starts under it: a list arriving after the first paint
+   has nothing below it in view to push away (#473). Where svh is not known the page is as it was. */
+.search-page { min-height: 100svh; }
 .search-page > * { max-width: 900px; }
 .search-form {
   position: relative;
@@ -53,6 +56,8 @@
 .search-results p { margin: 10px 0 0; color: var(--muted); }
 .search-results mark { padding: 0 .08em; border-radius: 3px; background: color-mix(in srgb, var(--blue) 26%, transparent); color: inherit; }
 .search-browse { margin: 34px 0 0; color: var(--muted); }
+/* Not shown while a question waits for its answer (js/search.js); its place is kept. Without scripts it is there. */
+.search-page.is-answering .search-browse { visibility: hidden; }
 .search-browse a { color: var(--ink); border-bottom: 1px solid var(--line); }
 
 /* Start here */
