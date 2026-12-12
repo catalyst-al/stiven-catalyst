@@ -131,7 +131,8 @@ jobs:
         id: browser
         shell: bash
         env:
-          PLAYWRIGHT_JSON_OUTPUT_NAME: browser-report.json
+          # A full path: Playwright reads a relative one from the folder of its config, not from here.
+          PLAYWRIGHT_JSON_OUTPUT_NAME: ${{ github.workspace }}/browser-report.json
         run: |
           set -o pipefail
           node -e "const { chromium } = require('@playwright/test'); chromium.launch().then(async (b) => { console.log('Chromium', b.version()); await b.close(); })"
