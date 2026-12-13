@@ -59,14 +59,20 @@ const settings = { graceMs: 1500 };
 let chain = Promise.resolve();
 const exclusive = (job) => { const run = chain.then(job, job); chain = run.then(() => undefined, () => undefined); return run; };
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-const hrefOf = (request) => (typeof request === "string" ? new URL(request, self.location.origin).href : request.url);
+// An address as the copy knows it: without its fragment. A fragment never reaches the server and names no other
+// document, yet Request.url carries it and Cache Storage keeps it in the stored address; the hand-off to the Action
+// Tracker travels in one (#handoff=<token>), which must not stay behind in the copy or in the index (#479).
+const plain = (href) => { const at = href.indexOf("#"); return at < 0 ? href : href.slice(0, at); };
+const rawOf = (request) => (typeof request === "string" ? new URL(request, self.location.origin).href : request.url);
+const hrefOf = (request) => plain(rawOf(request));
 const pathOf = (request) => new URL(hrefOf(request)).pathname;
 const looksLikePage = (url) => (url.pathname.endsWith("/") || url.pathname.endsWith(".html")) && !url.pathname.startsWith("/__sw/");
 const isHtml = (response) => /text\/html/i.test((response && response.headers && response.headers.get("content-type")) || "");
 
 const put = async (cache, request, response) => {
   if (!response || !response.ok || response.type === "opaque") return false;
-  await cache.put(request, response.clone());
+  // Stored as asked for, unless the address has a fragment: then under the address without it.
+  await cache.put(rawOf(request) === hrefOf(request) ? request : hrefOf(request), response.clone());
   return true;
 };
 // The index: { v: 3, docs: { "https://…/tools/pareto/": [file hrefs], "https://…/tools/pareto/?x=1": […], … },
@@ -90,6 +96,34 @@ const writeRefs = (cache, refs) => cache.put(REFS, new Response(JSON.stringify(r
 // The index completed from the cached pages it does not know (a page stored before this index existed, or a worker
 // stopped between two writes) and from the pages whose two-step write was left in progress (read once again, then
 // settled), and cleared of pages no longer in the cache.
+// The entries an earlier worker stored under an address with a fragment, moved to the address without it: the index
+// first (the files of both entries protected, the page marked to be read again), then the same response written under
+// the plain address. Chromium and Firefox replace the old entry in that one write; WebKit keeps the old address on
+// the entry, so there, and only there, the entry is deleted and written again from the response held in memory.
+// Nothing else is deleted, and an entry that cannot be read is left as it is. Returns the keys as they are afterwards.
+const settled = async (cache, keys) => {
+  const marked = keys.filter((key) => key.url.includes("#") && !new URL(key.url).pathname.startsWith("/__sw/"));
+  if (!marked.length) return keys;
+  for (const key of marked) {
+    try {
+      const href = plain(key.url);
+      const response = await cache.match(key);
+      if (!response) continue;
+      if (looksLikePage(new URL(href))) {
+        const refs = await readRefs(cache);
+        refs.docs[href] = [...new Set([...(refs.docs[href] || []), ...(refs.docs[key.url] || [])])];
+        refs.lazy[href] = [...new Set([...(refs.lazy[href] || []), ...(refs.lazy[key.url] || [])])];
+        refs.pending[href] = true;
+        await writeRefs(cache, refs);
+      }
+      await cache.put(href, response.clone());
+      if (!(await cache.keys()).some((other) => other.url === key.url)) continue;
+      await cache.delete(key);
+      if (!(await cache.match(href))) await cache.put(href, response.clone()).catch(() => cache.put(href, response));
+    } catch { /* this entry stays as it is */ }
+  }
+  return cache.keys();
+};
 const reconcile = async (cache, keys) => {
   const refs = await readRefs(cache);
   const present = new Set();
@@ -129,7 +163,7 @@ const named = (refs) => {
 // them all until the script fetches one again, which records it and retires the others. So an upgrade deletes nothing
 // a script may still ask for, and the copy still cannot grow past one version per path once the path is fetched.
 const collect = async (cache) => {
-  const keys = await cache.keys();
+  const keys = await settled(cache, await cache.keys());
   const refs = await reconcile(cache, keys);
   const used = named(refs);
   // A loose record counts only for a path no page names; the records of named paths are dropped.
@@ -271,9 +305,9 @@ const keep = (urls) => exclusive(async () => {
   let refs = null;
   for (const href of urls.slice(0, 40)) {
     try {
-      const url = new URL(href);
+      const url = new URL(plain(href));
       if (url.origin !== self.location.origin) continue;
-      if (!keys) { keys = await cache.keys(); refs = await reconcile(cache, keys); }
+      if (!keys) { keys = await settled(cache, await cache.keys()); refs = await reconcile(cache, keys); }
       const variants = keys.map((key) => key.url).filter((other) => new URL(other).pathname === url.pathname && looksLikePage(new URL(other)));
       // The address asked for, when it is not in the copy (a variant of it may be: that is another document); then
       // every cached variant with no entry; then every cached variant that is incomplete.

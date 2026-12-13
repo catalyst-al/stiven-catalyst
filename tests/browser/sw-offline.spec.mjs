@@ -296,3 +296,44 @@ test("the Tools page kept offline opens whole and its filter still finds a tool"
   expect(requests("filter-offline"), "offline means offline: the server saw nothing").toEqual([]);
   await goOnline();
 });
+
+// #479: the hand-off to the Action Tracker travels in a fragment (#handoff=<token>). The tracker opened that way is
+// kept under its plain address, with no fragment anywhere in the copy, and with the server closed it opens whole,
+// with or without a fragment, the action still on its list.
+test("#479: the Action Tracker reached through a hand-off is kept under its plain address and opens whole offline with its action", async ({ page }) => {
+  test.setTimeout(120_000);
+  if (!state.online) await goOnline();
+  state.overlay = null;
+  state.phase = "handoff-online";
+  await page.goto(`${BASE}/tools/five-whys/`, { waitUntil: "load" });
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  const typed = { problem: "Pallet labels missing at dock 3", cause: "Printer queue cleared at shift change", action: "Print the labels before the handover", owner: "Lead 7", due: "2026-11-20", check: "No unlabelled pallet for two weeks" };
+  for (const [name, value] of Object.entries(typed)) await page.locator(`[data-worksheet] [name="${name}"]`).fill(value);
+  const link = page.locator("[data-worksheet] [data-tracker]");
+  const token = (await link.getAttribute("href")).split("#handoff=")[1];
+  expect(token).toMatch(/^[a-z0-9]{16}$/);
+  await link.click();
+  await page.waitForURL(/\/tools\/action-tracker\/$/);
+  const rows = () => page.evaluate(() => JSON.parse(localStorage.getItem("sc-actions") || '{"rows":[]}').rows.filter((r) => !r.example));
+  await expect.poll(async () => (await rows()).length, { timeout: 10000 }).toBe(1);
+  await quiet();
+  const copy = await page.evaluate(async () => {
+    const cache = await caches.open("sc-offline-v1");
+    const refs = await cache.match("/__sw/refs");
+    return (await cache.keys()).map((k) => k.url).join("\n") + "\n" + (refs ? await refs.text() : "");
+  });
+  expect(copy).toContain("/tools/action-tracker/");
+  expect(copy).not.toContain("#");
+  expect(copy).not.toContain(token);
+  await goOffline();
+  state.phase = "handoff-offline";
+  await expectWhole(page, "/tools/action-tracker/");
+  expect((await rows())[0]).toMatchObject({ title: typed.action, owner: typed.owner, source: "five-whys" });
+  await expect(page.locator("main")).toContainText(typed.action);
+  // From another document, or the fragment alone would not be a navigation.
+  await page.goto("about:blank");
+  await expectWhole(page, `/tools/action-tracker/#handoff=${token}`);
+  expect((await rows()).length, "the consumed token adds nothing").toBe(1);
+  expect(requests("handoff-offline"), "offline means offline: the server saw nothing").toEqual([]);
+  await goOnline();
+});

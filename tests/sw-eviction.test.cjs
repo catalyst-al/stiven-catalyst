@@ -587,3 +587,100 @@ test('pictures past the cap: the oldest go at the next collection, pages, versio
   assert.ok(keys.includes('/tools/a/'), 'the page stays');
   assert.ok([...w.cache.store.keys()].some((url) => /\/js\/a\.js\?v=/.test(url)), 'its versioned script stays');
 });
+
+// #479: an address with a fragment (the hand-off to the Action Tracker: #handoff=<token>) is stored and indexed
+// without it. This cache treats fragments as Cache Storage does (measured in Chromium, Firefox and WebKit): match,
+// put and delete ignore the fragment, a put replaces the entry it matches, and the stored address keeps the fragment
+// it was written with; in WebKit a replaced entry keeps the address it had first.
+class FragmentCache extends FakeCache {
+  constructor({ webkit = false } = {}) { super(); this.webkit = webkit; }
+  same(url) { const bare = url.split('#')[0]; return [...this.store.keys()].filter((key) => key.split('#')[0] === bare); }
+  async match(request, options = {}) {
+    if (options.ignoreSearch) return super.match(request, options);
+    this.calls.match++;
+    const [key] = this.same(urlOf(request));
+    return key ? this.store.get(key).clone() : undefined;
+  }
+  async put(request, response) {
+    this.calls.put++;
+    const url = urlOf(request);
+    if (this.failPut && this.failPut(url, this.store)) throw new Error('write failed');
+    const [old] = this.same(url);
+    if (old && this.webkit) { this.store.set(old, response.clone()); return; }
+    if (old) this.store.delete(old);
+    this.store.set(url, response.clone());
+  }
+  async delete(request) { this.calls.delete++; const found = this.same(urlOf(request)); for (const key of found) this.store.delete(key); return found.length > 0; }
+}
+const TOKEN = 'l11d1c30b5cr4127';
+const copyText = (w) => [...w.cache.store.keys()].join('\n') + '\n' + (w.cache.store.get(abs('/__sw/refs')) ? w.cache.store.get(abs('/__sw/refs')).body : '');
+
+for (const webkit of [false, true]) {
+  const engine = webkit ? 'an entry keeps its first address (WebKit)' : 'a put replaces the address (Chromium, Firefox)';
+  test(`#479, ${engine}: a page opened with a fragment is stored and indexed under its plain address, a second hand-off adds nothing, and it opens offline with or without a fragment`, async () => {
+    const w = worker({ cache: new FragmentCache({ webkit }) });
+    await w.install(); await w.activate();
+    await w.navigate(`/tools/a/#handoff=${TOKEN}`);
+    assert.ok(!copyText(w).includes('#'), 'no fragment in any stored address or in the index');
+    assert.ok(!copyText(w).includes(TOKEN), 'the token is nowhere in the copy');
+    assert.ok(w.cached('/tools/a/'), 'the page is under its plain address');
+    assert.ok(w.complete('/tools/a/'));
+    const pages = () => [...w.cache.store.keys()].filter((url) => pathOf(url) === '/tools/a/');
+    assert.deepEqual(pages(), [abs('/tools/a/')]);
+    await w.navigate('/tools/a/#handoff=zzzzzzzzzzzz4129');
+    await w.navigate('/tools/a/');
+    assert.deepEqual(pages(), [abs('/tools/a/')], 'one document, whatever fragment it was opened with');
+    assert.ok(!copyText(w).includes('#'));
+    // A query variant is still its own document, and its fragment goes too.
+    await w.navigate('/tools/a/?x=1#handoff=zzzzzzzzzzzz4129');
+    assert.deepEqual(pages().sort(), [abs('/tools/a/'), abs('/tools/a/?x=1')].sort());
+    assert.ok(!copyText(w).includes('#'));
+    w.state.offline = true;
+    assert.match(await (await w.navigate(`/tools/a/#handoff=${TOKEN}`, { assets: false })).response.text(), /A build 1/);
+    assert.match(await (await w.navigate('/tools/a/', { assets: false })).response.text(), /A build 1/);
+  });
+
+  test(`#479, ${engine}: an entry an earlier worker stored with a fragment is moved to its plain address at the next collection, with its files, and nothing else is deleted`, async () => {
+    const w = worker({ cache: new FragmentCache({ webkit }) });
+    await w.install(); await w.activate();
+    await w.navigate('/tools/a/'); await w.navigate('/tools/b/');
+    // As the earlier worker left it after a hand-off: the page and its index entries under the address with the token.
+    const store = w.cache.store;
+    const old = abs(`/tools/a/#handoff=${TOKEN}`);
+    const body = store.get(abs('/tools/a/')).body;
+    store.set(old, store.get(abs('/tools/a/'))); store.delete(abs('/tools/a/'));
+    const refs = JSON.parse(store.get(abs('/__sw/refs')).body);
+    for (const table of ['docs', 'lazy']) { refs[table][old] = refs[table][abs('/tools/a/')]; delete refs[table][abs('/tools/a/')]; }
+    store.set(abs('/__sw/refs'), new FakeResponse(JSON.stringify(refs), { contentType: 'application/json' }));
+    const before = [...store.keys()].filter((url) => url !== old).sort();
+    await w.activate();
+    assert.ok(!copyText(w).includes('#'), 'no fragment left in the copy or the index');
+    assert.equal(store.get(abs('/tools/a/')).body, body, 'the same page, under its plain address');
+    assert.deepEqual([...store.keys()].filter((url) => url !== abs('/tools/a/')).sort(), before, 'every other entry is still there');
+    assert.ok(w.complete('/tools/a/')); assert.ok(w.complete('/tools/b/'));
+    const after = JSON.parse(store.get(abs('/__sw/refs')).body);
+    assert.ok(after.docs[abs('/tools/a/')].some((href) => /\/js\/a\.js\?v=/.test(href)), 'the index names the files of the moved page');
+    assert.equal(after.pending[abs('/tools/a/')], undefined, 'and the move is settled');
+    w.state.offline = true;
+    assert.match(await (await w.navigate('/tools/a/', { assets: false })).response.text(), /A build 1/);
+  });
+}
+
+test('#479: when the move of an old entry cannot be written, the entry stays as it was and still opens offline; the next collection moves it', async () => {
+  const w = worker({ cache: new FragmentCache() });
+  await w.install(); await w.activate();
+  await w.navigate('/tools/a/');
+  const store = w.cache.store;
+  const old = abs(`/tools/a/#handoff=${TOKEN}`);
+  store.set(old, store.get(abs('/tools/a/'))); store.delete(abs('/tools/a/'));
+  w.cache.failPut = (url) => url === abs('/tools/a/');
+  await w.activate();
+  assert.ok(store.has(old), 'the only copy of the page is not lost');
+  assert.ok([...store.keys()].some((url) => /\/js\/a\.js\?v=/.test(url)), 'nor its files');
+  w.state.offline = true;
+  assert.match(await (await w.navigate('/tools/a/', { assets: false })).response.text(), /A build 1/);
+  w.state.offline = false; w.cache.failPut = null;
+  await w.activate();
+  assert.ok(!copyText(w).includes('#'));
+  assert.ok(w.complete('/tools/a/'));
+});
