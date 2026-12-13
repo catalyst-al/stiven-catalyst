@@ -18,6 +18,19 @@ të reja për pyetjet. Tabelat e fakteve: `numri-03.md` deri `numri-06.md`.
 
 Temat e planifikuara më poshtë për Nr. 3–5 u përdorën këtu; numri i radhës është Nr. 7 (janar 2027), me temë të re.
 
+## Ndryshim, 7 dhjetor 2026: dy numra për janarin
+
+Me kërkesë të autorit u shkruan Nr. 7 dhe Nr. 8, të dy me datën Janar 2027. Dalin online më 1 janar 2027, sepse faqja e
+daton numrin me muajin kur del. Rubrika "Si e shoh nga terreni" është përsëri nga fragmente të eseve; nëse autori jep
+përgjigje të reja para 1 janarit, ato zënë vendin e fragmenteve. Tabelat e fakteve: `numri-07.md`, `numri-08.md`.
+
+| Nr. | Tema | Blloku | Mjeti |
+|---|---|---|---|
+| 7 | Mes dy departamenteve | Operacioni | Action Tracker |
+| 8 | KPI-të që ekipi u beson | KPI | Daily Board |
+
+Numri i radhës është Nr. 9 (shkurt 2027).
+
 ## Rregullat që vlejnë për çdo numër
 
 - Vetëm fakte që autori i mbështet me përvojën e vet reale. Asnjë histori ose rezultat i shpikur.
