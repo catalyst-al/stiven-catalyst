@@ -8,12 +8,18 @@ Updated on 12 December 2026, after the independent audit of the report: the one 
 in its own pull request (#474), merged and verified on the live site. Sections 1 to 13 remain the record of the
 audited state; what changed afterwards is in section 14, and the places it touches point there.
 
+Final update on 13 December 2026: the two Medium findings were corrected as well, each in its own audited pull
+request (FQG-11 in #475, FQG-02 in #477), and one test was hardened (#478). Section 15 holds that evidence, the
+maintenance register and the final verdict. Sections 1 to 14 are kept as they were written, as the history of the
+audit.
+
 | | Commit | What it is |
 |---|---|---|
 | Baseline | `3409bbaab0c6103893477a26007d13d6000b62f5` | `main` before PR #449 (first parent of its merge commit) |
 | Secondary baseline | `e48aa6a75f68f50121a4e1f845459fcbe9d466c0` | `main` before the Catalogue/Library work (#452) |
 | Audited state | `93519e4ff2501fb545cdfec91ae4233c827d5f1f` | `main` after PR #469 |
 | State after the correction | `4031db30548f8c95911ddb7ff171e1dcfc856757` | `main` after PR #474 (FQG-01); four files differ from the audited state (section 14) |
+| Final state | `83bc7659df11a1710d75dcea49e8d96297d83d33` | `main` after PRs #475, #477 and #478 (section 15) |
 
 Statuses: **PASS**, **FAIL**, **PARTIAL**, **NOT VERIFIED**. A status is PASS only where the evidence is named.
 Severities: Critical, High, Medium, Low, Cosmetic.
@@ -50,6 +56,11 @@ called for rolling anything back. The reasoning is in section 12.
 published and verified live in Chromium, Firefox and WebKit on Linux, with and without reduced motion. A real Safari
 remains NOT VERIFIED; the owner's check there (section 13) is a separate piece of evidence about a separate
 environment.
+
+**Final verdict, 13 December 2026: GO WITH ACCEPTED LIMITATIONS** (section 15). FQG-02 and FQG-11 are corrected,
+merged, published and verified; no finding above Low remains open from this gate. The limitations accepted are the
+Low and Cosmetic findings FQG-03 to FQG-10, the open issues listed in section 15, and the areas that are still NOT
+VERIFIED: a real Safari, real phones and tablets, screen readers and field data.
 
 ## 2. Method and environment
 
@@ -612,3 +623,147 @@ The limitations accepted with it:
 
 Nothing here is to be merged without independent audit and the owner's approval.
 
+## 15. Final update: FQG-11, FQG-02, the Library test, and the final verdict
+
+Added on 13 December 2026. Nothing in sections 1 to 14 was re-measured except where this section says so. Each
+change below went through the same path: its own pull request, CI on the exact commit, independent audit, the
+owner's approval, merge at the audited commit, and verification on `main` and on the live site.
+
+### 15.1 FQG-11 — the browser suite in parallel shards (#475, closes #458)
+
+| | |
+|---|---|
+| Audited and merged commit | `fadfad57bd993846669afa3deace31cb60f21f8b` |
+| `main` after the merge | `71e103ed277d33e310f816d46dcb98b2fcc64e6e` |
+| Files | `.github/workflows/deploy.yml`, `scripts/ci-browser-tests.mjs` (new). No test, assertion, retry, test timeout or production file |
+
+The site is built once (`site`, 15 minutes), the browser tests run as four shards (25 minutes each, none stops the
+others), and the required check `build` (10 minutes) passes only if `site` and every shard succeeded, every test of
+the suite ran exactly once, and the packed site matches its checksums. The deployment follows `build` on `main`
+only, as before. The check's name, the permissions and the branch rules are unchanged.
+
+| Check | Status | Evidence |
+|---|---|---|
+| Every test runs exactly once, by identity (project, file and line, title) | PASS | The gate compares the list of the whole suite with the lists of the four shards and fails on a missing, doubled or unknown test. Run 49001243805: "ran exactly once: 1098" |
+| A failed, cancelled or skipped shard blocks the gate and the deployment | PASS | Four real runs: all shards failing (48999730873), one shard failing (49003759233), `site` failing with the shards skipped (49003632992), a cancel during the shards (49005484989). `build` failed and `deploy` did not run in each |
+| The same on `main` itself | PASS | Run 49009414468, attempt 1: one test failed in shard 3 (see 15.3), `build` failed, `deploy` skipped. Attempt 2, the single permitted re-run of that shard only: 274 passed, "ran exactly once: 1098", "7437 files, each as built", deployment success |
+| Integrity of the built site from the build to the deployment | PASS | `site.tar` is checked against the checksum passed as a job output, and each file against its own, by every shard and by the gate |
+| Re-run of one job | PASS | Shard 4 alone re-run on a green run: artifact found, checksum correct, gate passed again. Not exercised after the artifact's one day of retention |
+| Published files against checksums | PARTIAL | 7435 of 7437 live files identical to a **local** build of `71e103ed`; `media/.gitkeep` is not published, as intended; `sitemap.xml` has the same 1167 lines in another order. The artifact's own list could not be read: its storage host is not reachable from the audit environment |
+| Live smoke check | PASS | EN, DE, SQ at 1440 and 390 px, Chromium: home, Library, search, Tools; no error, no overflow |
+
+Time, with the same 1098 tests: one job took 41–46 minutes of a limit of 50 before; the sharded runs took 17–22
+minutes from start to gate, the longest shard job 15 min 45 s of its 25. The runner time, summed over the jobs, is about the same as before (about
+42 minutes in each of the two runs added up: 49001243805 and 49120621612), and the run keeps an artifact of about
+819 MB for one day. The artifact's size and the uneven size of the shards (shard 3 is the heaviest) were accepted by
+the audit as non-blocking observations.
+
+### 15.2 FQG-02 — the search holds its place (#477, closes #473)
+
+| | |
+|---|---|
+| Audited and merged commit | `cb6fab6d6773d44980dab4bd5387ebec58f242f5` |
+| `main` after the merge | `582b0f13e06e053cbc30fc4eb18c2ec89000d06e` |
+| Files | `src/css/03-search-start-contact.css` and the generated `src/styles.css` (one rule), `tests/browser/search-stability.spec.mjs` (new, 96 tests). `src/js/search.js` unchanged |
+
+The search page fills the first screen at least (`min-height: 100svh`), so the footer is not in view to be pushed
+away when the list arrives. Nothing is hidden and no script was changed.
+
+A first variant also hid the line "Or browse" while the answer loaded. It reached the same layout shift but, on the
+slow phone profile, made that line — the page's largest element — paint at about 6.5 s in part of the loads. The
+audit held it; it was withdrawn and is not on `main`.
+
+| Check | Environment | Status | Evidence |
+|---|---|---|---|
+| Layout shift, built pages | Chromium, lab; EN, DE, SQ; 390, 768, 1440 px; many results, one result, nothing found, no question, index 1.5 s late; fast, and a slow phone at 390 px; 5 loads per cell, 60 cells, no other load on the machine | PASS | Largest value 0.054 (before: 0.518). Many results: 0.054 / 0.026 / 0.017 at 390 / 768 / 1440 px (before: 0.518 / 0.376 / 0.277–0.312). Identical in all five loads of every cell |
+| LCP, same cells | Same | PASS | Medians 52–92 ms on the fast profile and 1560–1600 ms on the slow phone, against 52–92 and 1560–1616 on `main` |
+| The line "Or browse" and its links are there with a late, refused or missing index, after a cleared or changed question, and without scripts | New tests, six projects, three languages | PASS | 96 of 96; 27 of the 96 fail on a build of `main` |
+| Formats, order, "Show more", books, the address, the way back | The existing search tests, unchanged | PASS | In CI, and 186 of 186 for the three search specs in Firefox 157.0 and in WebKit 27.2 on Linux |
+| CI on the merged commit and on `main` | Runs 49023913306 and 49120621612 | PASS | 1587 unit tests, 1194 browser tests, each exactly once, first attempt both times; deployment success |
+| The live site | https://stivencatalyst.com, 13 Dec 2026, Chromium; EN, DE, SQ at 1440, 768, 390 px | PASS | 9 of 9. Layout shift 0.017 / 0.026 / 0.054 (the same script before the deployment: 0.277–0.312 / 0.376 / 0.518); formats, "Show more", a result far down and the way back to the same list and place (0 px); no error. `styles.css` identical to the build, `search.js` identical to the one before |
+| Layout shift and LCP in Firefox, WebKit, a real Safari, on real devices, in the field | – | **NOT VERIFIED** | Those engines do not report layout shifts; no field data exists |
+
+The visible change: on a search with few results the footer starts below the first screen.
+
+### 15.3 The Library way-back test (#478, for #476)
+
+On the first run of `main` after #475, one browser test failed: `library.spec.mjs:178`, with
+`page.goBack: Protocol error (Page.getNavigationHistory): Not attached to an active page`. The same error had
+appeared once before, in the CI of #459. Neither commit touched the Library or the test.
+
+- **The cause is not proven.** The error was not reproduced in 450 runs under load, nor in 48 replays with the next
+  page held back. It is not classified as a runner fault.
+- A replay did show a weakness of the test: its last step clicked a book and went back at once, and when the click
+  had not taken the page anywhere yet, the final assertion was made on the Library page that never left.
+- **What #478 does** (one test file, +7/−1, audited at `4d419f14`, merged with `main` as `d0931508`): the step waits
+  for the book's address, goes back, and asserts that the address is the Library again and that the collection
+  closed by hand is closed. Every earlier assertion is kept; no retry, no timeout.
+
+This is **test hardening, not a proven elimination of the protocol error.** If the error returns, #476 is where it
+is recorded.
+
+| Check | Status | Evidence |
+|---|---|---|
+| The changed spec, three times in six projects, Chromium | PASS | 432 of 432 |
+| CI on the audited commit and on the combined state with `main` | PASS | Runs 49025478427 (1098 browser tests) and 49122850157 (1194), first attempt both |
+| `main` after the merge | @@MAIN478@@ |
+| Firefox, WebKit | **NOT VERIFIED** | Not run for this change |
+
+### 15.4 Status of the findings of this gate
+
+| ID | Severity | Status on 13 December 2026 |
+|---|---|---|
+| FQG-01 | High | **Corrected** (#474), verified live in three engines on Linux. Real Safari NOT VERIFIED |
+| FQG-02 | Medium | **Corrected** (#477), verified live in Chromium |
+| FQG-11 | Medium | **Corrected** (#475), verified on `main` |
+| FQG-03 to FQG-10 | Low, Cosmetic | Open, unchanged; in the maintenance register below |
+
+### 15.5 Maintenance register
+
+Planned maintenance, in the order suggested. Nothing here blocks the closing of the phase; each item wants its own
+small pull request and audit.
+
+| Priority | Item | Class | Why this place |
+|---|---|---|---|
+| 1 | **#412** — the privacy notes of the tool pages say "Nothing is sent or uploaded", which team sync and sharing contradict | Medium, older than the phase | A statement to readers that is not accurate; a limited change of wording |
+| 2 | **FQG-03** — on a touch tablet in WebKit a tap on the page does not close a little menu opened by a tap | Low, regression of the phase | The one regression of the phase that is still open; needs a look in a real Safari first |
+| 3 | **#476** — the Library protocol error, cause not proven | Low, process | It stopped a deployment once; watch for a return after #478 |
+| 4 | **FQG-05** — German headline at 900 px and below re-wraps when the display font arrives | Low, existing | The same effect PR 08 corrected above 900 px |
+| 5 | **FQG-04** — the Library's way back in WebKit can end away from the row | Low | Seen only with request interception; confirm in a real Safari before any change |
+| 6 | **FQG-06** — tools still glide to their result under reduced motion in Firefox and WebKit | Low, existing | Tool code, outside the phase |
+| 7 | **#451** — one timeout of the Shift Handover test, cause open | Low, existing | Its own investigation |
+| 8 | **#467** — hero words can move in one frame under load | Low, existing | Rare; predates the phase |
+| 9 | **FQG-09** — blocking time of the homepage on a slow phone | Low, not established | Needs a better measurement before any work |
+| 10 | **#454**, **FQG-07**, **FQG-08**, **FQG-10**, the animated scroll on the way back from a search result | Low and Cosmetic | Recorded; FQG-08 and FQG-10 are accepted behaviour |
+| – | The portability of the tests that fail in Firefox and WebKit for their own exact-equality and timing assumptions (section 4, area 7) | Process | A separate decision; nothing was changed |
+| – | The branch `claude/ci-shards-proof` (fault injection used to prove the gate, never a pull request) | Housekeeping | Holds nothing needed; the audit environment is not permitted to delete branches, so the owner deletes it |
+
+### 15.6 Known limitations, unchanged
+
+1. WebKit on Linux is not Safari. No real Safari (macOS, iPadOS) was used at any point.
+2. No real phone or tablet, and no screen reader. The owner's checklist of section 13 is still to be done.
+3. No field data: the site has no analytics and PageSpeed Insights refused both requests for quota. Every
+   performance figure is a laboratory value from Chromium.
+4. The Firefox and WebKit runs cover the spec files of the phase and of the corrections, not the tool suites.
+5. The axe rules that pass are not a statement of WCAG conformance.
+6. The live sitemap check is HTTP status; the build comparison of addresses is a separate check (section 9).
+7. For FQG-11, the published files were compared with a local build of the same commit, not with the CI artifact's
+   own checksum list.
+8. The cause of the Library protocol error (#476) and of the Shift Handover timeout (#451) is not known.
+
+### 15.7 Final release verdict
+
+**GO WITH ACCEPTED LIMITATIONS.**
+
+- Every finding of this gate above Low is corrected, merged at its audited commit, published and verified: FQG-01
+  (High), FQG-02 and FQG-11 (Medium).
+- The guarantees given to the phase hold where they were checked: every address, canonical address, hreflang set,
+  title and robots rule of the baseline; no new storage key, cookie or outside request; the same
+  Content-Security-Policy; three languages with the same pages; the original identity.
+- What is accepted with this verdict: FQG-03 to FQG-10, the issues of the maintenance register, and the areas that
+  remain NOT VERIFIED — a real Safari, real phones and tablets, screen readers, field data.
+- No rollback is suggested and none was needed at any point.
+
+The modernization phase ends with the approval and merge of this report. Everything in 15.5 moves to planned
+maintenance. This document changes no code and is not to be merged without independent audit and the owner's
+approval.
