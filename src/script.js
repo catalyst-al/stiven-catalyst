@@ -49,8 +49,21 @@
   };
   // The switches say "Pause" or "Play" by themselves, from the attribute (65-motion.css).
   const motionToggles = document.querySelectorAll("[data-motion-toggle]");
+  // The signature of the homepage headline (css/02-homepage.css) is drawn once: "mark-intro", set by the inline script
+  // of the head on a fresh arrival, goes when the ring is drawn or its drawing is given up, when the motion is paused
+  // (the mark is then whole at once, and playing the motion again does not draw it again), when reduced motion is
+  // asked of the system, and when the page comes back from the browser's memory.
+  const endSignature = () => root.classList.remove("mark-intro");
+  if (root.classList.contains("mark-intro")) {
+    const drawn = (event) => { if (event.animationName === "mark-ring") endSignature(); };
+    const stop = document.querySelector(".hero-stop");
+    stop?.addEventListener("animationend", drawn);
+    stop?.addEventListener("animationcancel", drawn);
+    window.addEventListener("pageshow", (event) => { if (event.persisted) endSignature(); });
+    if (!stop || reduceMotion?.matches) endSignature();
+  }
   const setMotion = (paused) => {
-    if (paused) root.dataset.motion = "paused";
+    if (paused) { root.dataset.motion = "paused"; endSignature(); }
     else delete root.dataset.motion;
   };
   const choiceOrSystem = () => {
@@ -115,10 +128,42 @@
   });
 
   // Writing and Publications pulse in the menu when something came out there since the reader last opened them. Each
-  // menu item carries a stamp of what its part of the site holds (data-stamp, made when the site is built); the
+  // of the two carries a stamp of what its part of the site holds (data-stamp, made when the site is built); the
   // browser keeps the stamp it last saw (nothing leaves it). A first visit only notes the stamps; opening the part
   // notes its new stamp, and the pulse stops.
   const nav = document.querySelector(".main-nav");
+  // The little menus under the places open by hover or keyboard focus (styles.css). Escape puts away the ones that
+  // are open, until the pointer or the focus leaves their place. On a screen without hover (a tablet), the first
+  // tap on a place opens what is under it, where the place itself is the first line; a tap elsewhere closes it.
+  const places = nav ? [...nav.querySelectorAll(".nav-item")] : [];
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    places.forEach((item) => {
+      // The focus inside a menu that closes goes up to its place, so it is never left on a line that is hidden.
+      if (item.querySelector(".nav-menu")?.contains(document.activeElement)) item.querySelector(":scope > a").focus();
+      if (item.matches(":hover, :focus-within, .is-open")) item.classList.add("is-dismissed");
+      item.classList.remove("is-open");
+    });
+  });
+  places.forEach((item) => {
+    item.addEventListener("pointerleave", () => item.classList.remove("is-dismissed"));
+    // The place is marked for as long as the focus is inside it, and only un-marked when the focus goes somewhere
+    // else: its menu stays there while the focus passes from one line to the next (#472, see styles).
+    item.addEventListener("focusin", () => item.classList.add("is-within"));
+    item.addEventListener("focusout", (event) => {
+      if (item.contains(event.relatedTarget)) return;
+      item.classList.remove("is-dismissed", "is-within");
+    });
+  });
+  nav?.addEventListener("click", (event) => {
+    const place = event.target.closest?.(".nav-item > a");
+    if (!place || !matchMedia("(hover: none)").matches || place.parentElement.classList.contains("is-open")) return;
+    event.preventDefault();
+    places.forEach((item) => item.classList.toggle("is-open", item === place.parentElement));
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest?.(".nav-item")) places.forEach((item) => item.classList.remove("is-open"));
+  });
   const fresh = new Set();
   nav?.querySelectorAll("[data-news]").forEach((link) => {
     const key = `sc-seen-${link.dataset.news}`;
@@ -131,6 +176,8 @@
   document.querySelectorAll("a[data-news]").forEach((link) => {
     if (!fresh.has(link.dataset.news)) return;
     link.classList.add("has-news");
+    // Writing and Publications sit in the little menu under Library: the place above them calls as well.
+    link.closest(".nav-item")?.querySelector(":scope > a")?.classList.add("has-news");
     const note = document.createElement("span");
     note.className = "visually-hidden";
     note.textContent = ` (${nav.dataset.newLabel || "New"})`;

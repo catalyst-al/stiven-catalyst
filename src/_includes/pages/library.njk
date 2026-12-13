@@ -1,0 +1,161 @@
+{#- The Library, shared by the three languages: everything published to read, as one catalogue (lib/catalogue.js,
+    lib/library.js). The books and the publications come first, each numbered publication as one collection that
+    holds its issues; then the essays, series by series; then the reflections, the newest first. The field notes are
+    one collection, not 342 rows. Every row is in the page, so it reads whole without scripts; js/library.js adds the
+    field, the formats, the narrower filters of the essays, the order and "show more", and keeps them in the address. -#}
+{%- set code = lang or "en" %}
+{%- set entries = lang | catalogue(collections, { weekly: weekly, treatise: treatise, magazine: magazine, review: review, toolsGuide: toolsGuide, podcast: podcast, bookSources: [books, library] }) %}
+{%- set view = entries | libraryView({
+  seriesOrder: essaySeries,
+  collections: [
+    { kind: "issue", series: "management-review", url: "/magazine/management-review.html" | local(lang), title: weekly.name, line: weekly[code].tagline, cover: magazinePages[weekly.latest.slug][code].pages[0], countLabel: "{n} issues" },
+    { kind: "treatise", series: "operational-treatise", url: "/magazine/operational-treatise.html" | local(lang), title: treatise[code].short, line: treatise[code].archive.lede, cover: magazinePages[treatise.latest.slug][code].pages[0], countLabel: "{n} volumes" },
+    { kind: "floor", series: "from-the-floor", url: "/magazine/from-the-floor.html" | local(lang), title: magazine.names[code].name, line: magazine.names[code].tagline, cover: magazinePages[magazine.latest.slug][code].pages[0], countLabel: "{n} issues" }
+  ],
+  notes: { url: "/field-notes.html" | local(lang), title: "Field Notes" | t(lang), line: "Shorter ideas about management, service, standards and what becomes visible when you stay close to the operation." | t(lang) }
+}) %}
+{%- set hubBook = books[code] or books.sq %}
+{%- set urte = library["njeriu-i-urte-" + code] or library["njeriu-i-urte"] %}
+{%- set covers = { "book:mall-per-durresin": hubBook.pages[0], "book:njeriu-i-urte": urte.pages[0], "guide:tools-guide": toolsGuidePages[code].pages[0] } %}
+{%- set pageCounts = { "book:mall-per-durresin": hubBook.pageCount, "book:njeriu-i-urte": urte.pageCount, "guide:tools-guide": toolsGuidePages[code].pageCount } %}
+{%- set kindNames = { book: "Book" | t(lang), guide: "Guide to the tools" | t(lang), podcast: "Podcast", essay: "Essay" | t(lang), reflection: "Reflection" | t(lang) } %}
+{%- macro cover(image, size) -%}
+<span class="library-cover" aria-hidden="true"><img src="{{ image.image }}" srcset="{{ image.image | srcsetFor }}" sizes="{{ size }}px" width="{{ image.width }}" height="{{ image.height }}" alt="" loading="lazy"></span>
+{%- endmacro %}
+<section class="shell library-head">
+  <p class="eyebrow">{{ "Everything published to read" | t(lang) }}</p>
+  <h1>{{ "Library" | t(lang) }}</h1>
+  <p class="lede">{{ "Books, publications, essays and reflections in one place." | t(lang) }}</p>
+</section>
+<section class="shell library" data-library data-page="24" data-search-url="{{ '/search.html' | local(lang) }}"
+  data-count-label="{{ '{a} of {b} entries' | t(lang) }}" data-all-label="{{ '{b} entries · a collection counts as one' | t(lang) }}" data-shown-label="{{ 'Showing {a} of {b}' | t(lang) }}"
+  data-issues-label="{{ '{n} matching' | t(lang) }}">
+  <div class="library-controls" data-library-controls>
+    <div class="library-find">
+      <div class="filter-search">
+        <label class="visually-hidden" for="library-search">{{ "Search the Library by title" | t(lang) }}</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="library-search" type="search" placeholder="{{ 'Search the Library by title' | t(lang) }}" autocomplete="off" data-library-search>
+      </div>
+      <p class="library-scope">{{ "This looks at titles and summaries." | t(lang) }} <a href="{{ '/search.html' | local(lang) }}" data-library-fulltext>{{ "Search inside the texts" | t(lang) }} <span aria-hidden="true">→</span></a></p>
+    </div>
+    <div class="filter-chips library-formats" role="group" aria-label="{{ 'Format' | t(lang) }}">
+      <button type="button" class="chip" aria-pressed="true" data-format="">{{ "All" | t(lang) }}</button>
+      {%- for id, name in [["book", "Books"], ["publication", "Publications"], ["essay", "Essays"], ["reflection", "Reflections"], ["notes", "Field Notes"]] %}
+      {%- if view.counts[id] %}
+      <button type="button" class="chip" aria-pressed="false" data-format="{{ id }}">{{ name | t(lang) }}{% if id != "notes" %}<span class="weekly-n">{{ view.counts[id] }}</span>{% endif %}</button>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    <details class="library-narrow" data-library-narrow>
+      <summary>{{ "Filter the essays" | t(lang) }}</summary>
+      <div class="library-narrow-fields">
+        <label><span>{{ "Series" | t(lang) }}</span>
+          <select class="library-select" data-library-series>
+            <option value="">{{ "Every series" | t(lang) }}</option>
+            {%- for series in view.series %}<option value="{{ series.id }}">{{ series.name[code] }}</option>{% endfor %}
+          </select>
+        </label>
+        <label><span>{{ "Situation" | t(lang) }}</span>
+          <select class="library-select" data-library-situation>
+            <option value="">{{ "Every situation" | t(lang) }}</option>
+            {%- for item in challenges %}{% if item.id in view.situations %}<option value="{{ item.id }}">{{ item.name[code] }}</option>{% endif %}{% endfor %}
+          </select>
+        </label>
+      </div>
+    </details>
+    <div class="library-bar">
+      <p class="filter-count" data-library-count aria-live="polite"></p>
+      <button type="button" class="library-clear" data-library-clear hidden>{{ "Clear filters" | t(lang) }}</button>
+      <label class="library-sort"><span>{{ "Order" | t(lang) }}</span>
+        <select class="library-select" data-library-sort>
+          <option value="">{{ "Editorial order" | t(lang) }}</option>
+          <option value="newest">{{ "Newest first" | t(lang) }}</option>
+          <option value="title">{{ "By title" | t(lang) }}</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="library-list" data-library-list>
+    {#- The books, with their covers. -#}
+    <h2 class="library-group" data-library-heading data-group="book">{{ "Books" | t(lang) }}</h2>
+    {%- for item in view.books %}
+    <a class="library-row has-cover is-book" href="{{ item.url }}" data-library-item data-id="{{ item.id }}" data-group="book" data-kind="book" data-series="" data-situations="" data-date="{{ item.date }}">
+      {{ cover(covers[item.id], 112) }}
+      <span class="library-text"><span class="library-kind">{{ kindNames.book }}</span><h3>{{ item.title }}</h3><p>{{ item.summary }}</p></span>
+      <span class="library-meta">{{ "{n} pages" | t(lang) | replace("{n}", pageCounts[item.id]) }}</span>
+    </a>
+    {%- endfor %}
+    {#- The publications: each numbered one as a collection that holds its issues, then the guide and the podcast. -#}
+    <h2 class="library-group" data-library-heading data-group="publication">{{ "Publications" | t(lang) }}</h2>
+    {%- for collection in view.collections %}
+    {%- set countText = collection.countLabel | t(lang) | replace("{n}", collection.issues.length) %}
+    <div class="library-collection" data-library-item data-id="{{ collection.id }}" data-group="publication" data-kind="publication" data-series="{{ collection.series }}" data-situations="" data-date="{{ collection.date }}">
+      <a class="library-row has-cover" href="{{ collection.url }}">
+        {{ cover(collection.cover, 80) }}
+        <span class="library-text"><span class="library-kind">{{ "Collection" | t(lang) }}</span><h3>{{ collection.title }}</h3><p>{{ collection.line }}</p></span>
+        <span class="library-meta">{{ countText }}</span>
+      </a>
+      <details class="library-issues" data-library-issues>
+        <summary><span data-library-issues-label data-all="{{ 'All' | t(lang) }} · {{ countText }}">{{ "All" | t(lang) }} · {{ countText }}</span></summary>
+        <div class="library-issue-list">
+          {%- for issue in collection.issues %}
+          <a class="library-issue" href="{{ issue.url }}" data-library-issue data-id="{{ issue.id }}"{% if issue.summary %} data-summary="{{ issue.summary }}"{% endif %}>
+            <span class="library-issue-no">{{ (issue.number | pad) if issue.number else "·" }}</span>
+            <span class="library-issue-title">{{ issue.title }}</span>
+            <span class="library-issue-date">{{ issue.date | monthLabel(lang) }}</span>
+          </a>
+          {%- endfor %}
+        </div>
+      </details>
+    </div>
+    {%- endfor %}
+    {%- for item in view.singles %}
+    <a class="library-row{% if covers[item.id] %} has-cover{% endif %}" href="{{ item.url }}" data-library-item data-id="{{ item.id }}" data-group="publication" data-kind="publication" data-series="" data-situations="" data-date="{{ item.date }}">
+      {%- if covers[item.id] %}{{ cover(covers[item.id], 80) }}{% else %}<span class="library-kind">{{ kindNames[item.kind] }}</span>{% endif %}
+      <span class="library-text">{% if covers[item.id] %}<span class="library-kind">{{ kindNames[item.kind] }}</span>{% endif %}<h3>{{ item.title }}</h3>{% if item.summary %}<p>{{ item.summary }}</p>{% endif %}</span>
+      <span class="library-meta">{% if pageCounts[item.id] %}{{ "{n} pages" | t(lang) | replace("{n}", pageCounts[item.id]) }}{% else %}Audio{% endif %}</span>
+    </a>
+    {%- endfor %}
+    {#- The essays, series by series, each in the order of its numbers. -#}
+    {%- for series in view.series %}
+    <h2 class="library-group" data-library-heading data-group="essay:{{ series.id }}"><small>{{ "Essays" | t(lang) }}</small> {{ series.name[code] }}</h2>
+    {%- for item in series.items %}
+    {%- set names = [] %}
+    {%- for c in challenges %}{% if c.id in item.problems %}{% set names = (names.push(c.name[code]), names) %}{% endif %}{% endfor %}
+    <a class="library-row" href="{{ item.url }}" data-library-item data-id="{{ item.id }}" data-group="essay:{{ series.id }}" data-kind="essay" data-series="{{ item.series }}" data-situations="{{ item.problems | join(' ') }}" data-date="{{ item.date }}">
+      <span class="library-kind">{{ kindNames.essay }} <b>{{ item.number | pad }}</b></span>
+      <span class="library-text"><h3>{{ item.title }}</h3><p>{{ item.summary }}</p></span>
+      <span class="library-meta">{{ item.category }}<time datetime="{{ item.date }}">{{ item.date | readableDate(lang) }}</time></span>
+    </a>
+    {%- endfor %}
+    {%- endfor %}
+    {#- The reflections, the newest first. -#}
+    <h2 class="library-group" data-library-heading data-group="reflection">{{ "Reflections" | t(lang) }}</h2>
+    {%- for item in view.reflections %}
+    <a class="library-row" href="{{ item.url }}" data-library-item data-id="{{ item.id }}" data-group="reflection" data-kind="reflection" data-series="" data-situations="" data-date="{{ item.date }}">
+      <span class="library-kind">{{ kindNames.reflection }}</span>
+      <span class="library-text"><h3>{{ item.title }}</h3><p>{{ item.summary }}</p></span>
+      <span class="library-meta"><time datetime="{{ item.date }}">{{ item.date | readableDate(lang) }}</time></span>
+    </a>
+    {%- endfor %}
+    {#- The field notes: one collection, read on their own page. -#}
+    {%- if view.notes %}
+    <h2 class="library-group" data-library-heading data-group="notes">{{ "Field Notes" | t(lang) }}</h2>
+    <a class="library-row" href="{{ view.notes.url }}" data-library-item data-id="{{ view.notes.id }}" data-group="notes" data-kind="notes" data-series="" data-situations="" data-date="{{ view.notes.date }}">
+      <span class="library-kind">{{ "Collection" | t(lang) }}</span>
+      <span class="library-text"><h3>{{ view.notes.title }}</h3><p>{{ view.notes.line }}</p></span>
+      <span class="library-meta">{{ "{n} notes" | t(lang) | replace("{n}", view.notes.count) }}</span>
+    </a>
+    {%- endif %}
+  </div>
+  <div class="library-empty" data-library-empty hidden>
+    <p>{{ "Nothing in the Library has that in its title or summary." | t(lang) }}</p>
+    <p><a class="text-link" href="{{ '/search.html' | local(lang) }}" data-library-fulltext>{{ "Search inside the texts" | t(lang) }} <span aria-hidden="true">→</span></a></p>
+  </div>
+  <div class="weekly-more library-more" data-library-more hidden>
+    <p class="weekly-shown" aria-live="polite"></p>
+    <button type="button" class="button-secondary">{{ "Show more" | t(lang) }}</button>
+  </div>
+</section>
+<script src="{{ '/js/library.js' | assetUrl }}" defer></script>

@@ -62,6 +62,8 @@ Ein Bericht, der jeden Tag anders geschrieben wird, je nach Zeit und Laune desse
 
 In [Was mir die Last Mile über echte Betriebsführung beigebracht hat](/de/insights/what-last-mile-taught-me/) habe ich geschrieben: Wenn man 58 Verspätungen hatte, war „2,8 % Verspätungen“ nur der Anfang. Man musste verstehen, von welchen Touren sie kamen, welche Ursachen sich wiederholten und welcher Teil des Problems in unserer Hand lag.
 
+Diese 58 Fälle stammen aus dem Reporting vom 12. Juni 2025, und der Bericht blieb nicht bei der Quote stehen. Unter den Ursachen standen der Verkehr mit 17 Fällen, die Leistung der Fahrer mit 16 und die Beladung mit 4. Die durchschnittliche Ladezeit lag an diesem Tag bei 19 Minuten. Mit dieser Aufteilung sieht der Leser sofort, dass die genannten Ursachen nicht dasselbe waren und dass jede ein anderes Gespräch verlangte.
+
 Das gilt auch für den Bericht. Ein Bericht, der nur „2,8 %“ sagt, überlässt dem Leser die ganze Arbeit. Er muss die Zahl selbst mit dem Ziel vergleichen, selbst den Zeitraum finden, selbst nach der Ursache fragen. Und wenn er keine Zeit hat, was oft vorkommt, liest er die Zahl, vergleicht sie mit ihrer Farbe und geht zum nächsten Bericht.
 
 Die Zahl muss mit ihrem Kontext kommen: welcher Zeitraum, gegen welches Ziel, wie viele Fälle hinter dem Prozentsatz stehen. „Unvollständigkeitsquote 0,63 %, mit 13 Fällen, in einem Bericht vom Juni 2025“ sagt mehr als „0,63 %“, weil der Leser sofort versteht, dass es um dreizehn Kunden geht, nicht um eine Abstraktion.
@@ -84,17 +86,13 @@ Das ist meine Grenze, und ich sehe sie erst jetzt. Die Tagesberichte, die ich be
 
 Die tägliche Kennzahlenbesprechung musste mit einer konkreten Maßnahme enden: wer das Problem übernimmt, was wir ändern und was wir am nächsten Tag prüfen. Sonst blieb die Besprechung bloßes Berichten. Dasselbe gilt für den schriftlichen Bericht. Braucht ein Problem eine Entscheidung, die mir nicht zusteht, muss diese Entscheidung die sichtbarste Zeile des Berichts sein, nicht ein letzter Satz, bis zu dem der Leser vielleicht nie kommt.
 
-Die Pareto- und 5-Why-Analysen, die aus diesen Daten entstanden, wurden genutzt, um die Probleme zu finden und Qualitätsmaßnahmen umzusetzen. Eine bestimmte Entscheidung weiter oben kann ich aber nicht mit einem einzelnen Bericht verbinden. Ein Bericht ohne die Zeile für die Entscheidung kann korrekt, vollständig und gut gegliedert sein und trotzdem nichts ändern, auf das jemand zeigen könnte.
+Das Reporting vom 12. Juni kam mit vorgeschlagenen Maßnahmen: Qualitätskontrollen an der Rampe, eine festgelegte Verantwortung für die Scanner, Poster mit den Standardabläufen, Schulung im Umgang mit empfindlichen und schweren Produkten und die Verfolgung der Leistung der Transportpartner. Das zeigt die Verbindung zwischen Analyse und Empfehlungen. Es zeigt nicht, dass eine Führungskraft sie genehmigt hat, und eine bestimmte Entscheidung weiter oben kann ich nicht mit einem einzelnen Bericht verbinden. Ein Bericht ohne die Zeile für die Entscheidung kann korrekt, vollständig und gut gegliedert sein und trotzdem nichts ändern, auf das jemand zeigen könnte.
 
 ## Der Nachtbericht
 
-Im Hotel habe ich diese Struktur selbst aufgebaut. Der Bericht, den ich der Frühschicht hinterlasse, hat immer dieselben Teile: die Zusammenfassung des Night Audit, die Kontrolle der No-Shows und der Fehler, die Tagesstatistik, die Prognose für den nächsten Tag und für das Frühstück, die besonderen Gäste, die anreisen, und die Schichtübergabe. Die Berichte vom Juli 2026 sind Beispiele für diese Arbeitsweise.
+Im Hotel habe ich diese Struktur selbst aufgebaut. Der Bericht, den ich der Frühschicht hinterlasse, hat immer dieselben Teile: die Zusammenfassung des Night Audit, die Kontrolle der No-Shows und der Fehler, die Tagesstatistik, die Prognose für den nächsten Tag und für das Frühstück, die besonderen Gäste, die anreisen, und die Schichtübergabe. Die Berichte vom Juli 2026 sind Beispiele für diese Arbeitsweise. Gelesen wird er vor allem vom Frühteam an der Rezeption. Die Angaben zum Frühstück dienen auch der Küche, und der Zimmerstatus hilft dem Housekeeping bei der Planung. Einen dokumentierten Fall, in dem eine Kollegin oder ein Kollege nach fehlenden Angaben gefragt hätte, habe ich nicht.
 
 Es geht nicht darum zu zeigen, wie viel ich in der Nacht gearbeitet habe. Die Frühschicht soll drei Dinge verstehen, ohne mich anzurufen: was passiert ist, was abgeschlossen ist und was noch Aufmerksamkeit braucht. Die dritte Zeile ist die, die dafür sorgt, dass der Bericht gelesen wird.
-
-## Wenn der Bericht generiert ist
-
-In [Der Bericht, den eine Maschine geschrieben hat](/de/insights/the-report-a-machine-wrote/) habe ich über Berichte geschrieben, die das System oder ein KI-Werkzeug erzeugt, und warum die Verantwortung für den Inhalt beim Menschen bleibt. Jener Essay handelt von der Richtigkeit. Dieser handelt vom Leser. Beide Fragen müssen gestellt werden: Stimmt, was dasteht, und sagt es jemandem, was er für seine Entscheidung braucht?
 
 ## Der Bericht auf einer Seite
 

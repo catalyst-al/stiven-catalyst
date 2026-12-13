@@ -1081,6 +1081,21 @@
       chip?.focus();
     }
   });
+  // After a tap on a planet, or a click on an empty part of the page, the focus is on no element and the key is not
+  // heard on the hero (#466). Then Escape closes the open panel all the same and the focus goes to its chip, without
+  // scrolling the page to it. Only then: with the focus in a field, a menu or anywhere else the key is theirs, and
+  // while the menu, a little menu under a place or the share planet is open, the key closes that and nothing here.
+  // Asked on the way down (capture), before those have closed themselves on the same key.
+  const OTHER_LAYERS = '[data-mobile-panel][data-open="true"], [data-share-orbit].is-open, .main-nav .nav-item:is(:hover, :focus-within, .is-open):not(.is-dismissed) .nav-menu';
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !selected || event.defaultPrevented) return;
+    const focused = document.activeElement;
+    if (focused && focused !== document.body && focused !== document.documentElement) return;
+    if (document.querySelector(OTHER_LAYERS)) return;
+    const chip = chips.find((c) => c.dataset.family === selected.id);
+    select(null);
+    chip?.focus({ preventScroll: true });
+  }, true);
 
   // ---- Pointer ----
   const local = (event) => {

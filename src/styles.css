@@ -238,7 +238,7 @@ button, input, select { font: inherit; }
   box-shadow: 0 0 22px -6px color-mix(in srgb, var(--blue) 75%, transparent), inset 0 0 12px -6px color-mix(in srgb, var(--blue) 60%, transparent);
   pointer-events: none;
 }
-/* The little menu under Writing, Tools, Publications and About: what is inside, shown on hover or keyboard focus
+/* The little menu under Library, Tools and About: what is inside, shown on hover or keyboard focus
    without opening the page. A card in the site's glass, its links as rows with a small planet (a role's planet in
    its own colour); the gap above it belongs to it, so the pointer can travel from the chip to the card. */
 .nav-item { position: relative; display: flex; }
@@ -254,12 +254,24 @@ button, input, select { font: inherit; }
   transition: opacity .18s ease, translate .25s cubic-bezier(.22, 1, .36, 1), visibility 0s linear .25s;
 }
 .nav-item:hover .nav-menu,
-.nav-item:focus-within .nav-menu {
+.nav-item:focus-within .nav-menu,
+.nav-item.is-within .nav-menu,
+.nav-item.is-open .nav-menu {
   visibility: visible;
   opacity: 1;
   translate: -50% 0;
   transition: opacity .2s ease .06s, translate .3s cubic-bezier(.22, 1, .36, 1) .06s, visibility 0s linear .06s;
 }
+/* By keyboard or by a tap the lines are there at once, so the next Tab finds them: only the fade is left, and the
+   short wait stays for the pointer passing over. Escape puts an open menu away (script.js).
+   While the focus is inside a place the script also marks it (is-within), and the mark stays as the focus goes from
+   one line to the next. :focus-within alone lets go for an instant between the two; with no transition (reduced
+   motion) the menu was hidden in that instant, and WebKit then found the next line gone and dropped the focus on
+   the page (#472). */
+.nav-item:focus-within .nav-menu,
+.nav-item.is-within .nav-menu,
+.nav-item.is-open .nav-menu { transition: opacity .2s ease, translate .3s cubic-bezier(.22, 1, .36, 1), visibility 0s; }
+.main-nav .nav-item.is-dismissed .nav-menu { visibility: hidden; opacity: 0; transition: none; }
 .nav-menu-inner {
   display: grid;
   min-width: 250px;
@@ -271,6 +283,8 @@ button, input, select { font: inherit; }
   backdrop-filter: blur(14px);
   box-shadow: var(--shadow), 0 0 30px -12px color-mix(in srgb, var(--blue) 55%, transparent);
 }
+/* On the light paper the glass let large type behind it show through the lines: there the card is solid. */
+[data-theme="light"] .nav-menu-inner { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
 .main-nav .nav-menu a.nav-menu-link {
   display: flex;
   align-items: center;
@@ -336,12 +350,16 @@ button, input, select { font: inherit; }
 [data-theme="light"] .nav-menu-link i.is-planet { box-shadow: 0 0 0 1px rgba(11, 16, 21, .2), 0 0 8px color-mix(in srgb, var(--planet) 60%, transparent); }
 .nav-menu-link span { display: grid; gap: 1px; }
 .nav-menu-link small { color: var(--muted); font-size: 12px; font-weight: 500; }
-@media (prefers-reduced-motion: reduce) { .nav-menu, .nav-item:hover .nav-menu, .nav-item:focus-within .nav-menu { transition: none; translate: -50% 0; } }
+@media (prefers-reduced-motion: reduce) { .nav-menu, .nav-item:hover .nav-menu, .nav-item:focus-within .nav-menu, .nav-item.is-within .nav-menu, .nav-item.is-open .nav-menu { transition: none; translate: -50% 0; } }
 /* Something new in Writing or Publications since the reader last opened it (script.js): the point beats, in the
    accent, and a ring of light leaves the pill, the way the family chips call. In the phone menu the point follows the
    name, and the menu button carries a dot. */
 .main-nav a.has-news .nav-orb { background: var(--blue); animation: news-beat 1.8s ease-in-out infinite; }
 .main-nav a.has-news::after { animation: news-ring 2.6s ease-out infinite; }
+/* The two sit in the little menu under Library: there the point of the line beats, without a ring of its own, and
+   Library above them carries the call (script.js). */
+.main-nav .nav-menu-link.has-news::after { content: none; }
+.nav-menu-link.has-news i { background: var(--blue); animation: news-beat 1.8s ease-in-out infinite; }
 .mobile-panel .nav-orb { display: none; }
 .mobile-panel a.has-news .nav-orb { --point: 7px; display: inline-block; margin-left: 12px; vertical-align: .12em; background: var(--blue); animation: news-beat 1.8s ease-in-out infinite; }
 .menu-button { position: relative; }
@@ -385,6 +403,7 @@ button, input, select { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .main-nav a.has-news,
   .main-nav a.has-news .nav-orb,
+  .nav-menu-link.has-news i,
   .mobile-panel a.has-news .nav-orb,
   .menu-button.has-news::after { animation: none; box-shadow: 0 0 10px var(--blue); }
   .main-nav a.has-news { box-shadow: none; }
@@ -516,6 +535,20 @@ button, input, select { font: inherit; }
   min-width: 0;
 }
 
+/* The panels of the planets, in a row of their own under the system and in its column: the row of the words and the
+   planets keeps its height when a panel opens, so the words stay where they are (#462). The row is as far under the
+   chips as the panels were inside the system (14px, not the gap of the hero), and with no panel open it is not there
+   at all; a browser without :has() keeps an empty row, one gap higher than needed, and nothing else. */
+.cosmos-panels {
+  grid-column: 2;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  min-width: 0;
+  margin-top: calc(14px - clamp(24px, 4vw, 56px));
+}
+.js .cosmos-panels:not(:has(.is-open)) { display: none; }
+
 .cosmos-anchor {
   width: 100%;
   aspect-ratio: 1 / .8;
@@ -545,7 +578,9 @@ button, input, select { font: inherit; }
   padding: 5px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--paper) 72%, transparent);
+  /* The hero is a night stage in both themes (.cosmos sets its own ink): the button keeps a dark ground under its
+     light words in the light theme too, so they read at more than 4.5:1 (#454). */
+  background: color-mix(in srgb, #060a10 72%, transparent);
   color: var(--muted);
   font: inherit;
   font-size: 12px;
@@ -893,6 +928,30 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
   mask: var(--mark-ring-display) center / contain no-repeat;
   pointer-events: none;
 }
+/* The signature (BRAND.md): on a fresh arrival from outside the site the mark writes itself where it stands. The
+   point appears (0 to .35 s), the ring is drawn round it by the hand that drew it, from its open end (.35 to 1.65 s),
+   and the mark settles as the full stop of the headline (to 2 s). Nothing else moves and nothing takes room: the point
+   only changes its opacity, and the ring is the one drawing, shown through a sweep that opens (a second mask). The
+   inline script of the head sets "mark-intro" (layouts/base.njk) only where the sweep can be animated; script.js
+   takes it away when the mark is drawn or the motion is paused, so it is never drawn twice. Without the class, with
+   reduced motion or with the motion paused, the mark is simply there. */
+@property --signature-sweep { syntax: "<angle>"; inherits: false; initial-value: 360deg; }
+@media (prefers-reduced-motion: no-preference) {
+  :root.mark-intro:not([data-motion="paused"]) .hero-stop::before { animation: mark-point .35s ease-out both; }
+  :root.mark-intro:not([data-motion="paused"]) .hero-stop::after {
+    -webkit-mask: var(--mark-ring-display) center / contain no-repeat, conic-gradient(from 345deg, transparent calc(360deg - var(--signature-sweep)), #000 0);
+    mask: var(--mark-ring-display) center / contain no-repeat, conic-gradient(from 345deg, transparent calc(360deg - var(--signature-sweep)), #000 0);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+    animation: mark-ring 2s linear both;
+  }
+}
+@keyframes mark-point { from { opacity: 0; } }
+@keyframes mark-ring {
+  0%, 17.5% { --signature-sweep: 0deg; opacity: .82; animation-timing-function: cubic-bezier(.45, 0, .2, 1); }
+  82.5% { --signature-sweep: 360deg; opacity: .82; animation-timing-function: ease-out; }
+  100% { --signature-sweep: 360deg; opacity: 1; }
+}
 /* Where the words take the whole width (one column), the ring keeps its room at the end of the line, so it is never cut
    at the edge of the screen: a line that is full ("OHNE THEATER.") lets its last word go to the next. */
 @media (max-width: 900px) {
@@ -900,6 +959,13 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
 }
 /* "PA TEATËR.": the dots of Ë reach up to the line above at .88; in Albanian the second line sits a little lower. */
 .cosmos h1:lang(sq) .act { margin-top: -.08em; }
+/* "OHNE THEATER." beside the planets: the line is 8.27em wide in Archivo Black and 8.34em in the bold sans drawn
+   while that font downloads, and the column is 8.33em at 12cqi. So the line fitted in one and not in the other, and
+   the headline went from three lines to two when the font arrived (#464). In German the size leaves room for the
+   wider of the two, about 1% smaller; under 901px the line breaks before "THEATER." in both and nothing changes. */
+@media (min-width: 901px) {
+  .cosmos h1:lang(de) { font-size: min(clamp(34px, 12cqi, 108px), calc(100cqi / 8.42), var(--fit-d, 1000px)); }
+}
 /* The same for the other uppercase titles that wrap in Albanian ("NDËRTO SISTEME MË TË MIRA.", the tool names). */
 .cta h2:lang(sq) { line-height: 1.02; }
 .page-hero h1:lang(sq) { line-height: .98; }
@@ -913,11 +979,44 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
 
 .hero-copy strong { color: var(--ink); font-weight: 650; }
 
+/* Search, in sight between the words and the two buttons: the field of the search page, a little smaller, with its
+   own button. */
+.hero-search {
+  max-width: 560px;
+  margin-top: 28px;
+  padding-right: 6px;
+}
+.search-form.hero-search svg { left: 18px; width: 18px; height: 18px; }
+.search-form.hero-search input { padding: 14px 12px 14px 46px; font-size: 16px; }
+.hero-search-go {
+  flex: none;
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color .3s ease, background-color .3s ease;
+}
+.hero-search input { text-overflow: ellipsis; }
+.hero-search-go-arrow { display: none; font-weight: 900; }
+/* On a phone the field keeps the room for its words: the button is an arrow, with its name for a screen reader. */
+@media (max-width: 480px) {
+  .hero-search-go { width: 40px; padding: 0; }
+  .hero-search-go-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .hero-search-go-arrow { display: inline; }
+}
+.hero-search-go:hover { border-color: var(--blue); background: color-mix(in srgb, var(--blue) 14%, transparent); }
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 30px;
+  margin-top: 18px;
 }
 .hero-actions a {
   display: inline-flex;
@@ -927,7 +1026,7 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
   text-align: center;
 }
 /* The two first steps: "Try the tools" glows softly in blue and a sweep of light crosses it every few seconds, its
-   arrow leaning forward under the pointer; "Read the essays" is the quiet second button, with the point of the mark. */
+   arrow leaning forward under the pointer; the Library is the quiet second button, with the point of the mark. */
 .hero-actions .hero-go {
   position: relative;
   isolation: isolate;
@@ -956,45 +1055,7 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
 }
 @keyframes hero-go-breathe { 50% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--blue) 80%, transparent), 0 14px 36px -12px var(--blue), 0 0 48px -8px var(--blue); } }
 @keyframes hero-go-shine { 0% { translate: -130% 0; } 28%, 100% { translate: 130% 0; } }
-/* Under the two buttons, two ways straight in side by side: the Management Review (blue) and the Reflections (gold),
-   each card with the point of the mark in its own colour. Where the column is too narrow for two, they stack. */
-.hero-cards {
-  flex-basis: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(256px, 100%), 1fr));
-  gap: 12px;
-  width: 100%;
-  min-width: 0;
-  max-width: 640px;
-}
-.hero-actions .hero-review {
-  --accent: var(--blue);
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  justify-content: stretch;
-  align-items: center;
-  gap: 2px 12px;
-  padding: 12px 16px 12px 15px;
-  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--line));
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--accent) 8%, var(--card));
-  color: var(--ink);
-  text-align: left;
-  transition: border-color .3s ease, box-shadow .35s ease, translate .3s cubic-bezier(.22, 1, .36, 1);
-}
-.hero-actions .hero-reflections { --accent: var(--gold); }
-/* Silver in both themes: the hero stays a dark stage, so the card keeps its light accent in the light theme too. */
-.hero-actions .hero-cv { --accent: #c9d3dd; grid-column: 1 / -1; }
-.hero-review:hover { border-color: var(--accent); box-shadow: 0 0 26px -8px color-mix(in srgb, var(--accent) 70%, transparent); translate: 0 -2px; }
-.hero-review-mast { grid-column: 2; font-weight: 800; font-size: 17px; letter-spacing: -0.01em; white-space: nowrap; }
-.hero-review-mast b { color: var(--blue); }
-.hero-reflections .hero-review-mast { color: color-mix(in srgb, var(--gold) 70%, var(--ink)); }
-.hero-review small { grid-column: 2; color: var(--muted); font-size: 12.5px; line-height: 1.35; }
-.hero-review small span { white-space: nowrap; }
-.hero-review-arrow { grid-column: 3; grid-row: 1 / 3; align-self: center; color: var(--accent); font-weight: 800; transition: translate .3s cubic-bezier(.22, 1, .36, 1); }
-.hero-review:hover .hero-review-arrow { translate: 4px 0; }
-/* The point of the mark, in the colour of its card (in the accent on the essays button): flat, a little larger under
-   the pointer. */
+/* The point of the mark on the Library button: flat, a little larger under the pointer. */
 .hero-point {
   grid-column: 1;
   grid-row: 1 / 3;
@@ -1004,7 +1065,7 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
   background: var(--accent, var(--blue));
   transition: scale .35s cubic-bezier(.22, 1, .36, 1);
 }
-:is(.hero-review, .hero-read):hover .hero-point { scale: 1.25; }
+.hero-read:hover .hero-point { scale: 1.25; }
 
 
 .hero-side {
@@ -1501,7 +1562,10 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
 .home-continue .kicker { margin: 0 0 14px; }
 /* Search */
 .search-hero { padding-bottom: 10px; }
-.section.search-page { padding-top: 32px; }
+.section.search-page { padding-top: 8px; }
+/* The search fills the first screen at least, so the footer starts under it and is not in view to be pushed away
+   by a list that arrives after the first paint (#473). Where svh is not known the page is as it was. */
+.search-page { min-height: 100svh; }
 .search-page > * { max-width: 900px; }
 .search-form {
   position: relative;
@@ -1535,7 +1599,16 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
   outline: none;
 }
 .search-form input::placeholder { color: var(--muted); }
-.search-count { min-height: 1.5em; margin: 22px 0 8px; color: var(--muted); font-size: 14px; }
+.search-count { min-height: 1.5em; margin: 18px 0 8px; color: var(--muted); font-size: 14px; }
+/* The formats of what was found, under the field; "show more" under the list. */
+.search-formats { margin-top: 18px; }
+.search-formats[hidden] { display: none; }
+.search-more { margin-top: 30px; }
+@media (max-width: 760px) {
+  .search-formats { gap: 6px; }
+  .search-formats button { padding: 7px 10px; font-size: 11px; letter-spacing: .05em; }
+  .search-formats button .weekly-n { margin-left: 5px; }
+}
 .search-results { margin: 0; padding: 0; list-style: none; }
 .search-results li { border-top: 1px solid var(--line); }
 .search-results a { display: block; padding: 22px 0; }
@@ -4731,14 +4804,6 @@ a.list-row:hover .number { text-shadow: 0 0 18px color-mix(in srgb, var(--blue) 
 
 .mobile-panel { display: none; }
 
-/* "Home" and "Start here" open the menu: they give way first when the header narrows, Home first (the brand leads
-   home too), then Start here, before the five places have to squeeze (the phone menu always lists them). */
-@media (max-width: 1300px) {
-  .main-nav .nav-home { display: none; }
-}
-@media (max-width: 1150px) {
-  .main-nav .nav-start { display: none; }
-}
 /* Narrow desktops: the longer Albanian and German labels still fit on one line. */
 @media (max-width: 1100px) {
   .header-inner { gap: 18px; }
@@ -4769,6 +4834,7 @@ a.list-row:hover .number { text-shadow: 0 0 18px color-mix(in srgb, var(--blue) 
     gap: 36px;
     padding: 20px 0 56px;
   }
+  .cosmos-panels { grid-column: 1; margin-top: -22px; }
   .cosmos-anchor { aspect-ratio: 1 / .86; max-height: none; }
   .hero-side { max-width: 650px; }
   .brand-poster { min-height: 500px; }
@@ -7913,6 +7979,7 @@ body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-ring { animatio
 body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-button { box-shadow: 0 8px 22px rgba(0, 0, 0, .35); opacity: .78; transition: opacity .3s ease, transform .2s ease, box-shadow .3s ease; }
 body:has([data-article]) .share-orbit:not(.is-open) .share-orbit-button:is(:hover, :focus-visible) { opacity: 1; }
 body:has([data-article]) :is(.main-nav, .mobile-panel) a.has-news .nav-orb,
+body:has([data-article]) .nav-menu-link.has-news i,
 body:has([data-article]) .main-nav a.has-news::after,
 body:has([data-article]) .menu-button.has-news::after { animation: none; }
 body:has([data-article]) :is(.essay-tools, .essay-notes, .essay-feedback) { background: transparent; }
@@ -15006,6 +15073,7 @@ details[open] > .rs-setup-summary::after { content: "−"; }
 :root[data-motion="paused"] .nav-menu-link:is(:hover, :focus-visible) i.is-planet::after,
 :root[data-motion="paused"] .main-nav a.has-news,
 :root[data-motion="paused"] .main-nav a.has-news .nav-orb,
+:root[data-motion="paused"] .nav-menu-link.has-news i,
 :root[data-motion="paused"] .main-nav a.has-news::after,
 :root[data-motion="paused"] .mobile-panel a.has-news .nav-orb,
 :root[data-motion="paused"] .menu-button.has-news::after,
@@ -15052,6 +15120,7 @@ details[open] > .rs-setup-summary::after { content: "−"; }
 :root[data-motion="paused"] .contact-card-orb::after { animation: none !important; }
 /* Where reduced motion puts a still light in place of a moving one, so does the pause. */
 :root[data-motion="paused"] .main-nav a.has-news .nav-orb,
+:root[data-motion="paused"] .nav-menu-link.has-news i,
 :root[data-motion="paused"] .mobile-panel a.has-news .nav-orb,
 :root[data-motion="paused"] .menu-button.has-news::after { box-shadow: 0 0 10px var(--blue); }
 :root[data-motion="paused"] .sky-lumen .lumen-dust i { opacity: .6; }
@@ -15061,3 +15130,158 @@ details[open] > .rs-setup-summary::after { content: "−"; }
 :root[data-motion="paused"] .in-family .scale-option input:checked + span::before,
 :root[data-motion="paused"] .in-family .chip[aria-pressed="true"]::before,
 :root[data-motion="paused"] .in-family .cv-theme:has(input:checked)::before { opacity: .85; }
+/* The Library (pages/library.njk): a compact heading, the field and the formats at once, and one quiet list. */
+.library-head { padding: 64px 0 26px; }
+.library-head h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(40px, 7vw, 76px);
+  font-weight: 900;
+  letter-spacing: -.05em;
+  line-height: .92;
+  text-transform: uppercase;
+}
+.library-head .lede { max-width: 56ch; margin: 18px 0 0; color: var(--muted); font-size: 18px; }
+.library { padding-bottom: 100px; }
+html:not(.js) .library-controls { display: none; }
+.library-controls { display: grid; gap: 16px; padding: 6px 0 20px; border-bottom: 1px solid var(--line); }
+.library-find { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.library-find .filter-search { flex: 1 1 320px; max-width: 560px; }
+.library-scope { margin: 0; color: var(--muted); font-size: 13px; }
+.library-scope a { color: var(--ink); text-underline-offset: 3px; }
+.library-scope a:hover { color: var(--blue); }
+.library-narrow summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.library-narrow summary::-webkit-details-marker { display: none; }
+.library-narrow summary::before { content: "+"; display: inline-block; width: 1em; color: var(--blue); font-weight: 800; text-align: center; }
+.library-narrow[open] summary::before { content: "−"; }
+.library-narrow summary:hover { color: var(--ink); }
+.library-narrow-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 14px; margin-top: 14px; }
+.library-narrow-fields label, .library-sort { display: grid; gap: 6px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.library-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.library-select:hover { border-color: color-mix(in srgb, var(--blue) 45%, var(--line)); }
+.library-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.library-bar .filter-count { margin-right: auto; }
+.library-sort { display: flex; align-items: center; gap: 10px; }
+.library-sort .library-select { width: auto; min-height: 36px; padding: 4px 6px; border-color: transparent; background: transparent; color: var(--muted); font-size: 13px; }
+.library-sort .library-select:hover, .library-sort .library-select:focus { border-color: var(--line); color: var(--ink); }
+.library-sort span { font-weight: 700; }
+.library-clear { padding: 6px 0; border: 0; background: none; color: var(--blue); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.library-clear[hidden], .library-list [hidden], .library-empty[hidden], .library-narrow[hidden] { display: none; }
+
+.library-group {
+  margin: 46px 0 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.library-group small { margin-right: 8px; color: var(--blue); font-size: inherit; }
+.library-list > .library-group:first-child, .library-list > .library-group[hidden] + .library-group { margin-top: 30px; }
+.library-row {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr) minmax(0, auto);
+  gap: 6px 26px;
+  align-items: start;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+  text-decoration: none;
+}
+.library-kind { padding-top: 5px; color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.library-kind b { margin-left: 4px; color: var(--muted); font-weight: 800; }
+.library-text { display: block; min-width: 0; }
+.library-text .library-kind { display: block; padding: 0 0 6px; }
+.library-row h3 { margin: 0; font-family: var(--serif); font-size: clamp(21px, 2.3vw, 27px); font-weight: 400; letter-spacing: -.015em; line-height: 1.15; overflow-wrap: anywhere; }
+.library-row p { display: -webkit-box; margin: 6px 0 0; overflow: hidden; color: var(--muted); font-size: 15px; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.library-meta { display: grid; gap: 4px; justify-items: end; padding-top: 5px; color: var(--muted); font-size: 11px; letter-spacing: .08em; text-align: right; text-transform: uppercase; white-space: nowrap; }
+.library-row:hover h3, .library-issue:hover .library-issue-title { color: var(--blue); }
+.library-row h3, .library-issue-title { transition: color .25s ease; }
+.library-row:focus-visible, .library-issue:focus-visible, .library-narrow summary:focus-visible, .library-issues summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 6px; }
+/* A book and a publication carry their cover in the first column; a book's is larger. */
+.library-cover { display: block; width: 80px; }
+.library-cover img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .7), 0 0 0 1px var(--line); }
+.library-row.is-book .library-cover { width: 112px; }
+.library-row.is-book h3 { font-size: clamp(25px, 3vw, 36px); }
+.library-row.is-book p { -webkit-line-clamp: 3; }
+/* A numbered publication is one row with its issues folded under it. */
+.library-collection { border-bottom: 1px solid var(--line); }
+.library-collection > .library-row { border-bottom: 0; padding-bottom: 12px; }
+.library-issues { margin: 0 0 16px 158px; }
+.library-issues summary { display: inline-block; color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer; }
+.library-issues summary:hover { color: var(--ink); }
+.library-issue-list { margin-top: 10px; border-top: 1px solid var(--line); }
+.library-issue { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 14px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); color: inherit; font-size: 15px; text-decoration: none; }
+.library-issue-no { color: var(--blue); font-size: 12px; font-weight: 800; }
+.library-issue-title { overflow-wrap: anywhere; }
+.library-issue-date { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.library-empty { padding: 44px 0 10px; }
+.library-empty p { margin: 0 0 12px; color: var(--muted); font-family: var(--serif); font-size: 22px; }
+.library-more { margin-top: 34px; }
+@media (max-width: 760px) {
+  /* A fifth less air than on a wide screen, so the list starts sooner. */
+  .library-head { padding: 30px 0 14px; }
+  .library-head .lede { margin-top: 12px; font-size: 16px; }
+  .library { padding-bottom: 96px; }
+  .library-controls { gap: 12px; padding: 4px 0 14px; }
+  .library-find { gap: 8px 22px; }
+  /* All six formats in sight: smaller chips that wrap, however long the words of the language. */
+  .library-formats { gap: 6px; }
+  .library-formats .chip { padding: 7px 10px; font-size: 11px; letter-spacing: .05em; }
+  .library-formats .chip .weekly-n { margin-left: 5px; }
+  .library-narrow-fields { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 10px; }
+  /* The count on a line of its own; the order under it at the left, where the share button never is. */
+  .library-bar { gap: 6px 16px; }
+  .library-bar .filter-count { flex: 1 1 100%; margin-right: 0; }
+  .library-sort { order: 1; }
+  .library-clear { order: 2; }
+  .library-sort span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .library-sort .library-select { margin-left: -6px; max-width: 250px; }
+  .library-group { margin-top: 34px; padding-bottom: 10px; }
+  .library-list > .library-group:first-child, .library-list > .library-group[hidden] + .library-group { margin-top: 22px; }
+  .library-row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 13px 0; }
+  .library-row.has-cover { grid-template-columns: 64px minmax(0, 1fr); gap: 4px 16px; }
+  .library-row.has-cover.is-book { grid-template-columns: 84px minmax(0, 1fr); }
+  .library-cover, .library-row.is-book .library-cover { width: 100%; grid-row: span 2; }
+  .library-kind { padding-top: 0; }
+  .library-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-items: start; padding-top: 4px; text-align: left; white-space: normal; }
+  .library-collection > .library-row { padding-bottom: 8px; }
+  .library-issues { margin: 0 0 12px; }
+  .library-issue { grid-template-columns: 30px minmax(0, 1fr); }
+  .library-issue-date { grid-column: 2; }
+  .library-more { margin-top: 26px; }
+}
+/* The way in from Writing and Publications, under their line. */
+.library-entry { max-width: 670px; margin: 22px 0 0 auto; }
+/* On a wide screen the books stand side by side, while the list is in its own order. */
+@media (min-width: 900px) {
+  .library-list:not([data-sorted]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+  .library-list:not([data-sorted]) > * { grid-column: 1 / -1; }
+  .library-list:not([data-sorted]) > .is-book { grid-column: auto; grid-template-columns: 112px minmax(0, 1fr); }
+  .library-list:not([data-sorted]) > .is-book .library-meta { grid-column: 2; justify-items: start; padding-top: 0; }
+}

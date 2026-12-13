@@ -8,6 +8,7 @@
     {#- "Publications" and "Publikationen" are wider than a phone at the full hero size. #}
     <h1{% if pubTitle | length > 10 %} class="hero-long"{% endif %}>{{ pubTitle }}</h1>
     <p class="lede">{{ "Longer pieces made to be leafed through: a book about where it started, a guide to the tools, every month a review of the best management research in several issues, an operational treatise in volumes that follow one question from the floor to the protocol, and a magazine from the floor." | t(lang) }}</p>
+    <p class="library-entry"><a class="text-link" href="{{ '/library.html' | local(lang) }}">{{ "Everything in one list: the Library" | t(lang) }} <span aria-hidden="true">→</span></a></p>
   </section>
 {#- For a reader back for more: the publication they left unfinished, opened on the page they stopped at
     (js/pub-continue.js, from what the reader keeps in this browser). Hidden for a first visit and without the script. #}

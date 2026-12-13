@@ -41,11 +41,11 @@ Kjo ese pyet çfarë ndodh me këtë dije kur kthehet në ide. Dhe çfarë mund 
 
 ## Çfarë kam dhe çfarë nuk kam
 
-Kam tri gjëra të dokumentuara. Ndryshimin e gushtit 2025 në sistemin e planifikimit të rrugëve në miljen e fundit, që parashikonte përdorimin e informacionit nga terreni. Rekomandimet e mia për paraskanimin, për skanerët pranë rampës dhe për një kontroll final të plotësisë. Dhe një mjet që e ndërtova vetë për punën në recepsion.
+Kam katër gjëra të dokumentuara. Ndryshimin e gushtit 2025 në sistemin e planifikimit të rrugëve në miljen e fundit, që parashikonte përdorimin e informacionit nga terreni. Masat e propozuara në materialin e takimit operativ të 12 qershorit 2025. Rekomandimet e mia për paraskanimin, për skanerët pranë rampës dhe për një kontroll final para nisjes, që synonin të ulnin kohën e ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve. Dhe një mjet që e ndërtova vetë për punën në recepsion.
 
 Kam edhe vendet ku idetë mund të thuheshin. Në miljen e fundit kishte grupe komunikimi operativ dhe diskutime me shefat e turnit, dispeçerët dhe partnerët e transportit. Por nuk mund të konfirmoj një sistem formal për idetë, ku çdo propozim shënohej, vlerësohej, merrte një vendim dhe një përgjigje.
 
-Nuk kam asnjë numër se sa ide erdhën nga shoferët apo nga kolegët. Nuk kam asnjë rast të dokumentuar ku mund të them kush e pati një ide, kush e miratoi dhe kur u bë rregull. Dhe nuk kam asnjë rast që mund ta tregoj me ndershmëri të një ideje që e refuzova dhe që sot mendoj se ishte e drejtë. Nuk do ta shpik asnjërin. Prandaj pjesa e dytë e kësaj eseje është ajo që do të bëja sot, jo ajo që kam bërë.
+Nuk kam asnjë numër se sa ide erdhën nga shoferët apo nga kolegët. Nuk kam asnjë rast të dokumentuar ku mund të them kush e pati një ide, kush e miratoi dhe kur u bë rregull. Dhe nuk do t'ia atribuoja një punonjësi një ide pa qenë i sigurt se ishte e tija. As nuk kam asnjë rast që mund ta tregoj me ndershmëri të një ideje që e refuzova dhe që sot mendoj se ishte e drejtë. Nuk do ta shpik asnjërin. Prandaj pjesa e dytë e kësaj eseje është ajo që do të bëja sot, jo ajo që kam bërë.
 
 ## Ideja që mbetet në telefon
 
@@ -59,7 +59,9 @@ Të dyja janë lëndë e parë për përmirësimin. Por vetëm njëra prej tyre 
 
 Rasti më i qartë që kam nuk është ideja e dikujt tjetër. Është e imja.
 
-Në miljen e fundit rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final para nisjes. Ishin rekomandime, jo masa të zbatuara. Për këtë ese kontrollova komunikimet që kam, dhe nuk gjeta një përgjigje të shkruar ose një vendim përfundimtar të dokumentuar. Nuk mund të them nëse u shqyrtuan, u shtynë apo u refuzuan. Mund të them vetëm se nuk kam asnjë gjurmë dokumentare se si mbaroi vlerësimi i tyre.
+Në materialin e takimit operativ të 12 qershorit 2025, analiza e vonesave tregonte 2,8%, me 58 raste: trafiku 17, performanca e shoferëve 16, ngarkimi 4. Pranë saj ishin masat e propozuara: kontrolle të cilësisë në rampë, një përgjegjës për skanerët, postera me procedurat standarde, trajnim për produktet delikate dhe të rënda, dhe ndjekja e performancës së partnerëve të transportit. Ky material dokumenton lidhjen mes analizës dhe propozimit. Nuk dokumenton që propozimet u miratuan, as nga kush.
+
+Për paraskanimin, skanerët pranë rampës dhe kontrollin final para nisjes, gjurma është edhe më e hollë. Ishin rekomandime, jo masa të zbatuara. Nuk mund të konfirmoj kush i mori dhe nëse u dha ndonjë vendim me gojë. Për këtë ese kontrollova komunikimet që kam: në to nuk kam një përgjigje të shkruar ose një vendim përfundimtar të dokumentuar. Nuk mund të them nëse u shqyrtuan, u shtynë apo u refuzuan. Mund të them vetëm se nuk kam asnjë gjurmë dokumentare se si mbaroi vlerësimi i tyre.
 
 Ky është kufiri i rastit, dhe mësimi që nxjerr prej tij nuk ka të bëjë me askënd tjetër. Një propozim pa përgjigje të shkruar nuk i lë asgjë as atij që e bëri, as atij që vjen pas tij. Sot do të kërkoja që çdo propozim, edhe i imi, të merrte një përgjigje me shkrim, cilado qoftë ajo.
 
@@ -73,7 +75,7 @@ Të dy rastet tregojnë të njëjtën gjë nga dy anë. Ideja nga poshtë kishte
 
 Ndryshimi i gushtit 2025 synonte plane më pak jorealiste dhe parashikonte që informacioni nga terreni të përdorej për ta përmirësuar planifikimin. E lexoj si pranim, me gjuhën e sistemit, se ajo që dinë shoferët vlen.
 
-Por siç shkrova te [Sistemi është më i shpejtë se ti](/sq/insights/the-system-is-faster-than-you/), nuk e kam të matur çfarë ndryshoi pas tij. Dhe një qëllim nuk provon që ekzistonte rruga. Të duash informacionin nga terreni dhe të kesh një mënyrë që ai të arrijë, të verifikohet dhe të kthehet në plan janë dy gjëra të ndryshme.
+Por siç shkrova te [Sistemi është më i shpejtë se ti](/sq/insights/the-system-is-faster-than-you/), nuk e kam të matur çfarë ndryshoi pas tij. Dhe një qëllim nuk provon që ekzistonte rruga për informacionin nga terreni.
 
 ## Pse heshtin njerëzit
 
@@ -105,7 +107,7 @@ Një ide që mbetet brenda standardit të turnit dhe që mund të kthehet mbraps
 
 Kur një shef turni sjell diçka që e kalon autoritetin tim, sot do të veproja kështu. Së pari do të shihja problemin që propozimi do të zgjidhë. Pastaj do të kërkoja argumentet operative. Dhe do ta çoja te niveli që ka autoritetin për të vendosur. Nuk do ta refuzoja një ide vetëm sepse nuk kam kompetencën ta miratoj.
 
-Pjesa e fundit është ajo që u mungon rekomandimeve të mia: një përgjigje e shkruar, që i kthehet atij që e solli idenë.
+Pjesa e fundit është ajo për të cilën nuk kam asnjë dokument te rekomandimet e mia: një përgjigje e shkruar, që i kthehet atij që e solli idenë.
 
 ## Rruga e një ideje
 

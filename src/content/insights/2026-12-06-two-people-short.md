@@ -69,7 +69,7 @@ In August 2025, vehicle availability became a problem: one DSP was not using its
 
 This is the limit I want to state openly. A reserve that nobody has checked recently is not a reserve. It is a line in the plan that keeps you calm until the morning you need it. The same happens with people: the colleague you have down as a stand-in may already be on another shift, or may never have done that task.
 
-I have no record of how that day ended, so I will not describe it. But today I would separate the real reserve from the theoretical one. A vehicle that is listed as reserve but is already in use is not reserve capacity. Before the operation starts I would ask for its availability to be checked, and for an alternative thought out in advance for the case where the reserve is used up.
+How that day ended is not documented: I do not know whether all the tours ran, whether other vehicles were found or whether there were further delays. So I will not describe it. But today I would separate the real reserve from the theoretical one. A vehicle that is listed as reserve but is already in use is not reserve capacity. Before the operation starts I would ask for its availability to be checked, and for an alternative thought out in advance for the case where the reserve is used up.
 
 ## When knowledge lives in one person
 

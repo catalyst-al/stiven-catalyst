@@ -61,7 +61,7 @@ Në gusht 2025, disponueshmëria e automjeteve u bë problem: një DSP nuk po i 
 
 Ky është kufiri që dua ta them hapur. Një rezervë që askush nuk e ka kontrolluar së fundi nuk është rezervë. Është një rresht në plan që të jep qetësi deri në mëngjesin kur të duhet. Me njerëzit ndodh e njëjta gjë: kolegu që e shënon si zëvendësues mund të jetë tashmë në turn tjetër, ose mund të mos e ketë bërë kurrë atë detyrë.
 
-Nuk kam të dhëna se si u mbyll ajo ditë, prandaj nuk do ta përshkruaj. Por sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por që është tashmë në përdorim, nuk është kapacitet rezervë. Para nisjes së operacionit do të kërkoja një verifikim të disponueshmërisë, dhe një alternativë të menduar më parë për rastin kur rezerva konsumohet.
+Si u mbyll ajo ditë nuk është e dokumentuar: nuk e di nëse u realizuan të gjitha turet, nëse u gjetën automjete të tjera apo nëse pati vonesa shtesë. Prandaj nuk do ta përshkruaj. Por sot do ta ndaja rezervën reale nga rezerva teorike. Një automjet që figuron si rezervë, por që është tashmë në përdorim, nuk është kapacitet rezervë. Para nisjes së operacionit do të kërkoja një verifikim të disponueshmërisë, dhe një alternativë të menduar më parë për rastin kur rezerva konsumohet.
 
 ## Kur dija jeton te një person
 
@@ -128,14 +128,15 @@ Eseja u shkrua më 6 dhjetor 2026 me faktet e About-it dhe të eseve të botuara
 | Struktura: Area Manager, shefat e turnit, dispeçerët; nuk dihet kush vendoste për zëvendësimin në çdo rast | Përgjigja 5.3 (6 dhjetor 2026) |
 | Sistemet e hotelit të ndërlikuara; udhëzime të detajuara, procedura hap pas hapi, mjete dixhitale; asnjë incident i dokumentuar | Përgjigja 5.4 (6 dhjetor 2026); emrat e sistemeve nuk përmenden |
 | Rezerva reale kundrejt rezervës teorike; verifikim para nisjes; alternativë | Përgjigja 5.5 (6 dhjetor 2026): reflektim, në ese si "sot do ta bëja" |
-| Si u mbyll dita e gushtit 2025: nuk dihet | Përgjigja 5.5 dhe 8.2 (6 dhjetor 2026) |
+| Si u mbyll dita e gushtit 2025: nuk dihet (turet, automjete të tjera, vonesa shtesë) | Përgjigja 5.5 dhe 8.2 (6 dhjetor 2026); Përgjigja e 7 dhjetorit, 2 |
+| Asnjë turn i dokumentuar me mungesa; asnjë ndarje e dokumentuar e autoritetit për zëvendësimet | Përgjigja e 7 dhjetorit, 5 |
 | Asnjë shifër mungesash | Kufiri i esesë; e thënë hapur |
 | Tri grupet (nuk shtyhet / shtyhet me emër / pret), gjashtë hapat, karta | "Sot do ta bëja kështu": rekomandim, jo praktikë e zbatuar |
 | Kufiri (rregulli 7): rezerva që ishte zënë | Eseja e botuar "Ditët me volum të lartë" |
 
 Asnjë emër kompanie, kolegu apo sistemi. Asnjë detaj sigurie i hotelit.
 
-Boshllëqet që mbeten pas përgjigjeve të 6 dhjetorit 2026:
+Boshllëqet që mbeten pas përgjigjeve të 6 dhe 7 dhjetorit 2026 (asnjë provë e re më 7 dhjetor):
 
 1. Një turn konkret me njerëz më pak, me detyrat që u shtynë atë ditë.
 2. Kush e merrte vendimin për zëvendësimin, sipas llojit të mungesës.

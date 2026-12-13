@@ -28,7 +28,11 @@ const open = (lang) => {
   };
   const count = () => w.document.querySelector('[data-search-count]').textContent;
   const results = () => [...w.document.querySelectorAll('[data-search-results] li a')].map((a) => a.getAttribute('href'));
-  return { w, index, search, count, results };
+  // The formats shown above the results, each with its number; choosing one; "show more".
+  const formats = () => Object.fromEntries([...w.document.querySelectorAll('[data-search-formats] [data-format]')].filter((chip) => !chip.hidden).map((chip) => [chip.dataset.format, Number(chip.querySelector('[data-chip-count]').textContent)]));
+  const choose = (format) => w.document.querySelector(`[data-search-formats] [data-format="${format}"]`).click();
+  const more = () => w.document.querySelector('[data-search-more]');
+  return { w, index, search, count, results, formats, choose, more };
 };
 
 // Pages whose text holds the word, written any of the ways people write it: counted here without search.js.
@@ -90,4 +94,66 @@ test('the question is still kept in the address', async () => {
   const { w, search } = open('en');
   await search('C#');
   assert.equal(new w.URL(w.location.href).searchParams.get('q'), 'C#');
+});
+
+// The formats of what was found and the whole list, thirty at a time (PR 03).
+const FORMAT = { issue: 'publication', treatise: 'publication', floor: 'publication', guide: 'publication', podcast: 'publication' };
+
+test('"show more" lists every result, thirty at a time, in the order of the first thirty', async () => {
+  for (const [lang, word, label] of [['en', 'manager', (a, n) => `The first ${a} of ${n} results`], ['de', 'Führung', (a, n) => `Die ersten ${a} von ${n} Ergebnissen`], ['sq', 'punë', (a, n) => `${a} rezultatet e para nga ${n}`]]) {
+    const { search, count, results, more } = open(lang);
+    await search(word);
+    const total = Number(count().match(/\d+/g).pop());
+    assert.ok(total > 60, `${lang}: ${total} results for ${word}`);
+    const first = results();
+    assert.equal(first.length, 30);
+    let shown = 30;
+    while (!more().hidden) {
+      more().querySelector('button').click();
+      shown = Math.min(total, shown + 30);
+      assert.equal(results().length, shown, `${lang}: ${shown} listed`);
+      assert.equal(count(), shown < total ? label(shown, total) : count(), `${lang}: the count says ${shown} of ${total}`);
+    }
+    assert.equal(results().length, total, `${lang}: every result is reachable`);
+    assert.doesNotMatch(count(), /30/, `${lang}: with all listed the count is the plain number`);
+    assert.deepEqual(results().slice(0, 30), first, `${lang}: the first thirty stay first`);
+    assert.equal(new Set(results()).size, total, `${lang}: no result twice`);
+  }
+});
+
+test('the formats of what was found: each with its number, one narrows the list, none is ever empty', async () => {
+  for (const lang of ['en', 'de', 'sq']) {
+    const { w, index, search, count, results, formats, choose, more } = open(lang);
+    await search('durres');
+    const all = results();
+    const kindOf = Object.fromEntries(index.map((item) => [item.u, FORMAT[item.k] || item.k]));
+    const numbers = formats();
+    // The numbers are those of the results, format by format; a format with nothing is not offered.
+    const expected = { '': all.length };
+    for (const url of all) expected[kindOf[url]] = (expected[kindOf[url]] || 0) + 1;
+    assert.ok(all.length <= 30 && more().hidden, `${lang}: few results, all listed`);
+    assert.deepEqual(numbers, expected, `${lang}: formats and their numbers`);
+    assert.ok(numbers.book >= 1, `${lang}: the book is among them`);
+    // One format: only its results, in the same order, and the address says so.
+    choose('book');
+    assert.deepEqual(results(), all.filter((url) => kindOf[url] === 'book'), `${lang}: the books only`);
+    assert.equal(new URL(w.location.href).searchParams.get('format'), 'book');
+    assert.match(count(), new RegExp(`^\\D*${numbers.book}\\D*$`), `${lang}: the count is the books'`);
+    choose('');
+    assert.deepEqual(results(), all, `${lang}: all again`);
+    assert.equal(new URL(w.location.href).searchParams.get('format'), null);
+    // A new question the chosen format has nothing for: the format is let go instead of showing nothing.
+    choose('book');
+    await search('kanban');
+    assert.ok(results().length > 0 && !formats().book, `${lang}: results, and no books among them`);
+    assert.equal(new URL(w.location.href).searchParams.get('format'), null, `${lang}: the address is put right`);
+    // No question, no formats.
+    await search('');
+    assert.ok(w.document.querySelector('[data-search-formats]').hidden && more().hidden && results().length === 0, `${lang}: an empty field shows nothing`);
+  }
+});
+
+test('the search stores nothing and asks only for its index', () => {
+  assert.doesNotMatch(script, /localStorage|sessionStorage|indexedDB|document\.cookie|XMLHttpRequest|sendBeacon/);
+  assert.deepEqual(script.match(/fetch\([^)]*\)/g), ['fetch(root.dataset.index)']);
 });

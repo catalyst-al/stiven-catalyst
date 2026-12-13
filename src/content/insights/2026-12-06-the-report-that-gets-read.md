@@ -67,6 +67,8 @@ A report written differently every day, depending on the time and the mood of wh
 
 In [What last mile taught me](/insights/what-last-mile-taught-me/) I wrote that if you had 58 delays, “2.8% delays” was only the start. You had to understand which routes they came from, which causes repeated and which part of the problem was in our hands.
 
+Those 58 cases come from the reporting of 12 June 2025, and the report did not stop at the percentage. Among the causes were traffic with 17 cases, driver performance with 16 and loading with 4. The average loading time that day was 19 minutes. With that breakdown the reader sees at once that the causes listed were not the same thing, and that each called for a different conversation.
+
 The same goes for the report. A report that only says “2.8%” leaves all the work to the reader. They have to compare it with the target themselves, find the period themselves, ask about the cause themselves. And if they have no time, as often happens, they read the number, compare it with its colour and move on to the next report.
 
 The number has to come with its context: which period, against which target, how many cases sit behind the percentage. “Incomplete orders 0.63%, with 13 cases, in a June 2025 report” says more than “0.63%”, because the reader understands straight away that this is about thirteen customers, not an abstraction.
@@ -89,17 +91,13 @@ This is my limit, and I only see it now. The daily reports I describe were built
 
 The daily KPI review had to end with a concrete action: who takes on the problem, what we change and what we check the next day. Otherwise the meeting stayed mere reporting. The same holds for the written report. If a problem needs a decision that is not mine to take, that decision has to be the most visible line in the report, not a last sentence the reader may never reach.
 
-The Pareto and 5 Why analyses that came out of this data were used to find the problems and to put quality measures in place. But I cannot link a specific decision higher up to a single report. A report without the decision line can be accurate, complete and well structured, and still change nothing that anyone could point to.
+The reporting of 12 June came with proposed measures: quality checks on the ramp, setting responsibility for the scanners, posters with the standard procedures, training in handling delicate and heavy products, and following the performance of the transport partners. That shows the link between the analysis and the recommendations. It does not show that any manager approved them, and I cannot link a specific decision higher up to a single report. A report without the decision line can be accurate, complete and well structured, and still change nothing that anyone could point to.
 
 ## The night report
 
-At the hotel I built this structure myself. The report I leave for the morning shift always has the same parts: the night audit summary, the check of no-shows and of errors, the day's statistics, the forecast for the next day and for breakfast, the special guests arriving, and the shift handover. The reports from July 2026 are examples of this way of working.
+At the hotel I built this structure myself. The report I leave for the morning shift always has the same parts: the night audit summary, the check of no-shows and of errors, the day's statistics, the forecast for the next day and for breakfast, the special guests arriving, and the shift handover. The reports from July 2026 are examples of this way of working. It is read mainly by the morning team at reception. The breakfast information also serves the kitchen, and the room status helps housekeeping plan its work. I have no documented case of a colleague asking for information that was missing.
 
 The point is not to show how much I worked during the night. It is for the morning shift to understand three things without calling me: what happened, what has been closed and what still needs attention. The third line is the one that makes the report get read.
-
-## When the report is generated
-
-In [The report a machine wrote](/insights/the-report-a-machine-wrote/) I wrote about reports produced by the system or by an AI tool, and why responsibility for the content stays with a person. That essay is about accuracy. This one is about the reader. Both questions have to be asked: is what is written true, and does it tell someone what they need in order to decide.
 
 ## The report on one page
 

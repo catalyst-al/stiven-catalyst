@@ -145,6 +145,7 @@ test('the Challenges page lists every challenge with its essays, in the three la
       assert.ok(section[0].includes(`href="#${c.id}"`) || html.includes(`href="#${c.id}"`), `${file}: ${c.id} in the index`);
     }
     assert.match(html, /<nav class="lang-switch"/, `${file}: the language switch`);
-    assert.match(html, new RegExp(`aria-current="page" href="${prefix}/writing.html"`), `${file}: Writing is the current menu item`);
+    assert.match(html, new RegExp(`<a aria-current="page" href="${prefix}/library.html">`), `${file}: Library is the current menu item`);
+    assert.match(html, new RegExp(`<a class="nav-menu-link" href="${prefix}/writing.html" aria-current="page"`), `${file}: with Writing lit under it`);
   }
 });

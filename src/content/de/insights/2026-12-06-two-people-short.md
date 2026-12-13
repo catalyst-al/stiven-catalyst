@@ -64,7 +64,7 @@ Im August 2025 wurde die Verfügbarkeit der Fahrzeuge zum Problem: Ein DSP nutzt
 
 Das ist die Grenze, die ich offen benennen will. Eine Reserve, die in letzter Zeit niemand geprüft hat, ist keine Reserve. Sie ist eine Zeile im Plan, die Sie beruhigt, bis zu dem Morgen, an dem Sie sie brauchen. Mit Menschen ist es genauso: Die Kollegin, die Sie als Vertretung eingetragen haben, ist vielleicht schon in einer anderen Schicht, oder sie hat diese Aufgabe nie gemacht.
 
-Wie dieser Tag ausging, ist nicht dokumentiert, deshalb beschreibe ich es nicht. Aber heute würde ich die tatsächliche Reserve von der theoretischen trennen. Ein Fahrzeug, das als Reserve geführt wird, aber schon im Einsatz ist, ist keine Reservekapazität. Vor Beginn des Betriebs würde ich die Verfügbarkeit prüfen lassen und eine vorher durchdachte Alternative für den Fall verlangen, dass die Reserve aufgebraucht ist.
+Wie dieser Tag ausging, ist nicht dokumentiert: Ich weiß nicht, ob alle Touren gefahren wurden, ob andere Fahrzeuge gefunden wurden oder ob es weitere Verspätungen gab. Deshalb beschreibe ich es nicht. Aber heute würde ich die tatsächliche Reserve von der theoretischen trennen. Ein Fahrzeug, das als Reserve geführt wird, aber schon im Einsatz ist, ist keine Reservekapazität. Vor Beginn des Betriebs würde ich die Verfügbarkeit prüfen lassen und eine vorher durchdachte Alternative für den Fall verlangen, dass die Reserve aufgebraucht ist.
 
 ## Wenn Wissen in einer Person lebt
 
