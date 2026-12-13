@@ -1563,6 +1563,9 @@ a.book-shelf-item:hover .book-shelf-text strong { color: var(--blue-soft, var(--
 /* Search */
 .search-hero { padding-bottom: 10px; }
 .section.search-page { padding-top: 8px; }
+/* The search fills the first screen at least, so the footer starts under it and is not in view to be pushed away
+   by a list that arrives after the first paint (#473). Where svh is not known the page is as it was. */
+.search-page { min-height: 100svh; }
 .search-page > * { max-width: 900px; }
 .search-form {
   position: relative;
