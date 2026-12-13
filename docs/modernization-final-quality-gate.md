@@ -485,7 +485,7 @@ separate proposal on dividing or trimming the suite. This gate adds no test.
 1. WebKit on Linux is not Safari. FQG-01, FQG-03 and FQG-04 are engine findings until someone sees them, or does
    not, in a real Safari.
 2. No real phone, tablet or screen reader.
-3. No field data: PageSpeed Insights refused both requests for quota.
+3. Field data availability remains NOT VERIFIED. PageSpeed Insights returned a quota error. No analytics was installed.
 4. The Firefox and WebKit runs cover the 15 spec files of the phase, not the tool suites.
 5. Laboratory performance is three runs per cell on a shared machine; differences under about 10 % are not findings.
 6. The fallback fonts of this machine are not those of a phone; FQG-05 and FQG-07 depend on them.
@@ -681,7 +681,7 @@ audit held it; it was withdrawn and is not on `main`.
 | Formats, order, "Show more", books, the address, the way back | The existing search tests, unchanged | PASS | In CI, and 186 of 186 for the three search specs in Firefox 157.0 and in WebKit 27.2 on Linux |
 | CI on the merged commit and on `main` | Runs 49023913306 and 49120621612 | PASS | 1587 unit tests, 1194 browser tests, each exactly once, first attempt both times; deployment success |
 | The live site | https://stivencatalyst.com, 13 Dec 2026, Chromium; EN, DE, SQ at 1440, 768, 390 px | PASS | 9 of 9. Layout shift 0.017 / 0.026 / 0.054 (the same script before the deployment: 0.277–0.312 / 0.376 / 0.518); formats, "Show more", a result far down and the way back to the same list and place (0 px); no error. `styles.css` identical to the build, `search.js` identical to the one before |
-| Layout shift and LCP in Firefox, WebKit, a real Safari, on real devices, in the field | – | **NOT VERIFIED** | Those engines do not report layout shifts; no field data exists |
+| Layout shift and LCP in Firefox, WebKit, a real Safari, on real devices, in the field | – | **NOT VERIFIED** | Those engines do not report layout shifts. Field data availability remains NOT VERIFIED. PageSpeed Insights returned a quota error. No analytics was installed. |
 
 The visible change: on a search with few results the footer starts below the first screen.
 
@@ -725,7 +725,7 @@ small pull request and audit.
 
 | Priority | Item | Class | Why this place |
 |---|---|---|---|
-| 1 | **#412** — the privacy notes of the tool pages say "Nothing is sent or uploaded", which team sync and sharing contradict | Medium, older than the phase | A statement to readers that is not accurate; a limited change of wording |
+| 1 | **#412** — the privacy notes of the tool pages say "Nothing is sent or uploaded", which team sync and sharing contradict | Medium, existing; a maintenance finding outside the completed modernization scope | A statement to readers that is not accurate; a limited change of wording |
 | 2 | **FQG-03** — on a touch tablet in WebKit a tap on the page does not close a little menu opened by a tap | Low, regression of the phase | The one regression of the phase that is still open; needs a look in a real Safari first |
 | 3 | **#476** — the Library protocol error, cause not proven | Low, process | It stopped a deployment once; watch for a return after #478 |
 | 4 | **FQG-05** — German headline at 900 px and below re-wraps when the display font arrives | Low, existing | The same effect PR 08 corrected above 900 px |
@@ -742,7 +742,7 @@ small pull request and audit.
 
 1. WebKit on Linux is not Safari. No real Safari (macOS, iPadOS) was used at any point.
 2. No real phone or tablet, and no screen reader. The owner's checklist of section 13 is still to be done.
-3. No field data: the site has no analytics and PageSpeed Insights refused both requests for quota. Every
+3. Field data availability remains NOT VERIFIED. PageSpeed Insights returned a quota error. No analytics was installed. Every
    performance figure is a laboratory value from Chromium.
 4. The Firefox and WebKit runs cover the spec files of the phase and of the corrections, not the tool suites.
 5. The axe rules that pass are not a statement of WCAG conformance.
