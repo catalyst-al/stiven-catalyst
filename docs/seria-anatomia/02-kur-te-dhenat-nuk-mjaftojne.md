@@ -5,7 +5,7 @@ category: Operacione
 series: anatomy-of-a-decision
 status: published
 featured: true
-summary: "0,63%, me 13 raste. Katër raste më shumë, dhe e njëjta javë do të ishte mbi objektiv. Për çfarë vendimi mjafton një numër i tillë?"
+summary: "0,63%, me 13 raste. Katër raste më shumë, dhe e njëjta periudhë do të ishte mbi objektiv. Për çfarë vendimi mjafton një numër i tillë?"
 teaser: Operacioni nuk pret që të dhënat të jenë të plota. Pyetja nuk është nëse vendos pa to, por si e thua që po vendos pa to.
 description: "Si vendos kur numri është i vogël, periudha e paqartë dhe kategoritë të paplota. Katër shifra nga 2025 dhe çfarë lejonin të vendosje."
 deck: "Eseja e dytë e serisë “Anatomia e vendimit”: katër shifra të dokumentuara, sa lëviz një përqindje e ndërtuar mbi 13 raste, një material ku numrat dhe masat flasin për gjëra të ndryshme, dhe pse vendimi duhet të thotë çfarë do ta ndryshonte."

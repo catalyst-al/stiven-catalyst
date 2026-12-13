@@ -8,7 +8,7 @@ featured: true
 summary: "Orari i nisjes nuk lëvizte. Karroca po. Shpejtësia që meriton një vendim varet më shumë nga sa lehtë kthehet mbrapsht sesa nga sa i rëndësishëm duket."
 teaser: Disa vendime janë të vështira sepse nuk kthehen. Shumë të tjera janë të ngadalta pa asnjë arsye, sepse mund të ktheheshin nesër.
 description: "Si ndryshon një vendim kur mund të kthehet mbrapsht dhe kur jo: rregulli i karrocës, një propozim për zonën e ftohtë dhe një sistem i ri planifikimi."
-deck: "Eseja e shtatë e serisë “Anatomia e vendimit”: pse rregulli i karrocës zgjidhte gjithmonë anën që ndreqet, një propozim që mbeti 40% kapacitet në letër, një ndryshim sistemi pas të cilit rruga mbrapsht kushton, dhe shpejtësia që meriton secili vendim."
+deck: "Eseja e shtatë e serisë “Anatomia e vendimit”: pse rregulli i karrocës zgjidhte gjithmonë anën që ndreqet, një propozim për 40% më shumë kapacitet që mbeti në letër, një ndryshim sistemi pas të cilit rruga mbrapsht kushton, dhe shpejtësia që meriton secili vendim."
 relatedTools:
   - /tools/fmea/
   - /tools/process-lab/

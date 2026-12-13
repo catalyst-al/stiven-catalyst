@@ -30,7 +30,7 @@ checklist:
 firstMove:
   - "Për standardin më të rëndësishëm të turnit tënd, shkruaj çfarë ndodh herën e dytë dhe të tretë që shkelet. Nëse nuk e di, kjo është puna e parë."
   - "Para vendimit të radhës për një person, shkruaj emrat e të gjithë atyre që do ta paguajnë, jo vetëm të atij që korrigjohet."
-  - "Pyet një shef turni ose një kolegë çfarë mësoi ekipi nga masa e fundit korrigjuese. Mos e shpjego vendimin para se të dëgjosh."
+  - "Pyet një shef turni ose një koleg çfarë mësoi ekipi nga masa e fundit korrigjuese. Mos e shpjego vendimin para se të dëgjosh."
 ---
 
 Në një listë standardesh me të cilat punova në miljen e fundit kishte një katalog shkeljesh, dhe pranë tij masat
