@@ -23,5 +23,10 @@
     "id": "in-the-middle",
     "name": { "en": "The manager in the middle", "de": "Führen aus der Mitte", "sq": "Menaxheri në mes" },
     "planned": 10
+  },
+  {
+    "id": "anatomy-of-a-decision",
+    "name": { "en": "The anatomy of a decision", "de": "Die Anatomie einer Entscheidung", "sq": "Anatomia e vendimit" },
+    "planned": 10
   }
 ]
