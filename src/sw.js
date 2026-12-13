@@ -292,8 +292,9 @@ const navigation = async (event, request) => {
   // Held until the refresh is done or dropped: the files the browser is fetching for the new page, and the files its
   // script may fetch meanwhile (the Search index), which no cached document names yet.
   const release = hold([...page.assets, ...page.lazy]);
-  // "Already in the copy" is this exact address (a page kept under another query is another document).
-  const job = cache.match(request).then((existing) => (existing
+  // "Already in the copy" is this exact address (a page kept under another query is another document), or its
+  // second copy when a move of it was stopped (see settled): that complete page is replaced only by a complete one.
+  const job = cache.match(request).then((existing) => existing || cache.match(stageOf(hrefOf(request)))).then((existing) => (existing
     ? wait(settings.graceMs).then(() => exclusive(async () => { if (await gather(cache, page.assets)) { await storePage(cache, request, page); await collect(cache); } }))
     : exclusive(async () => { await storePage(cache, request, page); await collect(cache); })));
   event.waitUntil(job.catch(() => undefined).then(release, release));

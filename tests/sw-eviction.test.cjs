@@ -777,3 +777,50 @@ for (const [name, at] of [
     assert.match(await (await w.navigate('/tools/a/', { assets: false })).response.text(), /A build 1/);
   });
 }
+
+// T7 for a page whose move was stopped (final verification of #480): the complete build-1 page is in the copy only as
+// its second copy. A visit online after a deploy, with one file of the new page failing, must leave that copy and
+// its files as they are, as T7 does for a page under its own address; when the network heals, the page is refreshed
+// whole under its plain address and the second copy goes.
+for (const webkit of [false, true]) {
+  test(`T7 staged (${webkit ? 'WebKit' : 'Chromium, Firefox'} cache): a refresh whose asset download fails leaves a page held only as the second copy of a stopped move, and its assets, untouched`, async () => {
+    const cache = new FragmentCache({ webkit });
+    const w = worker({ cache });
+    await w.install(); await w.activate();
+    await w.navigate('/tools/a/'); await w.navigate('/tools/b/');
+    const store = cache.store;
+    const stage = abs(`/__sw/moving?u=${encodeURIComponent(abs('/tools/a/'))}`);
+    store.set(stage, store.get(abs('/tools/a/'))); store.delete(abs('/tools/a/'));
+    const build1 = () => ['/styles-tool.css', '/js/tool-kit.js', '/js/a.js'].every((path) => w.cached(`${path}?${versionOf(1)}`));
+    assert.ok(build1());
+    w.deploy(2);
+    w.state.failing.add('/js/a.js');
+    const { response } = await w.navigate('/tools/a/');
+    assert.ok(response.ok, 'the browser still gets the new page from the network');
+    assert.match(await response.text(), /A build 2/);
+    assert.ok(store.has(stage), 'the second copy is still there');
+    assert.match(store.get(stage).body, /A build 1/, 'and is still the complete old page');
+    assert.ok(!store.has(abs('/tools/a/')), 'no incomplete new page took its place');
+    assert.ok(build1(), 'its files were not collected');
+    assert.ok(w.complete('/tools/b/'));
+    w.state.offline = true;
+    assert.match(await (await w.navigate('/tools/a/', { assets: false })).response.text(), /A build 1/, 'offline, the old page opens');
+    w.state.offline = false;
+    // A collection in this state changes nothing either... except that it finishes the stopped move with the old page.
+    await w.activate();
+    assert.match(w.cachedHtml('/tools/a/'), /A build 1/);
+    assert.ok(w.complete('/tools/a/')); assert.ok(build1());
+    assert.ok(!store.has(stage), 'the move is finished: the second copy is gone');
+    // The same failing visit against the second copy alone, again.
+    store.set(stage, store.get(abs('/tools/a/'))); store.delete(abs('/tools/a/'));
+    await w.navigate('/tools/a/');
+    assert.match(store.get(stage).body, /A build 1/); assert.ok(!store.has(abs('/tools/a/'))); assert.ok(build1());
+    // The network heals: the next visit refreshes the page whole under its plain address.
+    w.state.failing.clear();
+    await w.navigate('/tools/a/');
+    assert.match(w.cachedHtml('/tools/a/'), /A build 2/);
+    assert.ok(w.complete('/tools/a/'));
+    assert.ok(!store.has(stage), 'and the second copy is removed');
+    assert.ok(![...store.keys()].some((url) => url.includes('#')));
+  });
+}
