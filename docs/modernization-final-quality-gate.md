@@ -706,7 +706,7 @@ is recorded.
 |---|---|---|
 | The changed spec, three times in six projects, Chromium | PASS | 432 of 432 |
 | CI on the audited commit and on the combined state with `main` | PASS | Runs 49025478427 (1098 browser tests) and 49122850157 (1194), first attempt both |
-| `main` after the merge | @@MAIN478@@ |
+| `main` after the merge | pending | Run 49124621191 on `83bc7659` was still in progress when this line was written; to be replaced by its result |
 | Firefox, WebKit | **NOT VERIFIED** | Not run for this change |
 
 ### 15.4 Status of the findings of this gate
