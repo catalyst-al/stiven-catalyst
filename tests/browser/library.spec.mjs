@@ -208,8 +208,14 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     await expect.poll(() => page.evaluate(() => Math.round(scrollY))).toBeGreaterThan(before - 80);
     // Closed by hand, it stays closed on the next return.
     await collection.locator("summary").click();
-    await page.locator('[data-library-item][data-kind="book"]').first().click();
+    // The book is really opened before the way back is taken (#476): its address is waited for, as the issue's was.
+    const book = page.locator('[data-library-item][data-kind="book"]').first();
+    const bookAddress = await book.getAttribute("href");
+    await book.click();
+    await expect(page).toHaveURL(new RegExp(bookAddress.replace(/[.]/g, "\\.") + "$"));
     await page.goBack();
+    await expect(page).toHaveURL(new RegExp(`${prefix}/library\\.html$`));
+    await expect(collection.locator("[data-library-issues]")).not.toHaveAttribute("open", "");
     await expect(far).toBeHidden();
   });
 
