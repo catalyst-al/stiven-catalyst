@@ -337,3 +337,42 @@ test("#479: the Action Tracker reached through a hand-off is kept under its plai
   expect(requests("handoff-offline"), "offline means offline: the server saw nothing").toEqual([]);
   await goOnline();
 });
+
+// A-020 (audit of #480): a move that was stopped after the old entry was deleted leaves the page as a second copy
+// under /__sw/moving. With the server closed the page opens whole from it; back online, the next collection writes
+// the page under its plain address and removes the second copy.
+test("A-020: a tracker left as the second copy of a stopped move opens whole offline and is put back at the next collection", async ({ page }) => {
+  test.setTimeout(120_000);
+  if (!state.online) await goOnline();
+  state.overlay = null;
+  state.phase = "stopped-online";
+  await page.goto(`${BASE}/tools/action-tracker/`, { waitUntil: "load" });
+  await waitForKept(page, ["/tools/action-tracker/"]);
+  await quiet();
+  const left = await page.evaluate(async () => {
+    const cache = await caches.open("sc-offline-v1");
+    const plain = new URL("/tools/action-tracker/", location.origin).href;
+    const kept = await cache.match(plain);
+    await cache.put(`/__sw/moving?u=${encodeURIComponent(plain)}`, kept);
+    await cache.delete(plain);
+    return (await cache.keys()).map((k) => new URL(k.url)).filter((u) => u.pathname === "/tools/action-tracker/" || u.pathname === "/__sw/moving").map((u) => u.pathname);
+  });
+  expect(left, "only the second copy holds the tracker").toEqual(["/__sw/moving"]);
+  await goOffline();
+  state.phase = "stopped-offline";
+  await page.goto("about:blank");
+  await expectWhole(page, "/tools/action-tracker/");
+  expect(requests("stopped-offline"), "offline means offline: the server saw nothing").toEqual([]);
+  await goOnline();
+  state.phase = "stopped-back";
+  // Any page opened online ends with a collection.
+  await page.goto(`${BASE}/tools/pareto/`, { waitUntil: "load" });
+  const paths = () => page.evaluate(async () => (await (await caches.open("sc-offline-v1")).keys()).map((k) => new URL(k.url)).filter((u) => u.pathname === "/tools/action-tracker/" || u.pathname === "/__sw/moving").map((u) => u.pathname + u.hash));
+  await expect.poll(paths, { timeout: 30000 }).toEqual(["/tools/action-tracker/"]);
+  await quiet();
+  await goOffline();
+  state.phase = "stopped-offline-2";
+  await expectWhole(page, "/tools/action-tracker/");
+  expect(requests("stopped-offline-2")).toEqual([]);
+  await goOnline();
+});

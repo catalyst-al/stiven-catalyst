@@ -98,12 +98,29 @@ const writeRefs = (cache, refs) => cache.put(REFS, new Response(JSON.stringify(r
 // settled), and cleared of pages no longer in the cache.
 // The entries an earlier worker stored under an address with a fragment, moved to the address without it: the index
 // first (the files of both entries protected, the page marked to be read again), then the same response written under
-// the plain address. Chromium and Firefox replace the old entry in that one write; WebKit keeps the old address on
-// the entry, so there, and only there, the entry is deleted and written again from the response held in memory.
+// the plain address. Chromium and Firefox replace the old entry in that one write. WebKit keeps the old address on
+// the entry, so there, and only there, the entry has to be deleted and written again, and the page must not depend on
+// that going well: a second copy is written first under STAGE (?u=<the plain address>, so no fragment and no token),
+// then the old entry is deleted, the page written, and the second copy removed. Whatever stops in between, the page
+// is in the copy under one address or the other: an offline navigation falls back on the second copy, the index
+// counts it as the page (its files stay), and the next collection or keep writes the page from it and removes it.
 // Nothing else is deleted, and an entry that cannot be read is left as it is. Returns the keys as they are afterwards.
+const STAGE = "/__sw/moving";
+const stageOf = (href) => `${STAGE}?u=${encodeURIComponent(href)}`;
+const stagedHref = (key) => { const url = new URL(key.url); return url.pathname === STAGE ? url.searchParams.get("u") : null; };
 const settled = async (cache, keys) => {
+  const staged = keys.filter((key) => stagedHref(key));
   const marked = keys.filter((key) => key.url.includes("#") && !new URL(key.url).pathname.startsWith("/__sw/"));
-  if (!marked.length) return keys;
+  if (!staged.length && !marked.length) return keys;
+  // A move that was stopped: the page written from its second copy if it is missing; the second copy goes only once
+  // the page is there.
+  for (const key of staged) {
+    try {
+      const href = stagedHref(key);
+      if (!(await cache.match(href))) { const kept = await cache.match(key); if (kept) await cache.put(href, kept); }
+      if (await cache.match(href)) await cache.delete(key);
+    } catch { /* the second copy stays for the next time */ }
+  }
   for (const key of marked) {
     try {
       const href = plain(key.url);
@@ -118,9 +135,11 @@ const settled = async (cache, keys) => {
       }
       await cache.put(href, response.clone());
       if (!(await cache.keys()).some((other) => other.url === key.url)) continue;
+      await cache.put(stageOf(href), response.clone());
       await cache.delete(key);
-      if (!(await cache.match(href))) await cache.put(href, response.clone()).catch(() => cache.put(href, response));
-    } catch { /* this entry stays as it is */ }
+      await cache.put(href, response.clone());
+      await cache.delete(stageOf(href));
+    } catch { /* this entry stays as it is, or its second copy does */ }
   }
   return cache.keys();
 };
@@ -130,6 +149,8 @@ const reconcile = async (cache, keys) => {
   let changed = false;
   for (const key of keys) {
     const url = new URL(key.url);
+    // A page whose move was stopped is in the copy as its second copy: its entry, and so its files, stay.
+    if (stagedHref(key)) { present.add(stagedHref(key)); continue; }
     if (!looksLikePage(url)) continue;
     present.add(key.url);
     if (refs.docs[key.url] && !refs.pending[key.url]) continue;
@@ -259,7 +280,8 @@ const navigation = async (event, request) => {
   let response;
   try { response = await fetch(request); } catch {
     // Offline: the copy stored under this exact address first (a query variant has its own), then any copy of the path.
-    return (await cache.match(request)) || (await cache.match(request, { ignoreSearch: true })) || (await cache.match(OFFLINE_PAGE)) || Response.error();
+    // (A page whose move from an address with a fragment was stopped is under its second copy: see settled.)
+    return (await cache.match(request)) || (await cache.match(stageOf(hrefOf(request)))) || (await cache.match(request, { ignoreSearch: true })) || (await cache.match(OFFLINE_PAGE)) || Response.error();
   }
   if (!response.ok) return response;
   // A navigation to something other than a page (a PDF, a sound file) is kept as before: stored as it comes, nothing

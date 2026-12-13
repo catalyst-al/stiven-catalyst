@@ -255,6 +255,7 @@ test("#479: a tracker an earlier worker stored under an address with a token is 
   const copy = await cacheText(page);
   expect(copy).not.toContain(FIXED_TOKEN);
   expect(copy).toContain("/tools/action-tracker/");
+  expect(copy, "no second copy of the move is left behind").not.toContain("/__sw/moving");
   const whole = await page.evaluate(async (token) => {
     const cache = await caches.open("sc-offline-v1");
     const plain = new URL("/tools/action-tracker/", location.origin).href;
