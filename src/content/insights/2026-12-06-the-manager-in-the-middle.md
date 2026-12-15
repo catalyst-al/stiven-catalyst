@@ -64,7 +64,7 @@ For one phase of the work I have the initial targets documented, for all four in
 - **Incomplete orders:** from 1.18%, target 0.8%.
 - **Damage:** from 1.06%, target 0.8%.
 
-They belong to that phase and are not necessarily the targets for the whole year. For damage I also have 0.97% in a June 2025 report; we reached the target in some months, not in every month, as I wrote in [How we worked with damage](/insights/how-we-worked-with-damage/).
+They belong to that phase and are not necessarily the targets for the whole year. For damage I also have 0.97% in a June 2025 report, with no period stated. I have no evidence that the target was reached over full months; I only have individual results.
 
 None of these numbers, as they come from above, tells a shift leader what to do differently today. “Reduce damage” is not a task. A task is: which trolleys we check, at which point in the process, who does it and when we see the result.
 
