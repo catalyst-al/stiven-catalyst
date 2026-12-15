@@ -61,7 +61,7 @@ Für eine Phase der Arbeit habe ich die Ausgangsziele dokumentiert, für alle vi
 
 Sie gehören zu dieser Phase und sind nicht unbedingt die Ziele des ganzen Jahres. Für die Schäden habe ich außerdem 0,97 % in einem Bericht vom Juni 2025, ohne angegebenen Zeitraum. Dass das Ziel über ganze Monate erreicht wurde, kann ich nicht belegen; ich habe nur einzelne Ergebnisse.
 
-Keine dieser Zahlen, wie sie von oben kommt, sagt einem Schichtleiter nicht, was er heute anders machen soll. „Senken Sie die Schäden“ ist keine Aufgabe. Eine Aufgabe ist: welche Trolleys wir prüfen, an welcher Stelle des Prozesses, wer es tut und wann wir das Ergebnis sehen.
+Keine dieser Zahlen, wie sie von oben kommt, sagt einem Schichtleiter, was er heute anders machen soll. „Senken Sie die Schäden“ ist keine Aufgabe. Eine Aufgabe ist: welche Trolleys wir prüfen, an welcher Stelle des Prozesses, wer es tut und wann wir das Ergebnis sehen.
 
 Das ist die erste Übersetzung, die der Führungskraft in der Mitte gehört. Das Ziel muss so weit heruntergebrochen werden, bis es etwas ist, das ein Mensch innerhalb einer Schicht tun kann. Bleibt es bei der Zahl, reicht jede Ebene der nächsten dieselbe Zahl weiter, mit etwas mehr Druck, bis hinunter zum Fahrer, der sie allein auf keine Weise ändern kann.
 
