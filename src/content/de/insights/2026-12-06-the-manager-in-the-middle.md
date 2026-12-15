@@ -59,7 +59,7 @@ Für eine Phase der Arbeit habe ich die Ausgangsziele dokumentiert, für alle vi
 - **Unvollständige Aufträge:** von 1,18 %, Ziel 0,8 %.
 - **Schäden:** von 1,06 %, Ziel 0,8 %.
 
-Sie gehören zu dieser Phase und sind nicht unbedingt die Ziele des ganzen Jahres. Für die Schäden habe ich außerdem 0,97 % in einem Bericht vom Juni 2025; das Ziel haben wir in einigen Monaten erreicht, nicht in jedem, wie ich in [Wie wir mit Schäden gearbeitet haben](/de/insights/how-we-worked-with-damage/) geschrieben habe.
+Sie gehören zu dieser Phase und sind nicht unbedingt die Ziele des ganzen Jahres. Für die Schäden habe ich außerdem 0,97 % in einem Bericht vom Juni 2025, ohne angegebenen Zeitraum. Dass das Ziel über ganze Monate erreicht wurde, kann ich nicht belegen; ich habe nur einzelne Ergebnisse.
 
 Keine dieser Zahlen, wie sie von oben kommt, sagt einem Schichtleiter nicht, was er heute anders machen soll. „Senken Sie die Schäden“ ist keine Aufgabe. Eine Aufgabe ist: welche Trolleys wir prüfen, an welcher Stelle des Prozesses, wer es tut und wann wir das Ergebnis sehen.
 

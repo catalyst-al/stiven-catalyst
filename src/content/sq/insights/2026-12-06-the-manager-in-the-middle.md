@@ -58,7 +58,7 @@ Për një fazë të punës i kam të dokumentuara objektivat fillestare, për t�
 - **Porositë e paplota:** nga 1,18%, objektivi 0,8%.
 - **Dëmet:** nga 1,06%, objektivi 0,8%.
 
-Këto i përkasin asaj faze dhe nuk janë domosdoshmërisht objektivat e gjithë vitit. Për dëmet kam edhe 0,97% në një raport të qershorit 2025; objektivin e arritëm në disa muaj, jo në çdo muaj, siç e kam shkruar te [Si punonim me dëmet](/sq/insights/how-we-worked-with-damage/).
+Këto i përkasin asaj faze dhe nuk janë domosdoshmërisht objektivat e gjithë vitit. Për dëmet kam edhe 0,97% në një raport të qershorit 2025, pa periudhën e shënuar. Nuk kam prova që objektivi u arrit në muaj të plotë; kam vetëm rezultate të veçanta.
 
 Asnjë nga këta numra, ashtu siç vjen nga lart, nuk i tregon drejtuesit të turnit çfarë të bëjë ndryshe sot. “Uli dëmet” nuk është detyrë. Detyrë është: cilat karroca kontrollojmë, në cilën pikë të procesit, kush e bën dhe kur e shohim rezultatin.
 
