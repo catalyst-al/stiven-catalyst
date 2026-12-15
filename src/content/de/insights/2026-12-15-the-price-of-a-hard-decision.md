@@ -1,6 +1,6 @@
 ---
 title: Der Preis einer schweren Entscheidung
-date: 2026-12-13T11:00:00Z
+date: 2026-12-15T11:00:00Z
 category: Menschen
 series: anatomy-of-a-decision
 status: published
@@ -64,7 +64,7 @@ Im Januar 2025 habe ich als Team Leader angefangen. Rund fünf Monate später, i
 
 Das ist eine schwere Entscheidung, die nicht wie eine aussieht. Es gibt keine Besprechung, in der jemand etwas verliert. Aber jedes Problem, das man nicht selbst löst, muss jemand anderes tragen. Und wenn man innerhalb desselben Betriebs aufsteigt, kann dieser Jemand ein Mensch sein, der bis vor wenigen Monaten ein Kollege war.
 
-Wie diese Menschen reagiert haben, bleibt außerhalb dieser Seite, weil Vermutungen keinen Ersatz dafür bieten. Der Grundsatz, den ich einmal für eine Beförderung formuliert habe, ist einfach: kein anderer Mensch werden, sich aber auch nicht so verhalten, als hätte sich nichts geändert. Heute sehe ich seinen versteckten Preis. Bleibt man derselbe Mensch, entscheidet aber anders, spüren die ehemaligen Kollegen die Veränderung, bevor man sie erklärt. Und eine Erklärung, die nachträglich kommt, klingt wie eine Rechtfertigung.
+Ob es frühere Kollegen waren und wie sie reagiert haben, steht nicht auf dieser Seite. Der Grundsatz, den ich einmal für eine Beförderung formuliert habe, ist einfach: kein anderer Mensch werden, sich aber auch nicht so verhalten, als hätte sich nichts geändert. Heute sehe ich seinen versteckten Preis. Bleibt man derselbe Mensch, entscheidet aber anders, spüren die ehemaligen Kollegen die Veränderung, bevor man sie erklärt. Und eine Erklärung, die nachträglich kommt, klingt wie eine Rechtfertigung.
 
 ## Die Führungskraft
 
@@ -72,7 +72,7 @@ Sie zahlt zuletzt, und sieht es am wenigsten.
 
 Der Preis der Führungskraft ist nicht der, von dem man gewöhnlich erzählt, die schlaflosen Nächte oder die Einsamkeit der Entscheidung. Die gibt es, aber sie sind nicht der gefährlichste Teil. Der gefährlichste Teil ist, dass der Preis, der beim ersten Mal bezahlt wurde, die Entscheidung beim zweiten Mal schwerer macht. Eine Führungskraft, die das Gewicht einer Korrekturmaßnahme gespürt hat, hat einen starken und unsichtbaren Grund, die nächste aufzuschieben, sie abzumildern, aus dem, was der zweite Schritt des Katalogs hätte sein sollen, ein „Gespräch“ zu machen.
 
-Ich werde nicht behaupten, gegen diese Versuchung gefeit zu sein, und ich werde keinen Fall anführen, der es beweist, weder in die eine noch in die andere Richtung. Es genügt, dass ich sie kenne. Wenn die Führungskraft die Entscheidung aufschiebt, spart sie den Preis nicht. Sie gibt ihn weiter an das Team, das weiter neben einem Standard arbeitet, der ohne Folgen verletzt wird, und an den, der später korrigiert wird, wenn der Fehler größer geworden ist.
+Diese Versuchung braucht keinen Fall mit Namen, um erkannt zu werden. Wenn die Führungskraft die Entscheidung aufschiebt, spart sie den Preis nicht. Sie gibt ihn weiter an das Team, das weiter neben einem Standard arbeitet, der ohne Folgen verletzt wird, und an den, der später korrigiert wird, wenn der Fehler größer geworden ist.
 
 ## Die Entscheidung vor der Entscheidung
 

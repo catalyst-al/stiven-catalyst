@@ -1,6 +1,6 @@
 ---
 title: The price of a hard decision
-date: 2026-12-13T11:00:00Z
+date: 2026-12-15T11:00:00Z
 category: People
 series: anatomy-of-a-decision
 status: published
@@ -69,7 +69,7 @@ In January 2025 I started as Team Leader. About five months later, in June, I be
 
 This is a hard decision that does not look like one. There is no meeting where anyone loses anything. But every problem you do not solve yourself, someone else has to carry. And when you are promoted within the same operation, that someone may be a person who until a few months earlier was your colleague.
 
-How those people reacted stays off this page, because guesswork cannot take its place. The principle I once put into words for a promotion is simple: do not become a different person, but do not act as if nothing has changed either. Today I see its hidden price. If you stay the same person but decide differently, your former colleagues feel the change before you explain it. And an explanation that comes after the fact sounds like an excuse.
+Whether they were former colleagues, and how they reacted, this page does not say. The principle I once put into words for a promotion is simple: do not become a different person, but do not act as if nothing has changed either. Today I see its hidden price. If you stay the same person but decide differently, your former colleagues feel the change before you explain it. And an explanation that comes after the fact sounds like an excuse.
 
 ## The manager
 
@@ -77,7 +77,7 @@ They pay last, and see it least.
 
 The manager's price is not the one usually told, the sleepless nights or the loneliness of the decision. Those happen, but they are not the most dangerous part. The most dangerous part is that the price paid the first time makes the decision harder the second time. A manager who has felt the weight of a corrective measure has a strong and invisible reason to postpone the next one, to soften it, to turn into a "conversation" what should have been the second step of the catalogue.
 
-I will not claim to be immune to this temptation, and I will not bring a case to prove it, one way or the other. It is enough that I know it. When the manager postpones the decision, they do not save the price. They pass it on to the team, which keeps working next to a standard that is broken without consequence, and to the person who is corrected later, when the mistake has grown.
+This temptation does not need a named case to be recognised. When the manager postpones the decision, they do not save the price. They pass it on to the team, which keeps working next to a standard that is broken without consequence, and to the person who is corrected later, when the mistake has grown.
 
 ## The decision before the decision
 

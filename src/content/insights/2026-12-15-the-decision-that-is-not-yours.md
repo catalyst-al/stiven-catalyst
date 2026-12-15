@@ -1,6 +1,6 @@
 ---
 title: The decision that is not yours
-date: 2026-12-13T10:00:00Z
+date: 2026-12-15T10:00:00Z
 category: Leadership
 series: anatomy-of-a-decision
 status: published

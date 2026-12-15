@@ -1,6 +1,6 @@
 ---
 title: The anatomy of a decision
-date: 2026-12-13T06:00:00Z
+date: 2026-12-15T06:00:00Z
 category: Leadership
 series: anatomy-of-a-decision
 status: published
@@ -8,7 +8,7 @@ featured: true
 summary: "The most useful rule I applied in the last mile was a decision someone else had made before me, so that I would not have to make it under pressure."
 teaser: When a bag was missing, the process stopped. Nobody called it a decision. It was the clearest decision of the day.
 description: "The parts of an operational decision: what you know, how much time you have, who has the authority, who pays and what stays on record. The first essay."
-deck: "The first essay in the series “The anatomy of a decision”: a simple ramp rule as a decision made earlier, the parts that make up every decision, and why what I called decisions were often recommendations."
+deck: "The first essay in the series “The anatomy of a decision”: a simple ramp rule as a decision made earlier, the parts that make up every decision, and why what looked like a decision was often a recommendation."
 # The tools this essay is about (English addresses; the German and Albanian pages follow this list).
 relatedTools:
   - /tools/a3-report/
@@ -73,7 +73,7 @@ That does not look like chance to me. Decisions that work leave the smallest tra
 
 In June 2025 I became an Area Manager, with four Shift Leaders, eight dispatchers and around 250 drivers. The trolley rule stayed the same. What changed was the kind of decision that reached me.
 
-As a Team Leader I decided the next step after the rule. As an Area Manager, the question was whether the rules were enough. And here a word that is used far too loosely needs some precision. Many of the things I called decisions were really recommendations. I recommended pre-scanning, scanners next to the ramp and a final check before departure, with the aim of reducing loading time, incomplete orders and unnecessary walking by the drivers. What happened to them afterwards is not on paper: no approval, no implementation, no rejection.
+As a Team Leader I decided the next step after the rule. As an Area Manager, the question was whether the rules were enough. And here a word that is used far too loosely needs some precision. Much of what could look like decisions in that role was, on paper, recommendations. I recommended pre-scanning, scanners next to the ramp and a final check before departure, with the aim of reducing loading time, incomplete orders and unnecessary walking by the drivers. What happened to them afterwards is not on paper: no approval, no implementation, no rejection.
 
 A recommendation has many of the parts of a decision: the information, the analysis, the proposal. It lacks the part that makes it a decision: the authority to carry it out. When the two are confused, two opposite mistakes follow: you take credit for a change someone else decided, or you blame someone else for a decision that was never made.
 

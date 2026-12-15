@@ -1,6 +1,6 @@
 ---
 title: Schlechte Entscheidung oder schlechtes Ergebnis?
-date: 2026-12-13T14:00:00Z
+date: 2026-12-15T14:00:00Z
 category: Führung
 series: anatomy-of-a-decision
 status: published

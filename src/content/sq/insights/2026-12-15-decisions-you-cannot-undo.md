@@ -1,6 +1,6 @@
 ---
 title: Vendimi që kthehet dhe ai që nuk kthehet
-date: 2026-12-13T12:00:00Z
+date: 2026-12-15T12:00:00Z
 category: Operacione
 series: anatomy-of-a-decision
 status: published
@@ -50,8 +50,7 @@ zgjidhte veprimin që mund të zhbëhej.
 ## Dy lloje dyersh
 
 Figura është e vjetër në librat e menaxhimit dhe nuk është e imja: disa vendime janë si një derë që mund ta kalosh dhe
-të kthehesh, disa si një derë që mbyllet pas teje. E përdor sepse nxjerr në dritë një gabim të zakonshëm, nga i cili nuk
-e përjashtoj veten: të dy llojeve u japim të njëjtën kohë dhe të njëjtën frikë.
+të kthehesh, disa si një derë që mbyllet pas teje. E përdor sepse nxjerr në dritë një gabim të zakonshëm: të dy llojeve u japim të njëjtën kohë dhe të njëjtën frikë.
 
 Derën që kthehet e trajtojmë si të mbyllur: presim, mbledhim mendime, shtyjmë. Asgjë e keqe nuk ndodh, përveç që ditët
 kalojnë dhe problemi mbetet. Derën që mbyllet e trajtojmë si të hapur: vendosim shpejt sepse duket e thjeshtë, dhe vetëm

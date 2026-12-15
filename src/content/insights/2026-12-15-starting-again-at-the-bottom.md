@@ -1,6 +1,6 @@
 ---
 title: The decision to start again at the bottom
-date: 2026-12-13T13:00:00Z
+date: 2026-12-15T13:00:00Z
 category: People
 series: anatomy-of-a-decision
 status: published

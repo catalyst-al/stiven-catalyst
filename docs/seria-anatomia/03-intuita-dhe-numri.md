@@ -1,6 +1,6 @@
 ---
 title: Intuita dhe numri
-date: 2026-12-13T08:00:00Z
+date: 2026-12-15T08:00:00Z
 category: Operacione
 series: anatomy-of-a-decision
 status: published
@@ -63,10 +63,9 @@ Vëre çfarë bën ajo fjali. I jep të drejtë intuitës kundër numrit. Dhe pi
 
 ## Ana e dëshmitarit
 
-Dyshoj se intuita ime ka një anë, dhe se e di cila është. Kam qenë shofer. Kur vonesa del në emrin e një shoferi, më
-vjen lehtë ta kërkoj shkakun diku tjetër: në magazinë, në karrocë, në plan.
+Edhe intuita ka një anë, dhe ajo varet nga vendi ku është formuar. Kush e ka nisur punën duke shpërndarë pako, kur vonesa del në emrin e një shoferi, e ka më të lehtë ta kërkojë shkakun diku tjetër: në magazinë, në karrocë, në plan.
 
-Shpesh shkaku ishte vërtet atje. Esetë për rampën, si [Ku humbet një pjesë e
+Shpesh shkaku është vërtet atje. Esetë për rampën, si [Ku humbet një pjesë e
 porosisë](/sq/insights/where-part-of-the-order-goes-missing/), flasin për çanta që mungonin dhe karroca të përziera,
 probleme që lindnin para se shoferi të dilte. Por "shpesh" nuk do të thotë "gjithmonë", dhe një dëshmitar që e di
 paraprakisht kush është fajtori nuk është dëshmitar i mirë, edhe kur ka të drejtë.
@@ -83,8 +82,7 @@ shpeshta ishin përballë rasteve të zakonshme, atyre pa histori që nuk i mban
 Numri duket i paanshëm, sepse nuk ka biografi. Por ka diçka tjetër: kategori.
 
 Në materialin e takimit operativ të 12 qershorit 2025, vonesat ishin 2,8%, me 58 raste, dhe shkaqet ishin të ndara:
-trafiku 17, performanca e shoferëve 16, ngarkimi 4. Po ta lexoja atë material vetëm me intuitën, do të prisja që
-ngarkimi të ishte më lart. Nuk ishte.
+trafiku 17, performanca e shoferëve 16, ngarkimi 4. Kush e lexon atë material vetëm me intuitën e rampës, mund të presë që ngarkimi të jetë më lart. Nuk është.
 
 Kjo as e rrëzon intuitën, as e konfirmon numrin. Një vonesë hyn te "performanca e shoferit" sepse dikush, me
 informacionin që kishte në atë moment, e futi aty. Një Pareto mbi kategori të gabuara jep një grafik të saktë dhe një

@@ -1,6 +1,6 @@
 ---
 title: Umkehrbar oder endgültig
-date: 2026-12-13T12:00:00Z
+date: 2026-12-15T12:00:00Z
 category: Betrieb
 series: anatomy-of-a-decision
 status: published
@@ -44,7 +44,7 @@ Die Regel war nicht klug, weil sie Verspätung vermied. Manchmal verursachte sie
 
 ## Zwei Arten von Türen
 
-Das Bild ist alt in den Managementbüchern und stammt nicht von mir: Manche Entscheidungen sind wie eine Tür, durch die man gehen und zurückkommen kann, manche wie eine Tür, die hinter einem zufällt. Ich verwende es, weil es einen verbreiteten Fehler sichtbar macht, von dem ich mich nicht ausnehme: Wir geben beiden Arten dieselbe Zeit und dieselbe Angst.
+Das Bild ist alt in den Managementbüchern und stammt nicht von mir: Manche Entscheidungen sind wie eine Tür, durch die man gehen und zurückkommen kann, manche wie eine Tür, die hinter einem zufällt. Ich verwende es, weil es einen verbreiteten Fehler sichtbar macht: Wir geben beiden Arten dieselbe Zeit und dieselbe Angst.
 
 Die Tür, die in beide Richtungen aufgeht, behandeln wir wie eine verschlossene: Wir warten, sammeln Meinungen, schieben auf. Nichts Schlimmes passiert, außer dass die Tage vergehen und das Problem bleibt. Die Tür, die zufällt, behandeln wir wie eine offene: Wir entscheiden schnell, weil es einfach aussieht, und merken erst später, dass der Weg zurück viel mehr kostet als der Weg nach vorn.
 

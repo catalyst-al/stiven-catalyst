@@ -1,6 +1,6 @@
 ---
 title: Die Entscheidung, unten neu anzufangen
-date: 2026-12-13T13:00:00Z
+date: 2026-12-15T13:00:00Z
 category: Menschen
 series: anatomy-of-a-decision
 status: published

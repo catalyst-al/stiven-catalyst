@@ -1,6 +1,6 @@
 ---
 title: Die Entscheidung, die nicht Ihre ist
-date: 2026-12-13T10:00:00Z
+date: 2026-12-15T10:00:00Z
 category: Führung
 series: anatomy-of-a-decision
 status: published

@@ -1,6 +1,6 @@
 ---
 title: Decisions you can undo, and those you cannot
-date: 2026-12-13T12:00:00Z
+date: 2026-12-15T12:00:00Z
 category: Operations
 series: anatomy-of-a-decision
 status: published
@@ -49,7 +49,7 @@ The rule was not wise because it avoided delay. Sometimes it caused it. It was w
 
 ## Two kinds of doors
 
-The image is an old one in management books and it is not mine: some decisions are like a door you can walk through and come back, some like a door that closes behind you. I use it because it brings a common mistake into the light, one I do not exempt myself from: we give both kinds the same time and the same fear.
+The image is an old one in management books and it is not mine: some decisions are like a door you can walk through and come back, some like a door that closes behind you. I use it because it brings a common mistake into the light: we give both kinds the same time and the same fear.
 
 The door that opens both ways we treat as closed: we wait, collect opinions, postpone. Nothing bad happens, except that the days go by and the problem stays. The door that closes we treat as open: we decide quickly because it looks simple, and only later do we realise that the way back costs far more than the way forward.
 

@@ -1,6 +1,6 @@
 ---
 title: Vendim i keq apo rezultat i keq?
-date: 2026-12-13T14:00:00Z
+date: 2026-12-15T14:00:00Z
 category: Udhëheqje
 series: anatomy-of-a-decision
 status: published

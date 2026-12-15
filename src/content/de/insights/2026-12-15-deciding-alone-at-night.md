@@ -1,6 +1,6 @@
 ---
 title: Allein entscheiden, nachts
-date: 2026-12-13T09:00:00Z
+date: 2026-12-15T09:00:00Z
 category: Führung
 series: anatomy-of-a-decision
 status: published
@@ -44,7 +44,7 @@ Die Nacht habe ich von zwei Orten aus gesehen, und ich möchte sie getrennt halt
 
 Ab Mai 2023 habe ich nach drei Nächten Einarbeitung als Night Auditor in einem Hotel in Frankfurt gearbeitet. 2023 und 2024 war das meine Arbeit in der Nacht, eine Zeit lang neben der Paketzustellung. Seit November 2025 bin ich Night Manager in einem Hotel in Frankfurt, verantwortlich für den Nachtbetrieb mit einem Team von zwei Personen.
 
-Der Unterschied ist nicht nur der Titel. So wie ich es heute sehe, lag die Grenze meiner Befugnis als Night Auditor näher. Als Night Manager liegt sie weiter draußen, und innerhalb dieser Grenze liegt auch das, was ich dem Kollegen anvertraue, der mit mir arbeitet. Aber die Grenze gibt es in beiden Rollen, und nachts, wenn niemand mit einem höheren Titel im Gebäude ist, vergisst man sie leichter.
+Der Unterschied ist nicht nur der Titel. Die beiden Rollen haben nicht unbedingt dieselbe Grenze der Befugnis. Aber die Grenze gibt es in beiden, und nachts, wenn niemand mit einem höheren Titel im Gebäude ist, vergisst man sie leichter.
 
 ## Die Beschwerden, die sich nachts nicht beheben lassen
 

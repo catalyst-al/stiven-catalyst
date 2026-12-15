@@ -1,6 +1,6 @@
 ---
 title: Çmimi i vendimit të vështirë
-date: 2026-12-13T11:00:00Z
+date: 2026-12-15T11:00:00Z
 category: Njerëz
 series: anatomy-of-a-decision
 status: published
@@ -86,7 +86,7 @@ Ky është një vendim i vështirë që nuk duket si i tillë. Nuk ka asnjë tak
 nuk e zgjidh vetë, dikush tjetër duhet ta mbajë. Dhe kur ngrihesh brenda të njëjtit operacion, ai dikush mund të jetë
 dikush që deri pak muaj më parë ishte kolegu yt.
 
-Si reaguan ata njerëz mbetet jashtë kësaj faqeje, sepse hamendja nuk e zë vendin e saj. Parimi që kam formuluar dikur
+Nëse ishin ish-kolegë, dhe si reaguan, kjo faqe nuk e thotë. Parimi që kam formuluar dikur
 për ngritjen është i thjeshtë: mos u bëj person tjetër, por mos u sill as sikur asgjë s'ka ndryshuar. Sot i shoh çmimin
 e fshehur. Nëse mbetesh i njëjti njeri por vendos ndryshe, ish-kolegët e ndiejnë ndryshimin para se ta shpjegosh. Dhe
 shpjegimi që vjen pas faktit tingëllon si justifikim.
@@ -100,8 +100,7 @@ pjesa më e rrezikshme. Pjesa më e rrezikshme është që çmimi i paguar herë
 dytë. Menaxheri që ka ndier peshën e një mase korrigjuese ka një arsye të fortë dhe të padukshme për ta shtyrë të
 radhën, për ta zbutur, për ta kthyer në "bisedë" atë që duhej të ishte hapi i dytë i katalogut.
 
-Nuk do të pretendoj se jam i paprekur nga ky tundim, dhe nuk do të sjell një rast për ta provuar, as në njërin drejtim,
-as në tjetrin. Mjafton që e njoh. Kur menaxheri e shtyn vendimin, çmimin nuk e kursen. Ia kalon ekipit, që vazhdon të
+Ky tundim nuk ka nevojë për një rast me emër për t'u njohur. Kur menaxheri e shtyn vendimin, çmimin nuk e kursen. Ia kalon ekipit, që vazhdon të
 punojë pranë një standardi që shkelet pa pasojë, dhe atij që korrigjohet më vonë, kur gabimi është rritur.
 
 ## Vendimi para vendimit

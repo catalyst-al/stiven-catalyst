@@ -1,6 +1,6 @@
 ---
 title: Instinct and the number
-date: 2026-12-13T08:00:00Z
+date: 2026-12-15T08:00:00Z
 category: Operations
 series: anatomy-of-a-decision
 status: published
@@ -57,9 +57,9 @@ Notice what that sentence does. It sides with instinct against the number. And t
 
 ## The witness's side
 
-I suspect my instinct has a side, and that I know which one it is. I have been a driver. When a delay comes up under a driver's name, it comes easily to me to look for the cause somewhere else: in the warehouse, in the trolley, in the plan.
+Instinct has a side too, and it depends on where it was formed. Someone who started out delivering parcels, when a delay comes up under a driver's name, finds it easier to look for the cause somewhere else: in the warehouse, in the trolley, in the plan.
 
-Often the cause really was there. The essays about the ramp, such as [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/), talk about missing bags and mixed-up trolleys, problems that arose before the driver set off. But "often" does not mean "always", and a witness who knows in advance who is to blame is not a good witness, even when they are right.
+Often the cause really is there. The essays about the ramp, such as [Where part of the order goes missing](/insights/where-part-of-the-order-goes-missing/), talk about missing bags and mixed-up trolleys, problems that arose before the driver set off. But "often" does not mean "always", and a witness who knows in advance who is to blame is not a good witness, even when they are right.
 
 The first thought of someone who sees only the report goes to the driver. The first thought of someone shaped on the road risks going away from him. Both are first thoughts. Neither is evidence.
 
@@ -69,7 +69,7 @@ There is a quieter weakness too. Instinct does not remember the average. It reme
 
 The number looks impartial because it has no biography. But it has something else: categories.
 
-In the material for the operations meeting of 12 June 2025, delays stood at 2.8%, with 58 cases, and the causes were broken down: traffic 17, driver performance 16, loading 4. Reading that material with instinct alone, I would have expected loading to be higher. It was not.
+In the material for the operations meeting of 12 June 2025, delays stood at 2.8%, with 58 cases, and the causes were broken down: traffic 17, driver performance 16, loading 4. Someone reading that material with the ramp's instinct alone might expect loading to be higher. It is not.
 
 This neither overturns the instinct nor confirms the number. A delay goes into "driver performance" because someone, with the information they had at that moment, put it there. A Pareto built on the wrong categories gives an accurate chart and a wrong conclusion, and a "driver delay" can begin before the ramp; that is what [Pareto and 5 Why in practice, not in PowerPoint](/insights/pareto-and-5-why-in-practice/) is about. The number has a witness inside it too: the person who did the classifying.
 

@@ -149,8 +149,8 @@ Udhëzimet e Stivenit për raundin përfundimtar, të zbatuara në të dhjetë e
 
 ## Esetë
 
-Data teknike në skedarë: `2026-12-13`, me orën 06:00 për esenë 1 deri në 15:00 për esenë 10 (rendi del nga data). Data
-e publikimit mund të ndryshojë pas miratimit.
+Data e publikimit: `2026-12-15`, me orën 06:00 për esenë 1 deri në 15:00 për esenë 10 (rendi del nga data). Nëse publikimi
+nuk ndodh më 15 dhjetor 2026, data zëvendësohet me datën reale para merge-it.
 
 | Nr. | Slug | SQ | EN | DE | Forma | Mjetet | Sfidat |
 |---|---|---|---|---|---|---|---|
@@ -172,3 +172,26 @@ Draftet në shqip, me tabelën e kontrollit të fakteve për çdo ese, janë te 
 Pyetjet e planit (13 dhjetor 2026) nuk kanë marrë përgjigje. Esetë nuk i shpikin; ku mungon një fakt, eseja e thotë ose
 mbetet në nivel reflektimi. Lista përfundimtare e pyetjeve biografike që mbeten është në fund të draftit të çdo eseje dhe
 e përmbledhur në përshkrimin e PR-së.
+
+## Zgjidhja e pyetjeve të hapura (15 dhjetor 2026, para publikimit)
+
+Asnjë nga pyetjet nuk mori përgjigje faktike. Sipas udhëzimit të Stivenit, ku një fakt nuk konfirmohet, esetë përdorin
+formulim neutral ose e heqin pretendimin.
+
+| Nr. | Pyetja | Si trajtohet në ese |
+|---|---|---|
+| 1 | "Courier Service Coordinator" si titull | Vetëpërshkrim i 7 prillit 2025, jo titull kontraktual. Nuk përdoret në ese |
+| 2 | Muaji i largimit nga Shqipëria dhe i mbërritjes | Vetëm viti 2021; eseja 8 i lë datat bosh |
+| 3 | Kalimi nga shpërndarja në dispeçim | "Më vonë, në të njëjtën kompani", pa datë |
+| 4 | Fundi i punës si Night Auditor | Titulli përdoret vetëm për 2023–2024, pa datë mbarimi |
+| 5 | Hotelet e 2023–2024, 11.2025 dhe 09.2026 | "Një hotel në Frankfurt"; nata e trajnimit e shtatorit 2026 nuk përdoret në këtë seri |
+| 6 | Kush e përgatiti materialin e 12 qershorit; periudha e raporteve të qershorit | "Materiali i takimit operativ", pa autor; periudha "e pashënuar" |
+| 7 | Kategoritë e 21 vonesave | "Pa shkak të shënuar në material" |
+| 8 | Autori i analizës së zonës së ftohtë; kush e atribuoi ngarkimin e 21 gushtit | Formë pasive dhe "dikush"; pa autor |
+| 9 | Eseja 3: "dyshoj se intuita ime ka një anë... kam qenë shofer" | **Hequr.** Zëvendësuar me vëzhgim të përgjithshëm për intuitën e formuar në rrugë |
+| 10 | Shefat e turnit si ish-kolegë; komunikimi i katalogut korrigjues | Eseja 6: "nëse ishin ish-kolegë, kjo faqe nuk e thotë"; komunikimi i katalogut nuk pohohet |
+| 11 | Pyetjet 1–10 të planit (rast tipik, intuita kundër numrit, nata vetëm, ndjekja e rekomandimit, largimi sipas kornizës, vendimi i pakthyeshëm, arsyet e largimit, ditari) | Asnjë rast nuk shpiket; esetë qëndrojnë në nivel reflektimi dhe e thonë një herë, natyrshëm, kur rasti mungon |
+
+Gjithashtu u hoqën ose u neutralizuan gjykime personale të pakonfirmuara: kufiri i autoritetit si Night Auditor dhe si
+Night Manager (eseja 4), "ato që i quaja vendime" (eseja 1), "nuk jam i paprekur nga ky tundim" (eseja 6), "nuk e
+përjashtoj veten" (eseja 7), "po ta lexoja vetëm me intuitën, do të prisja" (eseja 3).

@@ -1,6 +1,6 @@
 ---
 title: Bauchgefühl und Zahl
-date: 2026-12-13T08:00:00Z
+date: 2026-12-15T08:00:00Z
 category: Betrieb
 series: anatomy-of-a-decision
 status: published
@@ -52,9 +52,9 @@ Achten Sie darauf, was dieser Satz tut. Er gibt dem Bauchgefühl recht, gegen di
 
 ## Die Seite des Zeugen
 
-Ich vermute, dass mein Bauchgefühl auf einer Seite steht, und dass ich weiß, auf welcher. Ich war Fahrer. Wenn eine Verspätung unter dem Namen eines Fahrers erscheint, fällt es mir leicht, die Ursache woanders zu suchen: im Lager, im Trolley, im Plan.
+Auch das Bauchgefühl steht auf einer Seite, und welche das ist, hängt davon ab, wo es entstanden ist. Wer selbst mit dem Zustellen von Paketen angefangen hat, sucht die Ursache leichter woanders, wenn eine Verspätung unter dem Namen eines Fahrers erscheint: im Lager, im Trolley, im Plan.
 
-Oft lag die Ursache tatsächlich dort. Die Essays über die Rampe, etwa [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/), handeln von fehlenden Taschen und vermischten Trolleys, von Problemen, die entstanden, bevor der Fahrer losfuhr. Aber „oft“ heißt nicht „immer“, und ein Zeuge, der im Voraus weiß, wer schuld ist, ist kein guter Zeuge, auch wenn er recht hat.
+Oft liegt die Ursache tatsächlich dort. Die Essays über die Rampe, etwa [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/), handeln von fehlenden Taschen und vermischten Trolleys, von Problemen, die entstanden, bevor der Fahrer losfuhr. Aber „oft“ heißt nicht „immer“, und ein Zeuge, der im Voraus weiß, wer schuld ist, ist kein guter Zeuge, auch wenn er recht hat.
 
 Der erste Gedanke von jemandem, der nur den Bericht sieht, geht zum Fahrer. Der erste Gedanke von jemandem, den die Straße geprägt hat, läuft Gefahr, sich von ihm wegzubewegen. Beides sind erste Gedanken. Keiner von beiden ist ein Beleg.
 
@@ -64,7 +64,7 @@ Es gibt noch eine leisere Schwäche. Das Bauchgefühl erinnert sich nicht an den
 
 Die Zahl wirkt unparteiisch, weil sie keine Biografie hat. Aber sie hat etwas anderes: Kategorien.
 
-In den Unterlagen der Betriebsbesprechung vom 12. Juni 2025 lagen die Verspätungen bei 2,8 %, mit 58 Fällen, und die Ursachen waren aufgeschlüsselt: Verkehr 17, Fahrerleistung 16, Verladung 4. Hätte ich diese Unterlagen nur mit dem Bauchgefühl gelesen, hätte ich erwartet, dass die Verladung höher liegt. Das tat sie nicht.
+In den Unterlagen der Betriebsbesprechung vom 12. Juni 2025 lagen die Verspätungen bei 2,8 %, mit 58 Fällen, und die Ursachen waren aufgeschlüsselt: Verkehr 17, Fahrerleistung 16, Verladung 4. Wer diese Unterlagen nur mit dem Bauchgefühl der Rampe liest, erwartet vielleicht, dass die Verladung höher liegt. Das tut sie nicht.
 
 Das widerlegt weder das Bauchgefühl, noch bestätigt es die Zahl. Eine Verspätung landet bei „Fahrerleistung“, weil jemand sie mit den Informationen, die er in diesem Moment hatte, dort eingeordnet hat. Ein Pareto über falschen Kategorien liefert ein genaues Diagramm und eine falsche Schlussfolgerung, und eine „Verspätung des Fahrers“ kann vor der Rampe beginnen; davon handelt [Pareto und 5 Why in der Praxis, nicht in PowerPoint](/de/insights/pareto-and-5-why-in-practice/). Auch die Zahl hat einen Zeugen in sich: den, der eingeordnet hat.
 

@@ -1,6 +1,6 @@
 ---
 title: Vendimi që nuk e merr ti
-date: 2026-12-13T10:00:00Z
+date: 2026-12-15T10:00:00Z
 category: Udhëheqje
 series: anatomy-of-a-decision
 status: published

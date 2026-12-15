@@ -1,6 +1,6 @@
 ---
 title: The decision you make alone at night
-date: 2026-12-13T09:00:00Z
+date: 2026-12-15T09:00:00Z
 category: Leadership
 series: anatomy-of-a-decision
 status: published
@@ -49,7 +49,7 @@ I have seen the night from two places, and I want to keep them apart.
 
 From May 2023, after three nights of training, I worked as a Night Auditor in a hotel in Frankfurt. In 2023 and 2024 that was my night job, for a time alongside parcel delivery. Since November 2025 I have been Night Manager in a hotel in Frankfurt, responsible for the night operation with a team of two.
 
-The difference is not only the title. As I see it today, as a Night Auditor the limit of my authority was closer in. As Night Manager it lies further out, and inside it is also what I entrust to the colleague working with me. But the limit exists in both roles, and at night, when there is nobody in the building with a higher title, it is easier to forget.
+The difference is not only the title. The two roles do not necessarily have the same limit of authority. But the limit exists in both, and at night, when there is nobody in the building with a higher title, it is easier to forget.
 
 ## The complaints that cannot be fixed at night
 

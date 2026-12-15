@@ -1,6 +1,6 @@
 ---
 title: Anatomia e vendimit
-date: 2026-12-13T06:00:00Z
+date: 2026-12-15T06:00:00Z
 category: Udhëheqje
 series: anatomy-of-a-decision
 status: published
@@ -8,7 +8,7 @@ featured: true
 summary: "Rregulli më i dobishëm që kam zbatuar në miljen e fundit ishte një vendim i marrë nga dikush tjetër, para meje, që të mos më duhej ta merrja nën presion."
 teaser: Kur mungonte një çantë, procesi ndalej. Askush nuk e quante vendim. Ishte vendimi më i qartë i ditës.
 description: "Pjesët e një vendimi operativ: çfarë di, sa kohë ke, kush ka autoritetin, kush paguan dhe çfarë mbetet e shkruar. Eseja e parë e serisë."
-deck: "Eseja e parë e serisë “Anatomia e vendimit”: një rregull i thjeshtë rampe si vendim i marrë më herët, pjesët që përbëjnë çdo vendim, dhe pse ato që quaja vendime ishin shpesh rekomandime."
+deck: "Eseja e parë e serisë “Anatomia e vendimit”: një rregull i thjeshtë rampe si vendim i marrë më herët, pjesët që përbëjnë çdo vendim, dhe pse ajo që dukej si vendim ishte shpesh rekomandim."
 relatedTools:
   - /tools/a3-report/
   - /tools/risk-assessment/
@@ -91,7 +91,7 @@ Në qershor 2025 u bëra Area Manager, me katër shefa turni, tetë dispeçerë 
 mbeti i njëjti. Ndryshoi lloji i vendimeve që më vinin.
 
 Si Team Leader vendosja hapin e radhës pas rregullit. Si Area Manager, pyetja ishte nëse rregullat mjaftonin. Dhe këtu
-duhet saktësi me një fjalë që përdoret shumë lirshëm. Shumë nga ato që i quaja vendime ishin në të vërtetë rekomandime.
+duhet saktësi me një fjalë që përdoret shumë lirshëm. Shumë nga ato që në atë rol mund të dukeshin si vendime ishin, në letër, rekomandime.
 Rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final para nisjes, me qëllim që të ulej koha e
 ngarkimit, porositë e paplota dhe lëvizjet e panevojshme të shoferëve. Çfarë u bë me to pas kësaj nuk ka mbetur në
 letër: as miratim, as zbatim, as refuzim.

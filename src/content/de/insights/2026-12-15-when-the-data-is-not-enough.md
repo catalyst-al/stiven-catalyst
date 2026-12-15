@@ -1,6 +1,6 @@
 ---
 title: Wenn die Daten nicht reichen
-date: 2026-12-13T07:00:00Z
+date: 2026-12-15T07:00:00Z
 category: Betrieb
 series: anatomy-of-a-decision
 status: published

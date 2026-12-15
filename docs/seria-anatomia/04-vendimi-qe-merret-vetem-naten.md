@@ -1,6 +1,6 @@
 ---
 title: Vendimi që merret vetëm, natën
-date: 2026-12-13T09:00:00Z
+date: 2026-12-15T09:00:00Z
 category: Udhëheqje
 series: anatomy-of-a-decision
 status: published
@@ -47,9 +47,7 @@ Nga maji 2023, pas tri netësh trajnimi, kam punuar si Night Auditor në një ho
 ishte puna ime e natës, për një kohë krahas shpërndarjes së pakove. Nga nëntori 2025 jam Night Manager në një hotel në
 Frankfurt, përgjegjës për operacionin e natës me një ekip prej dy vetash.
 
-Dallimi nuk është vetëm titulli. Siç e shoh sot, si Night Auditor kufiri i autoritetit tim ishte më afër. Si Night
-Manager është më larg, dhe brenda tij hyn edhe ajo që i besoj kolegut që punon me mua. Por kufiri ekziston në të dy
-rolet, dhe natën, kur në ndërtesë nuk ka askënd me një titull më të lartë, harrohet më lehtë.
+Dallimi nuk është vetëm titulli. Dy rolet nuk kanë domosdoshmërisht të njëjtin kufi autoriteti. Por kufiri ekziston në të dy, dhe natën, kur në ndërtesë nuk ka askënd me një titull më të lartë, harrohet më lehtë.
 
 ## Ankesat që nuk riparohen natën
 

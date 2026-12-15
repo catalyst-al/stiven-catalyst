@@ -1,6 +1,6 @@
 ---
 title: Die Anatomie einer Entscheidung
-date: 2026-12-13T06:00:00Z
+date: 2026-12-15T06:00:00Z
 category: Führung
 series: anatomy-of-a-decision
 status: published
@@ -8,7 +8,7 @@ featured: true
 summary: "Die nützlichste Regel, die ich auf der Last Mile angewandt habe, war eine Entscheidung, die jemand anderes vor mir getroffen hatte, damit ich sie nicht unter Druck treffen musste."
 teaser: Wenn eine Tasche fehlte, wurde der Prozess angehalten. Niemand nannte das eine Entscheidung. Es war die klarste Entscheidung des Tages.
 description: "Die Teile einer betrieblichen Entscheidung: was man weiß, wie viel Zeit man hat, wer die Befugnis hat, wer zahlt und was schriftlich bleibt. Der erste Essay."
-deck: "Der erste Essay der Reihe „Die Anatomie einer Entscheidung“: eine einfache Rampenregel als früher getroffene Entscheidung, die Teile, aus denen jede Entscheidung besteht, und warum das, was ich Entscheidungen nannte, oft Empfehlungen waren."
+deck: "Der erste Essay der Reihe „Die Anatomie einer Entscheidung“: eine einfache Rampenregel als früher getroffene Entscheidung, die Teile, aus denen jede Entscheidung besteht, und warum das, was wie eine Entscheidung aussah, oft eine Empfehlung war."
 relatedTools:
   - /tools/a3-report/
   - /tools/risk-assessment/
@@ -68,7 +68,7 @@ Zufall scheint mir das nicht. Entscheidungen, die funktionieren, hinterlassen di
 
 Im Juni 2025 wurde ich Area Manager, mit vier Schichtleitern, acht Disponenten und rund 250 Fahrern. Die Trolley-Regel blieb dieselbe. Es änderte sich die Art der Entscheidungen, die bei mir ankamen.
 
-Als Team Leader entschied ich den nächsten Schritt nach der Regel. Als Area Manager lautete die Frage, ob die Regeln ausreichten. Und hier braucht ein Wort, das viel zu locker verwendet wird, etwas Genauigkeit. Vieles von dem, was ich Entscheidungen nannte, waren in Wirklichkeit Empfehlungen. Ich empfahl das Vorscannen, Scanner nahe der Rampe und eine letzte Kontrolle vor der Abfahrt, mit dem Ziel, die Ladezeit, die unvollständigen Bestellungen und die unnötigen Wege der Fahrer zu verringern. Was danach mit ihnen geschah, steht nicht auf dem Papier: keine Genehmigung, keine Umsetzung, keine Ablehnung.
+Als Team Leader entschied ich den nächsten Schritt nach der Regel. Als Area Manager lautete die Frage, ob die Regeln ausreichten. Und hier braucht ein Wort, das viel zu locker verwendet wird, etwas Genauigkeit. Vieles, was in dieser Rolle wie eine Entscheidung aussehen konnte, war auf dem Papier eine Empfehlung. Ich empfahl das Vorscannen, Scanner nahe der Rampe und eine letzte Kontrolle vor der Abfahrt, mit dem Ziel, die Ladezeit, die unvollständigen Bestellungen und die unnötigen Wege der Fahrer zu verringern. Was danach mit ihnen geschah, steht nicht auf dem Papier: keine Genehmigung, keine Umsetzung, keine Ablehnung.
 
 Eine Empfehlung hat viele Teile einer Entscheidung: die Informationen, die Analyse, den Vorschlag. Ihr fehlt der Teil, der sie zur Entscheidung macht: die Befugnis, sie umzusetzen. Wenn man beides verwechselt, folgen zwei entgegengesetzte Fehler: Man rechnet sich eine Änderung als Verdienst an, die jemand anderes entschieden hat, oder man gibt jemand anderem die Schuld für eine Entscheidung, die nie getroffen wurde.
 

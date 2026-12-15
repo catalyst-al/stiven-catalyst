@@ -1,6 +1,6 @@
 ---
 title: The decision you write down
-date: 2026-12-13T15:00:00Z
+date: 2026-12-15T15:00:00Z
 category: Leadership
 series: anatomy-of-a-decision
 status: published
