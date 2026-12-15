@@ -52,14 +52,13 @@ Më 7 prill 2025, dëmet u komunikuan në 1,06%, kundrejt objektivit 0,8%. Në n
 njëri pas tjetrit, të dy numrat të ftojnë të shkruash një fjali: isha në operacion, dëmet ranë. Në një CV, kjo fjali
 shkruhet vetë.
 
-Fjalia nuk qëndron, për dy arsye. E para: asnjë nga të dy numrat nuk e shënon periudhën që mat. Ai i prillit nuk mund të
-jetë i gjithë muajit, sepse muaji sapo kishte nisur; ai i qershorit mund të jetë i një dite ose i një muaji. Siç e
+Fjalia nuk qëndron, për dy arsye. E para: asnjë nga të dy numrat nuk e shënon periudhën që mat. I pari nuk mund të mbulojë gjithë prillin, sepse prilli sapo kishte nisur; ai i qershorit mund të jetë i një dite ose i një muaji. Siç e
 trajtova te [Kur të dhënat nuk mjaftojnë](/sq/insights/when-the-data-is-not-enough/), dy matje pa periudhë nuk bëjnë një
 rënie. E dyta: edhe sikur të ishte rënie, në ato muaj po ndryshonin shumë gjëra njëherësh. Standarde për rampën dhe
 ngarkimin, raportime ditore, shoferë të rinj që ende po përshtateshin, vëllim që lëvizte. Asnjë analizë nuk e ndan
 ndryshimin sipas shkaqeve.
 
-Koha e ngarkimit ka të njëjtën histori. Më 7 prill ishte 24 minuta, kundrejt objektivit 20; në periudha të tjera ishte
+Koha e ngarkimit ka të njëjtën histori. Në shifrat e 7 prillit ishte 24 minuta, kundrejt objektivit 20; në periudha të tjera ishte
 16 deri në 19 minuta. Masat e rampës mund të kenë ndihmuar. Që e shkaktuan ato, nuk e kam pretenduar kurrë në këtë faqe,
 dhe nuk e pretendoj as këtu.
 
@@ -75,8 +74,7 @@ Për një fazë të punës, objektivat fillestare ishin në letër: ngarkimi nga
 porositë e paplota nga 1,18% në 0,8%, dëmet nga 1,06% në 0,8%. Shigjeta mes dy numrave është e rrezikshme. Pas një viti
 duket si rrugë e bërë. Është rruga që shpresohej të bëhej.
 
-Një objektiv nuk është rezultat, dhe një objektiv i arritur në një ditë nuk është objektiv i arritur. Në tetor 2026 këtë
-dallim e pata me CV-në time: "dëmet nga 3% në 1%" dhe "porositë e paplota nga 0,8% në 0,1%" nuk ishin rënie të
+Një objektiv nuk është rezultat, dhe një objektiv i arritur në një ditë nuk është objektiv i arritur. Në tetor 2026 këtë dallim e hasa te CV-ja ime: "dëmet nga 3% në 1%" dhe "porositë e paplota nga 0,8% në 0,1%" nuk ishin rënie të
 konfirmuara, por objektiva të arritur në periudha të caktuara, dhe u korrigjuan. E përmend vetëm sepse tregon sa lehtë
 një pretendim i rrumbullakët ia zë vendin provës, edhe te dikush që i ka dokumentet në dorë.
 

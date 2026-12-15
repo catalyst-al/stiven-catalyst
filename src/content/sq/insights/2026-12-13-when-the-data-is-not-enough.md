@@ -43,7 +43,7 @@ porosi.
 
 Disa porosi të paplota mund t'i japë një mëngjes i keq në një zonë të vetme.
 
-13 raste nuk janë pak, dhe 13 nuk janë 17. Por shifra ngre pyetjen që menaxheri i një operacioni ditor e has më shpesh
+13 raste nuk janë të papërfillshme, dhe 13 nuk janë 17. Por shifra ngre pyetjen që menaxheri i një operacioni ditor e has më shpesh
 se çdo tjetër dhe e thotë më rrallë me zë: për çfarë vendimi më mjafton ky numër?
 
 ## Shifra pa periudhë
