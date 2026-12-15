@@ -41,47 +41,49 @@ firstMove:
 
 At night there are fewer people to ask. You learn this in your first nights, and you learn it without asking to.
 
-In [What a Night Auditor learns about a business that most managers never see](/insights/what-a-night-auditor-learns/) I wrote that at night many situations come to you first. The sentence can be read as a description of the workload. Today I also read it as a description of a temptation: if everything comes to you, it is easy to believe that you have to decide everything.
+A sentence in [What a Night Auditor learns about a business that most managers never see](/insights/what-a-night-auditor-learns/) says that at night many situations come to you first. It can be read as a description of the workload. Today I also read it as a description of a temptation: if everything comes to you, it is easy to believe that you have to decide everything.
 
 ## Two roles, two periods
 
 I have seen the night from two places, and I want to keep them apart.
 
-From May 2023 I worked as a Night Auditor in a hotel in Frankfurt, after three nights of training. In 2023 and 2024 that was my night job, for a period alongside parcel delivery. Since November 2025 I have been Night Manager in a hotel in Frankfurt, responsible for the night operation with a team of two.
+From May 2023, after three nights of training, I worked as a Night Auditor in a hotel in Frankfurt. In 2023 and 2024 that was my night job, for a time alongside parcel delivery. Since November 2025 I have been Night Manager in a hotel in Frankfurt, responsible for the night operation with a team of two.
 
-The difference is not only the title. As I see it today, as a Night Auditor the limit of my authority was closer in. As Night Manager it lies further out, and it also covers what I entrust to the colleague working with me. But in both roles the limit exists, and at night, when there is nobody else in the building with a higher title, it is easier to forget.
+The difference is not only the title. As I see it today, as a Night Auditor the limit of my authority was closer in. As Night Manager it lies further out, and inside it is also what I entrust to the colleague working with me. But the limit exists in both roles, and at night, when there is nobody in the building with a higher title, it is easier to forget.
 
 ## The complaints that cannot be fixed at night
 
-The complaints I have documented from the hotel are ordinary ones: water pressure, bathroom cleanliness, technical problems in the room. Technical problems went to Maintenance, and issues that stayed open were passed on to the next shift.
+The hotel complaints that survive in writing are ordinary ones: water pressure, bathroom cleanliness, technical problems in the room. Technical problems went to Maintenance, and issues that stayed open were passed on to the next shift.
 
-None of them is solved by the front desk at night. Water pressure is not fixed from behind the reception desk. A bathroom is not cleaned again in the middle of the night just because someone asks. This means that, for these complaints, my decision was not how to solve the problem. It was something else, and harder than it looks: what to tell the guest, what to promise and what to write for the morning.
+None of them is solved by the front desk at night. Water pressure is not fixed from behind the reception desk, and a bathroom is not cleaned again in the middle of the night just because someone asks. For these complaints, then, the decision was not how to solve the problem. It was something else, harder than it looks: what to tell the guest, what to promise and what to write for the morning.
 
-I have a principle for night complaints, which I have written down on this site: within my responsibilities, and not a decision outside my authority just to close the matter quickly. The principle is simple. I believe it exists precisely because the opposite temptation is real. An angry guest at the front desk wants you to decide now, and the quickest decision is the one that gives them something straight away, even when that something does not depend on you.
+My principle for night complaints is short: within my responsibilities, and no decision outside my authority just to get the matter closed quickly. It looks simple. I believe it exists precisely because the opposite temptation is real. An angry guest at the front desk wants you to decide now, and the quickest decision is the one that gives them something straight away, even when that something does not depend on you.
 
-In [The angry guest at 2 a.m.](/insights/the-angry-guest-at-2am/) I wrote about why a promise like that pushes the problem on to the morning and makes it worse. I will not repeat it. What interests me here is something that comes before the promise.
+Why a promise like that pushes the problem on to the morning and makes it worse is the subject of [The angry guest at 2 a.m.](/insights/the-angry-guest-at-2am/). What interests me here is what comes before the promise.
 
-## The decision you do not make
+## The decision not to decide
 
 At night, the first decision you make alone is often this one: this is not mine to decide.
 
-It does not sound like a decision. It sounds like the absence of one, or like hiding behind the rules. But when I think about it today, it is one of the most important decisions of the night, because it has consequences. If you make it well, the guest knows what happens now and who decides in the morning, and the morning shift finds an issue with a name and a next step. If you make it badly, or do not make it at all, and simply calm the guest down with vague words, the morning finds a guest waiting for something nobody has officially promised them, and a front desk that does not know what they were told.
+It does not sound like a decision. It sounds like the absence of one, or like hiding behind the rules. But it has consequences, and that is why today I count it among the most important decisions of the night. Made well, it leaves the guest knowing what happens now and who decides in the morning, and the morning shift finds an issue with a name and a next step. Made badly, or not made at all, when the guest is simply calmed down with vague words, the morning finds a guest waiting for something nobody has officially promised them, and a front desk that does not know what they were told.
 
-That is why "it is not mine" is not enough as a sentence. Without two more things it is abandonment: whose it is, and when they will take it up. In [When to solve it yourself and when to take it higher](/insights/solve-it-or-escalate-it/) I wrote about the limit of a decision as a clear rule. At night that limit has a particular difficulty: the person who has to decide is at home, asleep, and will receive the issue from a note.
+On its own, "it is not mine" is abandonment. It needs two more things: whose it is, and when they will take it up. [When to solve it yourself and when to take it higher](/insights/solve-it-or-escalate-it/) treats the limit of a decision as a clear rule. At night that limit has a particular difficulty: the person who has to decide is at home, asleep, and will receive the issue from a note.
 
-## What I do not have
+This decision can be judged even when the night shift never learns how the issue ended. Whether the problem was fixed in the morning is the outcome, and it depends on other people. Whether anyone recorded that outcome is a third question. The night decision is judged by what was known and done at that hour: whether it was clear whose it was, what the guest was told, what was left on paper.
 
-I have not documented a particular night when I had to decide alone, with nobody to ask, and what I decided. I have the types of complaints, I have the principle and I have the way issues were passed on to the next shift. The busiest night I have documents for, 25 July 2026, I wrote about in [When everything is urgent](/insights/when-everything-is-urgent/), and its report does not give the order of the decisions. I will not construct another night to give this essay a scene.
+## An essay without a scene
 
-This means that everything above, apart from the facts, is a reading from today: how I see night decisions after a few years in them, not an account of how I made them one by one.
+This is where you might expect a particular night, with the hour, the guest and the decision. A night like that, when I had to decide alone with nobody to ask, is not written down anywhere. Even the busiest night that survives on paper, 25 July 2026, the one in [When everything is urgent](/insights/when-everything-is-urgent/), has a report that holds the figures of the night, not the order of the decisions. I will not construct another night so that the text has a scene.
+
+What remains is a reading from today: how I see night decisions after a few years in them, not an account of how I made them one by one.
 
 ## What is left of the night
 
-If someone starting the night shift for the first time asked me, I would not talk to them about big decisions. I would talk to them about the note they leave at the end.
+To someone starting the night shift for the first time I would not talk about big decisions. I would talk about the note they leave at the end.
 
-A night decision does not end when the guest goes back to the room. It ends when someone in the morning reads it and understands it without having to ask you. In [Why the shift handover is one of the most underrated processes](/insights/why-the-handover-is-underrated/) I wrote about the difference between "reported" and "resolved". For night decisions I would add a third line: "left to be decided", with the name of the person who takes it.
+A night decision does not end when the guest goes back to the room. It ends when someone in the morning reads it and understands it without needing to ask. [Why the shift handover is one of the most underrated processes](/insights/why-the-handover-is-underrated/) separates "reported" from "resolved". For night decisions I would add a third line: "left to be decided", with the name of the person who takes it.
 
-Today I would make this clearer than before. Not because I have a case where its absence caused a particular problem. I do not. But because, when I look today at the types of complaints that passed to the next shift, I see that what they needed was not a better decision at night. What they needed was for the decision not to decide to be written down as clearly as any other decision.
+The reason does not come from a particular night that went wrong. It comes from the shape of the complaints themselves, the ones that passed to the next shift. What they needed was not a better decision at night. What they needed was for the decision not to decide to be written down as clearly as any other decision.
 
 ## Before you decide alone at night
 

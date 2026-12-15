@@ -41,54 +41,54 @@ firstMove:
   - "Pick a date when you will reread this decision, and write it next to it."
 ---
 
-I do not have a decision log from 2025 that I can show.
+From 2025 I have plenty of reports and no decision log that I can show.
 
-I say this at the start of the last essay, because throughout this series I have tried to separate what I knew, what I decided, what happened, what I understand today and what I would do differently. And almost every time, the part I was missing was the same one: the second. What I really decided, with what alternatives, on what grounds. I had the outcomes. Often I had the context too. The decision itself was rarely written down.
+For the last essay in this series, that is not a detail. The nine essays before it tried to separate the same parts: what was known, what was decided, what happened, how it reads today. Almost every time, the thinnest part was the second one. The outcomes were there, often the context too. The decision itself, with its alternatives and its reasons, had rarely left a trace.
 
-This does not mean I did not write. I wrote a lot.
+Not because nothing was written. A great deal was written.
 
 ## What the reports kept
 
 In last mile, the daily reports had the same structure for every case: the incident, the cause, the action, the follow-up on the KPI. The daily KPI review had to end with an action: who, what we change, what we check tomorrow. At the hotel, the night report says what happened, what was closed and what needs attention, and it is read mainly by the morning team at the front desk.
 
-These are good documents for the job they were made for. They give the next shift what it needs. They make the problem visible. They give the action a name.
+They are good documents for the job they were made for. They give the next shift what it needs, make the problem visible, give the action a name.
 
-But when I reread them for this series, I see what they keep and what they do not. They keep what happened and what was done. They do not keep what was known at the moment the decision was made. They do not keep what was weighed and left out. They do not keep what would have made us change our minds. An incident report is always written after the incident, when everyone already knows how it ended.
+Read today, their structure also shows the limit. They keep what happened and what was done. They have no place for what was known at the moment of the decision, for what was weighed and left out, for what would have made us change our minds. An incident report is always written after the incident, when everyone knows how it ended, and that knowledge gets into every sentence.
 
-And we kept the open actions in the daily reporting and in operational communication. I have no record of a single list where every action had its name, its deadline and someone who verified that it was closed. That means even the "who, what, tomorrow" part of everyday decisions lived scattered, in places nobody read together.
+The open actions, too, lived in the daily reporting and in operational communication. A single list, where every action had its name, its deadline and someone who verified it was closed, does not emerge from that period. So even the "who, what, tomorrow" of everyday decisions was scattered, in places nobody read together.
 
-## Before, middle, after
+## The mixing
 
-When I started this series, I had a simple idea: a decision is not the moment you say yes or no. It has a before, a middle and an after. The before is the information, the time and the authority. The middle is the choice itself. The after is the outcome, who paid for it, and how we judge it.
+This series started from a simple idea: a decision has a before, a middle and an after. After nine essays the idea looks less simple. The worst mistakes in judging decisions rarely come from a lack of information. They come from mixing these parts up.
 
-After nine essays, the idea no longer seems so simple to me, because I saw how often we mix these parts up, and that the biggest mistakes in judging decisions do not come from a lack of information. They come from the mixing.
+When we judge a decision by its outcome, the after is laid over the middle. When a recommendation that never got an answer is called a decision, our middle takes the place of someone else's. When a target is read as a result, or a theoretical capacity as real capacity, hope takes the place of what happened. When the absence of a document is read as proof that something did not happen, the organisation's memory takes the place of reality. And when an old decision is told with what we know today, the before dissolves into the after, and we come out either cleverer or more foolish than we were.
 
-When we judge a decision by its outcome, we mix the after with the middle. When we call a recommendation that never got an answer a decision, we mix our own middle with someone else's. When we read a target as a result, or a theoretical capacity as real capacity, we mix what we hoped for with what happened. When we read the absence of a document as proof that something did not happen, we mix the organisation's memory with reality. And when we tell the story of an old decision with what we know today, we mix the before with the after, and make ourselves either cleverer or more foolish than we were.
+Of all this, one distinction now seems to me the most useful. When you ask whether a decision was good, you are really asking three questions. First: was the decision good, given the information, the alternatives, the reasoning and the risk known that day? Second: did it turn out well? Third: was the outcome measured at all? A report answers only the second, and only when there is a figure. When the outcome is not measured, the decision does not become impossible to judge; the first question is always open. But to answer it, that day has to have left something in writing.
 
-I am not saying I have avoided this. I found many of these mix-ups in my own material during this series, and some in texts on this site that I later had to correct.
+Some of these mix-ups are in my own material too, and some were in texts on this site that have since been corrected. Knowing them is not enough to avoid them.
 
 ## The tools that depend on me
 
-There is another limit I want to state here, because it bears directly on the subject.
+There is one more limit that bears directly on this. I built Front Desk Control and the tools on this site myself. They have not been officially approved by any employer and nobody else updates them. It is exactly the weakness this site has described in others: a system that works as long as the person who built it is there. A decision log kept by only one person is not organisational memory. It is personal memory, a little more orderly.
 
-I built Front Desk Control and the tools on this site myself. They have not been officially approved by any employer, and nobody else updates them. This is exactly the weakness I have described in others on this site: a system that works as long as the person who built it is there. A decision log kept by only one person is not organisational memory. It is personal memory, a little more orderly.
+I have no solution for this. I note it because it would be dishonest to recommend writing decisions down and leave it out.
 
-I have no solution for this. I note it because it would be dishonest to recommend writing decisions down without saying that I have this problem myself.
+## Six lines, before the outcome
 
-## What I would do today
+What follows is a recommendation, not a practice from 2025.
 
-This is my recommendation today, not a practice I can show from 2025.
+The decision is written down before the outcome is known. Not a report: six lines. What I know now and from whom; what I am choosing; what I am not choosing and why; what would make me change my mind; who decides and who carries it out; when I look at it again. Then it is not touched. When the date comes, only one line is added: what happened and what I understood.
 
-I would write the decision down before the outcome is known. Not a report. Six lines: what I know now and from whom; what I am choosing; what I am not choosing and why; what would make me change my mind; who decides and who carries it out; when I look at it again. Then I would not change it. When the date came, I would add only one line: what happened and what I understood.
+The reason for doing it before is not bureaucratic. After the outcome, every decision gets rewritten in our heads. When it goes well, we remember being sure; when it goes badly, we remember the doubts. How much I have done this myself I cannot measure, and that is exactly the problem: without the note written before, there is nothing to measure it against.
 
-The reason it has to be done before is not bureaucratic. After the outcome, every decision gets rewritten in our heads. If it went well, we remember being sure. If it went badly, we remember having doubts. I do not know how much I have done this myself, and that is exactly the problem: without the note written before, there is no way to know.
+Two lines carry more weight than the others. The fifth, "who decides", is the one the material from 2025 lacked most. It separates the decision from the recommendation from the start. If the answer is not me, what I am writing needs the name of the person who decides and a date by which I expect an answer. Without them, a recommendation can stay forever in the state this series has run into several times: neither approved nor rejected, simply unanswered.
 
-The fifth line is the one I would have wanted most in 2025. "Who decides" separates the decision from the recommendation from the start. If the answer is not me, then what I am writing needs the name of the person who decides and a date by which I expect an answer. Without them, the recommendation can stay forever in the state I have described several times on this site: neither approved nor rejected, simply unanswered.
-
-And the fourth line is the one that makes the record worth keeping. A decision that does not say what would change it can never turn out wrong. It can only turn out unlucky.
+The fourth makes the record worth keeping. A decision that does not say what would change it can never turn out wrong. It can only turn out unlucky.
 
 ## The record of one decision
 
-The card below has these six lines. Fill it in for a single decision, before anyone knows how it turns out, and do not change it afterwards. [Action Tracker](/tools/action-tracker/) keeps the action that comes out of it with a name, a deadline and a check, so that it does not get lost in the day's communication. [Hoshin Kanri](/tools/hoshin-kanri/) links it to the objective it serves, and shows you when a small everyday decision is heading in a different direction from the one decided above.
+This series began with the sentence that a decision is not the moment you say yes or no. After ten essays, the most fragile part does not seem to me to be the outcome. It is the before, what was known that day. The outcome can often be measured later. The before cannot: every look back brings the knowledge of the after with it.
+
+The card below has the six lines. Fill it in for a single decision, before anyone knows how it turns out, and do not change it afterwards. [Action Tracker](/tools/action-tracker/) keeps the action that comes out of it with a name, a deadline and a check, so that it does not get lost in the day's communication. [Hoshin Kanri](/tools/hoshin-kanri/) links it to the objective it serves, and shows you when a small everyday decision is heading in a different direction from the one decided above.
 
 After a few cards you will have something I do not have from 2025: a trace of what you knew before you knew how it ended.

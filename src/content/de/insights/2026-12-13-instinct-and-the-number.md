@@ -5,10 +5,10 @@ category: Betrieb
 series: anatomy-of-a-decision
 status: published
 featured: true
-summary: "Ich habe einmal geschrieben, dass eine einzige Version nicht reicht, weder die der Tabelle noch die eines Menschen. Heute würde ich eine dritte Version hinzufügen, an der man zweifeln sollte: meine eigene."
+summary: "Eine einzige Version reicht nicht, weder die der Tabelle noch die eines Menschen. Diesem Satz fehlte eine dritte Version, an der man zweifeln sollte: meine eigene."
 teaser: Bauchgefühl ist nicht das Gegenteil von Daten. Es ist verdichtete Erfahrung, und wie jeder Zeuge steht es auf einer Seite.
 description: "Wenn das Gefühl vor Ort und die Zahl nicht übereinstimmen: woher das Bauchgefühl kommt, was es nicht sieht, was die Zahl nicht sieht, und wie man entscheidet."
-deck: "Der dritte Essay der Reihe „Die Anatomie einer Entscheidung“: Bauchgefühl als Erfahrung von jemandem, der die Arbeit selbst gemacht hat, die Seite, auf der es steht, ohne es zu merken, die Kategorien, die die Zahl unparteiisch wirken lassen, und was ich heute tun würde, wenn die beiden Zeugen Verschiedenes sagen."
+deck: "Der dritte Essay der Reihe „Die Anatomie einer Entscheidung“: Bauchgefühl als Erfahrung von jemandem, der die Arbeit selbst gemacht hat, die Seite, auf der es steht, ohne es zu merken, die Kategorien, die die Zahl unparteiisch wirken lassen, und wie man entscheidet, wenn die beiden Zeugen Verschiedenes sagen, ohne einen von ihnen zu wählen."
 relatedTools:
   - /tools/delay-analyzer/
   - /tools/pareto/
@@ -34,57 +34,57 @@ firstMove:
   - "Suchen Sie eine Entscheidung, bei der Sie Ihrem Gefühl vertraut haben, und prüfen Sie, ob Sie später einen Beleg hatten, der es bestätigt oder widerlegt hat."
 ---
 
-In [Kennzahlen werden nicht in Excel besser](/de/insights/kpis-do-not-improve-in-excel/) habe ich einen Satz geschrieben, den ich noch immer für wahr halte: Eine einzige Version reicht nicht, weder die der Tabelle noch die eines Menschen. Wenn ein Fahrer Verkehr, Parkplatzprobleme oder eine Ampel meldete, prüften wir, ob das mit der Realität übereinstimmte, und in manchen Fällen hatten wir ein Foto oder einen Screenshot der Situation auf der Straße.
+In [Kennzahlen werden nicht in Excel besser](/de/insights/kpis-do-not-improve-in-excel/) steht ein Satz, den ich noch immer für wahr halte: Eine einzige Version reicht nicht, weder die der Tabelle noch die eines Menschen. Wenn ein Fahrer Verkehr, Parkplatzprobleme oder eine Ampel meldete, prüften wir, ob das mit der Realität übereinstimmte, und in manchen Fällen hatten wir ein Foto oder einen Screenshot der Situation auf der Straße.
 
-Damals war „ein Mensch“ der Fahrer oder der Disponent. Heute würde ich einen dritten Menschen hinzufügen, den, an dem man gewöhnlich weniger zweifelt als an den anderen: mich selbst.
+Damals war „ein Mensch“ der Fahrer oder der Disponent. Dem Satz fehlte ein dritter Mensch, der, an dem man am wenigsten zweifelt: man selbst.
 
 ## Zwei Zeugen
 
-Wenn jemand sagt „Ich spüre es“, denken wir meist, er spreche gegen die Daten. Ich glaube nicht, dass mein operatives Bauchgefühl das Gegenteil von Daten ist. Ich glaube, es sind alte Daten, so stark verdichtet, dass man sie nicht mehr als Daten erkennt.
+Wenn jemand sagt „Ich spüre es“, denken wir meist, er spreche gegen die Daten. Mein operatives Bauchgefühl erscheint mir nicht als Gegenteil von Daten. Es erscheint mir als alte Daten, so stark verdichtet, dass man sie nicht mehr als Daten erkennt.
 
 Von November 2021 bis Juni 2022 habe ich in der Last Mile gearbeitet, zuerst als Paketzusteller, dann in der Disposition, mit mehr als 70 Fahrern pro Schicht. Als Paketzusteller habe ich etwas gelernt, das mir kein Bericht beigebracht hatte: Ein kleines Problem im Lager kostet Zeit auf der Straße. Als Disponent habe ich gesehen, dass das, was wie das Problem eines Fahrers aussah, oft ein Problem des Systems war, in dem dieser Fahrer arbeitete.
 
-Als Remote-Disponent, seit Januar 2026 mit mehr als 80 Fahrzeugen, lese ich eine Verspätung auf dem Bildschirm mit diesen Jahren im Rücken, und sie können sprechen, bevor ich irgendetwas gefragt habe. Das nenne ich Bauchgefühl. Es ist nichts Mystisches. Es ist ein alter Fahrer in mir, der dem Disponenten sagt: „Schau früher hin, vor der Rampe.“
+Seit Januar 2026 bin ich Remote-Disponent, mit mehr als 80 Fahrzeugen, und lese eine Verspätung auf dem Bildschirm mit diesen Jahren im Rücken. Sie können sprechen, bevor ich irgendetwas gefragt habe. Das nenne ich Bauchgefühl. Mystisch ist daran nichts: Es ist ein alter Fahrer im Disponenten, der ihm sagt: „Schau früher hin, vor der Rampe.“
 
-Und die Zahl ist der andere Zeuge. In [Was mir die Last Mile über echte Betriebsführung beigebracht hat](/de/insights/what-last-mile-taught-me/) habe ich geschrieben, dass Verspätungen die Kennzahl sind, die am meisten täuscht, wenn man sie nur als Zahl liest, weil sie den Eindruck erweckt, man messe die Verspätung des Fahrers, während die Verspätung bei der Verladung, bei einer fehlenden Tasche oder bei der Reihenfolge der Tour begonnen haben kann.
+Die Zahl ist der andere Zeuge. In [Was mir die Last Mile über echte Betriebsführung beigebracht hat](/de/insights/what-last-mile-taught-me/) erscheinen Verspätungen als die Kennzahl, die am meisten täuscht, wenn man sie nur als Zahl liest: Sie erweckt den Eindruck, die Verspätung des Fahrers zu messen, während die Verspätung bei der Verladung, bei einer fehlenden Tasche oder bei der Reihenfolge der Tour begonnen haben kann.
 
-Achten Sie darauf, was ich in diesem Satz tue. Ich gebe dem Bauchgefühl recht, gegen die Zahl. Und genau hier muss ich innehalten.
+Achten Sie darauf, was dieser Satz tut. Er gibt dem Bauchgefühl recht, gegen die Zahl. Und genau hier muss man innehalten.
 
 ## Die Seite des Zeugen
 
 Ich vermute, dass mein Bauchgefühl auf einer Seite steht, und dass ich weiß, auf welcher. Ich war Fahrer. Wenn eine Verspätung unter dem Namen eines Fahrers erscheint, fällt es mir leicht, die Ursache woanders zu suchen: im Lager, im Trolley, im Plan.
 
-Oft stimmte das. In [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/) und in den anderen Essays über die Rampe habe ich über fehlende Taschen und vermischte Trolleys geschrieben, also über Probleme, die entstanden, bevor der Fahrer losfuhr. Aber „oft“ heißt nicht „immer“, und ein Zeuge, der im Voraus weiß, wer schuld ist, ist kein guter Zeuge, auch wenn er recht hat.
+Oft lag die Ursache tatsächlich dort. Die Essays über die Rampe, etwa [Wo ein Teil der Bestellung verloren geht](/de/insights/where-part-of-the-order-goes-missing/), handeln von fehlenden Taschen und vermischten Trolleys, von Problemen, die entstanden, bevor der Fahrer losfuhr. Aber „oft“ heißt nicht „immer“, und ein Zeuge, der im Voraus weiß, wer schuld ist, ist kein guter Zeuge, auch wenn er recht hat.
 
 Der erste Gedanke von jemandem, der nur den Bericht sieht, geht zum Fahrer. Der erste Gedanke von jemandem, den die Straße geprägt hat, läuft Gefahr, sich von ihm wegzubewegen. Beides sind erste Gedanken. Keiner von beiden ist ein Beleg.
 
-Es gibt noch eine Schwäche, eine leisere. Das Bauchgefühl erinnert sich nicht an den Durchschnitt. Es erinnert sich an den Fall, der Eindruck gemacht hat: die Tasche, die nie im Trolley gewesen war, den Fahrer, dem etwas vorgeworfen wurde, das er nicht getan hatte. Diese Fälle sind wahr. Aber ich weiß nicht, wie häufig sie im Vergleich zu den gewöhnlichen Fällen waren, denen ohne Geschichte, an die sich niemand erinnert.
+Es gibt noch eine leisere Schwäche. Das Bauchgefühl erinnert sich nicht an den Durchschnitt. Es erinnert sich an den Fall, der Eindruck gemacht hat: die Tasche, die nie im Trolley gewesen war, den Fahrer, dem etwas vorgeworfen wurde, das er nicht getan hatte. Diese Fälle sind wahr. Wie häufig sie im Vergleich zu den gewöhnlichen Fällen waren, denen ohne Geschichte, an die sich niemand erinnert, zählt das Gedächtnis nicht.
 
 ## Die Seite der Zahl
 
 Die Zahl wirkt unparteiisch, weil sie keine Biografie hat. Aber sie hat etwas anderes: Kategorien.
 
-In den Unterlagen der Betriebsbesprechung vom 12. Juni 2025 lagen die Verspätungen bei 2,8 %, mit 58 Fällen, und die Ursachen waren aufgeschlüsselt: Verkehr 17, Fahrerleistung 16, Verladung 4. Hätte ich diese Unterlagen nur mit meinem Bauchgefühl gelesen, hätte ich erwartet, dass die Verladung höher liegt. Das tat sie nicht.
+In den Unterlagen der Betriebsbesprechung vom 12. Juni 2025 lagen die Verspätungen bei 2,8 %, mit 58 Fällen, und die Ursachen waren aufgeschlüsselt: Verkehr 17, Fahrerleistung 16, Verladung 4. Hätte ich diese Unterlagen nur mit dem Bauchgefühl gelesen, hätte ich erwartet, dass die Verladung höher liegt. Das tat sie nicht.
 
-Das widerlegt das Bauchgefühl nicht, und es bestätigt die Zahl nicht. Eine Verspätung landet bei „Fahrerleistung“, weil jemand sie mit den Informationen, die er in diesem Moment hatte, dort eingeordnet hat. In [Pareto und 5 Why in der Praxis, nicht in PowerPoint](/de/insights/pareto-and-5-why-in-practice/) habe ich geschrieben, dass ein Pareto über falschen Kategorien ein genaues Diagramm und eine falsche Schlussfolgerung liefert, und dass eine „Verspätung des Fahrers“ vor der Rampe beginnen kann. Auch die Zahl hat einen Zeugen in sich: den, der eingeordnet hat.
+Das widerlegt weder das Bauchgefühl, noch bestätigt es die Zahl. Eine Verspätung landet bei „Fahrerleistung“, weil jemand sie mit den Informationen, die er in diesem Moment hatte, dort eingeordnet hat. Ein Pareto über falschen Kategorien liefert ein genaues Diagramm und eine falsche Schlussfolgerung, und eine „Verspätung des Fahrers“ kann vor der Rampe beginnen; davon handelt [Pareto und 5 Why in der Praxis, nicht in PowerPoint](/de/insights/pareto-and-5-why-in-practice/). Auch die Zahl hat einen Zeugen in sich: den, der eingeordnet hat.
 
-Ich habe also zwei Zeugen, und jeder hat eine Schwäche, die ich kenne. Der eine hat meine Biografie. Der andere hat die Kategorien von jemandem.
+Es gibt also zwei Zeugen, und jeder hat eine bekannte Schwäche. Der eine trägt meine Biografie. Der andere trägt die Kategorien von jemand anderem.
 
-## Was ich nicht habe
+## Der fehlende Fall
 
-Ich würde das gern mit einem einzigen Fall veranschaulichen: einem Tag, an dem mein Gefühl das eine sagte und die Zahl das andere, und an dem sich später zeigte, wer recht hatte. Ich habe keinen solchen Fall dokumentiert. Ich habe die Praxis: Die Gründe der Fahrer wurden geprüft, manchmal mit Fotos oder Screenshots. Ich habe die Überzeugung, dass eine Version nicht reicht. Ich habe keinen Tag mit Datum, an dem man sieht, wie eine Meinungsverschiedenheit zwischen mir und einem Bericht gelöst wurde. Ich werde keinen konstruieren.
+Dieser Essay bräuchte einen einzigen Tag: Das Gefühl sagte das eine, die Zahl das andere, und später zeigte sich, wer recht hatte. Ein solcher Tag, mit Datum, ist nicht erhalten. Erhalten ist die Praxis, dass die Gründe der Fahrer geprüft wurden, manchmal mit Fotos oder Screenshots, und die Überzeugung, dass eine Version nicht reicht. Ein Fall, der gebaut wird, um die Lücke zu füllen, wäre genau der Fehler, von dem dieser Essay handelt.
 
-Auch die Änderung der Tourenplanung im August 2025 hilft mir hier nicht, obwohl sie von derselben Sache zu sprechen scheint. Es war eine Entscheidung des Unternehmens, mit dem Ziel, die Pläne realistischer zu machen und Informationen von vor Ort stärker zu nutzen. In gewisser Weise war es ein Versuch, dem Bauchgefühl derer, die auf der Straße sind, Raum zu geben. Aber ihr Ergebnis wurde nicht gemessen, zumindest nicht in irgendetwas, das ich habe, und ich kann nicht sagen, ob die Erfahrung vor Ort das Modell geschlagen hat oder nicht. Ausführlicher habe ich das in [Die Tour, die der Fahrer nicht versteht](/de/insights/the-tour-the-driver-does-not-understand/) behandelt.
+Auch die Änderung der Tourenplanung im August 2025 füllt diese Stelle nicht, obwohl sie von derselben Sache zu sprechen scheint. Es war eine Entscheidung des Unternehmens, mit dem Ziel, die Pläne realistischer zu machen und Informationen von vor Ort stärker zu nutzen. In gewisser Weise war es ein Versuch, dem Bauchgefühl derer, die auf der Straße sind, Raum zu geben. Als Entscheidung lässt sie sich nach ihrem Ziel beurteilen und nach dem, was bekannt war, als sie getroffen wurde. Ihr Ergebnis wurde nicht gemessen, also bleibt offen, ob die Erfahrung vor Ort das Modell geschlagen hat. Mehr dazu in [Die Tour, die der Fahrer nicht versteht](/de/insights/the-tour-the-driver-does-not-understand/).
 
-## Was ich heute tun würde
+## Ohne einen Zeugen zu wählen
 
-Ich würde keinen Zeugen wählen. Das ist das Erste.
+Wenn Bauchgefühl und Zahl nicht übereinstimmen, liegt die Versuchung darin, zu entscheiden, wer von beiden recht hat, und danach zu handeln. Man kann die Meinungsverschiedenheit auch anders lesen: als Zeichen, dass irgendwo zwischen dem, was man spürt, und dem, was geschrieben steht, etwas liegt, das keiner von beiden sieht.
 
-Wenn Bauchgefühl und Zahl nicht übereinstimmen, liegt die Versuchung darin, zu entscheiden, wer von beiden recht hat, und danach zu handeln. Heute würde ich die Meinungsverschiedenheit als Information behandeln: Irgendwo zwischen dem, was ich spüre, und dem, was geschrieben steht, gibt es etwas, das keiner von beiden sieht.
+Dazu braucht es drei kleine Schritte. Erstens schreibt man das Bauchgefühl vor den Belegen auf, als Hypothese, in einfachen Worten: „Ich glaube, diese Verspätungen haben an der Rampe begonnen.“ Wenn die Belege kommen, zeigt sich so, ob man sie liest oder sich die passenden aussucht. Zweitens die Frage, wer den Fall eingeordnet hat und mit welchen Informationen, denn die Kategorie ist eine kleine Entscheidung, die jemand früher getroffen hat. Drittens geht dieselbe Zahl an jemanden ohne dieselbe Geschichte, an jemanden, der nie Fahrer war, um zu sehen, ob ihm dasselbe auffällt.
 
-Konkret würde ich drei Dinge tun. Ich würde das Bauchgefühl aufschreiben, bevor ich die Belege sehe, als Hypothese, in einfachen Worten: „Ich glaube, diese Verspätungen haben an der Rampe begonnen.“ So weiß ich, wenn die Belege kommen, ob ich sie lese oder mir die passenden aussuche. Ich würde fragen, wer den Fall eingeordnet hat und mit welchen Informationen, denn die Kategorie ist eine kleine Entscheidung, die jemand vor mir getroffen hat. Und ich würde dieselbe Zahl jemandem ohne meine Geschichte zu lesen geben, jemandem, der nie Fahrer war, um zu sehen, ob ihm dasselbe auffällt.
+Und eine Vorsicht für später. Wenn das Bauchgefühl recht behält, macht das die Entscheidung nicht gut: Die Entscheidung beurteilt man nach dem, was bekannt war, nach den Alternativen und nach dem Risiko in diesem Moment. Wird das Ergebnis nie gemessen, entzieht sich die Entscheidung trotzdem nicht dem Urteil. Ihr fehlt nur ein Beweisstück.
 
-Nichts davon ersetzt das Bauchgefühl. Es bleibt das Schnellste, was ich habe. In einem Betrieb, in dem die Abfahrt eine feste Uhrzeit hat, ist es oft das Einzige, was ich in der ersten Minute habe. Aber seine Schnelligkeit beweist nicht, dass es recht hat. Sie beweist nur, dass ich diese Arbeit schon einmal gemacht habe.
+Nichts davon ersetzt das Bauchgefühl. Es bleibt das Schnellste, was ich habe. In einem Betrieb, in dem die Abfahrt eine feste Uhrzeit hat, ist es in der ersten Minute oft das Einzige, was es gibt. Aber seine Schnelligkeit beweist nicht, dass es recht hat. Sie beweist nur, dass ich diese Arbeit schon einmal gemacht habe.
 
 ## Wenn Bauchgefühl und Zahl nicht übereinstimmen
 

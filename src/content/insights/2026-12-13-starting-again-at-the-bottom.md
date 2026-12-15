@@ -41,17 +41,17 @@ firstMove:
 
 “I decided to start at the bottom.”
 
-That is how a fresh start in a new country is usually told. The sentence sounds like a moment: one day someone sits down, thinks and decides. When I look at my dates one after another, I do not find a moment like that. I find many changes, each with its own price, and only one of them has stayed written down as a decision.
+That is how a fresh start in a new country is usually told. The sentence has the shape of a moment: one evening someone sits down, weighs things up and decides. When I lay my dates out one after another, that moment does not appear. What appears is a chain of changes, each with its own price, and only one of them has stayed on paper as a decision.
 
-I write this essay as a chronology, and I keep it dry on purpose. I have told the story of the path in [Starting from zero after you have led people and a business](/insights/starting-from-zero/) and the chronology of my German in [The manager who keeps learning](/insights/the-manager-who-keeps-learning/). Here I am not interested in what I learned. I am interested in how many decisions made up what is called “a decision”.
+I write this essay as a chronology and keep it dry on purpose. The path itself is in [Starting from zero after you have led people and a business](/insights/starting-from-zero/); the language has its own chronology in [The manager who keeps learning](/insights/the-manager-who-keeps-learning/). The question here is a different one: how many decisions make up what we call “a decision”.
 
 ## The dates
 
 **2020–2021.** Cluster Manager in Albania: a flagship store in Tirana, part of the store network, a team of 13 people. Before that, since 2015, retail and wholesale.
 
-**2021.** Leaving Albania. I do not write the month, because I do not have it in the documents this series rests on.
+**2021.** Leaving Albania.
 
-**November 2021.** Parcel courier in last mile. Later, at the same company, dispatch for more than 70 drivers per shift. When exactly I moved to dispatch, I do not have on record.
+**November 2021.** Parcel courier in last mile. Later, at the same company, dispatch for more than 70 drivers per shift.
 
 **31 May 2022.** Registration for an integration course.
 
@@ -63,7 +63,7 @@ I write this essay as a chronology, and I keep it dry on purpose. I have told th
 
 **3 December 2022.** The A1 exam.
 
-**28 December 2022.** I confirm in writing that I cannot continue the course because of work.
+**28 December 2022.** Written confirmation: I cannot continue the course because of work.
 
 **May 2023.** Night Auditor at a hotel in Frankfurt.
 
@@ -75,36 +75,42 @@ I write this essay as a chronology, and I keep it dry on purpose. I have told th
 
 **24 January 2025.** Registration for the B1 exam. **15 February 2025:** the exam. **9 March 2025:** the certificate.
 
+Three dates are missing and I leave them blank: the month I left, the day I moved from parcels to dispatch, and the date my work as a Night Auditor ended. An approximate date would make the list more complete and less true.
+
 ## Where the decisions are
 
-There are at least ten changes in this list. Behind each one there is a decision: mine, that of someone who took me on, or both. There are also decisions that do not look like changes at all: not to change jobs in a particular month, to work two jobs at once for almost a year, what to do about the language after December 2022.
+Count the lines and there are at least ten changes. Behind each one stands a decision: mine, that of someone who took me on, or both. There are also decisions that do not look like changes, because they leave no line: not to change jobs in a particular month, to work two jobs at once for almost a year, what to do about the language after December 2022.
 
-Why I left Albania, why I chose the hotel after last mile, why I moved into care and why I went back to last mile: these reasons are not in this essay. Some are personal. None of them is written in the documents I built this series on. It would be easy to add them now, and they would sound reasonable, because anyone who looks back finds the reason that links one step to the next. That is exactly what I do not want to do. A reason written four years later is interpretation, not decision.
+The reasons are not in the list. Why I left Albania, why the hotel came after last mile, why care work, why the return to last mile: some are personal, and none of them is in the papers this series is built on. It would be easy to add them now, and they would sound reasonable, because anyone who looks back finds the thread that ties one step to the next. But a reason written four years later is interpretation. Each step had its own reason in its own month, and that reason does not come back in the shape it had.
 
-There is also a question the dates cannot settle for me: how many of these were choices and how many were the only door open that month. From outside, both look the same in a CV. From inside, they are not the same thing, and I will not pretend I know the answer for every line.
+The dates do not settle this either: how many of these were choices and how many were the only door open that month. In a CV the two look the same. From inside they are not the same thing, and for most of the lines I cannot give the answer honestly.
 
 ## The only decision on paper
 
-One of these decisions has stayed in writing. On 28 December 2022 I confirmed in writing that I could not continue the integration course because of work.
+One of them has stayed in writing. On 28 December 2022 I confirmed in writing that I could not continue the integration course because of work.
 
-What I knew then comes from the confirmation itself: the work and the course did not go together. What I decided is just as clear: the work. What happened after that is told by the dates, not by memory. The course had started on 4 July 2022, and I had taken A1 on 3 December. The next registration for a language exam is on 24 January 2025, more than two years later. For courses or hours of study between those dates, I have no document.
+The confirmation keeps what a written decision usually keeps: the conclusion, not the reasoning. What was chosen is clear: the work. The reason is one sentence: the work and the course did not go together. The confirmation does not keep the alternatives, if there were any, or how the risk to the language looked that December.
 
-This is what I call a price that shows in the dates. The price of the decision of 28 December does not show on its own date. It shows later, in the distance between two exams, and in a way that nobody sees who reads only the line “German B1”.
+The dates tell the rest. The course had started on 4 July 2022, and A1 was taken on 3 December. The next registration for a language exam comes on 24 January 2025, more than two years later. What happened to the language in between, with courses or without, the papers do not say.
 
-I will not call this decision wrong, or right. To judge it I would need to know what would have happened if I had continued the course: what I would have lived on, what work I would have lost, how the language would have gone. I do not know and cannot know. What I know is that the decision was made, that it has a date, and that its consequence can be measured in one direction only: how much time passed before the next exam.
+This is the price that shows only in the dates. On its own day the decision costs nothing visible; the cost appears later, in the distance between two exams, and nobody sees it who reads only the line “German B1”.
 
-## What I understand today
+Was it a good decision? That question holds three questions, and it is worth keeping them apart. The quality of the decision is judged by what was known that day: the information, the alternatives, the reasoning, the known risk. For that, the paper keeps one conclusion and one reason; everything else would have to be reconstructed, and a reconstruction from today would be today's judgement dressed up as yesterday's. The quality of the outcome needs you to know how the other road would have gone: what I would have lived on, what work I would have lost, how the language would have moved. Nobody knows that. And the outcome has been measured in one direction only: how much time passed before the next exam.
 
-What I understand today is not a lesson about starting again. It is something smaller, about the way we read people's paths, our own included.
+None of this makes the decision impossible to judge, only the judgement narrow. With what the paper holds, the decision comes out neither wrong nor right. It comes out clear, which is more than can be said for the other changes on the list.
 
-When we see a CV where someone was a manager and then a parcel courier, we see a fall and a comeback. Two points and a line between them. The line is in fact made of dozens of small decisions, each one made with that month's information, that month's money, that month's timetable. Most of them leave no trace. The person who lived it later remembers it as a path that made sense, because they know how it ended. The person who reads it from outside sees it as a single choice, brave or forced, depending on what they need to believe.
+## Two points and a line
 
-Neither is accurate. It was not one decision. It was many, and in the documents of this series only one of them is written down as a decision.
+When you see a CV where someone was a manager and then a parcel courier, you see a fall and a comeback. Two points and a line between them. The line is in fact made of dozens of small decisions, each made with that month's information, money and timetable. Most of them leave no trace.
 
-Whether today I would decide differently on 28 December 2022, I do not write here. It would be an answer given from a distance, with today's knowledge and with a path whose continuation I already know. That is exactly what this series tries to keep apart.
+Two readings follow from this, both understandable and both inaccurate. The person who lived the path later remembers it as a path that made sense, because they know how it ended. The person reading from outside sees a single choice, brave or forced, depending on what they need to believe. The first gives the past a plan it may not have had. The second gives it a moment that never happened.
+
+Job interviews produce both. For a line that goes down, the question “why?” invites a story tidied up afterwards. The question “what did you know that month, and what options did you have?” is harder and more honest, even when the answer is only a date.
+
+Whether I would choose differently on 28 December 2022 today, I leave unanswered, on purpose. Any answer would come from someone who knows how the road continued, and that is exactly the knowledge that December did not have.
 
 ## The decisions after starting again
 
-The card below is for anyone who has gone or is going through a fresh start. It does not ask you to find the meaning of the path. It asks you to write down the changes with dates, to separate your decisions from other people's, to note what each one cost and which one has a written trace, and to leave a line for what you no longer know.
+The card below is for anyone who has gone or is going through a fresh start. It does not ask you to find a meaning in the path. It asks you to write down the changes with dates, to separate your decisions from other people's, to note what each one cost and which one has a written trace, and to leave a line for what you no longer know.
 
-[Skills Matrix](/tools/skills-matrix/) helps you see what skills you have collected along the way, whatever the title of each job. [CV Builder](/tools/cv-builder/) helps you write those dates as they are, without dressing them up and without hiding them.
+[Skills Matrix](/tools/skills-matrix/) shows you what skills you have collected along the way, whatever the title of each job. [CV Builder](/tools/cv-builder/) helps you write those dates as they are, without dressing them up and without hiding them.

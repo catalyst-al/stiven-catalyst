@@ -36,7 +36,7 @@ firstMove:
 
 Nachts gibt es weniger Menschen, die man fragen kann. Das lernt man schon in den ersten Nächten, und man lernt es, ohne danach gefragt zu haben.
 
-In [Was ein Night Auditor über ein Unternehmen lernt, das die meisten Manager nie sehen](/de/insights/what-a-night-auditor-learns/) habe ich geschrieben, dass nachts viele Situationen zuerst bei einem selbst ankommen. Man kann den Satz als Beschreibung der Arbeitslast lesen. Heute lese ich ihn auch als Beschreibung einer Versuchung: Wenn alles bei einem ankommt, glaubt man leicht, dass man alles selbst entscheiden muss.
+Ein Satz in [Was ein Night Auditor über ein Unternehmen lernt, das die meisten Manager nie sehen](/de/insights/what-a-night-auditor-learns/) sagt, dass nachts viele Situationen zuerst bei einem selbst ankommen. Man kann ihn als Beschreibung der Arbeitslast lesen. Heute lese ich ihn auch als Beschreibung einer Versuchung: Wenn alles bei einem ankommt, glaubt man leicht, dass man alles selbst entscheiden muss.
 
 ## Zwei Rollen, zwei Zeiträume
 
@@ -44,39 +44,41 @@ Die Nacht habe ich von zwei Orten aus gesehen, und ich möchte sie getrennt halt
 
 Ab Mai 2023 habe ich nach drei Nächten Einarbeitung als Night Auditor in einem Hotel in Frankfurt gearbeitet. 2023 und 2024 war das meine Arbeit in der Nacht, eine Zeit lang neben der Paketzustellung. Seit November 2025 bin ich Night Manager in einem Hotel in Frankfurt, verantwortlich für den Nachtbetrieb mit einem Team von zwei Personen.
 
-Der Unterschied ist nicht nur der Titel. So wie ich es heute sehe, lag die Grenze meiner Befugnis als Night Auditor näher. Als Night Manager liegt sie weiter draußen, und sie umfasst auch das, was ich dem Kollegen anvertraue, der mit mir arbeitet. Aber in beiden Rollen gibt es diese Grenze, und nachts, wenn niemand sonst mit einem höheren Titel im Gebäude ist, vergisst man sie leichter.
+Der Unterschied ist nicht nur der Titel. So wie ich es heute sehe, lag die Grenze meiner Befugnis als Night Auditor näher. Als Night Manager liegt sie weiter draußen, und innerhalb dieser Grenze liegt auch das, was ich dem Kollegen anvertraue, der mit mir arbeitet. Aber die Grenze gibt es in beiden Rollen, und nachts, wenn niemand mit einem höheren Titel im Gebäude ist, vergisst man sie leichter.
 
 ## Die Beschwerden, die sich nachts nicht beheben lassen
 
-Die Beschwerden, die ich aus dem Hotel dokumentiert habe, sind gewöhnliche: der Wasserdruck, die Sauberkeit des Bades, technische Probleme im Zimmer. Technische Probleme gingen an die Haustechnik, und Anliegen, die offen blieben, gingen an die nächste Schicht.
+Die Beschwerden aus dem Hotel, die schriftlich erhalten sind, sind gewöhnliche: der Wasserdruck, die Sauberkeit des Bades, technische Probleme im Zimmer. Technische Probleme gingen an die Haustechnik, und Anliegen, die offen blieben, gingen an die nächste Schicht.
 
-Keine davon wird nachts von der Rezeption gelöst. Den Wasserdruck regelt man nicht vom Rezeptionstresen aus. Ein Bad wird nicht mitten in der Nacht noch einmal gereinigt, nur weil jemand es verlangt. Das heißt, bei diesen Beschwerden war meine Entscheidung nicht, wie ich das Problem löse. Sie war eine andere, und schwieriger, als es aussieht: was ich dem Gast sage, was ich ihm verspreche und was ich für den Morgen aufschreibe.
+Keine davon wird nachts von der Rezeption gelöst. Den Wasserdruck regelt man nicht vom Rezeptionstresen aus, und ein Bad wird nicht mitten in der Nacht noch einmal gereinigt, nur weil jemand es verlangt. Bei diesen Beschwerden war die Entscheidung also nicht, wie ich das Problem löse. Sie war eine andere, schwieriger, als es aussieht: was ich dem Gast sage, was ich ihm verspreche und was ich für den Morgen aufschreibe.
 
-Ich habe einen Grundsatz für Beschwerden in der Nacht, den ich auf dieser Seite aufgeschrieben habe: innerhalb meiner Zuständigkeit, und keine Entscheidung außerhalb meiner Befugnis, nur um die Sache schnell abzuschließen. Der Grundsatz ist einfach. Ich glaube, es gibt ihn gerade deshalb, weil die umgekehrte Versuchung real ist. Ein verärgerter Gast an der Rezeption verlangt, dass man jetzt entscheidet, und die schnellste Entscheidung ist die, die ihm sofort etwas gibt, auch wenn dieses Etwas nicht von einem selbst abhängt.
+Mein Grundsatz für Beschwerden in der Nacht ist kurz: innerhalb meiner Zuständigkeit, und keine Entscheidung außerhalb meiner Befugnis, nur damit die Sache schnell abgeschlossen ist. Er wirkt einfach. Ich glaube, es gibt ihn gerade deshalb, weil die umgekehrte Versuchung real ist. Ein verärgerter Gast an der Rezeption verlangt, dass man jetzt entscheidet, und die schnellste Entscheidung ist die, die ihm sofort etwas gibt, auch wenn dieses Etwas nicht von einem selbst abhängt.
 
-In [Der verärgerte Gast um 2 Uhr nachts](/de/insights/the-angry-guest-at-2am/) habe ich geschrieben, warum ein solches Versprechen das Problem bis zum Morgen aufschiebt und schwerer macht. Ich werde es nicht wiederholen. Hier interessiert mich etwas, das vor dem Versprechen kommt.
+Warum ein solches Versprechen das Problem bis zum Morgen aufschiebt und schwerer macht, ist das Thema von [Der verärgerte Gast um 2 Uhr nachts](/de/insights/the-angry-guest-at-2am/). Hier interessiert mich, was vor dem Versprechen kommt.
 
-## Die Entscheidung, die man nicht trifft
+## Die Entscheidung, nicht zu entscheiden
 
 Nachts ist die erste Entscheidung, die man allein trifft, oft diese: Das habe nicht ich zu entscheiden.
 
-Es klingt nicht wie eine Entscheidung. Es klingt wie das Fehlen einer Entscheidung, oder wie ein Verstecken hinter den Regeln. Aber wenn ich heute darüber nachdenke, ist es eine der wichtigsten Entscheidungen der Nacht, weil sie Folgen hat. Trifft man sie gut, weiß der Gast, was jetzt passiert und wer am Morgen entscheidet, und die Frühschicht findet ein Anliegen mit einem Namen und dem nächsten Schritt vor. Trifft man sie schlecht oder gar nicht und beruhigt den Gast einfach mit unklaren Worten, findet der Morgen einen Gast vor, der etwas erwartet, das ihm niemand offiziell versprochen hat, und eine Rezeption, die nicht weiß, was ihm gesagt wurde.
+Es klingt nicht wie eine Entscheidung. Es klingt wie das Fehlen einer Entscheidung, oder wie ein Verstecken hinter den Regeln. Aber sie hat Folgen, und deshalb zähle ich sie heute zu den wichtigsten Entscheidungen der Nacht. Trifft man sie gut, weiß der Gast danach, was jetzt passiert und wer am Morgen entscheidet, und die Frühschicht findet ein Anliegen mit einem Namen und dem nächsten Schritt vor. Trifft man sie schlecht oder gar nicht und beruhigt den Gast einfach mit unklaren Worten, findet der Morgen einen Gast vor, der etwas erwartet, das ihm niemand offiziell versprochen hat, und eine Rezeption, die nicht weiß, was ihm gesagt wurde.
 
-Deshalb reicht „Das ist nicht meine Sache“ als Satz nicht. Ohne zwei weitere Dinge ist es ein Im-Stich-Lassen: wem es zusteht, und wann er es übernimmt. In [Wann Sie es selbst lösen und wann Sie es nach oben weitergeben](/de/insights/solve-it-or-escalate-it/) habe ich über die Grenze einer Entscheidung als klare Regel geschrieben. Nachts hat diese Grenze eine besondere Schwierigkeit: Wer entscheiden muss, ist zu Hause, schläft und wird das Anliegen aus einer Notiz übernehmen.
+Für sich allein ist „Das ist nicht meine Sache“ ein Im-Stich-Lassen. Es braucht zwei weitere Dinge: wem es zusteht, und wann er es übernimmt. [Wann Sie es selbst lösen und wann Sie es nach oben weitergeben](/de/insights/solve-it-or-escalate-it/) behandelt die Grenze einer Entscheidung als klare Regel. Nachts hat diese Grenze eine besondere Schwierigkeit: Wer entscheiden muss, ist zu Hause, schläft und wird das Anliegen aus einer Notiz übernehmen.
 
-## Was ich nicht habe
+Diese Entscheidung lässt sich auch dann beurteilen, wenn die Nachtschicht nie erfährt, wie das Anliegen ausging. Ob das Problem am Morgen behoben wurde, ist das Ergebnis, und es hängt von anderen ab. Ob jemand dieses Ergebnis festgehalten hat, ist eine dritte Frage. Die Entscheidung der Nacht wird an dem gemessen, was in dieser Stunde bekannt war und getan wurde: ob klar war, wem es zustand, was dem Gast gesagt wurde, was auf Papier blieb.
 
-Ich habe keine bestimmte Nacht dokumentiert, in der ich allein entscheiden musste, ohne jemanden fragen zu können, und was ich entschieden habe. Ich habe die Arten der Beschwerden, ich habe den Grundsatz, und ich habe die Art, wie Anliegen an die nächste Schicht gingen. Die Nacht mit der höchsten Belastung, zu der ich Dokumente habe, den 25. Juli 2026, habe ich in [Wenn alles dringend ist](/de/insights/when-everything-is-urgent/) beschrieben, und ihr Bericht gibt die Reihenfolge der Entscheidungen nicht wieder. Ich werde keine andere Nacht konstruieren, um diesem Essay eine Szene zu geben.
+## Ein Essay ohne Szene
 
-Das heißt, alles oben, außer den Fakten, ist eine Lesart von heute: wie ich die Entscheidungen der Nacht nach einigen Jahren in ihr sehe, keine Erzählung davon, wie ich sie eine nach der anderen getroffen habe.
+An dieser Stelle würde man eine bestimmte Nacht erwarten, mit der Uhrzeit, dem Gast und der Entscheidung. Eine solche Nacht, in der ich allein entscheiden musste, ohne jemanden fragen zu können, ist nirgends aufgeschrieben. Selbst die Nacht mit der höchsten Belastung, die auf Papier erhalten ist, der 25. Juli 2026 aus [Wenn alles dringend ist](/de/insights/when-everything-is-urgent/), hat einen Bericht, der die Zahlen der Nacht festhält, nicht die Reihenfolge der Entscheidungen. Ich werde keine andere Nacht konstruieren, damit der Text eine Szene hat.
+
+Was bleibt, ist eine Lesart von heute: wie ich die Entscheidungen der Nacht nach einigen Jahren in ihr sehe, keine Erzählung davon, wie ich sie eine nach der anderen getroffen habe.
 
 ## Was von der Nacht bleibt
 
-Wenn mich jemand fragen würde, der zum ersten Mal die Nachtschicht beginnt, würde ich ihm nicht von großen Entscheidungen erzählen. Ich würde ihm von der Notiz erzählen, die er am Ende hinterlässt.
+Jemandem, der zum ersten Mal die Nachtschicht beginnt, würde ich nicht von großen Entscheidungen erzählen. Ich würde ihm von der Notiz erzählen, die er am Ende hinterlässt.
 
-Die Entscheidung der Nacht endet nicht, wenn der Gast in sein Zimmer zurückgeht. Sie endet, wenn jemand sie am Morgen liest und versteht, ohne nachfragen zu müssen. In [Warum die Schichtübergabe einer der am meisten unterschätzten Prozesse ist](/de/insights/why-the-handover-is-underrated/) habe ich über den Unterschied zwischen „gemeldet“ und „gelöst“ geschrieben. Für die Entscheidungen der Nacht würde ich eine dritte Zeile hinzufügen: „zur Entscheidung offen“, mit dem Namen dessen, der sie übernimmt.
+Die Entscheidung der Nacht endet nicht, wenn der Gast in sein Zimmer zurückgeht. Sie endet, wenn jemand sie am Morgen liest und versteht, ohne nachfragen zu müssen. [Warum die Schichtübergabe einer der am meisten unterschätzten Prozesse ist](/de/insights/why-the-handover-is-underrated/) trennt „gemeldet“ von „gelöst“. Für die Entscheidungen der Nacht würde ich eine dritte Zeile hinzufügen: „zur Entscheidung offen“, mit dem Namen dessen, der sie übernimmt.
 
-Heute würde ich das klarer machen als früher. Nicht, weil ich einen Fall habe, in dem ihr Fehlen ein bestimmtes Problem verursacht hat. Den habe ich nicht. Sondern weil ich, wenn ich mir heute die Arten der Beschwerden ansehe, die an die nächste Schicht gingen, sehe, dass es dafür nachts keine bessere Entscheidung brauchte. Es brauchte, dass die Entscheidung, nicht zu entscheiden, genauso klar aufgeschrieben wurde wie jede andere Entscheidung.
+Der Grund ist keine bestimmte Nacht, die schiefging. Er liegt in der Form der Beschwerden selbst, die an die nächste Schicht gingen. Dafür brauchte es nachts keine bessere Entscheidung. Es brauchte, dass die Entscheidung, nicht zu entscheiden, genauso klar aufgeschrieben wurde wie jede andere.
 
 ## Bevor Sie nachts allein entscheiden
 

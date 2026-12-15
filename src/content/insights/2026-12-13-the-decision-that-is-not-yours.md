@@ -5,7 +5,7 @@ category: Leadership
 series: anatomy-of-a-decision
 status: published
 featured: true
-summary: "I recommended pre-scanning, scanners next to the ramp and a final check before departure. I have no document that shows what was done with them. This essay is about what a recommendation owes the person who decides, and about the silence after it."
+summary: "I recommended pre-scanning, scanners next to the ramp and a final check before departure. After them, the file falls silent. This essay is about what a recommendation owes the person who decides, and about the silence after it."
 teaser: A recommendation has everything a decision has, except the part that makes it a decision. That part belongs to someone else.
 description: "What a recommendation owes those who decide: the options, the cost of doing nothing, what would change your mind. And how to live without an answer."
 deck: "The fifth essay in the series “The anatomy of a decision”: three recommendations with no documented answer, a meeting paper with proposed measures, a capacity analysis with a theoretical result, what a recommendation owes the person who decides, and why silence should not be turned into a story."
@@ -43,27 +43,27 @@ firstMove:
 
 In 2025 I recommended three things for the ramp: pre-scanning, scanners next to the ramp and a final check before departure. The aim was clear: to bring loading time down, to bring the number of incomplete orders down and to cut unnecessary movement by the drivers.
 
-I have no document that shows they were approved. I have no document that shows they were implemented. I do not even have a document that shows they were rejected. I checked my emails and found no written answer. I do not know who finally took them up, and I do not know whether someone gave a verbal decision that was never recorded anywhere.
+This is where the file stops. There is no written approval, no recorded implementation, no rejection, and my emails hold no answer. Who finally took the recommendations up, and whether someone said yes or no out loud in a way that was never kept anywhere, cannot be read from the papers.
 
-This essay cannot say how it ended. It can say something else, which today seems more useful to me: what a recommendation needs when the decision is not yours, and how to live with the silence after it without turning it into a story.
+This essay cannot tell how it ended. It can tell something else, which today seems more useful to me: what a recommendation needs when the decision is not yours, how it can be judged when its fate stays unknown, and how to live with the silence after it without turning it into a story.
 
 ## What is in the file
 
-I have three kinds of documents from that period, and each one is a recommendation in a different form.
+Three things survive from that period, and each one is a recommendation in a different form.
 
-The first is the three recommendations for the ramp themselves. I have their names and their aim. I do not have a document in which they were compared with other options, in which their cost was estimated, or in which it was written what would happen if nothing was done.
+The first is the three recommendations for the ramp themselves. What survives on paper is their names and their aim. A comparison with other options, an estimate of cost, a line on what would happen if nothing was done: those are not there.
 
-The second is the material from the operational meeting of 12 June 2025. It had proposed measures: quality checks at the ramp, a person responsible for the scanners, posters with the procedures, training for delicate and heavy products, follow-up with the transport partners. The material documents the link between the analysis and the proposal. It does not document the approval, nor who gave it.
+The second is the material from the operational meeting of 12 June 2025, with proposed measures: quality checks at the ramp, a person responsible for the scanners, posters with the procedures, training for delicate and heavy products, follow-up with the transport partners. The material shows how the proposal grew out of the analysis. On the approval, and on who would give it, it is silent.
 
-The third is a capacity analysis for the chilled zone. The proposal was to go from five to seven positions per level. In theory, this gave around 40% more capacity. Here the word "theory" carries weight: 40% is a calculation based on positions, not a measured result, and I have no confirmation that the proposal was implemented.
+The third is a capacity analysis for the chilled zone: from five to seven positions per level, which in theory gave around 40% more capacity. Here the word "theory" carries weight. 40% is a calculation based on positions, not a measured result, and the proposal remains a proposal.
 
 Three documents, three forms, and the same point where they stop: the point where someone else's decision should have begun.
 
 ## What a recommendation owes the person who decides
 
-In [Ideas from the people who do the work](/insights/ideas-from-the-people-who-do-the-work/) I wrote how I would answer a shift leader today who brings a proposal beyond my authority: I would look at the problem it solves, ask for the operational arguments and take it to the level that decides. I would not reject it only because I lack the authority to approve it.
+[Ideas from the people who do the work](/insights/ideas-from-the-people-who-do-the-work/) describes how I would answer a shift leader today who brings a proposal beyond my authority: I would look at the problem it solves, ask for the operational arguments and take it to the level that decides, without rejecting it only because I lack the authority to approve it.
 
-When I read that principle from the other side, as someone who sends the recommendation up, I see that it asks more of a proposal than I find in my file today.
+Read from the other side, by the person who sends the recommendation up, that principle asks more of a proposal than I find in my file today.
 
 The person who decides has not seen the ramp I saw. They were not there when the driver was waiting. They have a budget, other risks and other recommendations on the table. To decide, they need a few things that I, from the ramp, had in my head and rarely on paper.
 
@@ -73,33 +73,37 @@ They need to know what doing nothing costs. This is the part that is missing mos
 
 They need to know what is theory and what is evidence. The 40% for the chilled zone is theory. If I write it without that word, I give the person who decides a promise I do not have, and if they decide on it, my mistake becomes theirs.
 
-And they need to know what would change my mind. That seems odd in a recommendation, because a recommendation seems to be there to persuade. But the person who decides needs to know where the weak points are before they find them on their own. A recommendation that says "if loading time does not fall within two weeks, this is not working" is easier to approve, because it is easier to stop.
+And they need to know what would change my mind. That seems odd in a recommendation, because a recommendation seems to be there to persuade. But the person who decides needs to know the weak points before they find them on their own. A recommendation that says "if loading time does not fall within two weeks, this is not working" is easier to approve, because it is easier to stop.
 
-I have no document that shows my recommendations had these parts. From what I have, I can only say that they had the aim. That is little for someone who has to decide.
+## Three questions the silence runs together
+
+A recommendation whose fate you do not know seems impossible to judge. But that runs three questions into one.
+
+The first is how good the recommendation was on the day it was sent: what information it carried, which alternatives, what reasoning, which risk it recognised. The second is what outcome it would have produced, had it been implemented. The third is whether that outcome would ever have been measured. The silence takes away the answer to the last two. It leaves the first untouched, because its answer lies in the recommendation itself.
+
+When I set the three recommendations for the ramp against the four things above, I find the aim. The exact question, the cost of doing nothing, the line between theory and evidence, the point at which I would change my mind: none of them is in what survives. They may have been said out loud. But for someone who has to decide from a piece of paper, the aim alone is little, and that judgement holds whatever happened next.
 
 ## The silence
 
-The hardest part of a recommendation is not writing it. It is the period after, when nothing comes.
+The hardest part of a recommendation is not writing it. It is the time after, when nothing comes.
 
-Silence has a temptation: to fill it with an explanation. "They rejected it." "They did not read it." "They do not care about the ramp." Each of these explanations is a story, not a fact, and each one makes the silence easier for the person waiting, because it gives them someone to blame. But I have no document that supports any of them. The recommendations may have been considered and postponed for budget reasons. They may have been folded into something bigger that I could not see. A verbal answer may have been given that I did not write down. The absence of a document is not proof that something did not happen.
+Silence has a temptation: to fill it with an explanation. "They rejected it." "They did not read it." "They do not care about the ramp." Each is a story, not a fact, and each makes the waiting easier, because it gives it someone to blame. But the silence allows other stories, just as possible. The recommendations may have been considered and postponed for budget reasons. They may have been folded into something bigger that I could not see. There may have been a verbal answer that was never written down. None of these has the right to take the place of a fact, and the absence of a paper does not prove that something did not happen.
 
-What I can say is smaller and less comfortable: I have no document that shows I followed the answer through to the end. I have no note of whether I asked again, when, or whom. If my recommendation had a date by which I expected an answer, I do not have that date in writing.
+The silence also has a side that is mine, and it is less comfortable. On paper there is no trace that I followed the answer through to the end: whether I asked again, when, or whom, whether I had a date by which I expected it. By the same logic, this does not prove that I did not ask. It only shows that, even if I did, it is of no use to anyone who opens the file today.
 
-A recommendation without an answer has a cost that is not written in any report. For the person who sends it, the problem stays at the ramp and they keep seeing it every day. For the team, who may have heard the idea, there remains the impression that proposals disappear. And for the organisation there remains an open file that nobody knows is open or closed.
+A recommendation without an answer has a cost that does not go into any report. For the person who sends it, the problem stays at the ramp and they keep seeing it every day. For the team, who may have heard the idea, there remains the impression that proposals disappear. For the organisation there remains a file that nobody knows is open or closed.
 
-## What I would do differently
+## The side of the person who recommends
 
-In the essays of the last series I wrote that today I would ask for a written answer to every proposal. I stand by that, but today I think it is not enough. A written answer is the duty of the person who decides. I can only control my own side.
+In two essays of the last series, the demand was a written answer to every proposal. The demand stands, but today it seems incomplete to me, because a written answer is the duty of the person who decides. The person who recommends controls only their own side, and on my side I would add three things.
 
-My side would have three more things.
+The recommendation would end with a single question that can take a yes or a no: which decision I am asking for, and from whom.
 
-First, the recommendation would end with a single question that can take a yes or a no: which decision I am asking for, and from whom.
+It would have the options, doing nothing included, and next to every figure the word that belongs to it: measured, calculated, estimated.
 
-Second, it would have the options, doing nothing included, and every figure would have the word that belongs next to it: measured, calculated, estimated.
+And it would have a date. Not as pressure, but as an agreement with myself: if there is no answer by then, I ask once more, in writing, and I note that I asked. If the silence continues after that, the recommendation is marked "no answer", not "rejected". The difference seems small. For whoever comes after and finds the file, it is not.
 
-Third, it would have a date. Not as pressure, but as an agreement with myself: if there is no answer by then, I ask once more, in writing, and I note that I asked. After that, if the silence continues, the recommendation is marked "no answer", not "rejected". The difference seems small. For whoever comes after me and finds the file, it is not.
-
-None of this guarantees that the recommendation is approved. That is not the aim. The aim is that the decision, whatever it is, is made by someone who had in front of them what they needed, and that years later it is possible to say what was decided, not only what was proposed.
+None of this guarantees approval, and that is not the aim. The aim is that the decision, whatever it is, is made by someone who had in front of them what they needed, and that years later it is possible to say what was decided, not only what was proposed.
 
 ## The file of a recommendation
 

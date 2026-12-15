@@ -36,54 +36,54 @@ firstMove:
   - "Legen Sie ein Datum fest, an dem Sie diese Entscheidung noch einmal lesen, und schreiben Sie es daneben."
 ---
 
-Ich habe kein Entscheidungstagebuch aus dem Jahr 2025, das ich vorzeigen könnte.
+Aus dem Jahr 2025 habe ich viele Berichte und kein Entscheidungstagebuch, das ich vorzeigen könnte.
 
-Ich sage das am Anfang des letzten Essays, weil ich in dieser ganzen Reihe versucht habe zu trennen, was ich wusste, was ich entschieden habe, was passiert ist, was ich heute verstehe und was ich heute anders machen würde. Und fast jedes Mal fehlte mir derselbe Teil: der zweite. Was ich tatsächlich entschieden habe, mit welchen Alternativen, aus welchem Grund. Die Ergebnisse hatte ich. Oft hatte ich auch den Kontext. Die Entscheidung selbst war selten aufgeschrieben.
+Für den letzten Essay dieser Reihe ist das kein Detail. Die neun Essays davor haben versucht, dieselben Teile zu trennen: was bekannt war, was entschieden wurde, was passiert ist, wie es sich heute liest. Fast jedes Mal war der zweite Teil der dünnste. Die Ergebnisse waren da, oft auch der Kontext. Die Entscheidung selbst, mit ihren Alternativen und ihren Gründen, hatte selten eine Spur hinterlassen.
 
-Das heißt nicht, dass ich nicht geschrieben habe. Ich habe viel geschrieben.
+Nicht, weil nichts geschrieben wurde. Geschrieben wurde viel.
 
 ## Was die Berichte festhielten
 
 In der Last Mile hatten die Tagesberichte für jeden Fall dieselbe Struktur: der Vorfall, die Ursache, die Maßnahme, die Nachverfolgung der Kennzahl. Die tägliche Kennzahlenbesprechung musste mit einer Maßnahme enden: wer, was wir ändern, was wir morgen prüfen. Im Hotel sagt der Nachtbericht, was passiert ist, was abgeschlossen wurde und was Aufmerksamkeit braucht, und gelesen wird er vor allem vom Frühteam an der Rezeption.
 
-Das sind gute Dokumente für die Arbeit, für die sie gemacht wurden. Sie geben der nächsten Schicht, was sie braucht. Sie machen das Problem sichtbar. Sie geben der Maßnahme einen Namen.
+Es sind gute Dokumente für die Arbeit, für die sie gemacht wurden. Sie geben der nächsten Schicht, was sie braucht, machen das Problem sichtbar, geben der Maßnahme einen Namen.
 
-Aber wenn ich sie für diese Reihe noch einmal lese, sehe ich, was sie festhalten und was nicht. Sie halten fest, was passiert ist und was getan wurde. Sie halten nicht fest, was in dem Moment bekannt war, in dem entschieden wurde. Sie halten nicht fest, was abgewogen und verworfen wurde. Sie halten nicht fest, was uns umgestimmt hätte. Ein Vorfallbericht wird immer nach dem Vorfall geschrieben, wenn alle schon wissen, wie er ausgegangen ist.
+Heute gelesen, zeigt ihre Struktur auch die Grenze. Sie halten fest, was passiert ist und was getan wurde. Sie haben keinen Platz für das, was im Moment der Entscheidung bekannt war, für das, was abgewogen und verworfen wurde, für das, was uns umgestimmt hätte. Ein Vorfallbericht wird immer nach dem Vorfall geschrieben, wenn alle wissen, wie er ausgegangen ist, und dieses Wissen steckt in jedem Satz.
 
-Und die offenen Maßnahmen führten wir im täglichen Reporting und in der betrieblichen Kommunikation. Ich habe keine Notiz über eine einzige Liste, in der jede Maßnahme ihren Namen, ihre Frist und jemanden hatte, der bestätigte, dass sie abgeschlossen wurde. Das heißt, selbst der Teil „wer, was, morgen“ der alltäglichen Entscheidungen lebte verstreut, an Orten, die niemand zusammen las.
+Auch die offenen Maßnahmen lebten im täglichen Reporting und in der betrieblichen Kommunikation. Eine einzige Liste, in der jede Maßnahme ihren Namen, ihre Frist und jemanden hatte, der den Abschluss bestätigte, geht aus jener Zeit nicht hervor. Selbst das „wer, was, morgen“ der alltäglichen Entscheidungen lag also verstreut, an Orten, die niemand zusammen las.
 
-## Vorher, Mitte, Nachher
+## Die Vermischung
 
-Als ich diese Reihe begann, hatte ich eine einfache Idee: Eine Entscheidung ist nicht der Moment, in dem man Ja oder Nein sagt. Sie hat ein Vorher, eine Mitte und ein Nachher. Das Vorher sind die Information, die Zeit und die Befugnis. Die Mitte ist die Wahl selbst. Das Nachher sind das Ergebnis, wer dafür bezahlt hat und wie wir es beurteilen.
+Diese Reihe begann mit einer einfachen Idee: Eine Entscheidung hat ein Vorher, eine Mitte und ein Nachher. Nach neun Essays wirkt die Idee weniger einfach. Die schwersten Fehler beim Beurteilen von Entscheidungen kommen selten aus fehlender Information. Sie kommen aus der Vermischung dieser Teile.
 
-Nach neun Essays kommt mir die Idee nicht mehr so einfach vor, weil ich gesehen habe, wie oft wir diese Teile vermischen, und dass die größten Fehler beim Beurteilen von Entscheidungen nicht aus fehlender Information kommen. Sie kommen aus der Vermischung.
+Wenn wir eine Entscheidung nach ihrem Ergebnis beurteilen, legt sich das Nachher über die Mitte. Wenn eine Empfehlung, die nie eine Antwort bekam, Entscheidung genannt wird, nimmt unsere Mitte den Platz der Mitte eines anderen ein. Wenn ein Ziel als Ergebnis gelesen wird oder eine theoretische Kapazität als tatsächliche, nimmt die Hoffnung den Platz dessen ein, was geschah. Wenn das Fehlen eines Dokuments als Beweis gelesen wird, dass etwas nicht geschehen ist, nimmt das Gedächtnis der Organisation den Platz der Wirklichkeit ein. Und wenn eine alte Entscheidung mit dem Wissen von heute erzählt wird, löst sich das Vorher im Nachher auf, und wir stehen entweder klüger oder törichter da, als wir waren.
 
-Wenn wir eine Entscheidung nach ihrem Ergebnis beurteilen, vermischen wir das Nachher mit der Mitte. Wenn wir eine Empfehlung, die nie eine Antwort bekam, eine Entscheidung nennen, vermischen wir unsere eigene Mitte mit der eines anderen. Wenn wir ein Ziel als Ergebnis lesen oder eine theoretische Kapazität als tatsächliche, vermischen wir das, was wir gehofft haben, mit dem, was passiert ist. Wenn wir das Fehlen eines Dokuments als Beweis lesen, dass etwas nicht geschehen ist, vermischen wir das Gedächtnis der Organisation mit der Wirklichkeit. Und wenn wir eine alte Entscheidung mit dem erzählen, was wir heute wissen, vermischen wir das Vorher mit dem Nachher und machen uns entweder klüger oder törichter, als wir waren.
+Von alldem scheint mir heute eine Unterscheidung die nützlichste. Wer fragt, ob eine Entscheidung gut war, stellt in Wahrheit drei Fragen. Erstens: War die Entscheidung gut, gemessen an der Information, den Alternativen, der Überlegung und dem Risiko, die an jenem Tag bekannt waren? Zweitens: Ist sie gut ausgegangen? Drittens: Wurde das Ergebnis überhaupt gemessen? Ein Bericht beantwortet nur die zweite, und nur, wenn es eine Zahl gibt. Wird das Ergebnis nicht gemessen, wird die Entscheidung dadurch nicht unbeurteilbar; die erste Frage bleibt immer offen. Aber um sie zu beantworten, muss jener Tag etwas Schriftliches hinterlassen haben.
 
-Ich sage nicht, dass ich das vermieden habe. Viele dieser Vermischungen habe ich während dieser Reihe in meinen eigenen Unterlagen gefunden, und einige in Texten auf dieser Seite, die ich später korrigieren musste.
+Einige dieser Vermischungen stecken auch in meinen eigenen Unterlagen, und einige standen in Texten auf dieser Seite, die inzwischen korrigiert wurden. Sie zu kennen genügt nicht, um sie zu vermeiden.
 
 ## Die Werkzeuge, die von mir abhängen
 
-Es gibt noch eine Grenze, die ich hier nennen möchte, weil sie direkt mit dem Thema zu tun hat.
+Es gibt noch eine Grenze, die direkt damit zu tun hat. Front Desk Control und die Werkzeuge auf dieser Seite habe ich selbst gebaut. Sie sind von keinem Arbeitgeber offiziell genehmigt, und niemand sonst aktualisiert sie. Das ist genau die Schwäche, die diese Seite bei anderen beschrieben hat: ein System, das funktioniert, solange derjenige da ist, der es gebaut hat. Ein Entscheidungsprotokoll, das nur ein Mensch führt, ist kein Gedächtnis der Organisation. Es ist ein persönliches Gedächtnis, nur etwas geordneter.
 
-Front Desk Control und die Werkzeuge auf dieser Seite habe ich selbst gebaut. Sie sind von keinem Arbeitgeber offiziell genehmigt, und niemand sonst aktualisiert sie. Das ist genau die Schwäche, die ich auf dieser Seite bei anderen beschrieben habe: ein System, das funktioniert, solange derjenige da ist, der es gebaut hat. Ein Entscheidungsprotokoll, das nur ein Mensch führt, ist kein Gedächtnis der Organisation. Es ist ein persönliches Gedächtnis, nur etwas geordneter.
+Ich habe dafür keine Lösung. Ich notiere es, weil es unehrlich wäre, das Aufschreiben von Entscheidungen zu empfehlen und das wegzulassen.
 
-Ich habe dafür keine Lösung. Ich notiere es, weil es unehrlich wäre, das Aufschreiben von Entscheidungen zu empfehlen, ohne zu sagen, dass ich dieses Problem selbst habe.
+## Sechs Zeilen, vor dem Ergebnis
 
-## Was ich heute tun würde
+Was folgt, ist eine Empfehlung, keine Praxis aus dem Jahr 2025.
 
-Das ist meine Empfehlung von heute, keine Praxis, die ich aus dem Jahr 2025 vorzeigen kann.
+Die Entscheidung wird aufgeschrieben, bevor das Ergebnis bekannt ist. Kein Bericht: sechs Zeilen. Was ich jetzt weiß und von wem; was ich wähle; was ich nicht wähle und warum; was mich umstimmen würde; wer entscheidet und wer umsetzt; wann ich es mir wieder ansehe. Danach wird nichts mehr geändert. Wenn das Datum kommt, kommt nur eine Zeile hinzu: was passiert ist und was ich verstanden habe.
 
-Ich würde die Entscheidung aufschreiben, bevor das Ergebnis bekannt ist. Keinen Bericht. Sechs Zeilen: was ich jetzt weiß und von wem; was ich wähle; was ich nicht wähle und warum; was mich umstimmen würde; wer entscheidet und wer umsetzt; wann ich es mir wieder ansehe. Danach würde ich es nicht mehr ändern. Wenn das Datum käme, würde ich nur eine Zeile hinzufügen: was passiert ist und was ich verstanden habe.
+Der Grund, es vorher zu tun, ist nicht bürokratisch. Nach dem Ergebnis wird jede Entscheidung im Kopf umgeschrieben. Geht sie gut aus, erinnern wir uns, dass wir sicher waren; geht sie schlecht aus, erinnern wir uns an die Zweifel. Wie oft ich das selbst getan habe, kann ich nicht messen, und genau das ist das Problem: Ohne die Notiz von vorher gibt es nichts, woran man es messen könnte.
 
-Der Grund, warum es vorher geschehen muss, ist nicht bürokratisch. Nach dem Ergebnis wird jede Entscheidung im Kopf umgeschrieben. Ist sie gut ausgegangen, erinnern wir uns, dass wir sicher waren. Ist sie schlecht ausgegangen, erinnern wir uns, dass wir Zweifel hatten. Ich weiß nicht, wie oft ich das selbst getan habe, und genau das ist das Problem: Ohne die Notiz von vorher gibt es keine Möglichkeit, es zu wissen.
+Zwei Zeilen tragen mehr Gewicht als die anderen. Die fünfte, „wer entscheidet“, ist die, die dem Material aus dem Jahr 2025 am meisten fehlte. Sie trennt die Entscheidung von Anfang an von der Empfehlung. Lautet die Antwort nicht „ich“, braucht das, was ich schreibe, den Namen dessen, der entscheidet, und ein Datum, bis zu dem ich eine Antwort erwarte. Ohne beides kann eine Empfehlung für immer in dem Zustand bleiben, auf den diese Reihe mehrmals gestoßen ist: weder genehmigt noch abgelehnt, einfach ohne Antwort.
 
-Die fünfte Zeile ist die, die ich mir 2025 am meisten gewünscht hätte. „Wer entscheidet“ trennt die Entscheidung von Anfang an von der Empfehlung. Lautet die Antwort nicht „ich“, dann braucht das, was ich schreibe, den Namen dessen, der entscheidet, und ein Datum, bis zu dem ich eine Antwort erwarte. Ohne beides kann die Empfehlung für immer in dem Zustand bleiben, den ich auf dieser Seite mehrmals beschrieben habe: weder genehmigt noch abgelehnt, einfach ohne Antwort.
-
-Und die vierte Zeile ist die, die das Protokoll wertvoll macht. Eine Entscheidung, die nicht sagt, was sie ändern würde, kann sich nie als falsch herausstellen. Sie kann nur Pech gehabt haben.
+Die vierte macht das Protokoll wertvoll. Eine Entscheidung, die nicht sagt, was sie ändern würde, kann sich nie als falsch herausstellen. Sie kann nur Pech gehabt haben.
 
 ## Das Protokoll einer Entscheidung
 
-Die Karte unten hat diese sechs Zeilen. Füllen Sie sie für eine einzige Entscheidung aus, bevor man weiß, wie sie ausgeht, und ändern Sie sie danach nicht mehr. Die [Maßnahmenliste](/de/tools/action-tracker/) hält die Maßnahme, die daraus entsteht, mit einem Namen, einer Frist und einer Kontrolle fest, damit sie in der Kommunikation des Tages nicht verloren geht. [Hoshin Kanri](/de/tools/hoshin-kanri/) verbindet sie mit dem Ziel, dem sie dient, und zeigt Ihnen, wann eine kleine alltägliche Entscheidung in eine andere Richtung läuft als die, die oben entschieden wurde.
+Diese Reihe begann mit dem Satz, dass eine Entscheidung nicht der Moment ist, in dem man Ja oder Nein sagt. Nach zehn Essays scheint mir nicht das Ergebnis der zerbrechlichste Teil zu sein. Es ist das Vorher, das Wissen jenes Tages. Das Ergebnis lässt sich oft auch später noch messen. Das Vorher nicht: Jeder Blick zurück bringt das Wissen des Nachher mit.
+
+Die Karte unten hat die sechs Zeilen. Füllen Sie sie für eine einzige Entscheidung aus, bevor man weiß, wie sie ausgeht, und ändern Sie sie danach nicht mehr. Die [Maßnahmenliste](/de/tools/action-tracker/) hält die Maßnahme, die daraus entsteht, mit einem Namen, einer Frist und einer Kontrolle fest, damit sie in der Kommunikation des Tages nicht verloren geht. [Hoshin Kanri (X-Matrix)](/de/tools/hoshin-kanri/) verbindet sie mit dem Ziel, dem sie dient, und zeigt Ihnen, wann eine kleine alltägliche Entscheidung in eine andere Richtung läuft als die, die oben entschieden wurde.
 
 Nach ein paar Karten haben Sie etwas, das ich aus dem Jahr 2025 nicht habe: eine Spur dessen, was Sie wussten, bevor Sie wussten, wie es ausgegangen ist.
