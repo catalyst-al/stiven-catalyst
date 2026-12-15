@@ -5,7 +5,7 @@ category: Udhëheqje
 series: anatomy-of-a-decision
 status: published
 featured: true
-summary: "Rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final para nisjes. Nuk kam asnjë dokument që tregon çfarë u bë me to. Kjo ese është për atë që i detyrohet një rekomandim atij që vendos, dhe për heshtjen pas tij."
+summary: "Rekomandova paraskanimin, skanerët pranë rampës dhe një kontroll final para nisjes. Pas tyre, dosja hesht. Kjo ese është për atë që i detyrohet një rekomandim atij që vendos, dhe për heshtjen pas tij."
 teaser: Një rekomandim ka gjithçka që ka një vendim, përveç pjesës që e bën vendim. Ajo pjesë është e dikujt tjetër.
 description: "Çfarë duhet të ketë një rekomandim për ata që vendosin: opsionet, kostoja e mosveprimit, çfarë do të ta ndryshonte mendjen. Dhe si jeton pa përgjigje."
 deck: "Eseja e pestë e serisë “Anatomia e vendimit”: tri rekomandime pa përgjigje të dokumentuar, një material me masa të propozuara, një analizë kapaciteti me rezultat teorik, çfarë i detyrohet një rekomandim atij që vendos, dhe pse heshtja nuk duhet kthyer në histori."
@@ -35,52 +35,50 @@ firstMove:
   - "Për një rekomandim pa përgjigje, shkruaj vetëm atë që di: kur u dërgua, kujt, dhe çfarë nuk di. Mos shto arsyen e heshtjes."
 ---
 
-Në vitin 2025 rekomandova tri gjëra për rampën: paraskanimin, skanerët pranë rampës dhe një kontroll final para
-nisjes. Qëllimi ishte i qartë: të ulej koha e ngarkimit, të ulej numri i porosive të paplota dhe të pakësoheshin
-lëvizjet e panevojshme të shoferëve.
+Në vitin 2025 rekomandova tri gjëra për rampën: paraskanimin, skanerët pranë rampës dhe një kontroll final para nisjes.
+Qëllimi ishte i qartë: të ulej koha e ngarkimit, të ulej numri i porosive të paplota dhe të pakësoheshin lëvizjet e
+panevojshme të shoferëve.
 
-Nuk kam asnjë dokument që tregon se u miratuan. Nuk kam asnjë dokument që tregon se u zbatuan. Nuk kam as dokument që
-tregon se u refuzuan. Kontrollova email-et dhe nuk gjeta përgjigje me shkrim. Nuk e di kush i mori përfundimisht, dhe
-nuk e di nëse dikush dha një vendim me gojë që nuk mbeti askund.
+Këtu dosja ndalet. Nuk ka miratim me shkrim, as zbatim të shënuar, as refuzim, as përgjigje me email.
+Kush i mori në dorë në fund, dhe nëse dikush tha një po ose një jo me gojë që nuk mbeti askund, nga letrat nuk shihet.
 
-Kjo ese nuk mund të thotë si përfundoi. Mund të thotë diçka tjetër, që sot më duket më e dobishme: çfarë duhet të ketë
-një rekomandim kur vendimi nuk është yti, dhe si jeton me heshtjen pas tij pa e kthyer në histori.
+Kjo ese nuk mund të tregojë si përfundoi. Mund të tregojë diçka tjetër, që sot më duket më e dobishme: çfarë duhet të
+ketë një rekomandim kur vendimi nuk është yti, si gjykohet kur fati i tij mbetet i panjohur, dhe si jeton me heshtjen
+pas tij pa e kthyer në histori.
 
 ## Çfarë ka në dosje
 
-Kam tri lloje dokumentesh nga ajo periudhë, dhe secili është rekomandim në një formë tjetër.
+Nga ajo periudhë kanë mbetur tri gjëra, dhe secila është rekomandim në një formë tjetër.
 
-I pari janë vetë tri rekomandimet për rampën. Kam emrat e tyre dhe qëllimin. Nuk kam një dokument ku të jenë krahasuar
-me opsione të tjera, ku të jetë vlerësuar kostoja e tyre ose ku të jetë shkruar çfarë do të ndodhte nëse nuk bëhej
-asgjë.
+E para janë vetë tri rekomandimet për rampën. Në letër kanë mbetur emrat dhe qëllimi. Një krahasim me opsione të tjera,
+një vlerësim kostoje, një rresht për atë që do të ndodhte po të mos bëhej asgjë: këto nuk janë aty.
 
-I dyti është materiali i takimit operativ të 12 qershorit 2025. Ai kishte masa të propozuara: kontrolle cilësie në
-rampë, një përgjegjës për skanerët, postera me procedurat, trajnim për produktet delikate dhe të rënda, ndjekja e
-partnerëve të transportit. Materiali dokumenton lidhjen mes analizës dhe propozimit. Nuk dokumenton miratimin, as nga
-kush.
+E dyta është materiali i takimit operativ të 12 qershorit 2025, me masa të propozuara: kontrolle cilësie në rampë, një
+përgjegjës për skanerët, postera me procedurat, trajnim për produktet delikate dhe të rënda, ndjekja e partnerëve të
+transportit. Materiali tregon si lindi propozimi nga analiza. Për miratimin, dhe për atë që do ta jepte, hesht.
 
-I treti është një analizë kapaciteti për zonën e ftohtë. Propozimi ishte të kalohej nga pesë në shtatë pozicione për
-nivel. Në teori, kjo jepte rreth 40% më shumë kapacitet. Këtu fjala "teori" ka peshë: 40% është një llogaritje mbi
-pozicionet, jo një rezultat i matur, dhe nuk kam konfirmim që propozimi u zbatua.
+E treta është një analizë kapaciteti për zonën e ftohtë: nga pesë në shtatë pozicione për nivel, që në teori jepte rreth
+40% më shumë kapacitet. Këtu fjala "teori" ka peshë. 40% është llogaritje mbi pozicionet, jo rezultat i matur, dhe
+propozimi mbetet propozim.
 
-Tri dokumente, tri forma, e njëjta pikë ku ndalen: aty ku do të duhej të fillonte vendimi i dikujt tjetër.
+Tri dokumente, tri forma, dhe e njëjta pikë ku ndalen: aty ku do të duhej të fillonte vendimi i dikujt tjetër.
 
 ## Çfarë i detyrohet një rekomandim atij që vendos
 
-Te [Idetë e atyre që e bëjnë punën](/sq/insights/ideas-from-the-people-who-do-the-work/) shkrova si do t'i përgjigjesha
-sot një shefi turni që sjell një propozim që e kalon autoritetin tim: do të shihja problemin që zgjidh, do të kërkoja
-argumentet operative dhe do ta çoja te niveli që vendos. Nuk do ta refuzoja vetëm sepse nuk kam kompetencën ta miratoj.
+[Idetë e atyre që e bëjnë punën](/sq/insights/ideas-from-the-people-who-do-the-work/) përshkruan si do t'i përgjigjesha
+sot një shefi turni që sjell një propozim përtej autoritetit tim: do të shihja problemin që zgjidh, do të kërkoja
+argumentet operative dhe do ta çoja te niveli që vendos, pa e refuzuar vetëm sepse nuk kam kompetencën ta miratoj.
 
-Kur e lexoj atë parim nga ana tjetër, si dikush që dërgon rekomandimin lart, shoh që ai i kërkon propozimit më shumë
-sesa gjej sot në dosjen time.
+I lexuar nga ana tjetër, nga ai që e dërgon rekomandimin lart, ky parim i kërkon propozimit më shumë sesa gjej sot në
+dosjen time.
 
-Ai që vendos nuk ka parë rampën që kam parë unë. Nuk ka qenë aty kur shoferi priste. Ka një buxhet, rreziqe të tjera dhe
-rekomandime të tjera në tavolinë. Për të vendosur, i duhen disa gjëra që unë, nga rampa, i kisha në kokë dhe rrallë në
-letër.
+Ai që vendos nuk e ka parë rampën që kam parë unë. Nuk ka qenë aty kur shoferi priste. Ka një buxhet, rreziqe të tjera
+dhe rekomandime të tjera në tavolinë. Për të vendosur, i duhen disa gjëra që unë, nga rampa, i kisha në kokë dhe rrallë
+në letër.
 
 I duhet të dijë cilin vendim saktësisht po i kërkoj. "Skanerë pranë rampës" nuk është vendim. "Një provë dy javore në dy
-rampa, me këtë kosto, dhe këtë matje para dhe pas" është vendim. Pa këtë, ai që lexon duhet ta ndërtojë vetë pyetjen para
-se t'i përgjigjet, dhe shumica nuk e bëjnë.
+rampa, me këtë kosto, dhe këtë matje para dhe pas" është vendim. Pa këtë, ai që lexon duhet ta ndërtojë vetë pyetjen
+para se t'i përgjigjet, dhe shumica nuk e bëjnë.
 
 I duhet të dijë çfarë kushton mosveprimi. Kjo është pjesa që mungon më shpesh, sepse për atë që e sheh problemin çdo
 ditë, kostoja e mosveprimit duket e qartë. Për atë që nuk e sheh, mosveprimi duket falas.
@@ -89,50 +87,60 @@ I duhet të dijë çfarë është teori dhe çfarë është provë. 40% e zonës
 fjalë, i jap atij që vendos një premtim që nuk e kam, dhe nëse vendos mbi të, gabimi im bëhet i tiji.
 
 Dhe i duhet të dijë çfarë do të ma ndryshonte mendjen. Kjo duket e çuditshme në një rekomandim, sepse rekomandimi duket
-sikur duhet të bindë. Por ai që vendos ka nevojë të dijë ku janë pikat e dobëta para se t'i gjejë vetë. Një rekomandim
-që thotë "nëse koha e ngarkimit nuk bie brenda dy javësh, kjo nuk po funksionon" është më i lehtë për t'u miratuar,
-sepse është më i lehtë për t'u ndalur.
+sikur duhet të bindë. Por ai që vendos ka nevojë t'i dijë pikat e dobëta para se t'i gjejë vetë. Një rekomandim që thotë
+"nëse koha e ngarkimit nuk bie brenda dy javësh, kjo nuk po funksionon" është më i lehtë për t'u miratuar, sepse është
+më i lehtë për t'u ndalur.
 
-Nuk kam dokument që tregon se rekomandimet e mia i kishin këto pjesë. Nga ajo që kam, mund të them vetëm se kishin
-qëllimin. Kjo është pak për dikë që duhet të vendosë.
+## Tri pyetje që heshtja i ngatërron
+
+Një rekomandim që nuk ia di fatin duket sikur nuk gjykohet dot. Por kjo bashkon tri pyetje në një.
+
+E para është sa i mirë ishte rekomandimi ditën kur u dërgua: çfarë informacioni kishte brenda, cilat alternativa, çfarë
+arsyetimi, cilin rrezik e njihte. E dyta është çfarë rezultati do të jepte, po të zbatohej. E treta është nëse ai
+rezultat do të matej ndonjëherë. Heshtja ua merr përgjigjen dy pyetjeve të fundit. Të parën e lë të paprekur, sepse
+përgjigjja e saj ndodhet te vetë rekomandimi.
+
+Kur i vë tri rekomandimet për rampën përballë katër gjërave më sipër, gjej qëllimin. Pyetja e saktë, kostoja e
+mosveprimit, dallimi mes teorisë dhe provës, pika ku do të ndërroja mendje: asnjëra nuk është në atë që ka mbetur. Mund
+të jenë thënë me gojë. Por për dikë që duhet të vendosë mbi një letër, qëllimi vetëm është pak, dhe ky gjykim vlen
+cilado qoftë ajo që ndodhi më pas.
 
 ## Heshtja
 
-Pjesa më e vështirë e një rekomandimi nuk është ta shkruash. Është periudha pas tij, kur nuk vjen asgjë.
+Pjesa më e vështirë e një rekomandimi nuk është ta shkruash. Është koha pas tij, kur nuk vjen asgjë.
 
-Heshtja ka një tundim: ta mbushësh me një shpjegim. "E refuzuan." "Nuk e lexuan." "Nuk u intereson rampa." Secili nga
-këto shpjegime është histori, jo fakt, dhe secili e bën më të lehtë heshtjen për atë që e pret, sepse ia jep një fajtor.
-Por nuk kam asnjë dokument që mbështet ndonjërin prej tyre. Mund të jenë shqyrtuar dhe shtyrë për arsye buxheti. Mund
-të jenë përfshirë në diçka më të madhe që nuk e shihja. Mund të jetë dhënë një përgjigje me gojë që nuk e kam shkruar.
-Mungesa e dokumentit nuk është provë se diçka nuk ndodhi.
+Heshtja ka një tundim: ta mbushësh me një shpjegim. "E refuzuan." "Nuk e lexuan." "Nuk u intereson rampa." Secili është
+histori, jo fakt, dhe secili e lehtëson pritjen, sepse i jep asaj një fajtor. Por heshtja lejon edhe histori të tjera,
+po aq të mundshme. Rekomandimet mund të jenë shqyrtuar dhe shtyrë për arsye buxheti. Mund të jenë përfshirë në diçka më
+të madhe që nuk e shihja. Mund të ketë pasur një përgjigje me gojë që nuk u shkrua. Asnjëra nuk ka të drejtë të zërë
+vendin e faktit, dhe mungesa e një letre nuk provon që diçka nuk ndodhi.
 
-Ajo që mund të them është më e vogël dhe më e pakëndshme: nuk kam dokument që tregon se e ndoqa përgjigjen deri në
-fund. Nuk kam shënim nëse pyeta përsëri, kur dhe kë. Nëse rekomandimi im kishte një datë kur prisja përgjigje, nuk e kam atë
-datë të shkruar.
+Heshtja ka edhe një anë timen, më të pakëndshme. Në letër nuk ka gjurmë që e ndoqa përgjigjen deri në fund: nëse pyeta
+sërish, kur dhe kë, nëse kisha një datë kur e prisja. Sipas së njëjtës logjikë, kjo nuk provon që nuk pyeta. Tregon
+vetëm se, edhe nëse pyeta, kjo nuk i shërben askujt që e hap dosjen sot.
 
-Rekomandimi pa përgjigje ka një kosto që nuk shkruhet në asnjë raport. Për atë që e dërgon, problemi mbetet në rampë
-dhe ai vazhdon ta shohë çdo ditë. Për ekipin, që ndoshta e ka dëgjuar idenë, mbetet përshtypja që propozimet zhduken.
-Dhe për organizatën mbetet një dosje e hapur që askush nuk e di nëse është e hapur apo e mbyllur.
+Rekomandimi pa përgjigje ka një kosto që nuk hyn në asnjë raport. Për atë që e dërgon, problemi mbetet në rampë dhe ai
+vazhdon ta shohë çdo ditë. Për ekipin, që ndoshta e ka dëgjuar idenë, mbetet përshtypja që propozimet zhduken. Për
+organizatën mbetet një dosje që askush nuk e di nëse është e hapur apo e mbyllur.
 
-## Çfarë do të bëja ndryshe
+## Ana e atij që rekomandon
 
-Te esetë e serisë së kaluar shkrova që sot do të kërkoja një përgjigje me shkrim për çdo propozim. E mbaj këtë, por sot
-mendoj se nuk mjafton. Përgjigjja me shkrim është detyrë e atij që vendos. Unë mund të kontrolloj vetëm anën time.
+Në dy ese të serisë së kaluar, kërkesa ishte një përgjigje me shkrim për çdo propozim. Kërkesa mbetet, por sot më duket
+e mangët, sepse përgjigjja me shkrim është detyrë e atij që vendos. Ai që rekomandon kontrollon vetëm anën e vet, dhe në
+anën time do të shtoja tri gjëra.
 
-Ana ime do të kishte tri gjëra më shumë.
+Rekomandimi do të mbyllej me një pyetje të vetme, që pranon po ose jo: cilin vendim kërkoj, dhe nga kush.
 
-E para, rekomandimi do të përfundonte me një pyetje të vetme, që mund të marrë po ose jo: cilin vendim kërkoj, nga kush.
+Do të kishte opsionet, mosveprimin përfshirë, dhe pranë çdo shifre fjalën që i takon: e matur, e llogaritur, e
+vlerësuar.
 
-E dyta, do të kishte opsionet, mosveprimin përfshirë, dhe çdo shifër do të kishte pranë fjalën që i takon: e matur, e
-llogaritur, e vlerësuar.
+Dhe do të kishte një datë. Jo si presion, por si marrëveshje me veten: nëse deri atëherë nuk ka përgjigje, pyes edhe një
+herë, me shkrim, dhe e shënoj që pyeta. Nëse heshtja vazhdon edhe pas kësaj, rekomandimi shënohet "pa përgjigje", jo "i
+refuzuar". Dallimi duket i vogël. Për atë që vjen pas dhe e gjen dosjen, nuk është.
 
-E treta, do të kishte një datë. Jo si presion, por si marrëveshje me veten: nëse deri atëherë nuk ka përgjigje, pyes
-përsëri një herë, me shkrim, dhe e shënoj që pyeta. Pas kësaj, nëse heshtja vazhdon, rekomandimi shënohet si "pa
-përgjigje", jo si "i refuzuar". Ky dallim duket i vogël. Për atë që vjen pas meje dhe gjen dosjen, nuk është.
-
-Asgjë nga këto nuk garanton që rekomandimi miratohet. Nuk është ky qëllimi. Qëllimi është që vendimi, cilido qoftë, të
-merret nga dikush që kishte para vetes atë që i duhej, dhe që pas vitesh të mund të thuhet çfarë u vendos, jo vetëm
-çfarë u propozua.
+Asgjë nga këto nuk e garanton miratimin, dhe nuk është ky qëllimi. Qëllimi është që vendimi, cilido qoftë, të merret nga
+dikush që kishte para vetes atë që i duhej, dhe që pas vitesh të mund të thuhet çfarë u vendos, jo vetëm çfarë u
+propozua.
 
 ## Dosja e një rekomandimi
 
@@ -146,6 +154,11 @@ njërën për tjetrën.
 
 <!--
 KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
+
+RAUNDI I DYTË (15 dhjetor 2026): teksti më sipër është versioni i rishikuar, i njëjtë me faqen në
+src/content/sq/insights/. Tabela më poshtë mbetet burimi i fakteve; disa formulime që citon i përkasin
+versionit të parë. Faktet e reja të raundit (shifrat e 7 prillit 2025, titulli "Courier Service
+Coordinator", emëruesi i pandryshuar) janë te docs/seria-anatomia-e-vendimit.md.
 
 | Pohimi në ese | Burimi |
 |---|---|

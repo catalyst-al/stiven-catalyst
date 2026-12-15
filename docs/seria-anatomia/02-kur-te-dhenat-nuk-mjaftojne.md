@@ -5,10 +5,10 @@ category: Operacione
 series: anatomy-of-a-decision
 status: published
 featured: true
-summary: "0,63%, me 13 raste. Katër raste më shumë, dhe e njëjta periudhë do të ishte mbi objektiv. Për çfarë vendimi mjafton një numër i tillë?"
+summary: "0,63%, me 13 raste. Katër raste më shumë, mbi të njëjtin numër porosish, dhe shifra do të ishte mbi objektiv. Për çfarë vendimi mjafton një numër i tillë?"
 teaser: Operacioni nuk pret që të dhënat të jenë të plota. Pyetja nuk është nëse vendos pa to, por si e thua që po vendos pa to.
-description: "Si vendos kur numri është i vogël, periudha e paqartë dhe kategoritë të paplota. Katër shifra nga 2025 dhe çfarë lejonin të vendosje."
-deck: "Eseja e dytë e serisë “Anatomia e vendimit”: katër shifra të dokumentuara, sa lëviz një përqindje e ndërtuar mbi 13 raste, një material ku numrat dhe masat flasin për gjëra të ndryshme, dhe pse vendimi duhet të thotë çfarë do ta ndryshonte."
+description: "Si vendos kur numri është i vogël, periudha e pashënuar dhe kategoritë të paplota: shifra nga 2025 dhe çfarë lejonin të vendosje."
+deck: "Eseja e dytë e serisë “Anatomia e vendimit”: shifra pa periudhë të shënuar, sa lëviz një përqindje e ndërtuar mbi 13 raste, një material ku numrat dhe masat flasin për gjëra të ndryshme, dhe pse vendimi duhet të thotë çfarë do ta ndryshonte."
 relatedTools:
   - /tools/kpi-diagnostic/
   - /tools/sigma-control-chart/
@@ -35,105 +35,105 @@ firstMove:
 
 Në një raport të qershorit 2025, porositë e paplota ishin 0,63%, me 13 raste. Objektivi ishte 0,8%.
 
-Në letër, kjo është një shifër e gjelbër. E kam përdorur në këtë faqe disa herë, dhe çdo herë e kam shkruar bashkë me
-numrin e rasteve. Por vetëm kur u ula ta shkruaja këtë ese bëra një llogaritje të thjeshtë: nëse 13 raste bëjnë 0,63%,
-atëherë një rast vlen rreth 0,05 pikë përqindjeje. Katër raste më shumë, dhe e njëjta periudhë do të ishte rreth 0,82%,
-mbi objektiv.
+Në letër, një shifër e gjelbër. Një llogaritje e thjeshtë e bën më pak të qetë. Nëse 13 raste bëjnë 0,63%, një rast vlen
+rreth 0,05 pikë përqindjeje, dhe pas shifrës duhet të jenë rreth dy mijë porosi. Katër raste më shumë, mbi të njëjtin
+numër porosish, dhe shifra do të ishte rreth 0,82%, mbi objektiv. Supozimi i emëruesit ka rëndësi: nëse vëllimi
+ndryshon, ndryshon edhe pesha e një rasti. Por rendi i madhësisë mbetet. Mes së gjelbrës dhe së kuqes qëndronin disa
+porosi.
 
-Katër çanta. Një mëngjes i keq në një zonë të vetme mund t'i jepte katër çanta.
+Disa porosi të paplota mund t'i japë një mëngjes i keq në një zonë të vetme.
 
-Nuk e shkruaj këtë për ta zhvlerësuar shifrën. 13 raste janë 13 raste, dhe të kesh 13 në vend të 17 nuk është pa
-rëndësi. E shkruaj sepse kjo ese është për pyetjen që menaxheri në një operacion ditor e has më shpesh se çdo tjetër,
-dhe rrallë e thotë me zë: për çfarë vendimi më mjafton ky numër?
+13 raste nuk janë të papërfillshme, dhe 13 nuk janë 17. Por shifra ngre pyetjen që menaxheri i një operacioni ditor e
+has më shpesh se çdo tjetër dhe e thotë më rrallë me zë: për çfarë vendimi më mjafton ky numër?
 
-## Katër shifra
+## Shifra pa periudhë
 
-Për dëmet dhe porositë e paplota në 2025 kam katër shifra të dokumentuara. Dëmet ishin 1,06% në prill, kundrejt
-objektivit 0,8%, dhe 0,97% në një raport të qershorit. Porositë e paplota ishin 1,18% në prill, kundrejt të njëjtit
-objektiv, dhe 0,63% me 13 raste në një raport të qershorit.
+Më 7 prill 2025 u komunikuan katër shifra të operacionit: koha e ngarkimit 24 minuta, kundrejt objektivit 20; vonesat
+2,2%, kundrejt 2,0%; porositë e paplota 1,18% dhe dëmet 1,06%, të dyja kundrejt 0,8%. Në raporte të qershorit, dëmet
+ishin 0,97% dhe porositë e paplota 0,63%.
 
-Kaq. Nuk kam një seri të plotë mujore. Nuk kam prova për muaj të plotë mbi ose nën objektiv; kam rezultate të veçanta.
-Në tetor 2026 hoqa nga një ese të kësaj faqeje një fjali që thoshte se objektivi i dëmeve ishte arritur në disa muaj,
-pikërisht sepse nuk kisha dokumente për muaj të plotë.
+Lexuar njëra pas tjetrës, këto shifra duken si histori: porositë e paplota gati përgjysmë, dëmet poshtë. Por shifrat e 7
+prillit nuk thonë cilën periudhë mbulojnë. Prilli sapo kishte nisur; mund të jenë të marsit, të një jave, të disa
+ditëve. As raportet e qershorit nuk e shënojnë periudhën. Kur nuk dihet çfarë mat secila, dy matje nuk tregojnë një
+rënie. Tregojnë dy numra.
 
-Dhe ka një detaj që sot e shoh më qartë se atëherë. Shifrat e prillit janë mujore. Për ato të qershorit, burimi im
-thotë "në një raport të qershorit". Nuk thotë nëse ai raport mbulonte një ditë, një javë apo gjithë muajin. Nëse
-krahasoj 1,18% të prillit me 0,63% të qershorit dhe them "ra përgjysmë", mund të jem duke krahasuar një muaj me një
-ditë. Ndoshta jo. Por nuk e di, dhe një menaxher që nuk e di këtë nuk duhet të flasë për rënie.
+Në tetor 2026, nga një ese e kësaj faqeje u hoq fjalia se objektivi i dëmeve ishte arritur në disa muaj. Arsyeja ishte e
+njëjta: rezultatet ishin të veçanta, jo muaj të plotë.
 
-## Çfarë lejonin të vendosje
+Kjo nuk e bën të pavlefshme shifrën e qershorit. E bën të vlefshme për diçka më të vogël nga ç'duket.
 
-Operacioni nuk pret që të dhënat të jenë të plota. Çdo mëngjes kishte nisje, dhe rishikimi ditor i KPI-ve duhej të
-mbyllej me një veprim: kush, çfarë ndryshojmë, çfarë kontrollojmë nesër. Nuk mund të thoja "të presim deri në fund të
-muajit që të kemi një seri".
+## Çfarë lejon një numër i vogël
 
-Sot do ta formuloja kështu: një numër i vogël nuk të ndalon të vendosësh. Të ndalon të vendosësh disa gjëra.
+Operacioni nuk pret që të dhënat të jenë të plota. Çdo mëngjes ka nisje, dhe rishikimi ditor i KPI-ve duhej të mbyllej
+me një veprim: kush, çfarë ndryshojmë, çfarë kontrollojmë nesër. "Të presim fundin e muajit" nuk ishte përgjigje.
 
-Me 13 raste mund të vendosësh të shkosh e të shohësh. Mund të vendosësh të pyesësh ku ndodhën, nëse janë të gjitha në
-një zonë, nëse kanë të njëjtin shkak. Mund të vendosësh një veprim për nesër që kushton pak dhe kthehet lehtë. Këto janë
-vendime që kërkojnë pak siguri, sepse nëse gabon, e kupton shpejt dhe nuk ke humbur shumë.
+Një numër i vogël nuk të ndalon të vendosësh. Të ndalon të vendosësh disa gjëra.
 
-Me 13 raste nuk mund të thuash që një masë funksionoi. Nuk mund të ndryshosh një standard për gjithë rampën. Nuk mund t'i
-thuash dikujt lart që problemi u zgjidh. Këto janë vendime që, sa më të mëdha, aq më shumë kërkojnë që numri të mbajë
-peshë, dhe 13 raste nuk mbajnë shumë.
+Me 13 raste mund të shkosh e të shohësh. Mund të pyesësh ku ndodhën, nëse janë në një zonë, nëse kanë të njëjtin shkak.
+Mund të vendosësh për nesër diçka që kushton pak dhe kthehet lehtë. Këto vendime kërkojnë pak siguri, sepse nëse gabon,
+e kupton shpejt.
 
-Nuk po them që këtë dallim e bëja gjithmonë qartë në 2025. Punoja me përqindje dhe me numër rastesh, dhe raportet i
-kishin të dyja. Por nuk kam asnjë dokument ku të kem shkruar, pranë një vendimi, sa siguri kërkonte ai vendim. Ajo ishte
-diçka që, në rastin më të mirë, ndodhte në kokë.
+Me 13 raste nuk mund të thuash që një masë funksionoi. Nuk mund të ndryshosh standardin për gjithë rampën, as t'i thuash
+dikujt lart që problemi u zgjidh. Sa më i madh vendimi, aq më shumë peshë i kërkon numrit, dhe 13 raste nuk mbajnë
+shumë.
 
-## Një material ku numrat dhe masat flasin për gjëra të ndryshme
+Raportet e 2025 kishin të dyja, përqindjen dhe numrin e rasteve. Ajo që nuk shihet në to, pranë asnjë vendimi, është sa
+siguri kërkonte vendimi. Në rastin më të mirë, kjo peshë matej në kokë.
 
-Kam një dokument që më mësoi diçka për këtë pa dashjen time. Materiali i takimit operativ të 12 qershorit 2025 kishte
-vonesat: 2,8%, me 58 raste. Kishte edhe shkaqet: trafiku 17, performanca e shoferëve 16, ngarkimi 4. Dhe kishte masat e
-propozuara: kontrolle cilësie në rampë, përgjegjësi e përcaktuar për skanerët, postera me procedurat, trajnim për
-produktet delikate dhe të rënda, ndjekja e partnerëve të transportit.
+## Kur numrat dhe masat flasin për gjëra të ndryshme
 
-Kur e lexoj sot, shoh dy gjëra.
+Materiali i takimit operativ të 12 qershorit 2025 kishte vonesat: 2,8%, me 58 raste. Kishte shkaqet: trafiku 17,
+performanca e shoferëve 16, ngarkimi 4. Dhe kishte masat e propozuara: kontrolle cilësie në rampë, përgjegjësi e
+përcaktuar për skanerët, postera me procedurat, trajnim për produktet delikate dhe të rënda, ndjekja e partnerëve të
+transportit.
 
-E para: tri kategoritë mbledhin 37 raste. Mbeten 21 nga 58 për të cilat në materialin që kam nuk shoh asnjë kategori. Ato
-mund të kenë qenë të ndara në kategori të tjera që nuk më kanë mbetur, ose mund të kenë qenë "të tjera". Nuk e di. Por
-një e treta e vonesave pa emër është shumë për të vendosur se ku lind problemi.
+Tri kategoritë mbledhin 37 raste. 21 nga 58 mbeten në material pa shkak. Mund të kenë qenë "të tjera", mund të kenë qenë
+të ndara diku tjetër. Sido që të jetë, një e treta e vonesave pa emër është shumë për të thënë ku lind problemi.
 
-E dyta: masat nuk dukeshin si përgjigje e drejtpërdrejtë ndaj atyre tri shkaqeve. Ngarkimi kishte vetëm katër raste
-vonese, dhe pjesa më e madhe e masave ishte për rampën dhe për produktet. Ka një shpjegim të arsyeshëm: masat mund të
-ishin për dëmet dhe porositë e paplota, jo vetëm për vonesat, dhe takimi mund të ketë diskutuar shumë më tepër se ç'ka
-në material. Nuk e kam procesverbalin, dhe nuk do ta rindërtoj. Por nëse dikush e merr sot vetëm atë material, nuk e sheh
-lidhjen mes numrave dhe propozimeve. Dhe ajo lidhje është pikërisht pjesa që bën të mundur që dikush lart të vendosë.
+Edhe masat nuk u përgjigjen drejtpërdrejt atyre shkaqeve. Ngarkimi kishte katër raste, ndërsa shumica e masave ishin për
+rampën dhe për produktet. Shpjegimi mund të jetë i thjeshtë: masat mund të synonin edhe dëmet dhe porositë e paplota,
+dhe takimi mund të ketë diskutuar më shumë nga ç'mbeti në letër. Por kush e lexon sot vetëm materialin, nuk e sheh
+lidhjen mes numrave dhe propozimeve. Pikërisht ajo lidhje i lejon dikujt lart të vendosë.
 
-Nuk e shkruaj për të gjetur fajtorë. E shkruaj sepse ky është pikërisht lloji i materialit që unë vetë, si Area Manager i
-atij operacioni, do të duhej ta kisha lexuar me këtë sy.
+Nuk e shkruaj për të gjetur fajtor. Në qershor 2025 isha Area Manager i atij operacioni, dhe ky është materiali që duhej
+lexuar me këtë sy, edhe prej meje.
 
-## Çfarë do ta ndryshonte vendimin
+## Vendimi që thotë çfarë do ta ndryshonte
 
-Ajo që do të bëja ndryshe sot nuk është të mbledh më shumë të dhëna. Në një operacion ditor, të dhënat nuk do të jenë
-kurrë aq sa do të doje, dhe menaxheri që pret të plotat vendos gjithmonë vonë.
+Zgjidhja nuk është të mbledhësh më shumë të dhëna. Në një operacion ditor ato nuk do të jenë kurrë aq sa do të doje, dhe
+kush pret të plotat vendos gjithmonë vonë. Dy zakone më të vogla bëjnë më shumë.
 
-Do të bëja dy gjëra më të vogla.
+I pari: pranë çdo përqindjeje që përdoret për të vendosur, numri i rasteve dhe periudha. "0,63%, 13 raste, raport i
+qershorit, periudha e pashënuar" është më pak mbresëlënëse se "0,63%". Është edhe më e vërtetë, dhe pas tre muajsh i
+tregon lexuesit, edhe atij që e shkroi, sa peshë mban.
 
-E para: pranë çdo përqindjeje që përdor për të vendosur do të shkruaja numrin e rasteve dhe periudhën. Jo si formalitet.
-Sepse vetëm kështu lexuesi, edhe unë vetë pas tre muajsh, e di sa peshë mban. "0,63%, 13 raste, raport i qershorit,
-periudha e pashënuar" është më pak mbresëlënëse se "0,63%". Është edhe më e vërtetë.
+I dyti: para vendimit, të shkruhet çfarë do ta kthente mbrapsht. Nëse vendos një kontroll të ri në rampë sepse porositë
+e paplota u rritën, cila shifër, në sa ditë, do të thoshte që kontrolli nuk po ndihmon? Nëse kjo nuk mund të thuhet para
+vendimit, vendimi nuk po merret mbi të dhëna. Po merret mbi një ndjesi të veshur me numër.
 
-E dyta: para se të vendosja, do të shkruaja çfarë do të më bënte të kthehesha mbrapsht. Nëse vendos një kontroll të ri në
-rampë sepse porositë e paplota u rritën, cila shifër, në sa ditë, do të më thoshte që kontrolli nuk po ndihmon? Nëse nuk
-mund ta them këtë para se të vendos, nuk po vendos mbi të dhëna. Po vendos mbi një ndjesi dhe po e vesh me një numër.
-
-Kjo nuk e bën vendimin më të saktë. E bën më të ndershëm, dhe më të lehtë për t'u korrigjuar kur del gabim.
+Kjo nuk e bën vendimin më të saktë. E bën të gjykueshëm. Edhe nëse rezultati nuk matet kurrë si duhet, mbetet e shkruar
+çfarë dihej, cilat mundësi u peshuan dhe ku ishte rreziku. Mbi këtë mund të gjykohet vendimi, jo vetëm mbi atë që ndodhi
+pas tij.
 
 ## Para se të vendosësh mbi një numër
 
 Te [Një ditë e keqe apo një problem?](/sq/insights/a-bad-day-or-a-problem/) shkrova si dallohet luhatja e zakonshme nga
-një ndryshim i vërtetë. Kjo ese është një hap më para: edhe para se të pyesësh nëse numri ka ndryshuar, pyet sa i madh
-është, çfarë periudhe mbulon dhe çfarë mungon prej tij.
+një ndryshim i vërtetë. Kjo ese i paraprin asaj pyetjeje: para se të pyesësh nëse numri ndryshoi, pyet sa i madh është,
+çfarë periudhe mbulon dhe çfarë mungon prej tij.
 
 Karta më poshtë ka pesë rreshta për një shifër që do të përdorësh për të vendosur: sa raste ka pas saj, cilën periudhë
 mbulon, çfarë mungon nga kategoritë, çfarë po vendos mbi të dhe çfarë do ta ndryshonte vendimin. [KPI
 Diagnostic](/sq/tools/kpi-diagnostic/) e ndan një KPI në pjesët që e përbëjnë, dhe [Sigma Control
-Chart](/sq/tools/sigma-control-chart/) të tregon kur një pikë del vërtet jashtë asaj që pritet. Asnjëri nuk vendos në
-vendin tënd. Të dy të tregojnë sa mund t'i besosh numrit para se të vendosësh.
+Chart](/sq/tools/sigma-control-chart/) tregon kur një pikë del vërtet jashtë asaj që pritet. Asnjëri nuk vendos në
+vendin tënd. Të dy tregojnë sa mund t'i besosh numrit para se të vendosësh.
 
 <!--
 KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
+
+RAUNDI I DYTË (15 dhjetor 2026): teksti më sipër është versioni i rishikuar, i njëjtë me faqen në
+src/content/sq/insights/. Tabela më poshtë mbetet burimi i fakteve; disa formulime që citon i përkasin
+versionit të parë. Faktet e reja të raundit (shifrat e 7 prillit 2025, titulli "Courier Service
+Coordinator", emëruesi i pandryshuar) janë te docs/seria-anatomia-e-vendimit.md.
 
 | Pohimi në ese | Burimi |
 |---|---|

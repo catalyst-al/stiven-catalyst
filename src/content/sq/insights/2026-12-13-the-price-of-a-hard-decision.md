@@ -118,10 +118,10 @@ menaxheri dhe personi janë të dy nën emocion. Dhe personi që korrigjohet nuk
 Është e njëjta logjikë si te rregulli i karrocës në [Anatomia e vendimit](/sq/insights/the-anatomy-of-a-decision/): një
 vendim i zhvendosur nga momenti i presionit te një moment i qetë.
 
-Sa nga katalogu u bë realitet, nuk mund ta them; një matje e rezultatit nuk është në letër. Por vendimi për
-ta shkruar nuk pret rezultatin për t'u gjykuar. Gjykohet nga arsyetimi dhe nga alternativa që kishte përballë.
-Pa të, alternativa do të ishte që çdo pasojë të vendosej nën presion, mbi njerëz që nuk e kishin parë kurrë të shkruar. Një rezultat
-i pamatur e lë të hapur pyetjen nëse katalogu funksionoi. Nuk e lë të hapur pyetjen nëse ishte i arsyeshëm.
+Sa nga katalogu u bë realitet, nuk mund ta them; një matje e rezultatit nuk është në letër. Por vendimi për ta shkruar
+nuk pret rezultatin për t'u gjykuar. Gjykohet nga arsyetimi dhe nga alternativa që kishte përballë. Pa të, alternativa
+do të ishte që çdo pasojë të vendosej nën presion, mbi njerëz që nuk e kishin parë kurrë të shkruar. Një rezultat i
+pamatur e lë të hapur pyetjen nëse katalogu funksionoi. Nuk e lë të hapur pyetjen nëse ishte i arsyeshëm.
 
 Megjithatë, katalogu ashtu siç ka mbetur ka dy boshllëqe, dhe janë ato që do të vija para çdo rreshti tjetër. Për çdo
 masë, kush e vendos dhe kush kontrollon që u zbatua njësoj për të gjithë. Dhe për çdo ritrajnim, si dihet që mbaroi: jo

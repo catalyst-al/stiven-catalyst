@@ -35,23 +35,24 @@ firstMove:
 
 "Vendosa të filloja nga poshtë."
 
-Kështu tregohet zakonisht një rifillim në një vend të ri. Fjalia tingëllon si një moment: një ditë dikush ulet, mendon dhe vendos. Kur i shoh datat e mia një pas një, nuk gjej një moment të tillë.
-Gjej shumë ndryshime, secili me çmimin e vet, dhe vetëm njëri prej tyre ka mbetur i shkruar si vendim.
+Kështu tregohet zakonisht një rifillim në një vend të ri. Fjalia ka formën e një momenti: një mbrëmje dikush ulet,
+peshon dhe vendos. Kur i vë datat e mia njërën pas tjetrës, ai moment nuk del. Del një varg ndryshimesh, secili me
+çmimin e vet, dhe vetëm njëri prej tyre ka mbetur në letër si vendim.
 
-Këtë ese e shkruaj si kronologji, dhe me qëllim e mbaj të thatë. Rrugën e kam treguar te [Të fillosh nga
-zero](/sq/insights/starting-from-zero/) dhe kronologjinë e gjermanishtes te [Menaxheri që nuk ndalon së
-mësuari](/sq/insights/the-manager-who-keeps-learning/). Këtu nuk më intereson çfarë mësova. Më intereson nga sa vendime
-përbëhej ajo që quhet "një vendim".
+Këtë ese e shkruaj si kronologji dhe e mbaj të thatë me qëllim. Rruga vetë është te [Të fillosh nga zero, pasi ke
+drejtuar njerëz dhe biznes](/sq/insights/starting-from-zero/); gjuha ka kronologjinë e saj te [Menaxheri që nuk ndalon
+së mësuari](/sq/insights/the-manager-who-keeps-learning/). Këtu pyetja është tjetër: nga sa vendime përbëhet ajo që e
+quajmë "një vendim".
 
 ## Datat
 
 **2020–2021.** Cluster Manager në Shqipëri: një flagship store në Tiranë, pjesë e rrjetit të dyqaneve, një ekip prej 13
 vetash. Para kësaj, që nga 2015, retail dhe shitje me shumicë.
 
-**2021.** Largimi nga Shqipëria. Muajin nuk e shkruaj, sepse nuk e kam në dokumentet mbi të cilat mbështetet kjo seri.
+**2021.** Largimi nga Shqipëria.
 
 **Nëntor 2021.** Shpërndarës pakosh në miljen e fundit. Më vonë, në të njëjtën kompani, dispeçim për më shumë se 70
-shoferë në turn. Kur saktësisht kalova në dispeçim nuk e kam të shënuar.
+shoferë në turn.
 
 **31 maj 2022.** Regjistrimi në një kurs integrimi.
 
@@ -63,7 +64,7 @@ shoferë në turn. Kur saktësisht kalova në dispeçim nuk e kam të shënuar.
 
 **3 dhjetor 2022.** Provimi A1.
 
-**28 dhjetor 2022.** Konfirmoj me shkrim që nuk mund ta vazhdoj kursin për shkak të punës.
+**28 dhjetor 2022.** Konfirmimi me shkrim: kursin nuk mund ta vazhdoj për shkak të punës.
 
 **Maj 2023.** Night Auditor në një hotel në Frankfurt.
 
@@ -75,69 +76,85 @@ shoferë në turn. Kur saktësisht kalova në dispeçim nuk e kam të shënuar.
 
 **24 janar 2025.** Regjistrimi për provimin B1. **15 shkurt 2025:** provimi. **9 mars 2025:** certifikata.
 
+Tri data mungojnë dhe i lë bosh: muaji i largimit, dita kur kalova nga pakot në dispeçim dhe data kur mbaroi puna si
+Night Auditor. Një datë e përafërt do ta bënte listën më të plotë dhe më pak të vërtetë.
+
 ## Ku janë vendimet
 
-Në këtë listë ka të paktën dhjetë ndryshime. Pas secilit ka një vendim: timin, të dikujt që më pranoi në punë, ose të
-të dyve. Ka edhe vendime që nuk duken fare si ndryshime: të mos ndërroja punë në një muaj të caktuar, të punoja dy punë
-njëkohësisht për gati një vit, çfarë të bëja me gjuhën pas dhjetorit 2022.
+Numëroji rreshtat dhe del të paktën dhjetë ndryshime. Pas secilit qëndron një vendim: imi, i atij që më pranoi në punë,
+ose i të dyve. Ka edhe vendime që nuk duken si ndryshime, sepse nuk lënë rresht: të mos ndërroja punë në një muaj të
+caktuar, të punoja dy punë njëkohësisht për gati një vit, çfarë të bëja me gjuhën pas dhjetorit 2022.
 
-Pse u largova nga Shqipëria, pse zgjodha hotelin pas miljes së fundit, pse kalova në kujdes dhe pse u ktheva te milja e
-fundit: këto arsye nuk janë në këtë ese. Disa janë personale. Asnjëra nuk është e shkruar në dokumentet mbi të cilat e
-ndërtova këtë seri. Do të ishte e lehtë t'i shtoja tani, dhe do të tingëllonin të arsyeshme, sepse çdo njeri që shikon
-pas e gjen arsyen që e lidh një hap me tjetrin. Pikërisht këtë nuk dua ta bëj. Një arsye e shkruar katër vjet më vonë
-është interpretim, jo vendim.
+Arsyet nuk janë në listë. Pse u largova nga Shqipëria, pse hoteli erdhi pas miljes së fundit, pse kujdesi, pse rikthimi
+te milja e fundit: disa janë personale, dhe asnjëra nuk është në letrat mbi të cilat ndërtohet kjo seri. Do të ishte e
+lehtë t'i shtoja sot, dhe do të tingëllonin të arsyeshme, sepse kushdo që shikon pas e gjen fijen që lidh një hap me
+tjetrin. Por një arsye e shkruar katër vjet më vonë është interpretim. Secili hap kishte arsyen e vet në muajin e vet,
+dhe ajo arsye nuk kthehet më në formën që kishte.
 
-Ka edhe një pyetje që nuk e zgjidh dot nga datat: sa nga këto ishin zgjedhje dhe sa ishin e vetmja derë e hapur atë muaj.
-Nga jashtë, të dyja duken njësoj në CV. Nga brenda, nuk janë e njëjta gjë, dhe nuk do të pretendoj se e di përgjigjen
-për secilin rresht.
+Datat nuk e zgjidhin as këtë: sa nga këto ishin zgjedhje dhe sa ishin e vetmja derë e hapur atë muaj. Në CV të dyja
+duken njësoj. Nga brenda nuk janë e njëjta gjë, dhe për shumicën e rreshtave nuk e jap dot përgjigjen me ndershmëri.
 
 ## I vetmi vendim me letër
 
-Njëri prej këtyre vendimeve ka mbetur i shkruar. Më 28 dhjetor 2022 konfirmova me shkrim që nuk mund ta vazhdoja kursin
-e integrimit për shkak të punës.
+Njëri prej tyre ka mbetur i shkruar. Më 28 dhjetor 2022 konfirmova me shkrim që nuk mund ta vazhdoja kursin e integrimit
+për shkak të punës.
 
-Çfarë dija atëherë del nga vetë konfirmimi: puna dhe kursi nuk shkonin bashkë. Çfarë vendosa është po aq e qartë: puna.
-Çfarë ndodhi pas kësaj e tregojnë datat, jo kujtesa. Kursi kishte nisur më 4 korrik 2022, A1 e kisha dhënë më 3 dhjetor.
-Regjistrimi tjetër për një provim gjuhe është më 24 janar 2025, më shumë se dy vjet më vonë. Për kurse ose orë studimi
-mes këtyre datave nuk kam asnjë dokument.
+Konfirmimi ruan atë që ruan zakonisht një vendim i shkruar: përfundimin, jo arsyetimin. Çfarë u zgjodh është e qartë:
+puna. Arsyeja është një fjali: puna dhe kursi nuk shkonin bashkë. Nuk ruan alternativat, nëse pati të tilla, as si dukej
+atë dhjetor rreziku për gjuhën.
 
-Kjo është ajo që quaj çmim i dukshëm te datat. Çmimi i vendimit të 28 dhjetorit nuk shihet në datën e vet. Shihet më
-vonë, te largësia mes dy provimeve, dhe në mënyrë që nuk e sheh askush që lexon vetëm rreshtin "gjermanisht B1".
+Pjesën tjetër e thonë datat. Kursi kishte nisur më 4 korrik 2022, A1 ishte dhënë më 3 dhjetor. Regjistrimi tjetër për
+një provim gjuhe vjen më 24 janar 2025, më shumë se dy vjet më vonë. Çfarë ndodhi me gjuhën në mes, me kurse apo pa to,
+letrat nuk e thonë.
 
-Nuk do ta quaj këtë vendim të gabuar, as të drejtë. Për ta gjykuar do të më duhej të dija çfarë do të kishte ndodhur
-nëse do ta kisha vazhduar kursin: me çfarë do të jetoja, çfarë pune do të humbja, si do të shkonte gjuha. Nuk e di dhe
-nuk mund ta di. Ajo që di është se vendimi u mor, se ka një datë dhe se pasoja e tij është e matshme vetëm në një
-drejtim: sa kohë kaloi deri te provimi tjetër.
+Ky është çmimi që shihet vetëm te datat. Në ditën e vet vendimi nuk kushton asgjë të dukshme; kostoja del më vonë, te
+largësia mes dy provimeve, dhe nuk e sheh askush që lexon vetëm rreshtin "gjermanisht B1".
 
-## Çfarë kuptoj sot
+A ishte vendim i mirë? Kjo pyetje përmban tri pyetje, dhe ia vlen t'i mbash ndaras. Cilësia e vendimit gjykohet me atë
+që dihej atë ditë: informacioni, alternativat, arsyetimi, rreziku i njohur. Për këtë, letra ruan një përfundim dhe një
+arsye; çdo gjë tjetër do të duhej rindërtuar, dhe një rindërtim nga sot do të ishte gjykimi i sotëm i veshur si i
+djeshëm. Cilësia e rezultatit kërkon të dish si do të kishte shkuar rruga tjetër: me çfarë do të jetoja, çfarë pune do
+të humbisja, si do të ecte gjuha. Këtë nuk e di askush. Dhe rezultati është matur vetëm në një drejtim: sa kohë kaloi
+deri te provimi tjetër.
 
-Ajo që kuptoj sot nuk është mësim për rifillimin. Është diçka më e vogël, për mënyrën si i lexojmë rrugët e njerëzve, edhe
-tonat.
+Asnjë nga këto nuk e bën vendimin të pagjykueshëm, vetëm gjykimin të ngushtë. Me aq sa ka letra, vendimi nuk del as i
+gabuar, as i drejtë. Del i qartë, dhe kjo është më shumë nga sa mund të thuhet për ndryshimet e tjera në listë.
 
-Kur shohim një CV ku dikush ka qenë menaxher dhe pastaj shpërndarës pakosh, shohim një rënie dhe një rikthim. Dy pika
-dhe një vijë mes tyre. Vija, në të vërtetë, është e bërë nga dhjetëra vendime të vogla, secili i marrë me informacionin e
-atij muaji, me paratë e atij muaji, me orarin e atij muaji. Shumica nuk lënë asnjë gjurmë. Ai që e jetoi i kujton më
-vonë si një rrugë me kuptim, sepse e di si mbaroi. Ai që e lexon nga jashtë e sheh si një zgjedhje të vetme, të guximshme
-ose të detyruar, sipas asaj që i duhet të besojë.
+## Dy pika dhe një vijë
 
-Asnjëra nuk është e saktë. Nuk ishte një vendim. Ishin shumë, dhe në dokumentet e kësaj serie vetëm njëri është i
-shkruar si vendim.
+Kur sheh një CV ku dikush ka qenë menaxher dhe pastaj shpërndarës pakosh, sheh një rënie dhe një rikthim. Dy pika dhe
+një vijë mes tyre. Vija, në të vërtetë, përbëhet nga dhjetëra vendime të vogla, secili i marrë me informacionin, paratë
+dhe orarin e atij muaji. Shumica nuk lënë gjurmë.
 
-Nëse sot do të vendosja ndryshe më 28 dhjetor 2022 nuk e shkruaj këtu. Do të ishte një përgjigje e dhënë nga larg, me
-dijen e sotme dhe me një rrugë që tashmë e di si vazhdoi. Kjo është pikërisht ajo që kjo seri përpiqet ta mbajë ndaras.
+Prej këtej dalin dy lexime, që të dyja të kuptueshme dhe të dyja të pasakta. Ai që e jetoi rrugën e kujton më vonë si
+rrugë me kuptim, sepse e di si mbaroi. Ai që e lexon nga jashtë e sheh si një zgjedhje të vetme, të guximshme ose të
+detyruar, sipas asaj që i duhet të besojë. I pari i jep së kaluarës një plan që ndoshta nuk e kishte. I dyti i jep një
+moment që nuk ndodhi.
+
+Në intervista ndodhin të dyja. Për një rresht që zbret, pyetja "pse?" fton një histori të rregulluar më vonë. Pyetja
+"çfarë dije atë muaj dhe çfarë mundësish kishe?" është më e vështirë dhe më e ndershme, edhe kur përgjigjja është vetëm
+një datë.
+
+Nëse sot do të zgjidhja ndryshe më 28 dhjetor 2022 e lë pa përgjigje, me qëllim. Çdo përgjigje do të vinte nga dikush që
+e di si vazhdoi rruga, dhe kjo është pikërisht dija që ai dhjetor nuk e kishte.
 
 ## Vendimet pas një rifillimi
 
-Karta më poshtë është për kë ka kaluar ose po kalon një rifillim. Nuk të kërkon të gjesh kuptimin e rrugës. Të kërkon të
-shkruash ndryshimet me data, të ndash vendimet e tua nga ato të të tjerëve, të shënosh çfarë kushtoi secili dhe cili ka
-gjurmë të shkruar, dhe të lësh një rresht për atë që nuk e di më.
+Karta më poshtë është për kë ka kaluar ose po kalon një rifillim. Nuk të kërkon t'i gjesh rrugës një kuptim. Të kërkon
+t'i shkruash ndryshimet me data, të ndash vendimet e tua nga ato të të tjerëve, të shënosh çfarë kushtoi secili dhe cili
+ka gjurmë të shkruar, dhe t'i lësh një rresht asaj që nuk e di më.
 
-[Skills Matrix](/sq/tools/skills-matrix/) të ndihmon të shohësh çfarë aftësish ke mbledhur gjatë rrugës, pavarësisht nga
-titulli i secilës punë. [CV Builder](/sq/tools/cv-builder/) të ndihmon t'i shkruash ato data ashtu siç janë, pa i
-zbukuruar dhe pa i fshehur.
+[Matrica e aftësive](/sq/tools/skills-matrix/) të tregon çfarë aftësish ke mbledhur gjatë rrugës, cilido qoftë titulli i
+secilës punë. [Krijuesi i CV-së](/sq/tools/cv-builder/) të ndihmon t'i shkruash ato data ashtu siç janë, pa i zbukuruar
+dhe pa i fshehur.
 
 <!--
 KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
+
+RAUNDI I DYTË (15 dhjetor 2026): teksti më sipër është versioni i rishikuar, i njëjtë me faqen në
+src/content/sq/insights/. Tabela më poshtë mbetet burimi i fakteve; disa formulime që citon i përkasin
+versionit të parë. Faktet e reja të raundit (shifrat e 7 prillit 2025, titulli "Courier Service
+Coordinator", emëruesi i pandryshuar) janë te docs/seria-anatomia-e-vendimit.md.
 
 | Pohimi në ese | Burimi |
 |---|---|

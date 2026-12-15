@@ -79,7 +79,7 @@ So there are two witnesses, and each has a known weakness. One carries my biogra
 
 This essay would need a single day: the feeling said one thing, the number another, and later it became clear who was right. No such day, with a date, has been kept. What has been kept is the practice, drivers' reasons being checked, sometimes with photos or screenshots, and the conviction that one version is not enough. A case built to fill the gap would be exactly the mistake this essay is about.
 
-Nor does the August 2025 change in route planning fill that place, even though it seems to speak to the same thing. It was a company decision, meant to make the plans more realistic and to make more use of information from the field. In a way it was an attempt to give room to the instinct of the people on the road. As a decision, it can be judged by its aim and by what was known when it was taken. Its result was not measured, so whether the field beat the model remains an open question. More on it in [The tour the driver does not understand](/insights/the-tour-the-driver-does-not-understand/).
+Nor does the August 2025 change in route planning fill that place, even though it seems to speak to the same thing. It was a company decision, meant to make the plans more realistic and to make more use of information from the field. In a way it was an attempt to give room to the instinct of the people on the road. As a decision, it can be judged by its aim and by what was known when it was taken. Its result has not been measured, so whether the field beat the model remains an open question. More on it in [The tour the driver does not understand](/insights/the-tour-the-driver-does-not-understand/).
 
 ## Without picking a witness
 

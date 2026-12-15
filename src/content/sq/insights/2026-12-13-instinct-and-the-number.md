@@ -104,8 +104,8 @@ mbushur këtë boshllëk do të ishte pikërisht gabimi për të cilin flet kjo 
 As ndryshimi i gushtit 2025 në planifikimin e rrugëve nuk e zë këtë vend, edhe pse duket sikur flet për të njëjtën gjë.
 Ishte vendim i kompanisë, me qëllim që planet të ishin më realiste dhe që informacioni nga terreni të përdorej më shumë.
 Në njëfarë mënyre ishte një përpjekje për t'i dhënë hapësirë intuitës së atyre që janë në rrugë. Si vendim, mund të
-gjykohet nga qëllimi dhe nga ajo që dihej kur u mor. Rezultati i tij nuk u mat, ndaj pyetja nëse terreni e mundi modelin
-mbetet e hapur. Më gjatë për të te [Rruga që shoferi nuk e
+gjykohet nga qëllimi dhe nga ajo që dihej kur u mor. Rezultati i tij nuk është matur, ndaj pyetja nëse terreni e mundi
+modelin mbetet e hapur. Më gjatë për të te [Rruga që shoferi nuk e
 kupton](/sq/insights/the-tour-the-driver-does-not-understand/).
 
 ## Pa zgjedhur dëshmitarin

@@ -35,14 +35,13 @@ firstMove:
   - "Zgjidh një datë kur do ta rilexosh këtë vendim, dhe shkruaje pranë tij."
 ---
 
-Nuk kam një ditar vendimesh nga 2025 që mund ta tregoj.
+Nga 2025 kam shumë raporte dhe asnjë ditar vendimesh që mund ta tregoj.
 
-E them këtë në fillim të esesë së fundit, sepse gjatë gjithë kësaj serie jam përpjekur të ndaj çfarë dija, çfarë
-vendosa, çfarë ndodhi, çfarë kuptoj sot dhe çfarë do të bëja ndryshe. Dhe pothuajse çdo herë, pjesa që më mungonte ishte
-e njëjta: e dyta. Çfarë vendosa realisht, me çfarë alternativash, mbi çfarë arsyeje. Kisha rezultatet. Kisha shpesh edhe
-kontekstin. Vendimi vetë rrallë ishte i shkruar.
+Për esenë e fundit të kësaj serie kjo nuk është detaj. Nëntë esetë e mëparshme u përpoqën të ndanin të njëjtat pjesë:
+çfarë dihej, çfarë u vendos, çfarë ndodhi, si lexohet sot. Pothuajse çdo herë, pjesa më e hollë ishte e dyta. Rezultatet
+ishin aty, shpesh edhe konteksti. Vendimi vetë, me alternativat dhe arsyen e tij, rrallë kishte lënë gjurmë.
 
-Kjo nuk do të thotë që nuk shkruaja. Shkruaja shumë.
+Jo sepse nuk shkruhej. Shkruhej shumë.
 
 ## Çfarë ruanin raportet
 
@@ -51,79 +50,88 @@ KPI-së. Rishikimi ditor i KPI-ve duhej të mbyllej me një veprim: kush, çfar�
 hotel, raporti i natës thotë çfarë ndodhi, çfarë u mbyll dhe çfarë kërkon vëmendje, dhe e lexon kryesisht ekipi i
 mëngjesit në recepsion.
 
-Këto janë dokumente të mira për punën për të cilën u bënë. I japin turnit tjetër atë që i duhet. E bëjnë problemin të
-dukshëm. Ia japin veprimit një emër.
+Janë dokumente të mira për punën për të cilën u bënë. I japin turnit tjetër atë që i duhet, e bëjnë problemin të
+dukshëm, ia japin veprimit një emër.
 
-Por kur i rilexoj për këtë seri, shoh se çfarë ruajnë dhe çfarë jo. Ruajnë atë që ndodhi dhe atë që u bë. Nuk ruajnë
-çfarë dihej në momentin kur u vendos. Nuk ruajnë çfarë u peshua dhe u la jashtë. Nuk ruajnë çfarë do të na kishte bërë të
-ndryshonim mendje. Një raport incidenti është shkruar gjithmonë pas incidentit, kur të gjithë e dinë tashmë si mbaroi.
+Lexuar sot, struktura e tyre tregon edhe kufirin. Ruajnë atë që ndodhi dhe atë që u bë. Nuk kanë vend për atë që dihej
+në momentin e vendimit, për atë që u peshua dhe u la jashtë, për atë që do të na kishte bërë të ndryshonim mendje. Një
+raport incidenti shkruhet gjithmonë pas incidentit, kur të gjithë e dinë si mbaroi, dhe kjo dije hyn në çdo fjali.
 
-Dhe veprimet e hapura i mbanim te raportimi ditor dhe te komunikimi operativ. Nuk kam asnjë shënim për një listë të vetme
-ku çdo veprim të kishte emrin, afatin dhe dikë që verifikonte që u mbyll. Kjo do të thotë që edhe pjesa "kush, çfarë,
-nesër" e vendimeve të përditshme jetonte e shpërndarë, në vende që nuk i lexonte askush së bashku.
+Edhe veprimet e hapura jetonin te raportimi ditor dhe te komunikimi operativ. Një listë e vetme, ku çdo veprim të kishte
+emrin, afatin dhe dikë që verifikonte mbylljen, nuk del nga ajo periudhë. Pra edhe "kush, çfarë, nesër" e vendimeve të
+përditshme ishte e shpërndarë, në vende që askush nuk i lexonte bashkë.
 
-## Para, mes, pas
+## Përzierja
 
-Kur e nisa këtë seri, kisha një ide të thjeshtë: një vendim nuk është momenti kur thua po ose jo. Ka një para, një mes dhe
-një pas. Para janë informacioni, koha dhe autoriteti. Mesi është zgjedhja vetë. Pas janë rezultati, kush e pagoi, dhe si e
-gjykojmë.
+Kjo seri nisi nga një ide e thjeshtë: një vendim ka një para, një mes dhe një pas. Pas nëntë esesh, ideja duket më pak e
+thjeshtë. Gabimet më të rënda në gjykimin e vendimeve rrallë vijnë nga mungesa e informacionit. Vijnë nga përzierja e
+këtyre pjesëve.
 
-Pas nëntë esesh, ideja nuk më duket më aq e thjeshtë, sepse pashë sa shpesh i përziejmë këto pjesë, dhe se gabimet më të
-mëdha në gjykimin e vendimeve nuk vijnë nga mungesa e informacionit. Vijnë nga përzierja.
+Kur e gjykojmë vendimin nga rezultati, pasi ngjitet mbi mesin. Kur një rekomandim pa përgjigje quhet vendim, mesi ynë zë
+vendin e mesit të dikujt tjetër. Kur objektivi lexohet si rezultat, ose kapaciteti teorik si kapacitet real, shpresa zë
+vendin e asaj që ndodhi. Kur mungesa e një dokumenti lexohet si provë që diçka nuk ndodhi, kujtesa e organizatës zë
+vendin e realitetit. Dhe kur një vendim i vjetër rrëfehet me dijen e sotme, paraja tretet brenda pasit, dhe dalim ose më
+të zgjuar ose më të marrë nga sa ishim.
 
-Kur e gjykojmë një vendim nga rezultati, përziejmë pasin me mesin. Kur e quajmë vendim një rekomandim që nuk mori kurrë
-përgjigje, përziejmë mesin tonë me mesin e dikujt tjetër. Kur e lexojmë një objektiv si rezultat, ose një kapacitet teorik
-si kapacitet real, përziejmë atë që shpresonim me atë që ndodhi. Kur mungesën e një dokumenti e lexojmë si provë që diçka
-nuk ndodhi, përziejmë kujtesën e organizatës me realitetin. Dhe kur rrëfejmë një vendim të vjetër me atë që dimë sot,
-përziejmë paranë me pasin, dhe e bëjmë veten ose më të zgjuar ose më të marrë nga sa ishim.
+Nga e gjithë kjo, një dallim më duket sot më i dobishmi. Kur pyet nëse një vendim ishte i mirë, në fakt bën tri pyetje.
+E para: a ishte i mirë vendimi, me informacionin, alternativat, arsyetimin dhe rrezikun që njiheshin atë ditë? E dyta: a
+doli mirë? E treta: a u mat fare si doli? Raporti i përgjigjet vetëm së dytës, dhe vetëm kur ka një shifër. Kur
+rezultati nuk matet, vendimi nuk bëhet i pagjykueshëm; pyetja e parë mbetet gjithmonë e hapur. Por që t'i përgjigjesh,
+ajo ditë duhet të ketë lënë diçka të shkruar.
 
-Nuk po them që e kam shmangur këtë. Shumë nga këto përzierje i gjeta në materialet e mia gjatë kësaj serie, dhe disa në
-tekste të kësaj faqeje që më është dashur t'i korrigjoj më pas.
+Disa nga këto përzierje janë edhe në materialet e mia, dhe disa kanë qenë në tekste të kësaj faqeje që janë korrigjuar
+më pas. Njohja e tyre nuk mjafton për t'i shmangur.
 
 ## Mjetet që varen nga unë
 
-Ka një kufi tjetër që dua ta them këtu, sepse lidhet drejtpërdrejt me temën.
+Ka edhe një kufi që lidhet drejtpërdrejt me këtë. Front Desk Control dhe mjetet e kësaj faqeje i ndërtova vetë. Nuk janë
+miratuar zyrtarisht nga ndonjë punëdhënës dhe askush tjetër nuk i përditëson. Është pikërisht dobësia që kjo faqe e ka
+përshkruar te të tjerët: një sistem që punon sa është aty ai që e ndërtoi. Një regjistër vendimesh që e mban vetëm një
+njeri nuk është kujtesë e organizatës. Është kujtesë personale, pak më e rregullt.
 
-Front Desk Control dhe mjetet e kësaj faqeje i ndërtova vetë. Nuk janë miratuar zyrtarisht nga ndonjë punëdhënës, dhe
-askush tjetër nuk i përditëson. Kjo është
-pikërisht dobësia që i kam përshkruar te të tjerët në këtë faqe: një sistem që funksionon sa është aty ai që e ndërtoi.
-Një regjistër vendimesh që e mban vetëm një njeri nuk është kujtesë e organizatës. Është kujtesë personale, pak më e
-rregullt.
+Për këtë nuk kam zgjidhje. E shënoj, sepse do të ishte e pandershme ta rekomandoja shkrimin e vendimeve dhe ta lija
+jashtë.
 
-Nuk kam zgjidhje për këtë. E shënoj sepse do të ishte e pandershme të rekomandoja shkrimin e vendimeve pa thënë që edhe
-vetë e kam këtë problem.
+## Gjashtë rreshta, para rezultatit
 
-## Çfarë do të bëja sot
+Ajo që vijon është rekomandim, jo praktikë e 2025-s.
 
-Ky është rekomandimi im sot, jo praktikë që mund ta tregoj nga 2025.
+Vendimi shkruhet para se të dihet rezultati. Jo raport: gjashtë rreshta. Çfarë di tani dhe nga kush; çfarë po zgjedh;
+çfarë nuk po zgjedh dhe pse; çfarë do të më bënte të ndryshoja mendje; kush vendos dhe kush zbaton; kur e shoh sërish.
+Pastaj nuk preket. Kur vjen data, shtohet vetëm një rresht: çfarë ndodhi dhe çfarë kuptova.
 
-Do ta shkruaja vendimin para se të dihet rezultati. Jo një raport. Gjashtë rreshta: çfarë di tani dhe nga kush; çfarë po
-zgjedh; çfarë nuk po zgjedh dhe pse; çfarë do të më bënte të ndryshoja mendje; kush vendos dhe kush zbaton; kur e shoh
-sërish. Pastaj nuk do ta ndryshoja. Kur të vinte data, do të shtoja vetëm një rresht: çfarë ndodhi dhe çfarë kuptova.
+Arsyeja pse bëhet para nuk është burokratike. Pas rezultatit, çdo vendim rishkruhet në kokë. Kur del mirë, kujtojmë se
+ishim të sigurt; kur del keq, kujtojmë dyshimet. Sa e kam bërë këtë vetë nuk e mas dot, dhe pikërisht ky është problemi:
+pa shënimin e bërë para, nuk ka me se ta masësh.
 
-Arsyeja pse duhet bërë para nuk është burokratike. Pas rezultatit, çdo vendim rishkruhet në kokë. Nëse doli mirë, kujtojmë
-se ishim të sigurt. Nëse doli keq, kujtojmë se kishim dyshime. Nuk e di sa e kam bërë këtë vetë, dhe pikërisht kjo është
-problemi: pa shënimin e bërë para, nuk ka mënyrë ta di.
+Dy rreshta mbajnë më shumë peshë se të tjerët. I pesti, "kush vendos", është ai që u mungonte më shumë materialeve të
+2025-s. E ndan vendimin nga rekomandimi që në fillim. Nëse përgjigjja nuk jam unë, ajo që po shkruaj ka nevojë për emrin
+e atij që vendos dhe për një datë kur pres përgjigje. Pa to, një rekomandim mund të mbetet përgjithmonë në gjendjen që
+kjo seri e ka hasur disa herë: as i miratuar, as i refuzuar, thjesht pa përgjigje.
 
-Rreshti i pestë është ai që do ta kisha dashur më shumë në 2025. "Kush vendos" e ndan vendimin nga rekomandimi që në
-fillim. Nëse përgjigjja nuk jam unë, atëherë ajo që po shkruaj ka nevojë për emrin e atij që vendos dhe për një datë kur
-pres përgjigje. Pa to, rekomandimi mund të mbetet përgjithmonë në atë gjendje që e kam përshkruar disa herë në këtë faqe:
-as i miratuar, as i refuzuar, thjesht pa përgjigje.
-
-Dhe rreshti i katërt është ai që e bën regjistrin të vlejë. Një vendim që nuk thotë çfarë do ta ndryshonte nuk mund të
-dalë kurrë i gabuar. Mund të dalë vetëm i pafat.
+I katërti e bën regjistrin të vlejë. Një vendim që nuk thotë çfarë do ta ndryshonte nuk mund të dalë kurrë i gabuar.
+Mund të dalë vetëm i pafat.
 
 ## Regjistri i një vendimi
 
-Karta më poshtë ka këto gjashtë rreshta. Plotësoje për një vendim të vetëm, para se të dihet si del, dhe mos e ndrysho
-pas. [Action Tracker](/sq/tools/action-tracker/) e mban veprimin që del prej tij me një emër, një afat dhe një kontroll,
-që të mos humbasë në komunikimin e ditës. [Hoshin Kanri](/sq/tools/hoshin-kanri/) e lidh me objektivin që i shërben, dhe
-të tregon kur një vendim i vogël i përditshëm po shkon në drejtim tjetër nga ai që u vendos lart.
+Kjo seri nisi me fjalinë se një vendim nuk është momenti kur thua po ose jo. Pas dhjetë esesh, pjesa më e brishtë nuk më
+duket rezultati. Është paraja, dija e asaj dite. Rezultati shpesh mund të matet edhe më vonë. Paraja jo: çdo kthim pas e
+sjell me vete dijen e pasit.
 
-Pas disa kartash do të kesh diçka që unë nuk e kam nga 2025: një gjurmë të asaj që dije para se ta dije si mbaroi.
+Karta më poshtë ka gjashtë rreshtat. Plotësoje për një vendim të vetëm, para se të dihet si del, dhe mos e ndrysho pas.
+[Lista e veprimeve](/sq/tools/action-tracker/) e mban veprimin që del prej tij me emër, afat dhe kontroll, që të mos
+humbasë në komunikimin e ditës. [Hoshin Kanri (matrica X)](/sq/tools/hoshin-kanri/) e lidh me objektivin që i shërben
+dhe të tregon kur një vendim i vogël i përditshëm po shkon në drejtim tjetër nga ai që u vendos lart.
+
+Pas disa kartash do të kesh diçka që unë nga 2025 nuk e kam: gjurmën e asaj që dije para se ta dije si mbaroi.
 
 <!--
 KONTROLLI I FAKTEVE (nuk publikohet; hiqet para publikimit)
+
+RAUNDI I DYTË (15 dhjetor 2026): teksti më sipër është versioni i rishikuar, i njëjtë me faqen në
+src/content/sq/insights/. Tabela më poshtë mbetet burimi i fakteve; disa formulime që citon i përkasin
+versionit të parë. Faktet e reja të raundit (shifrat e 7 prillit 2025, titulli "Courier Service
+Coordinator", emëruesi i pandryshuar) janë te docs/seria-anatomia-e-vendimit.md.
 
 | Pohimi në ese | Burimi |
 |---|---|
