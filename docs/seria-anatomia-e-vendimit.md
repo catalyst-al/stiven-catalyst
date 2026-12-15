@@ -70,7 +70,7 @@ email, certifikatë), eseja e thotë që fakti vjen nga ai dokument sipas Stiven
 | 01.2025–05.2025 | Team Leader On Road, last mile | Seria 1, Përgjigja 2; Përgjigja 1.4 (6 dhjetor 2026) | About: "Promoted after five months" (përputhet) |
 | 06.2025–10.2025 | Area Manager, last mile: 4 shefa turni, 8 dispeçerë, rreth 250 shoferë | About; Përgjigja 1.4 (6 dhjetor 2026) | |
 | 24.01.2025–09.03.2025 | Provimi B1: regjistrimi 24.01, provimi 15.02, certifikata 09.03; 45/45, 15/20, 97/100 | Raundi i tretë, 10 | |
-| 11.2025–sot | Night Manager në një hotel të grupit Radisson në Frankfurt; operacioni i natës me ekip prej dy vetash | About; Përgjigja 5.1 (6 dhjetor 2026) | Në ese: "një hotel", pa emër |
+| 11.2025–sot | Night Manager në një hotel në Frankfurt (grupi i hotelit përmendet te About); operacioni i natës me ekip prej dy vetash | About; Përgjigja 5.1 (6 dhjetor 2026) | Në ese: "një hotel", pa emër |
 | 01.2026–sot | Dispeçer last mile me kohë të pjesshme, nga shtëpia: mbi 80 automjete, mbi 100 shoferë | About; seria 3, Përgjigja 1 | |
 | 09.2026 | "Nata e parë e trajnimit në hotel", sistemi jashtë funksionit rreth pesë orë | Seria 4, Përgjigja 1 dhe 4 | **E pazgjidhur:** a ishte hotel tjetër apo trajnim i ri në të njëjtin hotel (seria 4 e quan "hotel i ri") |
 
@@ -80,7 +80,7 @@ email, certifikatë), eseja e thotë që fakti vjen nga ai dokument sipas Stiven
 |---|---|---|
 | **Team Leader** | "Team Leader On Road", janar–maj 2025 | "Team Leader" në last mile, 2025; asnjë përgjegjësi e Area Manager-it nuk i atribuohet kësaj periudhe |
 | **Area Manager** | Qershor–tetor 2025; 4 shefa turni, 8 dispeçerë, rreth 250 shoferë (indirekt) | Vetëm për qershor–tetor 2025 |
-| **Courier Service Coordinator** | Asnjë burim në repo nuk e përmend këtë titull: as About, as CV-ja e faqes, as përgjigjet e regjistruara | **Nuk përdoret.** Mund të jetë titulli zyrtar i dispeçimit 2021–2022 ose i rolit në distancë që nga 2026; nuk e supozoj. Pyetje e hapur për Stivenin |
+| **Courier Service Coordinator** | Përgjigja e 15 dhjetorit 2026: në një komunikim të 7 prillit 2025, Stiveni e përshkroi pozicionin e tij në kompaninë e last mile-it si "Courier Service Coordinator" dhe përmendi se kishte katër muaj në kompani. Kjo është **vetëpërshkrim i dokumentuar**, jo konfirmim i titullit kontraktual. Për të njëjtën periudhë (janar–maj 2025) burimet e mëparshme japin "Team Leader On Road" | **Nuk përdoret si titull në ese.** Dallimi regjistrohet: vetëpërshkrimi i 7 prillit 2025 ekziston; titulli kontraktual nuk konfirmohet. Nuk ndërtohet kronologji e re (p.sh. data e fillimit nga "katër muaj") pa prova |
 | **Night Auditor** | Roli nga maji 2023, me tri net trajnimi, krahas pakove deri në tetor 2024 | Vetëm për 2023–2024 |
 | **Night Manager** | Që nga nëntori 2025 | Vetëm për periudhën nga nëntori 2025. Raporti i 25 korrikut 2026 është "raport i Night Audit-it": eseja thotë "isha në turnin e natës", jo "si Night Auditor" |
 
@@ -88,13 +88,13 @@ email, certifikatë), eseja e thotë që fakti vjen nga ai dokument sipas Stiven
 
 | Shifra | Burimi origjinal (sipas Stivenit) | Statusi |
 |---|---|---|
-| Dëmet 1,06% në prill 2025, objektivi 0,8% | Seria 2, Përgjigja 1 | E dokumentuar |
-| Dëmet 0,97% në një raport të qershorit 2025 | Seria 2, Përgjigja 5 | E dokumentuar; nuk paraqitet si rezultat i ndërhyrjeve të Stivenit |
-| Porositë e paplota 1,18% në prill 2025, objektivi 0,8%; 0,63% me 13 raste në një raport të qershorit 2025 | Seria 2, Përgjigja 1 (eseja 2) | E dokumentuar |
+| Shifrat e komunikuara më 7 prill 2025: Loading Time 24 minuta (objektivi 20), Delays 2,2% (2,0%), Incomplete 1,18% (0,8%), Live Damage 1,06% (0,8%) | Seria 2, Përgjigja 1; Përgjigja e 7 dhjetorit, 1.1; Përgjigja e 15 dhjetorit 2026 | E dokumentuar si komunikim i 7 prillit 2025. **Periudha që mbulojnë nuk konfirmohet:** nuk ka prova që janë shifra të një muaji të plotë. Në ese: "shifrat e komunikuara më 7 prill 2025", jo "në prill" si muaj |
+| Dëmet 0,97% në një raport të qershorit 2025 | Seria 2, Përgjigja 5 | E dokumentuar; nuk paraqitet si rezultat i ndërhyrjeve të Stivenit. Krahasimi 1,06% → 0,97% nuk paraqitet si rënie e konfirmuar, sepse periudhat e dy matjeve nuk janë konfirmuar |
+| Porositë e paplota 0,63% me 13 raste në një raport të qershorit 2025 | Seria 2, Përgjigja 1 (eseja 2) | E dokumentuar; periudha e raportit nuk dihet. **Rastet janë porosi të paplota, jo domosdoshmërisht çanta.** Llogaritja "4 raste më shumë ≈ 0,82%" (13 raste ≈ 0,63%, pra 1 rast ≈ 0,05 pikë) supozon **emërues të pandryshuar** (rreth 2 060 porosi); kjo shënohet në ese si supozim. Krahasimi 1,18% → 0,63% nuk paraqitet si rënie e konfirmuar |
 | Koha e ngarkimit rreth 24 minuta në një periudhë, objektivi rreth 20; 16–19 minuta "në periudha të tjera" | Seria 1, Përgjigjet 2 dhe 3 (eseja 2) | E dokumentuar; masat nuk i shkaktuan drejtpërdrejt |
 | 12 qershor 2025: vonesat 2,8% me 58 raste (trafiku 17, performanca e shoferëve 16, ngarkimi 4); ngarkimi mesatarisht 19 minuta | Përgjigja e 7 dhjetorit, 4 (materiali i takimit) | E dokumentuar |
 | Objektivat fillestare të një faze: ngarkimi 24 → 20, vonesat 2,2% → 2,0%, porositë e paplota 1,18% → 0,8%, dëmet 1,06% → 0,8% | Përgjigja e 7 dhjetorit, 1.1 | Objektiva, jo rezultate |
-| 21 gusht 2025: analiza e vonesave me 21 shoferë (seria 1 shënonte 19 raste); nisja 14:28 → 14:29 | Përgjigja 3.1 (6 dhjetor 2026); Përgjigja e 7 dhjetorit, 3.1 dhe 8; seria 1, Përgjigja 1 | **Mospërputhje e vogël:** 19 raste (seria 1) kundrejt 21 shoferëve (seria 5). Mund të jenë dy numërime të ndryshme; në këtë seri nuk përdoret asnjë nga të dy |
+| 21 gusht 2025: analiza e vonesave me 21 shoferë (seria 1 shënonte 19 raste); nisja 14:28 → 14:29 | Përgjigja 3.1 (6 dhjetor 2026); Përgjigja e 7 dhjetorit, 3.1 dhe 8; seria 1, Përgjigja 1 | **E pazgjidhur:** 19 raste (seria 1) dhe 21 shoferë (seria 5). Sipas Stivenit (15 dhjetor 2026), numri i shoferëve dhe numri i rasteve mund të jenë kategori të ndryshme, pra jo domosdoshmërisht mospërputhje. Në këtë seri nuk përdoret asnjë nga të dy |
 | "Dëmet nga 3% në 1%", "porositë e paplota nga 0,8% në 0,1%" | CV-ja | **Nuk përdoren.** Më 10 tetor 2026: objektiva të arritur në muaj të caktuar, jo rënie të konfirmuara |
 | "Objektivi u arrit në disa muaj" | Seria 1, eseja 4 | **Hequr më 17 tetor 2026:** autori nuk ka prova për muaj të plotë, vetëm rezultate ditore. Nuk përdoret |
 | Zona e ftohtë: nga 5 në 7 pozicione për nivel, +40% kapacitet | Përgjigja e 7 dhjetorit, 1.2; Raundi i tretë, 1 | **Teorike.** Zbatimi nuk konfirmohet |
@@ -122,7 +122,30 @@ email, certifikatë), eseja e thotë që fakti vjen nga ai dokument sipas Stiven
    *Si punonim me dëmet*". Eseja e cituar nuk e thotë këtë, dhe më 17 tetor 2026 fjalia u hoq nga seria 1 sepse nuk ka
    prova për muaj të plotë. Ky është gabim i serisë së pestë, i shkruar nga unë. Përmbajtja e botuar është e mbrojtur;
    korrigjimi kërkon miratimin e Stivenit dhe një PR të veçantë.
-2. **21 gusht 2025:** 19 raste (seria 1) dhe 21 shoferë (seria 5). Nuk ndreqet pa e parë Stiveni raportin.
+2. **21 gusht 2025:** 19 raste (seria 1) dhe 21 shoferë (seria 5). Statusi mbetet i pazgjidhur: shoferët dhe rastet mund
+   të jenë kategori të ndryshme. Nuk ndreqet asgjë pa e parë Stiveni raportin.
+3. **"Në prill 2025"** te esetë e botuara të serive 2 dhe 5 (p.sh. "Sa kushton një gabim"): shifrat u komunikuan më 7
+   prill 2025 dhe periudha e tyre nuk konfirmohet. Etiketa "raporti i prillit" nuk është e gabuar si datë komunikimi, por
+   mund të lexohet si muaj i plotë. Raportohet; nuk ndreqet pa miratim.
+
+## Raundi i dytë i korrigjimeve (15 dhjetor 2026)
+
+Udhëzimet e Stivenit për raundin përfundimtar, të zbatuara në të dhjetë esetë dhe në të tria gjuhët:
+
+- **Titulli "Courier Service Coordinator":** ekziston si vetëpërshkrim i 7 prillit 2025, jo si titull kontraktual i
+  konfirmuar. Nuk përdoret në ese dhe nuk krijon kronologji të re.
+- **Shifrat e 7 prillit 2025:** nuk paraqiten si shifra mujore. Dy matje me periudha të pakonfirmuara nuk paraqiten si
+  rënie e konfirmuar. Rastet e porosive të paplota nuk barazohen me çanta. Llogaritja e katër rasteve shtesë shënon
+  supozimin e emëruesit të pandryshuar.
+- **Tri gjëra të ndara:** cilësia e vendimit (informacioni, alternativat, arsyetimi dhe rreziku i njohur në momentin e
+  vendimit), cilësia e rezultatit, dhe nëse rezultati është matur. Një vendim mund të gjykohet edhe kur rezultati nuk
+  është matur.
+- **Gjuha:** më pak formula të përsëritura ("nuk kam dokument", "nuk e di", "sot do ta bëja ndryshe", "siç e kam shkruar
+  më parë"). Kufijtë faktikë mbeten, por thuhen brenda rrëfimit. Esetë nuk shkruhen si raporte auditimi. Asnjë kujtim,
+  ndjenjë ose veprim personal që Stiveni nuk e ka konfirmuar.
+- **Privatësia:** repository është publik. Asnjë dokument origjinal privat nuk shtohet në Git; asnjë emër punëdhënësi,
+  kolegu ose mysafiri në ese dhe në tabelat e fakteve.
+- **Data:** data në skedarë mbetet teknike deri në miratimin përfundimtar dhe zëvendësohet me datën reale të publikimit.
 
 ## Esetë
 
