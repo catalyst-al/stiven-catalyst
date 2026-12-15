@@ -38,7 +38,7 @@ firstMove:
 
 Im Jahr 2025 habe ich für die Rampe drei Dinge empfohlen: Vorscannen, Scanner an der Rampe und eine Endkontrolle vor der Abfahrt. Das Ziel war klar: Die Ladezeit sollte sinken, die Zahl der unvollständigen Bestellungen sollte sinken, und die Fahrer sollten weniger unnötige Wege machen.
 
-Hier hört die Akte auf. Es gibt keine schriftliche Genehmigung, keine festgehaltene Umsetzung, keine Ablehnung, und in meinen E-Mails findet sich keine Antwort. Wer die Empfehlungen am Ende übernommen hat und ob jemand mündlich Ja oder Nein gesagt hat, ohne dass es irgendwo festgehalten wurde, lässt sich aus den Unterlagen nicht ablesen.
+Hier hört die Akte auf. Es gibt keine schriftliche Genehmigung, keine festgehaltene Umsetzung, keine Ablehnung, keine Antwort per E-Mail. Wer die Empfehlungen am Ende übernommen hat und ob jemand mündlich Ja oder Nein gesagt hat, ohne dass es irgendwo festgehalten wurde, lässt sich aus den Unterlagen nicht ablesen.
 
 Dieser Essay kann nicht erzählen, wie es ausging. Er kann etwas anderes erzählen, das mir heute nützlicher erscheint: was eine Empfehlung braucht, wenn die Entscheidung nicht bei Ihnen liegt, wie man sie beurteilt, wenn ihr Schicksal unbekannt bleibt, und wie man mit der Stille danach lebt, ohne sie in eine Geschichte zu verwandeln.
 

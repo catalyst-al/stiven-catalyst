@@ -43,7 +43,7 @@ firstMove:
 
 In 2025 I recommended three things for the ramp: pre-scanning, scanners next to the ramp and a final check before departure. The aim was clear: to bring loading time down, to bring the number of incomplete orders down and to cut unnecessary movement by the drivers.
 
-This is where the file stops. There is no written approval, no recorded implementation, no rejection, and my emails hold no answer. Who finally took the recommendations up, and whether someone said yes or no out loud in a way that was never kept anywhere, cannot be read from the papers.
+This is where the file stops. There is no written approval, no recorded implementation, no rejection, no answer by email. Who finally took the recommendations up, and whether someone said yes or no out loud in a way that was never kept anywhere, cannot be read from the papers.
 
 This essay cannot tell how it ended. It can tell something else, which today seems more useful to me: what a recommendation needs when the decision is not yours, how it can be judged when its fate stays unknown, and how to live with the silence after it without turning it into a story.
 

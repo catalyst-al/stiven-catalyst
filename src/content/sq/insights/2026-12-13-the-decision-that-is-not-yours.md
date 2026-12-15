@@ -39,7 +39,7 @@ Në vitin 2025 rekomandova tri gjëra për rampën: paraskanimin, skanerët pran
 Qëllimi ishte i qartë: të ulej koha e ngarkimit, të ulej numri i porosive të paplota dhe të pakësoheshin lëvizjet e
 panevojshme të shoferëve.
 
-Këtu dosja ndalet. Nuk ka miratim me shkrim, as zbatim të shënuar, as refuzim, dhe në email-et e mia nuk ka përgjigje.
+Këtu dosja ndalet. Nuk ka miratim me shkrim, as zbatim të shënuar, as refuzim, as përgjigje me email.
 Kush i mori në dorë në fund, dhe nëse dikush tha një po ose një jo me gojë që nuk mbeti askund, nga letrat nuk shihet.
 
 Kjo ese nuk mund të tregojë si përfundoi. Mund të tregojë diçka tjetër, që sot më duket më e dobishme: çfarë duhet të
