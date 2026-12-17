@@ -2,7 +2,7 @@
 
 Blloku: Operacionet. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/145.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **DGUV, Statistik Arbeitsunfallgeschehen 2024** (tetor 2025, 47 faqe): PDF-ja e plotë nga publikationen.dguv.de, me
   pdftotext. U lexuan përkufizimet (meldepflichtig, neue Unfallrente, mostra), tabela 3 dhe kapitujt "Bauliche

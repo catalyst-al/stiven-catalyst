@@ -2,7 +2,7 @@
 
 Blloku: KPI. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/148.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **Eurostat (2024)**, "ESS Guidelines on Seasonal Adjustment, 2024 edition" (doi:10.2785/705102): PDF-ja e plotë nga
   Eurostat; lexuar e plotë. Pa `via`.

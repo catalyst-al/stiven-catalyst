@@ -2,7 +2,7 @@
 
 Blloku: Njerëzit. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/144.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **Bernstein & Turban (2018)**, "The impact of the 'open' workspace on human collaboration", Philosophical Transactions
   of the Royal Society B 373(1753): 20170239: faqja e botuesit (royalsocietypublishing.org) u bllokua nga Cloudflare;

@@ -2,7 +2,7 @@
 
 Blloku: KPI. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/142.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **Tyser, Abtahi, McFadden & Presson (2016)**, "Evidence of non-response bias in the Press-Ganey patient
   satisfaction survey", BMC Health Services Research 16: 350: teksti i plotë (XML i Europe PMC, PMC4972948), me tabelat

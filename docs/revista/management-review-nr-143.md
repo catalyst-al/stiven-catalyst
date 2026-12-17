@@ -2,7 +2,7 @@
 
 Blloku: Strategjia. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/143.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **Autonomy (2023)**, "The results are in: The UK's four-day week pilot" (shkurt 2023; Lewis, Stronge, Kellam, Kikuchi;
   ekipi sasior Schor, Fan, Kelly, Gu; ekipi cilësor Frayne, Burchell e të tjerë): PDF i hapur në autonomy.work, lexuar i

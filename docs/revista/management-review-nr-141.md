@@ -2,7 +2,7 @@
 
 Blloku: Roli. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/141.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **Potters, Sefton & Vesterlund (2007)**, "Leading-by-example and signaling in voluntary contribution games: an
   experimental study", Economic Theory 33(1): 169–182: artikulli i botuar (14 faqe, me tabelat 1–2 dhe figurat 1–4),

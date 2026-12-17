@@ -2,7 +2,7 @@
 
 Blloku: Roli. Seria e katërt, Dhjetor 2026. Të dhënat janë te `lib/weekly/issues/147.js`.
 
-Çfarë u lexua dhe si (18 dhjetor 2026):
+Çfarë u lexua dhe si (17 dhjetor 2026):
 
 - **Huang, Yeomans, Brooks, Minson & Gino (2017)**, "It Doesn't Hurt to Ask: Question-Asking Increases Liking",
   Journal of Personality and Social Psychology 113(3): 430–452: artikulli i botuar (faqet e revistës, me shtojcat A dhe
