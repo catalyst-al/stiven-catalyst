@@ -175,4 +175,5 @@ Burimet në kolonën e fundit janë kandidatë. Shifrat e tyre kontrollohen te k
 | 18 | 111–120 | U botua (seria e tretë, dhjetor 2026; e mbyll serinë) |
 | 19 | 121–130 | U botua (seria e katërt, dhjetor 2026; temat te `seria-e-katert-temat.md`) |
 | 20 | 131–140 | U botua (seria e katërt, dhjetor 2026; temat te `seria-e-katert-temat.md`) |
-| 21 | 141–150 | Në PR (seria e katërt, dhjetor 2026; temat te `seria-e-katert-temat.md`) |
+| 21 | 141–150 | U botua (seria e katërt, dhjetor 2026; temat te `seria-e-katert-temat.md`) |
+| 22 | 151–160 | Në PR (seria e katërt, dhjetor 2026; e mbyll serinë; temat te `seria-e-katert-temat.md`) |
