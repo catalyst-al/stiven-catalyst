@@ -71,5 +71,4 @@ Nr. 141–150 u shkruan më 17 dhjetor 2026, me kërkesë të autorit: numrat 21
 ndryshoi. Dy tema të menduara u hoqën para shkrimit: besimi i tepërt te makina (është te Nr. 86) dhe punësimi nga jashtë
 (Nr. 26). Asnjë burim nuk mban "përmes". Nga Wright (2013, Nr. 148) u lexuan pjesët kryesore, dhe nga ligjet dhe
 udhëzuesit e Nr. 149–150 nenet përkatëse; tabelat e fakteve thonë cilat. Çdo faqe A5 mban; dy faqe u shkurtuan (faqja e
-shifrave e Nr. 145, faqja e mjetit e Nr. 146). Data online është 2026-12-17; nëse bashkimi bëhet më vonë, ndrysho
-datat në ditën e bashkimit.
+shifrave e Nr. 145, faqja e mjetit e Nr. 146). Data online është 2026-12-18 (dita e bashkimit).
