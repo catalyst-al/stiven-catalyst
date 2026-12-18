@@ -115,7 +115,7 @@ test('"show more" lists every result, thirty at a time, in the order of the firs
       assert.equal(count(), shown < total ? label(shown, total) : count(), `${lang}: the count says ${shown} of ${total}`);
     }
     assert.equal(results().length, total, `${lang}: every result is reachable`);
-    assert.doesNotMatch(count(), /30/, `${lang}: with all listed the count is the plain number`);
+    assert.doesNotMatch(count(), /\b30\b/, `${lang}: with all listed the count is the plain number`);
     assert.deepEqual(results().slice(0, 30), first, `${lang}: the first thirty stay first`);
     assert.equal(new Set(results()).size, total, `${lang}: no result twice`);
   }
