@@ -1,4 +1,4 @@
-# Management Review · Seria e katërt (Nr. 121–160, nga dhjetori 2026): temat
+# Management Review · Seria e katërt (Nr. 121–160, dhjetor 2026): temat
 
 Nr. 121–130 u shkruan më 6 dhjetor 2026, me kërkesë të autorit: dhjetë numrat e parë të serisë së katërt. Rregullat dhe
 blloqet janë ato të serive të para (`management-review-javor.md`): çdo numër ka 10 faqe në tri gjuhët, çdo shifër
@@ -43,8 +43,18 @@ autorëve) dhe jo në atë të revistës; karta e burimit dhe shënimi i faqes e
 | 148 | KPI | Sezonaliteti: krahaso të njëjtën gjë me të njëjtën | Eurostat, udhëzimet ESS (2024); Rudebusch, Wilson & Mahedy (2015), FRBSF; Wright (2013), BPEA (pjesërisht); Eurostat sts_copr_m |
 | 149 | Njerëzit | Punonjësit që kujdesen për një të afërm | Bauer & Sousa-Poza (2015), IZA DP 8851; PflegeZG; FPfZG; Direktiva (BE) 2019/1158; Këshilli këshillimor për kujdesin (2023) |
 | 150 | Operacioni | Bllokimi: makina që ndizet sërish | OSHA 29 CFR 1910.147; Parker et al. (2016); BetrSichV; HSE L22 (2014); EU-OSHA (2010) |
+| 151 | Roli | I gjykuar nga rezultati: paragjykimi i rezultatit | Baron & Hershey (1988), JPSP; Aiyer et al. (2023), IRSP; Gurdal, Miller & Rustichini (2013), IGIER WP 494 |
+| 152 | KPI | Dy auditorë, një vend | Boyd et al. (2017), J Health Serv Res Policy; Tuijn et al. (2014), J Eval Clin Pract; Ho (2017), Stanford Law Review (pjesërisht) |
+| 153 | Strategjia | Buxheti që përsërit vitin e kaluar | Hall, Lovallo & Musters (2012), McKinsey Quarterly; Liebman & Mahoney (NBER 19481); Lindlbauer, Kor & Singh (2025), SMJ |
+| 154 | Njerëzit | Përtacia shoqërore: kur ekipi bën më pak se anëtarët e vet | Latané, Williams & Harkins (1979), JPSP; Karau & Williams (1993), JPSP; Cymek et al. (2023), Frontiers in Robotics and AI; Gavala-González et al. (2026) |
+| 155 | Operacioni | Drita për të punuar | ASR A3.4 (2023); HSE HSG38; Zakerian et al. (2018); Ferreira et al. (2026); Bao et al. (2021), Sci Rep |
+| 156 | AI | Zëri i shefit që nuk ishte | Mai et al. (2023), PLOS ONE; Barrington, Cooper & Farid (2025), Sci Rep; FBI (2024); IC3 (2025, pjesërisht) |
+| 157 | Roli | Kush i merr detyrat pa shpërblim | Babcock, Recalde, Vesterlund & Weingart (2017), AER; Babcock, Recalde & Vesterlund (2017), AER P&P; Guarino & Borden (IZA DP 10010) |
+| 158 | KPI | Rrota me dhëmbë: kur tejkalimi i objektivit ngre të ardhshmin | Bellemare & Shearer (IZA DP 8214); Brahm & Poblete (2018), Management Science; Indjejikian et al. (versioni i punës 2012) |
+| 159 | Njerëzit | Të punosh vetëm: kush e vë re nëse bie | HSE INDG73 (2020); DGUV Regel 112-139 (2026); Zimmerman et al. (2023), JOEM; Hong et al. (2026); Han et al. (2023), AOEM |
+| 160 | Operacioni | Evakuimi: sa zgjat vërtet largimi | Proulx, Kaufman & Pineau (1996), NRC Canada; Proulx, Pineau & Kaufman (1996), HFES; NIST NCSTAR 1-7 (2005, pjesërisht); ASR A2.3 |
 
-Tabelat e fakteve: `docs/revista/management-review-nr-121.md` … `nr-150.md`. Aty shkruhet çfarë u lexua e plotë, çfarë
+Tabelat e fakteve: `docs/revista/management-review-nr-121.md` … `nr-160.md`. Aty shkruhet çfarë u lexua e plotë, çfarë
 jo, dhe çdo shifër që u hoq ose u korrigjua (p.sh. te Nr. 121 kontradikta 35% / 28% e Hoffman & Tadelis, te Nr. 129
 raporti i shanseve 1,46 / 1,64 te Taloyan, te Nr. 130 "Annex V" e udhëzimeve që në tekstin e miratuar është Aneksi III).
 
@@ -72,3 +82,10 @@ ndryshoi. Dy tema të menduara u hoqën para shkrimit: besimi i tepërt te makin
 (Nr. 26). Asnjë burim nuk mban "përmes". Nga Wright (2013, Nr. 148) u lexuan pjesët kryesore, dhe nga ligjet dhe
 udhëzuesit e Nr. 149–150 nenet përkatëse; tabelat e fakteve thonë cilat. Çdo faqe A5 mban; dy faqe u shkurtuan (faqja e
 shifrave e Nr. 145, faqja e mjetit e Nr. 146). Data online është 2026-12-18 (dita e bashkimit).
+
+Nr. 151–160 u shkruan më 18 dhjetor 2026, me kërkesë të autorit: numrat 31–40, që e mbyllin serinë e katërt. Asnjë temë
+nuk ndryshoi; te Nr. 158 burimet e menduara nuk u hapën dhe numri mbështetet te dy eksperimente në terren dhe një anketë.
+Asnjë burim nuk mban "përmes". Nga Ho (2017), raporti i IC3 dhe NIST NCSTAR 1-7 u lexuan pjesët që hyjnë në numër;
+tabelat e fakteve thonë cilat. Nr. 160 merr të mbijetuarit e Kullës së Veriut më 11 shtator 2001, me miratimin e
+autorit. Një faqe u shkurtua (faqja e kërkimit e Nr. 155 në gjermanisht). Data online është 2026-12-18; nëse bashkimi
+bëhet më vonë, ndrysho datat në ditën e bashkimit.

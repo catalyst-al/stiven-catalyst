@@ -546,9 +546,95 @@
    "8": 1
   }
  },
+ "management-review-nr-151": {
+  "de": {
+   "1": 1,
+   "2": 1,
+   "6": 1,
+   "8": 1
+  }
+ },
+ "management-review-nr-152": {
+  "sq": {
+   "6": 2,
+   "8": 1
+  },
+  "de": {
+   "1": 1,
+   "6": 3,
+   "8": 1
+  }
+ },
+ "management-review-nr-153": {
+  "en": {
+   "8": 2
+  },
+  "sq": {
+   "8": 2
+  },
+  "de": {
+   "1": 1,
+   "8": 3
+  }
+ },
+ "management-review-nr-154": {
+  "en": {
+   "8": 1
+  },
+  "sq": {
+   "8": 2
+  },
+  "de": {
+   "1": 1,
+   "8": 2
+  }
+ },
+ "management-review-nr-155": {
+  "en": {
+   "6": 3
+  },
+  "sq": {
+   "1": 1,
+   "6": 3,
+   "8": 1
+  },
+  "de": {
+   "6": 3,
+   "8": 2
+  }
+ },
+ "management-review-nr-156": {
+  "de": {
+   "1": 2
+  }
+ },
+ "management-review-nr-158": {
+  "sq": {
+   "1": 1
+  }
+ },
+ "management-review-nr-159": {
+  "en": {
+   "8": 1
+  },
+  "sq": {
+   "1": 1,
+   "8": 1
+  },
+  "de": {
+   "1": 1,
+   "8": 1
+  }
+ },
  "management-review-nr-16": {
   "de": {
    "7": 1
+  }
+ },
+ "management-review-nr-160": {
+  "de": {
+   "1": 1,
+   "8": 1
   }
  },
  "management-review-nr-19": {
