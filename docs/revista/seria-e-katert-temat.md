@@ -33,8 +33,18 @@ autorëve) dhe jo në atë të revistës; karta e burimit dhe shënimi i faqes e
 | 138 | KPI | Paragjykimi i mbijetuesve: të dhënat që mungojnë | Elton, Gruber & Blake (1995), NYU Stern WP; Carhart et al. (2002), RFS; Eurostat (2026), demografia e ndërmarrjeve |
 | 139 | Njerëzit | Punonjësit më të moshuar | Börsch-Supan & Weiss (2013), versioni i punës; Skirbekk (2004); Karanika-Murray et al. (2024); Eurostat lfsa_ergan (2026) |
 | 140 | Operacioni | Dridhjet: vegla që tund dorën | Direktiva 2002/44/KE; HSE L140 (2019); Palmer & Bovenzi (2015); LärmVibrationsArbSchV; DGUV (2026) |
+| 141 | Roli | Të udhëheqësh me shembull | Potters, Sefton & Vesterlund (2007), Economic Theory; Gächter, Nosenzo, Renner & Sefton (CeDEx DP 2009-19); Drouvelis & Nosenzo (CeDEx DP 2012-05) |
+| 142 | KPI | Kush i përgjigjet anketës: njerëzit që mungojnë nga rezultati | Tyser et al. (2016), BMC HSR; Pew Research Center (2012, 2017); Davern (2013), HSR |
+| 143 | Strategjia | Java me katër ditë: çfarë tregojnë provat | Autonomy (2023), pilot-i britanik; Haraldsson & Kellam (2021), Islanda; Schiller et al. (2017), SJWEH; Backmann et al. (2024, 2026), pilot-i gjerman |
+| 144 | Njerëzit | Zyra e hapur: më pak biseda, jo më shumë | Bernstein & Turban (2018), Phil Trans R Soc B; Pejtersen et al. (2011), SJWEH; Platts et al. (2020), PLOS ONE; Mauss et al. (2023), Industrial Health |
+| 145 | Operacioni | Shkallët: puna e shkurtër në lartësi | DGUV (2025); Socias et al. (2014), MMWR; Lombardi et al. (2011), SJWEH; HSE (2024); Direktiva 2009/104/KE; BetrSichV |
+| 146 | AI | Mesazhi i shkruar nga AI: çfarë i ndodh besimit kur lexuesi e di | Hohenstein et al. (2023), Scientific Reports; Reif, Larrick & Soll (2025), PNAS; Purcell et al. (2026), BJP |
+| 147 | Roli | Të bësh pyetje: menaxheri që pyet | Huang et al. (2017), JPSP; Minson et al. (2018), OBHDP; Heritage et al. (2007), JGIM |
+| 148 | KPI | Sezonaliteti: krahaso të njëjtën gjë me të njëjtën | Eurostat, udhëzimet ESS (2024); Rudebusch, Wilson & Mahedy (2015), FRBSF; Wright (2013), BPEA (pjesërisht); Eurostat sts_copr_m |
+| 149 | Njerëzit | Punonjësit që kujdesen për një të afërm | Bauer & Sousa-Poza (2015), IZA DP 8851; PflegeZG; FPfZG; Direktiva (BE) 2019/1158; Këshilli këshillimor për kujdesin (2023) |
+| 150 | Operacioni | Bllokimi: makina që ndizet sërish | OSHA 29 CFR 1910.147; Parker et al. (2016); BetrSichV; HSE L22 (2014); EU-OSHA (2010) |
 
-Tabelat e fakteve: `docs/revista/management-review-nr-121.md` … `nr-140.md`. Aty shkruhet çfarë u lexua e plotë, çfarë
+Tabelat e fakteve: `docs/revista/management-review-nr-121.md` … `nr-150.md`. Aty shkruhet çfarë u lexua e plotë, çfarë
 jo, dhe çdo shifër që u hoq ose u korrigjua (p.sh. te Nr. 121 kontradikta 35% / 28% e Hoffman & Tadelis, te Nr. 129
 raporti i shanseve 1,46 / 1,64 te Taloyan, te Nr. 130 "Annex V" e udhëzimeve që në tekstin e miratuar është Aneksi III).
 
@@ -56,3 +66,9 @@ Asnjë burim nuk mban "përmes"; ku një studim i vjetër hyn vetëm siç e rapo
 thotë. Disa artikuj u lexuan në versionin e punës dhe karta e burimit e thotë. Çdo faqe A5 mban; dy faqe u shkurtuan
 (kopertina gjermane e Nr. 133, faqja e shifrave e Nr. 135). Data online është 2026-12-17; nëse bashkimi bëhet më vonë,
 ndrysho datat në ditën e bashkimit.
+
+Nr. 141–150 u shkruan më 17 dhjetor 2026, me kërkesë të autorit: numrat 21–30 të serisë së katërt. Asnjë temë nuk
+ndryshoi. Dy tema të menduara u hoqën para shkrimit: besimi i tepërt te makina (është te Nr. 86) dhe punësimi nga jashtë
+(Nr. 26). Asnjë burim nuk mban "përmes". Nga Wright (2013, Nr. 148) u lexuan pjesët kryesore, dhe nga ligjet dhe
+udhëzuesit e Nr. 149–150 nenet përkatëse; tabelat e fakteve thonë cilat. Çdo faqe A5 mban; dy faqe u shkurtuan (faqja e
+shifrave e Nr. 145, faqja e mjetit e Nr. 146). Data online është 2026-12-18 (dita e bashkimit).
