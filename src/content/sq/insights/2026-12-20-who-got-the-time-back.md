@@ -25,7 +25,6 @@ firstMove:
   - "Vëzhgo deri kur mund ta vazhdojë vetë punën me udhëzimin e duhur."
   - "Kthehu pas provës dhe pyete çfarë pati mundësi të bënte me kohën e fituar."
 ---
-
 Kam ndërtuar për vete një mjet për punën në recepsion. Një pjesë të tij e shpjegoj dot me një dëshirë shumë të
 zakonshme. Kur më duhet një udhëzim që e di se e kam diku, dua ta gjej.
 
@@ -37,7 +36,7 @@ shumë. Me kërkimin e ri e gjej udhëzimin më shpejt se më parë. E hap, e le
 
 Deri këtu, si njeriu që e ndërtoi mjetin, jam i kënaqur.
 
-Si njeriu që e përdor në recepsion, kam edhe një pyetje. Çfarë ndodhi me kohën që sapo fitova?
+Si njeriu që punon natën në recepsion, kam edhe një pyetje. Çfarë ndodhi me kohën që sapo fitova?
 
 Dua ta mbyll këtë seri me një punë timen, sepse këtu kam mundësi të bëj vetë një gabim për të cilin është shumë e lehtë
 t’u kërkoj llogari të tjerëve.
@@ -81,8 +80,8 @@ re, kam vendosur për të dy njerëzit. Atij përpara meje i mungon ndoshta pyet
 pret ndoshta po aq sa dje. Dhe unë kam një punë më shumë për të mbyllur.
 
 Ndoshta ka arsye të forta për të shtuar pikërisht atë punë. Ndoshta prej kohësh kolegu i mëngjesit trashëgon një detyrë
-që turni i natës s’arrin ta mbyllë. Nëse kjo ndryshon, do të doja ta dëgjoja prej tij çfarë arriti të nisë në kohë atë
-mëngjes.
+që ne, turni i natës, s’arrijmë ta mbyllim. Nëse kjo ndryshon, do të doja ta dëgjoja prej tij çfarë arriti të nisë në
+kohë atë mëngjes.
 
 Këtë zgjedhje e bën ai që organizon turnin. Te kutia e kërkimit s’ka buton që ta zgjidhë.
 

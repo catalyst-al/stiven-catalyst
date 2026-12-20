@@ -40,9 +40,11 @@ I have also learned German by working. I have held work conversations in German 
 
 I can understand a proposal perfectly well, know where it will make work for us, and still need a little time to find how to say so. Especially when I want to tell the person who made the plan that the plan has made work for the people carrying it out.
 
-In our first language we have a freedom we easily take for granted. You start a sentence without yet quite knowing how you will finish it. There are things to hold on to along the way.
+In Albanian I have a freedom I easily take for granted. I can start a sentence while I am still building the thought, and I find things to hold on to along the way. In German, especially in a discussion at work, I sometimes have to build the thought before I say it.
 
 Whoever leads a meeting in the language they speak most freely uses that ease, without meaning to, to set the response time for someone who has to weigh their words before they begin. Even when the meeting is held in German and it is nobody’s first language, the person who prepared the plan has a similar advantage. He chose his words beforehand.
+
+That is why, as a manager, I would be careful about judging someone’s competence by how quickly they answer in a language that is not their first.
 
 ## A small word in the middle of the plan
 

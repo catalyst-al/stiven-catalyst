@@ -35,9 +35,11 @@ Deutsch habe ich auch bei der Arbeit gelernt. Ich habe Arbeitsgespräche auf Deu
 
 Ich kann einen Vorschlag sehr gut verstehen, wissen, wo er uns Arbeit macht, und trotzdem ein wenig Zeit brauchen, um zu finden, wie ich es sage. Vor allem, wenn ich dem, der den Plan gemacht hat, sagen will, dass der Plan den Menschen Arbeit macht, die ihn umsetzen.
 
-In der ersten Sprache haben wir eine Freiheit, die wir leicht für selbstverständlich halten. Man beginnt einen Satz, ohne schon genau zu wissen, wie man ihn beenden wird. Unterwegs findet man etwas, woran man sich festhalten kann.
+Auf Albanisch habe ich eine Freiheit, die ich leicht für selbstverständlich halte. Ich kann einen Satz beginnen, während ich den Gedanken noch baue, und finde unterwegs etwas, woran ich mich festhalten kann. Auf Deutsch, besonders in einer Diskussion bei der Arbeit, muss ich den Gedanken manchmal fertig bauen, bevor ich ihn ausspreche.
 
 Wer eine Besprechung in der Sprache leitet, die er am freiesten spricht, legt mit dieser Leichtigkeit ungewollt die Antwortzeit für jemanden fest, der seine Worte abwägen muss, bevor er anfängt. Auch wenn die Besprechung auf Deutsch stattfindet und für keinen die erste Sprache ist, hat der, der den Plan vorbereitet hat, einen ähnlichen Vorsprung. Seine Worte hat er vorher gewählt.
+
+Deshalb wäre ich als Führungskraft vorsichtig, die Kompetenz eines Menschen danach zu beurteilen, wie schnell er in einer Sprache antwortet, die nicht seine erste ist.
 
 ## Ein kleines Wort mitten im Plan
 
