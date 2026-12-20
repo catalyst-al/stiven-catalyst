@@ -34,6 +34,7 @@ checklist:
 problems:
   - report-up
   - escalation
+  - in-the-middle
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Find the last recommendation you sent and write in one sentence which decision you were asking for, and from whom."

@@ -32,6 +32,7 @@ checklist:
 problems:
   - new-process
   - standards
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "For the decision you are putting off this week, write down whether it could be undone tomorrow. If it could, ask why you are waiting."

@@ -34,6 +34,7 @@ checklist:
 problems:
   - new-role
   - training
+  - in-the-middle
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Today, write down one skill you lack and one case from the last week when you needed it."

@@ -32,6 +32,7 @@ checklist:
 problems:
   - peak
   - escalation
+  - leader-day
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "On your next shift, when three requests arrive at once, ask only two things about each before you move: does it touch safety, and which time limits it."

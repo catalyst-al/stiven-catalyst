@@ -32,6 +32,7 @@ checklist:
 problems:
   - team-trust
   - mistake
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "For the most important standard on your shift, write down what happens the second and the third time it is broken. If you do not know, that is the first job."

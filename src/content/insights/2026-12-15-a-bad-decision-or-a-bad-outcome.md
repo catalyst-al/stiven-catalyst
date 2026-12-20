@@ -32,6 +32,7 @@ checklist:
 problems:
   - root-cause
   - red-number
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Take an improvement you reported as a success and write down what else changed in the same period."

@@ -34,6 +34,7 @@ checklist:
 problems:
   - red-number
   - new-role
+  - in-the-middle
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Take one target that has come to you from above and write in one sentence what it looks like in tomorrow's shift."

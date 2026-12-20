@@ -34,6 +34,7 @@ checklist:
 problems:
   - standards
   - the-system-says
+  - in-the-middle
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "On your next shift, write down in one sentence the first idea someone tells you, even if it seems small."

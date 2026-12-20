@@ -228,5 +228,35 @@
       "sq": "Vite përvojë, një vend i ri ose një industri e re, dhe një CV që duhet të tregojë në një faqe çfarë di të bësh."
     },
     "tools": ["/tools/cv-builder/", "/tools/ats-cv/", "/tools/cover-letter/"]
+  },
+  {
+    "id": "hard-decision",
+    "name": { "en": "A decision to make, and no certainty", "de": "Eine Entscheidung, und keine Gewissheit", "sq": "Një vendim për të marrë, dhe asnjë siguri" },
+    "line": {
+      "en": "The data is thin, instinct says one thing, and someone will pay for the choice. How do you decide, and how is the decision judged afterwards?",
+      "de": "Die Daten sind dünn, das Bauchgefühl sagt etwas anderes, und jemand wird für die Wahl bezahlen. Wie entscheiden Sie, und wie wird die Entscheidung danach beurteilt?",
+      "sq": "Të dhënat janë të pakta, instinkti thotë tjetër gjë, dhe dikush do ta paguajë zgjedhjen. Si vendos, dhe si gjykohet vendimi më pas?"
+    },
+    "tools": ["/tools/risk-assessment/", "/tools/a3-report/", "/tools/kpi-diagnostic/"]
+  },
+  {
+    "id": "in-the-middle",
+    "name": { "en": "Between the target and the floor", "de": "Zwischen Ziel und Fläche", "sq": "Mes objektivit dhe terrenit" },
+    "line": {
+      "en": "The target comes down as a number, the floor answers in trolleys and bags, and you have to translate both ways.",
+      "de": "Das Ziel kommt als Zahl von oben, die Fläche antwortet in Rollwagen und Paketen, und Sie müssen in beide Richtungen übersetzen.",
+      "sq": "Objektivi vjen nga lart si numër, terreni përgjigjet me karroca dhe pako, dhe ti duhet të përkthesh në të dy drejtimet."
+    },
+    "tools": ["/tools/hoshin-kanri/", "/tools/ops-report/", "/tools/kaizen-board/"]
+  },
+  {
+    "id": "prevention",
+    "name": { "en": "Stopping the mistake before it happens", "de": "Den Fehler stoppen, bevor er passiert", "sq": "Ta ndalosh gabimin para se të ndodhë" },
+    "line": {
+      "en": "Retraining fixes one person once; the mistake that never happens leaves no report, and so prevention is the first thing to be dropped.",
+      "de": "Nachschulung hilft einer Person einmal; der Fehler, der nie passiert, hinterlässt keinen Bericht, und deshalb wird Vorbeugung als Erstes gestrichen.",
+      "sq": "Ritrajnimi e rregullon një person një herë; gabimi që nuk ndodh nuk lë raport, dhe prandaj parandalimi është i pari që braktiset."
+    },
+    "tools": ["/tools/poka-yoke/", "/tools/fmea/", "/tools/cost-of-quality/"]
   }
 ]

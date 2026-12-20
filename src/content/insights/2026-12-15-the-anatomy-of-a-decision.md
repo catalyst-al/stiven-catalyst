@@ -34,6 +34,7 @@ checklist:
 problems:
   - escalation
   - leader-day
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Find a rule in your shift that stops the work, and write in one sentence which decision it saves you at the moment of pressure."
