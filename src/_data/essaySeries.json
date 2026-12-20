@@ -28,5 +28,10 @@
     "id": "anatomy-of-a-decision",
     "name": { "en": "The anatomy of a decision", "de": "Die Anatomie einer Entscheidung", "sq": "Anatomia e vendimit" },
     "planned": 10
+  },
+  {
+    "id": "other-peoples-time",
+    "name": { "en": "Other people’s time", "de": "Die Zeit der anderen", "sq": "Koha e tjetrit" },
+    "planned": 10
   }
 ]
