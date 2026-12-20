@@ -25,7 +25,6 @@ firstMove:
   - "Kërkoji një kolegu të tregojë në vendin e punës ku sheh një pengesë."
   - "Trego deri kur mund të ndryshojë plani dhe ku mund të flasin pas mbledhjes."
 ---
-
 Në provimin e gjermanishtes për nivelin B1 mora 97 pikë nga 100 në të folur. Po të më kërkoje të zgjidhja njërën nga
 pyetjet për të cilat ato pikë s’të tregojnë pothuajse asgjë, do të zgjidhja këtë.
 
@@ -38,12 +37,16 @@ Në mbledhje më duhet ta sjell gjithë atë vend aty, me fjalët që kam.
 Mund ta kuptoj fare mirë një propozim, ta di ku na hap punë, dhe prapë të më duhet pak kohë për të gjetur si ta them.
 Sidomos kur dua t’i them atij që e ka bërë planin se plani u hap punë njerëzve që e zbatojnë.
 
-Në gjuhën e parë kemi një liri që e marrim kollaj për të mirëqenë. Nis një fjali pa e ditur ende mirë si do ta mbarosh.
-Ke ku të kapesh rrugës.
+Në shqip kam një liri që e marr kollaj për të mirëqenë. E nis një fjali ndërkohë që ende po e ndërtoj mendimin, dhe kam
+ku të kapem rrugës. Në gjermanisht, sidomos në një diskutim pune, ndonjëherë mendimin më duhet ta ndërtoj para se ta
+them.
 
 Kush drejton një mbledhje në gjuhën që e flet më lirshëm, me këtë lehtësi ia cakton pa dashur kohën e përgjigjes një
 njeriu që duhet t’i peshojë fjalët para se të nisë. Edhe kur mbledhja bëhet në gjermanisht dhe asnjërit s’i është gjuhë
 e parë, ai që e ka përgatitur planin ka një epërsi të ngjashme. Fjalët e tij i ka zgjedhur më parë.
+
+Prandaj, si drejtues, do të isha i kujdesshëm të gjykoja kompetencën e dikujt nga shpejtësia me të cilën përgjigjet në
+një gjuhë që s’është e para për të.
 
 ## Një fjalë e vogël në mes të planit
 

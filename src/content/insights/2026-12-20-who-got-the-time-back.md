@@ -40,7 +40,7 @@ I am imagining a small trial with my tool. For its sake, I give myself from the 
 
 So far, as the person who built the tool, I am pleased.
 
-As the person who uses it at the front desk, I have one more question. What happened to the time I just gained?
+As the person who works nights at the front desk, I have one more question. What happened to the time I just gained?
 
 I want to close this series with a piece of my own work, because here I am in a position to make, myself, a mistake for which it is very easy for me to hold others to account.
 
@@ -72,7 +72,7 @@ There is also a more ordinary possibility. The queue is long and I serve the nex
 
 But if, before I have seen either of these two possibilities, I already fill every minute saved tomorrow with a new task in today’s plan, I have decided for both people. The one in front of me may go without the question I wanted to ask. The one at the end of the queue may wait as long as yesterday. And I have one more job to close.
 
-There may be strong reasons for adding exactly that job. Perhaps the morning colleague has for a long time inherited a task the night shift does not manage to close. If that changes, I would like to hear from them what they managed to start on time that morning.
+There may be strong reasons for adding exactly that job. Perhaps the morning colleague has for a long time inherited a task that we on the night shift do not manage to close. If that changes, I would like to hear from them what they managed to start on time that morning.
 
 That choice is made by whoever organises the shift. There is no button in the search box that makes it.
 

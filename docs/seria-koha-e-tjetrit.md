@@ -53,14 +53,14 @@ Seria `other-peoples-time`, 10 ese në shqip, anglisht dhe gjermanisht.
 | 06 | Ankesa natën për presionin e ujit, kalim te mirëmbajtja, punë të hapura për mëngjesin | `docs/seria-permiresimi/09-mysafiri-ne-oren-2.md` | I konfirmuar |
 | 06 | Dy mëngjeset; autori në vendin e kolegut të mëngjesit | Ilustrim; s’ka rast të plotë apo bisedë të ruajtur | I shënuar si i përfytyruar |
 | 07 | Provimi B1 në 2025, 97/100 në të folur; gjermanishtja e mësuar edhe duke punuar; biseda pune në logjistikë dhe hoteleri | `docs/seria/01-te-fillosh-nga-zero.md`; `docs/seria-menaxheri/10-menaxheri-qe-nuk-ndalon-se-mesuari.md` | I konfirmuar |
-| 07 | Liria në gjuhën e parë | Pohim i përgjithshëm, jo vetëpërshkrim | Në pritje të konfirmimit të Stivenit |
+| 07 | Liria në shqip; në gjermanisht, në diskutime pune, mendimi ndërtohet ndonjëherë para se të thuhet; kujdesi për të mos gjykuar kompetencën nga shpejtësia në një gjuhë të huaj | Përgjigja e Stivenit, 20 dhjetor 2026 (pyetja 1) | Vetëpërshkrim, në vetën e parë |
 | 07 | Mbledhja dhe kthesa me karroca | Provë mendore | E shënuar si e tillë |
 | 08 | Përgjegjës dyqani për inventarin | `docs/seria/06-industria-ndryshon-problemet-jo.md`; `docs/seria-menaxheri/10-…` | I konfirmuar |
 | 08 | Tre largimet, fleta e vëzhgimit | Numër i sajuar, propozim | I shënuar si i tillë |
 | 09 | Ngritja e dyqanit deri në hapje; bashkërendim me arkitektë, marangozë, bojaxhinj, ekipe zbatimi | `docs/seria/01-te-fillosh-nga-zero.md` | I konfirmuar |
 | 09 | Muri, rafti, pritja në punishte | Ilustrim; asnjë vonesë apo konflikt i ndodhur | I shënuar si i përfytyruar |
 | 10 | Mjet personal për recepsionin; udhëzime të shpërndara të mbledhura, lista kontrolli, pamje, kërkim; përdorimi vetjak; mirëmbajtja varet nga autori | `docs/seria-sistemi/08-mjetet-qe-i-ndertoni-vete.md` | I konfirmuar; përdorimi nga kolegët nuk dihet |
-| 10 | Nëse autori punon ende në recepsion | Nuk ka burim | I hapur; eseja përdor “si njeriu që e përdor” |
+| 10 | Autori punon ende natën në recepsionin e hotelit | Përgjigja e Stivenit, 20 dhjetor 2026 (pyetja 2); faqja About: Night Manager në një hotel në Frankfurt që nga nëntori 2025, turni i natës dhe recepsioni | I konfirmuar; titulli nuk përmendet në ese. Përdorimi i mjetit nga kolegët nuk dihet |
 
 ## Raundi i parë i redaktimit (20 dhjetor 2026)
 
@@ -72,11 +72,15 @@ Seria `other-peoples-time`, 10 ese në shqip, anglisht dhe gjermanisht.
 - “do të” dhe “mund të” u pakësuan aty ku nuk i duheshin fjalisë; kushtorja mbetet te çdo propozim.
 - Thonjëzat «…» u kthyen në “…”, si në gjithë faqen.
 
-## Pyetjet e hapura për Stivenin
+## Pyetjet biografike: përgjigjet (20 dhjetor 2026, pas botimit)
 
-1. Eseja 7: a të përfaqëson fjalia për lirinë që ke kur flet shqip?
-2. Eseja 10: a punon ende në recepsion?
-3. Eseja 6: a ke pasur vetë rastin e turnit të mëngjesit?
-4. Esetë 3, 4, 9: a ke një rast real, pa emra, që zëvendëson shembullin?
+Përgjigjet erdhën nga Stiveni në bisedë, në një mesazh të përgatitur me ndihmën e një asistenti tjetër dhe të ngjitur
+prej tij. Për pyetjen 2 ka edhe burim të pavarur (faqja About). Pyetja 1 mbështetet vetëm te kjo përgjigje dhe kërkon
+konfirmimin e Stivenit para merge-it.
 
-Pa përgjigje, teksti mbetet në formën neutrale.
+| Nr. | Pyetja | Përgjigja | Si trajtohet |
+|---|---|---|---|
+| 1 | Eseja 7: liria në shqip | Po, e përfaqëson; në gjermanisht, në diskutime pune, mendimin ndonjëherë e ndërton para se ta thotë | Eseja 7 kalon në vetën e parë dhe shton kujdesin për gjykimin e kompetencës nga shpejtësia në një gjuhë të huaj |
+| 2 | Eseja 10: puna në recepsion | Po, vazhdon në turnin e natës | Eseja 10: “si njeriu që punon natën në recepsion”; “ne, turni i natës”. Dallimi mes përdorimit personal dhe atij institucional mbetet |
+| 3 | Eseja 6: turni i mëngjesit | Ankesat dhe dorëzimi i çështjeve të hapura janë reale; episodi i mëngjesit nuk konfirmohet | Pa ndryshim: dy mëngjeset mbeten të përfytyruara |
+| 4 | Esetë 3, 4, 9: rast real | Rolet konfirmohen; asnjë episod specifik | Pa ndryshim: lavatriçja, tri kërkesat, muri dhe rafti mbeten ilustrime |

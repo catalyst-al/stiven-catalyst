@@ -35,7 +35,7 @@ Ich stelle mir einen kleinen Versuch mit meinem Werkzeug vor. Für diesen Versuc
 
 Bis hierhin bin ich als derjenige, der das Werkzeug gebaut hat, zufrieden.
 
-Als derjenige, der es an der Rezeption benutzt, habe ich noch eine Frage. Was ist mit der Zeit passiert, die ich gerade gewonnen habe?
+Als derjenige, der nachts an der Rezeption arbeitet, habe ich noch eine Frage. Was ist mit der Zeit passiert, die ich gerade gewonnen habe?
 
 Ich möchte diese Reihe mit einer eigenen Arbeit abschließen, denn hier kann ich selbst einen Fehler machen, für den ich andere sehr leicht zur Rechenschaft ziehe.
 
@@ -67,7 +67,7 @@ Es gibt auch eine gewöhnlichere Möglichkeit. Die Schlange ist lang, und den N�
 
 Wenn ich aber, bevor ich eine dieser beiden Möglichkeiten überhaupt gesehen habe, schon heute im Plan jede Minute, die morgen gespart wird, mit einer neuen Aufgabe belege, habe ich für beide Menschen entschieden. Dem vor mir fehlt vielleicht die Frage, die ich ihm stellen wollte. Der am Ende der Schlange wartet vielleicht so lange wie gestern. Und ich habe eine Arbeit mehr abzuschließen.
 
-Vielleicht gibt es gewichtige Gründe, gerade diese Arbeit hinzuzufügen. Vielleicht übernimmt der Kollege vom Morgen seit Langem eine Aufgabe, die die Nachtschicht nicht abschließen kann. Wenn sich das ändert, würde ich gern von ihm hören, was er an diesem Morgen rechtzeitig anfangen konnte.
+Vielleicht gibt es gewichtige Gründe, gerade diese Arbeit hinzuzufügen. Vielleicht übernimmt der Kollege vom Morgen seit Langem eine Aufgabe, die wir in der Nachtschicht nicht abschließen. Wenn sich das ändert, würde ich gern von ihm hören, was er an diesem Morgen rechtzeitig anfangen konnte.
 
 Diese Wahl trifft, wer die Schicht organisiert. Im Suchfeld gibt es keinen Knopf, der sie trifft.
 
