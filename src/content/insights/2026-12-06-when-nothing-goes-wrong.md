@@ -34,6 +34,8 @@ checklist:
 problems:
   - standards
   - new-role
+  - prevention
+  - leader-day
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "On the next quiet day, do not fill it with postponed work. Go and look at a standard that is working and ask why it works."

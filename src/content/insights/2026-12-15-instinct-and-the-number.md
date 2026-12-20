@@ -32,6 +32,7 @@ checklist:
 problems:
   - the-system-says
   - bad-data
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "For the last delay that seemed obvious to you, write down the cause you thought of straight away, before looking at any evidence."

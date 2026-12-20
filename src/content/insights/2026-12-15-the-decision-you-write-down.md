@@ -34,6 +34,7 @@ checklist:
 problems:
   - leader-day
   - new-role
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "For a decision you are taking this week, write down before you decide what you know, what you are choosing and what would make you change your mind."

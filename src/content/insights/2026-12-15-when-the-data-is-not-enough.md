@@ -32,6 +32,7 @@ checklist:
 problems:
   - bad-data
   - red-number
+  - hard-decision
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Take the last percentage you reported and write next to it the number of cases and the period it covers."
