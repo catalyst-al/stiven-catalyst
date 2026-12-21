@@ -20,7 +20,7 @@ me shifrat e verifikuara të numrave 40 dhe 56 të Management Review dhe me graf
   protokolli).
 - **Faqet.** Kopertina, editoriali (me tri shtresat dhe kontratën e leximit), përmbajtja (kapitujt me faqet e tyre në tri
   kolona), kapitujt, mjeti i vëllimit, eseja e mbylljes, metoda, burimet, kopertina e pasme. Vëllimi 1 ka 18 faqe, Vëllimi
-  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32, Vëllimi 16 ka 32, Vëllimi 17 ka 32, Vëllimi 18 ka 32, Vëllimi 19 ka 32, Vëllimi 20 ka 32, Vëllimi 21 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
+  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32, Vëllimi 16 ka 32, Vëllimi 17 ka 32, Vëllimi 18 ka 32, Vëllimi 19 ka 32, Vëllimi 20 ka 32, Vëllimi 21 ka 32, Vëllimi 22 ka 32, Vëllimi 23 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
   ruhet si fotografi.
 - **Shifrat.** Vijnë nga Nr. 40 (gemba: Teresko 2004, fjalori i LEI, Womack 2011, Mann 2005 dhe 2014, Tucker & Singer
   2015, Sexton et al. 2014) dhe Nr. 56 (VSM: Rother & Shook 1999, fjalori i LEI, Martin & Osterling 2014, Martin 2009,
@@ -1001,6 +1001,103 @@ Blloku: Operacioni. 32 faqe, gjashtë kapituj, katër grafikë me burim.
 | 1984–1997; zënia mes pjesëve; përzierëse dhe transportierë; ≥58,8% | `stops-bulzacchelli-2008`, DOI 10.1002/ajim.20630 | Abstrakti përputhet |
 | −4,59% në vit; +0,05 për 100.000 (−0,14 deri 0,25); asnjë provë | `stops-bulzacchelli-2007`, DOI 10.1136/ip.2007.015677 | Abstrakti përputhet |
 | 160 punishte; 1.912 makina; 88 → 92; 8 → 33; 55 → 76; 42 nga 105; pa grup kontrolli | `lockout-parker-2016` | Ekzistues (MR nr. 150) |
+
+## Vëllimi 22: Dhoma ku ndodh puna, nxehtësia, të ftohtit, zhurma, drita dhe dridhjet në operacionet e përditshme (21 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/22.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, gjashtë grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Mjedisi fizik i punës: nxehtësia jashtë valëve të nxehtit, puna në të ftohtë, zhurma, ndriçimi, dridhjet
+  dorë-krah dhe dallimi mes së maturës dhe së ndierës. Vëllimet 1–21 nuk e trajtonin (nxehtësia, zhurma dhe luksët
+  përmenden vetëm rastësisht). MR nr. 84, 94, 140, 155 dhe 165 kishin burimet; këtu bashkohen.
+- **Shifra e kopertinës: 80%.** ILO (2024): tetë në dhjetë lëndime në punë të lidhura me nxehtësinë e tepërt ndodhën
+  jashtë valëve të nxehtit (2020).
+- **Grafikët.** (1) ILO (2024), tabela 4: 92,9 / 83,6 / 74,7 / 71,0 / 70,0 / 29,0. (2) Farbu et al. (2019): 16 / 8 / 20
+  / 40. (3) DGUV, BK 2301: 7.609 / 8.897 / 9.819. (4) ASR A3.4: 1.000 / 750 / 500 / 300 / 150 / 50 luks. (5) Zakerian
+  et al. (2018): 0,33 → 0,50; 0,33 → 0,59; 0,25 → 0,34. (6) HSE L140: 3 orë / 45 min / 7 min deri te 2,5 m/s².
+- **Kufijtë e pohimeve.** Shifra 2,41 miliardë dhe meta-analiza e Fatima et al. raportohen nga ILO, jo të lexuara
+  drejtpërdrejt. Krahasimi në minus 20 °C dhe 657 dëmshpërblimet vijnë nga studime që citon Mäkinen & Hassi. Farbu janë
+  studime vëzhgimore nga veriu i Norvegjisë, jo dhoma frigoriferike. 40% e sëmundjeve profesionale është llogaritje e
+  redaksisë (9.819 / 24.340). Shembulli 4 orë në 88 dB(A) është llogaritje e redaksisë me rregullin e 3 dB. Zakerian
+  është i vogël dhe pa grup kontrolli; Ferreira testoi punë me ekran. Rregullat citohen si përmbledhje, jo këshillë
+  ligjore. Skenat, protokollet dhe karta janë të redaksisë.
+- **Burimet.** Asnjë i ri; të gjitha 18 ekzistonin. `light-bao-2021` u la jashtë që faqja e burimeve të mbetet në 18.
+- **Lidhjet me faqen.** Esetë: whose-twenty-minutes, can-i-pop-out-for-bread, do-i-have-to-explain-it-again,
+  the-second-time, ill-finish-it-for-you, then-why-did-you-call-me. Mjeti: Risk Assessment (`/tools/risk-assessment/`),
+  për Kartën e kontrollit të dhomës.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| 2,41 miliardë (71%); 22,85 milionë lëndime; 18.970 vdekje; 9 nga 10 ekspozime, 8 nga 10 lëndime jashtë valëve; +1% për °C, +17,4%; tabela 4 | `heat-ilo-2024` | Ekzistues (MR nr. 84) |
+| Përshtatja 6–7 ditë; humbet pas fundjave të gjatë; 20% ditën e parë, +20% në ditë; nuk i vënë re simptomat | `heat-euosha-2023` | Ekzistues (MR nr. 84) |
+| 26 °C; mbi 26 duhet, mbi 30 detyrueshme, teknike dhe organizative para personaleve; mbi 35 jo e përshtatshme; 21 °C dhoma e pushimit | `heat-asr-a35` | Ekzistues (MR nr. 84 dhe 165) |
+| +10 °C; 2–3 s në metal ≤ −15 °C; +3% për kg, +4% për shtresë; OR 4,8 (64 dhe 58); 1 °C; −12 °C me erë > 4,5 m/s, 657 | `cold-makinen-2009` | Ekzistues (MR nr. 165) |
+| 6.533; 779; 92 / 635 / 52; OR 1,57 dhe 3,90; qafa 13% → 35%; 16 / 8 / 20 / 40 | `cold-farbu-2019` | Ekzistues (MR nr. 165) |
+| 2.347; IRR 1,15 | `cold-farbu-2021` | Ekzistues (MR nr. 165) |
+| +15 °C (DIN 33403-5); +12 °C punë e rëndë; −25 °C kontroll mjekësor i detyrueshëm | `cold-dguv-faq` | Ekzistues (MR nr. 165) |
+| Qelizat me qime nuk rigjenerohen; +3 dB dyfish, +10 dB dhjetëfish | `noise-basner-2014` | Ekzistues (MR nr. 94) |
+| 80 / 85 / 87 dB(A); kufiri me mbrojtësen, vlerat e veprimit pa të | `noise-directive-2003-10` | Ekzistues (MR nr. 94) |
+| Transpozimi gjerman; 0,8 m/s² për boshtin vertikal | `noise-laermvibrationsarbschv` | Ekzistues (MR nr. 94 dhe 140) |
+| 7.609 / 8.897 / 9.819; 20.228 të dyshuara; 24.340 gjithsej; 340 pensione; BK 2103 = 52, BK 2104 = 23 | `noise-dguv-bk-2026` | Ekzistues (MR nr. 94 dhe 140) |
+| 50 / 150 / 300 / 500 / 750 / 1.000 luks; 0,6 × mesatarja; 15 luks brenda 0,5 s; riparim pa vonesë | `light-asr-a34-2023` | Ekzistues (MR nr. 155) |
+| Rreziku shihet më shpejt; përkulja; mesatarja fsheh pikat e errëta; stilolapsi dhe pasqyra | `light-hse-hsg38-1997` | Ekzistues (MR nr. 155) |
+| 16 operatorë, turne 12-orëshe; < 300 luks; 230 → 415, 153 → 350; 0,33 → 0,50 / 0,59; 0,25 → 0,34 | `light-zakerian-2018` | Ekzistues (MR nr. 155) |
+| 48 të rritur; 300 dhe 500 luks (270 / 511); pa përfitim të matshëm | `light-ferreira-2026` | Ekzistues (MR nr. 155) |
+| Kufiri nuk është objektiv; nën vlerën e veprimit jo domosdo e sigurt; ±20%; pikët 100 / 400; 385 + 145 = 530 → 243; dorezat; 6 muaj; 3 orë / 45 / 7 min | `vibration-hse-l140-2019` | Ekzistues (MR nr. 140) |
+| 220.000 dhe 300.000 raste; pa trajtim të kënaqshëm | `vibration-palmer-bovenzi-2015` | Ekzistues (MR nr. 140) |
+| 2,5 dhe 5 m/s² dorë-krah; 0,5 dhe 1,15 gjithë trupi | `vibration-directive-2002-44` | Ekzistues (MR nr. 140) |
+
+## Vëllimi 23: Çfarë shpërblen shpërblimi, stimujt, objektivat dhe merita në operacionet e përditshme (21 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/23.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, shtatë grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Stimujt në praktikë: paga me copë, pagesa e vogël që prish, rrota e objektivave, përtacia shoqërore, detyrat
+  pa shpërblim dhe merita për idetë. Vëllimet 1–22 nuk e trajtonin (as "ratchet", as paga me copë, as përtacia
+  shoqërore). MR nr. 113, 154, 157, 158 dhe 167 kishin burimet; këtu bashkohen.
+- **Shifra e kopertinës: −19%.** Bellemare & Shearer (2014): produktiviteti, me kontrollet për mbjellësin dhe motin, kur
+  u njoftua se tarifa do të rritej nëse prodhimi mbetej i ulët.
+- **Grafikët.** (1) Gneezy & Rustichini: 28,4 / 23,1 / 34,7 / 34,1. (2) Mbledhja: 238,67 / 219,33 / 153,67. (3) Bandiera
+  et al.: 5,01 → 7,98 kg/orë. (4) Bellemare & Shearer, tabela 1: 1.667 → 1.566; 1.821 → 1.246. (5) Latané et al.: 100 /
+  71 / 51 / 40. (6) Babcock et al.: 37,5 / 24,7 / 7,0 / 2,6. (7) Sarsons et al.: 9,5 / 15,5; 7,4 / 4,7; 7,8 / 1,8.
+- **Kufijtë e pohimeve.** Te Lazear, 2,69 → 3,23 janë mesatare të papërpunuara; 36% është vlerësimi me efektet e muajit
+  dhe vitit, 20% për të njëjtin montues; një gabim i draftit (44%) u ndreq para publikimit. Gneezy: 0 kundrejt 0,1 ka
+  p = 0,0875. Bellemare: rënia e papërpunuar në parcelën e shkurtër nuk ishte e rëndësishme. Brahm & Poblete: p = 0,07
+  njëanësh, 0,14 dyanësh. Te Indjejikian merret vetëm abstrakti për rrotën dhe 54%. Mjediset janë larg hoteleve dhe
+  depove, dhe faqja e metodës e thotë. JArbSchG § 23(2) ka përjashtim vetëm për punën në grup kur e kërkon formimi.
+- **Burimet.** Asnjë i ri; të gjitha 18 ekzistonin. Burimet e numrit për objektivat e rrumbullakëta u lanë jashtë.
+- **Lidhjet me faqen.** Esetë: what-a-mistake-costs, the-price-of-a-hard-decision, the-sentence-after-the-meeting,
+  the-manager-in-the-middle, who-is-next-in-line, when-i-speak-first. Mjeti: KPI Diagnostic (`/tools/kpi-diagnostic/`),
+  për Kartën e kontrollit të shpërblimit.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| 3.707 montues, 19 muaj; 2,69 → 3,23; 44,48 → 35,23 dollarë; 36% dhe 20%; +6,6%; sëmundja −60%; 1,41 → 1,58; xhami i thyer; "një pikë e vetme" | `piece-lazear-1996` | Ekzistues (MR nr. 113) |
+| 142 mbledhës, 108 ditë, 2002; 5,01 → 7,98; ≥ 50%; −12% për kg; −21% me pesë miq; shkurret e larta; cilësia 15% → 12% | `piece-bandiera-2005` | Ekzistues (MR nr. 113) |
+| 160 studentë, 50 pyetje; 28,4 / 23,1 / 34,7 / 34,1; p = 0,0875; 46 nga 53; 238,67 / 153,67 / 219,33 | `piece-gneezy-1998` | Ekzistues (MR nr. 113) |
+| § 23(1) puna me copë e ndaluar; § 23(2); § 2 të rinjtë 15–17 | `piece-jarbschg-23` | Ekzistues (MR nr. 113) |
+| Qershor 2010; 16 → 20 cent; 15 dhe 8 mbjellës; tabela 1; −19% / −15,25% / −39,6%; dita e parë; angazhimi dhe rotacioni | `ratchet-bellemare-2014` | Ekzistues (MR nr. 158) |
+| 53 shitës; 55%; ±15% gusht–shtator 2013; 13–100%, mesatarisht 60%; −10,4% / +7,3%; p = 0,07; viti i parë | `ratchet-brahm-2018` | Ekzistues (MR nr. 158) |
+| 666 njësi, maj–korrik 2009; 54%; firmat e mira rrallë e ngrenë pas tejkalimit | `ratchet-indjejikian-2014` | Ekzistues (MR nr. 158) |
+| 2 / 4 / 6: 71 / 51 / 40%; 82 / 74% dhe 66 / 36%; gjysmë koordinim, gjysmë përtaci | `loafing-latane-1979` | Ekzistues (MR nr. 154) |
+| 78 studime, 163 krahasime, 79%, d = 0,44; vlera e detyrës; miqtë dhe shokët e skuadrës; terreni më i vogël | `loafing-karau-williams-1993` | Ekzistues (MR nr. 154) |
+| 42 pjesëmarrës; 4,23 kundrejt 3,30; e njëjta përpjekje e vetëvlerësuar | `loafing-cymek-2023` | Ekzistues (MR nr. 154) |
+| 136 kanotierë; 288,4 W vetëm dhe në tetëshe; asnjë efekt i qëndrueshëm | `loafing-gavala-2026` | Ekzistues (MR nr. 154) |
+| 3.271; 7,0% / 2,6%; 24,7% / 37,5%; 3,4 / 2,3 (+48%); 2,67 / 2,71; 76% / 51%; radha ose shorti | `chores-babcock-2017` | Ekzistues (MR nr. 157) |
+| 160 studentë; hendeku në kërkesa mbeti; gjobat 18,9 / 6,4 cent | `chores-babcock-backlash-2017` | Ekzistues (MR nr. 157) |
+| 1.401 profesorë; +1,28 veprimtari, 0,91 brenda; 0,6 orë në javë (anketa 2014, 143 institucione) | `chores-guarino-2017` | Ekzistues (MR nr. 157) |
+| 154 studentë; 99%; 30% (rastësia 25%); merita 42,3% / 29,5%; këshilla për emrin | `credit-masters-waage-2024` | Ekzistues (MR nr. 167) |
+| 9.778 ekipe, 128.859 vetë; 2,1% / 4,2% | `credit-ross-2022` | Ekzistues (MR nr. 167) |
+| 73% / 52%; +9,5 / +15,5; +7,4 / +4,7; +7,8 / +1,8 | `credit-sarsons-2021` | Ekzistues (MR nr. 167) |
+| CRediT, 14 lloje; një e treta deri në dy të tretat mosmarrëveshje | `credit-holcombe-2020` | Ekzistues (MR nr. 167) |
 
 ## Si shtohet një vëllim
 
