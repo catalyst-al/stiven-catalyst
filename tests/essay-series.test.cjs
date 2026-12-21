@@ -139,11 +139,22 @@ test('the site shows each series on its own', { skip: !fs.existsSync('_site/sq/i
   const seventhClosing = built('sq/insights/who-got-the-time-back/index.html');
   assert.match(seventhClosing, /Koha e tjetrit · Eseja 10 nga 10/);
   assert.doesNotMatch(seventhClosing, /serisë është në rrugë/);
+  // The seventh series closes and leads into the eighth.
+  assert.match(seventhClosing, /Seria tjetër · Ajo që nuk thuhet/);
+  assert.match(seventhClosing, /class="essay-series-next" href="\/sq\/insights\/the-minute-in-the-report\/"/);
+
+  // The eighth series is complete in ten essays: the first leads to the second, and the tenth closes it.
+  const eighth = built('sq/insights/the-minute-in-the-report/index.html');
+  assert.match(eighth, /Ajo që nuk thuhet · Eseja 1 nga 10/);
+  assert.match(eighth, /href="\/sq\/insights\/when-i-speak-first\/" rel="next"/);
+  const eighthClosing = built('sq/insights/the-second-time/index.html');
+  assert.match(eighthClosing, /Ajo që nuk thuhet · Eseja 10 nga 10/);
+  assert.doesNotMatch(eighthClosing, /serisë është në rrugë/);
   // The last essay of the last series leads on to the reflections, newest first, and the oldest reflection back to essay 1.
-  assert.match(seventhClosing, /Vazhdo me reflektimet/);
-  assert.match(seventhClosing, /class="essay-series-next" href="\/sq\/reflections\/[^"]+\/" rel="next"/);
-  const newestReflection = seventhClosing.match(/href="(\/sq\/reflections\/[^"]+\/)" rel="next"/)[1];
-  assert.match(built(newestReflection.slice(1) + 'index.html'), /href="\/sq\/insights\/who-got-the-time-back\/" rel="prev"/);
+  assert.match(eighthClosing, /Vazhdo me reflektimet/);
+  assert.match(eighthClosing, /class="essay-series-next" href="\/sq\/reflections\/[^"]+\/" rel="next"/);
+  const newestReflection = eighthClosing.match(/href="(\/sq\/reflections\/[^"]+\/)" rel="next"/)[1];
+  assert.match(built(newestReflection.slice(1) + 'index.html'), /href="\/sq\/insights\/the-second-time\/" rel="prev"/);
   const oldestReflection = built('sq/reflections/ghost-in-a-room-of-mirrors/index.html');
   assert.match(oldestReflection, /Kthehu te esetë · Dhjetë vite pranë punës/);
   assert.match(oldestReflection, /class="essay-series-next" href="\/sq\/insights\/starting-from-zero\/"/);
@@ -162,8 +173,9 @@ test('the site shows each series on its own', { skip: !fs.existsSync('_site/sq/i
   assert.match(page, /aria-labelledby="series-panel-in-the-middle"/);
   assert.match(page, /aria-labelledby="series-panel-anatomy-of-a-decision"/);
   assert.match(page, /aria-labelledby="series-panel-other-peoples-time"/);
-  // Seven finished series: twelve, ten, ten, eight, ten, ten and ten essays.
-  assert.equal((page.match(/>10 ese</g) || []).length, 5);
+  assert.match(page, /aria-labelledby="series-panel-what-goes-unsaid"/);
+  // Eight finished series: twelve, ten, ten, eight, ten, ten, ten and ten essays.
+  assert.equal((page.match(/>10 ese</g) || []).length, 6);
   assert.match(page, />12 ese</);
   assert.match(page, />8 ese</);
   assert.match(page, /10 ese</);
