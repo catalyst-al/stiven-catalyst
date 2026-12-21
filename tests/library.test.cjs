@@ -94,7 +94,7 @@ test('the Library of each language lists the catalogue of the build once, in the
     const options = (name) => [...page.match(new RegExp(`<select[^>]*${name}[^>]*>([\\s\\S]*?)</select>`))[1].matchAll(/value="([^"]*)"/g)].map((match) => match[1]).filter(Boolean);
     assert.deepEqual(options('data-library-series'), series.filter((id) => catalogue.some((item) => item.series === id)), `${lang}: series`);
     assert.deepEqual(options('data-library-situation').sort(), [...new Set(catalogue.flatMap((item) => item.problems))].sort(), `${lang}: situations`);
-    assert.ok(options('data-library-situation').length <= 23 && !/class="chip"[^>]*data-situation/.test(page), `${lang}: the situations are a list to open, not a wall of chips`);
+    assert.ok(options('data-library-situation').length <= json('src/_data/challenges.json').length && !/class="chip"[^>]*data-situation/.test(page), `${lang}: the situations are a list to open, not a wall of chips`);
     ids[lang] = listed.sort();
   }
   assert.deepEqual(ids.de, ids.en, 'German lists what English lists');

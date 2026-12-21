@@ -32,6 +32,7 @@ checklist:
 problems:
   - standards
   - root-cause
+  - prevention
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Pick a rule that seems excessive on a quiet day and ask what it stops on a heavy one."

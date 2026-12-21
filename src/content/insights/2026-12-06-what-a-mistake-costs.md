@@ -32,6 +32,7 @@ checklist:
 problems:
   - defects
   - red-number
+  - prevention
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Take the last mistake in the report and count how many people lost time over it, from discovery to close."

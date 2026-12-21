@@ -34,6 +34,7 @@ checklist:
 problems:
   - red-number
   - escalation
+  - in-the-middle
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Before you send your next report, write in the first line what the reader has to decide."

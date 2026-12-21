@@ -34,6 +34,7 @@ checklist:
 problems:
   - mistake
   - defects
+  - prevention
 # Three moves for tomorrow's shift, shown before the text.
 firstMove:
   - "Pick the mistake you have seen most often this month and write it down as an action and a place, without anyone's name."

@@ -117,11 +117,44 @@ test('the site shows each series on its own', { skip: !fs.existsSync('_site/sq/i
   const fifthClosing = built('sq/insights/the-manager-who-keeps-learning/index.html');
   assert.match(fifthClosing, /Menaxheri në mes · Eseja 10 nga 10/);
   assert.doesNotMatch(fifthClosing, /serisë është në rrugë/);
+  // The fifth series closes and leads into the sixth.
+  assert.match(fifthClosing, /Seria tjetër · Anatomia e vendimit/);
+  assert.match(fifthClosing, /class="essay-series-next" href="\/sq\/insights\/the-anatomy-of-a-decision\/"/);
+
+  // The sixth series is complete in ten essays: the first leads to the second, and the tenth closes it.
+  const sixth = built('sq/insights/the-anatomy-of-a-decision/index.html');
+  assert.match(sixth, /Anatomia e vendimit · Eseja 1 nga 10/);
+  assert.match(sixth, /href="\/sq\/insights\/when-the-data-is-not-enough\/" rel="next"/);
+  const sixthClosing = built('sq/insights/the-decision-you-write-down/index.html');
+  assert.match(sixthClosing, /Anatomia e vendimit · Eseja 10 nga 10/);
+  assert.doesNotMatch(sixthClosing, /serisë është në rrugë/);
+  // The sixth series closes and leads into the seventh.
+  assert.match(sixthClosing, /Seria tjetër · Koha e tjetrit/);
+  assert.match(sixthClosing, /class="essay-series-next" href="\/sq\/insights\/can-i-pop-out-for-bread\/"/);
+
+  // The seventh series is complete in ten essays: the first leads to the second, and the tenth closes it.
+  const seventh = built('sq/insights/can-i-pop-out-for-bread/index.html');
+  assert.match(seventh, /Koha e tjetrit · Eseja 1 nga 10/);
+  assert.match(seventh, /href="\/sq\/insights\/whose-twenty-minutes\/" rel="next"/);
+  const seventhClosing = built('sq/insights/who-got-the-time-back/index.html');
+  assert.match(seventhClosing, /Koha e tjetrit · Eseja 10 nga 10/);
+  assert.doesNotMatch(seventhClosing, /serisë është në rrugë/);
+  // The seventh series closes and leads into the eighth.
+  assert.match(seventhClosing, /Seria tjetër · Ajo që nuk thuhet/);
+  assert.match(seventhClosing, /class="essay-series-next" href="\/sq\/insights\/the-minute-in-the-report\/"/);
+
+  // The eighth series is complete in ten essays: the first leads to the second, and the tenth closes it.
+  const eighth = built('sq/insights/the-minute-in-the-report/index.html');
+  assert.match(eighth, /Ajo që nuk thuhet · Eseja 1 nga 10/);
+  assert.match(eighth, /href="\/sq\/insights\/when-i-speak-first\/" rel="next"/);
+  const eighthClosing = built('sq/insights/the-second-time/index.html');
+  assert.match(eighthClosing, /Ajo që nuk thuhet · Eseja 10 nga 10/);
+  assert.doesNotMatch(eighthClosing, /serisë është në rrugë/);
   // The last essay of the last series leads on to the reflections, newest first, and the oldest reflection back to essay 1.
-  assert.match(fifthClosing, /Vazhdo me reflektimet/);
-  assert.match(fifthClosing, /class="essay-series-next" href="\/sq\/reflections\/[^"]+\/" rel="next"/);
-  const newestReflection = fifthClosing.match(/href="(\/sq\/reflections\/[^"]+\/)" rel="next"/)[1];
-  assert.match(built(newestReflection.slice(1) + 'index.html'), /href="\/sq\/insights\/the-manager-who-keeps-learning\/" rel="prev"/);
+  assert.match(eighthClosing, /Vazhdo me reflektimet/);
+  assert.match(eighthClosing, /class="essay-series-next" href="\/sq\/reflections\/[^"]+\/" rel="next"/);
+  const newestReflection = eighthClosing.match(/href="(\/sq\/reflections\/[^"]+\/)" rel="next"/)[1];
+  assert.match(built(newestReflection.slice(1) + 'index.html'), /href="\/sq\/insights\/the-second-time\/" rel="prev"/);
   const oldestReflection = built('sq/reflections/ghost-in-a-room-of-mirrors/index.html');
   assert.match(oldestReflection, /Kthehu te esetë · Dhjetë vite pranë punës/);
   assert.match(oldestReflection, /class="essay-series-next" href="\/sq\/insights\/starting-from-zero\/"/);
@@ -138,8 +171,11 @@ test('the site shows each series on its own', { skip: !fs.existsSync('_site/sq/i
   assert.match(page, /aria-labelledby="series-panel-ten-years"/);
   assert.match(page, /aria-labelledby="series-panel-improvement"/);
   assert.match(page, /aria-labelledby="series-panel-in-the-middle"/);
-  // Five finished series: twelve, ten, ten, eight and ten essays.
-  assert.equal((page.match(/>10 ese</g) || []).length, 3);
+  assert.match(page, /aria-labelledby="series-panel-anatomy-of-a-decision"/);
+  assert.match(page, /aria-labelledby="series-panel-other-peoples-time"/);
+  assert.match(page, /aria-labelledby="series-panel-what-goes-unsaid"/);
+  // Eight finished series: twelve, ten, ten, eight, ten, ten, ten and ten essays.
+  assert.equal((page.match(/>10 ese</g) || []).length, 6);
   assert.match(page, />12 ese</);
   assert.match(page, />8 ese</);
   assert.match(page, /10 ese</);
