@@ -20,7 +20,7 @@ me shifrat e verifikuara të numrave 40 dhe 56 të Management Review dhe me graf
   protokolli).
 - **Faqet.** Kopertina, editoriali (me tri shtresat dhe kontratën e leximit), përmbajtja (kapitujt me faqet e tyre në tri
   kolona), kapitujt, mjeti i vëllimit, eseja e mbylljes, metoda, burimet, kopertina e pasme. Vëllimi 1 ka 18 faqe, Vëllimi
-  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32, Vëllimi 16 ka 32, Vëllimi 17 ka 32, Vëllimi 18 ka 32, Vëllimi 19 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
+  2 ka 30, Vëllimi 3 ka 31, Vëllimi 4 ka 30, Vëllimi 5 ka 32, Vëllimi 6 ka 32, Vëllimi 7 ka 32, Vëllimi 8 ka 31, Vëllimi 9 ka 33, Vëllimi 10 ka 32, Vëllimi 11 ka 32, Vëllimi 12 ka 32, Vëllimi 13 ka 32, Vëllimi 14 ka 32, Vëllimi 15 ka 32, Vëllimi 16 ka 32, Vëllimi 17 ka 32, Vëllimi 18 ka 32, Vëllimi 19 ka 32, Vëllimi 20 ka 32, Vëllimi 21 ka 32. Të njëjtat faqe printohen (`node scripts/treatise.mjs`) dhe shfaqen të gjalla te lexuesi; vetëm kopertina
   ruhet si fotografi.
 - **Shifrat.** Vijnë nga Nr. 40 (gemba: Teresko 2004, fjalori i LEI, Womack 2011, Mann 2005 dhe 2014, Tucker & Singer
   2015, Sexton et al. 2014) dhe Nr. 56 (VSM: Rother & Shook 1999, fjalori i LEI, Martin & Osterling 2014, Martin 2009,
@@ -903,6 +903,104 @@ Blloku: Operacioni. 32 faqe, gjashtë kapituj, katër grafikë me burim.
 | 38 kontraktorë; 3,11 kundrejt 10,90; 81% kundrejt 47% | `injury-probst-2008`, DOI 10.1037/0021-9010.93.5.1147 | Abstrakti përputhet |
 | Përkufizimi; kushtet e raportimit; shpërblimet | `nearmiss-nsc-2013` | Ekzistues (MR nr. 63) |
 | 299 studentë; 58,5% kundrejt 39,0% | `nearmiss-tinsley-2012` | Ekzistues (MR nr. 63) |
+
+## Vëllimi 20: Numri me zhurmë, pse shifrat operative lëvizin kur nuk ka ndryshuar asgjë (21 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/20.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, tre grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Rastësia te shifrat që raportohen: kthimi drejt mesatares, vendet e vogla, stina, përmbysja e Simpsonit
+  dhe krahasimi i drejtë i vendeve. Vëllimet 1–19 nuk e trajtonin si temë. Vëllimi 6 ka grafikët e kontrollit dhe një
+  përmbysje hipotetike (94/110 kundrejt 100/120), Vëllimi 4 grafikët e rrjedhës; ndaj këtu grafikët e kontrollit nuk
+  mësohen sërish, dhe përmbysja jepet me të dhëna reale (von Kügelgen). MR nr. 82, 128, 132 dhe 148 kishin burime të
+  lexuara të plota.
+- **Shifra e kopertinës: 23×.** Kane & Staiger (2002): shkollat më të vogla fituan "Top 25" 23 herë më shpesh se më
+  të mëdhatë.
+- **Grafikët.** (1) Galton, tabela I: 72,5 → 72,2; 70,5 → 69,5; 68,5 → 68,2; 66,5 → 67,2; 64,5 → 65,8. (2) Kane &
+  Staiger, tabela 1: 27,7 / 11,8 / 8,2 / 3,6 / 2,4 / 3,6 / 4,8 / 7,1 / 0 / 1,2. (3) Eurostat, ndërtimi në Gjermani,
+  2026, i papërpunuar kundrejt i rregulluar: janar 59,8 / 90,9; mars 98,0 / 93,0; gusht 88,3 / 92,3; tetor
+  100,4 / 90,9 (maji u hoq që faqja të mos kalojë kufirin).
+- **Kufijtë e pohimeve.** Shumica e shembujve vijnë nga shëndetësia, arsimi dhe ekonomia; faqet e thonë. Përqindjet e
+  Eurostat-it janë llogari të redaksisë dhe muajt e fundit rishikohen. Te von Kügelgen shënohet se rastet e konfirmuara
+  varen nga testimi. Kartat te kapitulli VI janë lexim i redaksisë, jo rregullat e Spiegelhalter-it. Skenat,
+  protokollet dhe karta janë të redaksisë.
+- **Burimet.** Të reja, secili me `via` (abstrakti): `noise-barnett-2005`, `noise-spiegelhalter-2005`. Barnett et al.
+  (2005) nuk hyri te MR nr. 82 sepse teksti i plotë nuk u hap; këtu përdoret vetëm abstrakti.
+- **Lidhjet me faqen.** Esetë: a-bad-day-or-a-problem, when-the-dashboard-turns-red-before-you,
+  kpis-do-not-improve-in-excel, when-the-data-is-not-enough, instinct-and-the-number, the-report-that-gets-read.
+  Mjeti: Site Compare (`/tools/site-compare/`), për Kartën e kontrollit të numrit.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| Instruktorët e fluturimit; lavdërimi dhe kritika | `rtm-kahneman-2002` | Ekzistues (MR nr. 82) |
+| 930 fëmijë; dy të tretat; tabela I | `rtm-galton-1886` | Ekzistues (MR nr. 82) |
+| Kthimi drejt mesatares te studimet para-pas | `rtm-morton-torgerson-2003` | Ekzistues (MR nr. 82) |
+| Kthimi drejt mesatares si dukuri statistikore; si llogaritet | `noise-barnett-2005`, DOI 10.1093/ije/dyh299 | Abstrakti përputhet |
+| +8,28; 1.417 / 945 / 472 dollarë | `rtm-linden-2013` | Ekzistues (MR nr. 82) |
+| 23 herë; 27,7%; të dhjetat; 74%; mesataret e viteve; klasat e madhësisë | `small-kane-2002` | Ekzistues (MR nr. 128) |
+| De Moivre 1730; rrënja katrore | `small-wainer-2007` | Ekzistues (MR nr. 128) |
+| Ligji i numrave të vegjël | `small-tversky-1974` | Ekzistues (MR nr. 128) |
+| Hartat e vlerësimeve | `small-gelman-1999` | Ekzistues (MR nr. 128) |
+| Udhëzimet për rregullimin sezonal | `season-ess-2024` | Ekzistues (MR nr. 148) |
+| 100,9 → 59,8 (−40,7%); 92,1 → 90,9 (−1,3%); seria 2026 | `season-eurostat-copr-2026` | Ekzistues (MR nr. 148) |
+| 0,2% → 1,8% | `season-rudebusch-2015` | Ekzistues (MR nr. 148) |
+| Nëntor 2008 – mars 2009; pak mbi 100.000 | `season-wright-2013` | Ekzistues (MR nr. 148) |
+| 4,4% (357/8.026) / 2,3% (1.023/44.672); grupmoshat; 18,4% / 3,2% | `simpson-vonkugelgen-2021` | Ekzistues (MR nr. 132) |
+| Përmbysja dhe paradoksi; back-door; ndonjëherë asnjëra tabelë | `simpson-pearl-2014` | Ekzistues (MR nr. 132) |
+| Standardizimi; 100.000; 79%; renditja nuk ndryshon ndjeshëm | `simpson-eurostat-2013` | Ekzistues (MR nr. 132) |
+| Grafiku hinkë; kufijtë si te grafikët e kontrollit; shmang renditjen e rreme | `noise-spiegelhalter-2005`, DOI 10.1002/sim.1970 | Abstrakti përputhet |
+
+## Vëllimi 21: Makina që ndalet, ku shkon koha e pajisjeve dhe si ndalet një makinë në mënyrë të sigurt (21 dhjetor 2026)
+
+Për këtë vëllim nuk ka PDF të autorit. U shkrua për faqen drejtpërdrejt në tri gjuhët (`lib/treatise/volumes/21.js`).
+Blloku: Operacioni. 32 faqe, gjashtë kapituj, katër grafikë me burim.
+
+### Vendimet
+
+- **Tema.** Koha dhe siguria e makinave: OEE dhe humbjet e paregjistruara, si prishen pjesët, riparimet që sjellin
+  prishje, bllokimi me dryn. Vëllimet 1–20 nuk e trajtonin; Vëllimi 12 përmend "lockout" vetëm si ndërprerje 10
+  sekondash. MR nr. 48, 105 dhe 150 kishin burime të lexuara të plota; këtu bashkohen dhe shtohen katër studime.
+- **Shifra e kopertinës: 58,8%.** Bulzacchelli et al. (2008): bllokimi nuk u provua as në të paktën 58,8% të ngjarjeve
+  vdekjeprurëse të shqyrtuara.
+- **Grafikët.** (1) Hedman et al. (2016): 85 (ideali i Nakajima-s) / 74 / 70 / 65 / 59. (2) Nowlan & Heap, ekspozita
+  2·13: A 4, B 2, C 5, D 7, E 14, F 68. (3) Ekspozita 3·3, JT8D-7: 1.193 / 718 / 594 / 552 për milion orë. (4) Parker
+  et al. (2016): ndërprerës 88 → 92; program 55 → 76; procedura 8 → 33 (pikë, jo pjesë punishtesh; rreshti i mbrojtëseve
+  në pikën e punës u hoq që faqja të mos kalojë kufirin).
+- **Kufijtë e pohimeve.** Ideali 85% citohet përmes Bengtsson et al., jo nga libri i Nakajima-s, që nuk u pa. Te
+  Hedman shënohet se 100% ishte vlera e paracaktuar. Nowlan & Heap janë pjesë avionësh të një linje ajrore. Te Parker
+  pikët janë pjesë e pikave të listës, dhe studimi nuk ka grup kontrolli. Bulzacchelli (2007): asnjë provë se standardi
+  uli vdekjet, jo prova se nuk punon. Rregullat citohen si përmbledhje, jo si këshillë ligjore. Shembulli i turnit
+  (77,1%) dhe skenat, protokollet dhe karta janë të redaksisë.
+- **Burimet.** Të reja, secili me `via` (abstrakti): `stops-bulzacchelli-2007`, `stops-bulzacchelli-2008`,
+  `stops-hobbs-2002`, `stops-hobbs-2003`.
+- **Lidhjet me faqen.** Esetë: the-minute-in-the-report, who-got-the-time-back, when-nothing-goes-wrong,
+  while-the-paint-dries, decisions-you-cannot-undo, i-should-know-this-by-now. Mjeti: Maintenance Planner
+  (`/tools/maintenance-planner/`), për Kartën e ndalimit të makinës.
+
+### Tabela e fakteve
+
+| Shifra ose fakti | Burimi | Statusi |
+|---|---|---|
+| Përkufizimet; gjashtë humbjet; 884 makina, 23 kompani; 65 / 70 / 74 / 59; 702 dhe 796 nga 884; ≈19%; ≈90% | `oee-hedman-2016` | Ekzistues (MR nr. 48) |
+| 90 × 95 × 99 = 85%, "world-class"; 25 drejtues, 55,32% kundrejt 60%; 20% saktë | `oee-bengtsson-2022` | Ekzistues (MR nr. 48) |
+| Rreth 20 raste; rreth 55%; humbjet e performancës | `oee-ljungberg-1998` | Ekzistues (MR nr. 48, abstrakti) |
+| 98 kompani, 2006–2012; efikasiteti operacional i pari | `oee-ylipaa-2017` | Ekzistues (MR nr. 48, abstrakti) |
+| Masa më e gjerë me kohën e paplanifikuar | `oee-muchiri-pintelon-2008` | Ekzistues (MR nr. 48) |
+| Modelet A–F; 11% / 89%; 339 / 7; 66.000 / mbi 4 milionë; katër detyrat; vdekshmëria e hershme; JT8D-7; 135 / 166 | `rcm-nowlan-heap-1978` | Ekzistues (MR nr. 105) |
+| 77–92%; "Run-to-Failure (RTF) is a conscious decision" | `rcm-nasa-2008` | Ekzistues (MR nr. 105) |
+| 619 ngjarje; 96%; harresat–lodhja; shkeljet–presioni i kohës | `stops-hobbs-2003`, DOI 10.1518/hfes.45.2.186.27244 | Abstrakti përputhet |
+| 99 gabime, 72 mekanikë, 25 të vëzhguar; shkathtësi > rregull > njohuri | `stops-hobbs-2002`, DOI 10.1080/00140130110116100 | Abstrakti përputhet |
+| Butonat nuk janë izolim; etiketat; radha; dryni i hiqet nga kush e vuri; 1989 | `lockout-osha-1910-147` | Ekzistues (MR nr. 150) |
+| Ndalimi emergjent nuk është izolim; ndërprerje e sigurt; dryna të shumëfishtë | `lockout-hse-l22-2014` | Ekzistues (MR nr. 150) |
+| § 8(5), § 10(3) | `lockout-betrsichv` | Ekzistues (MR nr. 150) |
+| 10–20%; 17 nga 56; 499 dhe 125; presioni; përzierësja e kompostit 2003 | `lockout-euosha-2010` | Ekzistues (MR nr. 150) |
+| 1984–1997; zënia mes pjesëve; përzierëse dhe transportierë; ≥58,8% | `stops-bulzacchelli-2008`, DOI 10.1002/ajim.20630 | Abstrakti përputhet |
+| −4,59% në vit; +0,05 për 100.000 (−0,14 deri 0,25); asnjë provë | `stops-bulzacchelli-2007`, DOI 10.1136/ip.2007.015677 | Abstrakti përputhet |
+| 160 punishte; 1.912 makina; 88 → 92; 8 → 33; 55 → 76; 42 nga 105; pa grup kontrolli | `lockout-parker-2016` | Ekzistues (MR nr. 150) |
 
 ## Si shtohet një vëllim
 
