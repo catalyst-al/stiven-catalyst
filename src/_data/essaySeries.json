@@ -33,5 +33,10 @@
     "id": "other-peoples-time",
     "name": { "en": "Other people’s time", "de": "Die Zeit der anderen", "sq": "Koha e tjetrit" },
     "planned": 10
+  },
+  {
+    "id": "what-goes-unsaid",
+    "name": { "en": "What goes unsaid", "de": "Was unausgesprochen bleibt", "sq": "Ajo që nuk thuhet" },
+    "planned": 10
   }
 ]
