@@ -4,5 +4,9 @@ eleventyExcludeFromCollections: true
 ---
 User-agent: *
 Allow: /
+# A tool opened with a result of another tool (?problem=..., ?action=...) is the same page as the tool itself and
+# cleans its own address; Search Console listed those addresses as "Page with redirect". The tools' own pages stay open.
+Disallow: /*?problem=
+Disallow: /*?action=
 
 Sitemap: {{ '/sitemap.xml' | absoluteUrl }}
