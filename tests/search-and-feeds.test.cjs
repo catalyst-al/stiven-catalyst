@@ -78,23 +78,25 @@ test('a book is indexed by its title in this language and in the others, its lin
   assert.deepEqual(publicationEntries({}, 'en'), []);
 });
 
-test('both books are found in every language, once each, at the address of their page', { skip: !hasSite }, () => {
+test('every book is found in every language, once each, at the address of their page', { skip: !hasSite }, () => {
   const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const titles = {
-    en: ['Longing for Durrës', 'The Good Man'], de: ['Sehnsucht nach Durrës', 'Der brave Mensch'], sq: ['Mall për Durrësin', 'Njeriu i Urtë'],
+    // The library after the first book, by slug; “Jeta në “ndërkohë”” is in Albanian only and is shown so everywhere.
+    en: ['Longing for Durrës', 'Jeta në “ndërkohë”', 'The Good Man'], de: ['Sehnsucht nach Durrës', 'Jeta në “ndërkohë”', 'Der brave Mensch'], sq: ['Mall për Durrësin', 'Jeta në “ndërkohë”', 'Njeriu i Urtë'],
   };
   for (const [lang, prefix] of [['en', ''], ['de', 'de/'], ['sq', 'sq/']]) {
     const index = JSON.parse(built(`${prefix}search-index.json`));
     const found = index.filter((item) => item.k === 'book');
     assert.deepEqual(found.map((item) => item.t), titles[lang], `${lang}: the titles of this language`);
-    assert.deepEqual(found.map((item) => item.u), ['mall-per-durresin', 'njeriu-i-urte'].map((slug) => `/${prefix}books/${slug}.html`), `${lang}: addresses`);
+    assert.deepEqual(found.map((item) => item.u), ['mall-per-durresin', 'jeta-ne-nderkohe', 'njeriu-i-urte'].map((slug) => `/${prefix}books/${slug}.html`), `${lang}: addresses`);
     for (const item of found) {
       assert.ok(exists(item.u), `${lang}: ${item.u} exists`);
       assert.ok(item.s && item.b.length > 200 && item.b.length < 4000, `${lang}: ${item.t} has a line and a bounded text (${item.b.length})`);
     }
     // The Albanian names find the books in every language; a word from the city finds the first.
     assert.ok(fold(found[0].b + found[0].t).includes('mall per durresin'), `${lang}: Mall për Durrësin`);
-    assert.ok(fold(found[1].b + found[1].t).includes('njeriu i urte'), `${lang}: Njeriu i Urtë`);
+    assert.ok(fold(found[1].t).includes('nderkohe'), `${lang}: Jeta në “ndërkohë”`);
+    assert.ok(fold(found[2].b + found[2].t).includes('njeriu i urte'), `${lang}: Njeriu i Urtë`);
     assert.equal(new Set(index.map((item) => item.u)).size, index.length, `${lang}: no address twice`);
     const page = built(`${prefix}search.html`);
     assert.match(page, /data-kinds='[^']*&quot;book&quot;:&quot;(Book|Buch|Libër)&quot;|data-kinds='[^']*"book":"(Book|Buch|Lib[^"]*)"/, `${lang}: the kind has a name`);

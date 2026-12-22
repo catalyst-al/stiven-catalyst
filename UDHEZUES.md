@@ -381,6 +381,29 @@ Përshkrimi i shkurtër i librit në tri gjuhë (ai që del te faqja dhe te Boti
 
 ---
 
+## Libri “Jeta në ‘ndërkohë’”
+
+Libri i parë i serisë për jetën dhe punën: gjashtë kapituj me ushtrime dhjetëminutëshe, falas. Për momentin është
+vetëm në shqip; faqet angleze dhe gjermane tregojnë origjinalin shqip:
+
+- `/sq/books/jeta-ne-nderkohe.html`
+- `/books/jeta-ne-nderkohe.html` dhe `/de/books/jeta-ne-nderkohe.html`
+
+Teksti dhe dizajni janë te `scripts/library-book/jeta-ne-nderkohe.html`. Kur e ndryshon një fjali atje, PDF-ja dhe
+faqet bëhen përsëri kështu:
+
+```
+pip install weasyprint pymupdf pillow
+python3 -m weasyprint scripts/library-book/jeta-ne-nderkohe.html src/media/books/jeta-ne-nderkohe/jeta-ne-nderkohe.pdf
+python3 scripts/library-pages.py src/media/books/jeta-ne-nderkohe/jeta-ne-nderkohe.pdf jeta-ne-nderkohe
+node scripts/thumbnails.mjs
+```
+
+Të drejtat e punës në kapitullin III (Arbeitszeitgesetz, § 6, dhe “Check-up”-i) janë kontrolluar në dhjetor 2026;
+kontrolloji përsëri para një botimi të ri.
+
+---
+
 ## Audio e një numri të Management Review
 
 Te faqja e një numri, nën butonat **Open the issue**, **Read it as text** dhe **Download PDF**, del një luajtës i

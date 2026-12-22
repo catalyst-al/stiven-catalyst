@@ -16,8 +16,9 @@
 }) %}
 {%- set hubBook = books[code] or books.sq %}
 {%- set urte = library["njeriu-i-urte-" + code] or library["njeriu-i-urte"] %}
-{%- set covers = { "book:mall-per-durresin": hubBook.pages[0], "book:njeriu-i-urte": urte.pages[0], "guide:tools-guide": toolsGuidePages[code].pages[0] } %}
-{%- set pageCounts = { "book:mall-per-durresin": hubBook.pageCount, "book:njeriu-i-urte": urte.pageCount, "guide:tools-guide": toolsGuidePages[code].pageCount } %}
+{%- set nderkohe = library["jeta-ne-nderkohe-" + code] or library["jeta-ne-nderkohe"] %}
+{%- set covers = { "book:mall-per-durresin": hubBook.pages[0], "book:jeta-ne-nderkohe": nderkohe.pages[0], "book:njeriu-i-urte": urte.pages[0], "guide:tools-guide": toolsGuidePages[code].pages[0] } %}
+{%- set pageCounts = { "book:mall-per-durresin": hubBook.pageCount, "book:jeta-ne-nderkohe": nderkohe.pageCount, "book:njeriu-i-urte": urte.pageCount, "guide:tools-guide": toolsGuidePages[code].pageCount } %}
 {%- set kindNames = { book: "Book" | t(lang), guide: "Guide to the tools" | t(lang), podcast: "Podcast", essay: "Essay" | t(lang), reflection: "Reflection" | t(lang) } %}
 {%- macro cover(image, size) -%}
 <span class="library-cover" aria-hidden="true"><img src="{{ image.image }}" srcset="{{ image.image | srcsetFor }}" sizes="{{ size }}px" width="{{ image.width }}" height="{{ image.height }}" alt="" loading="lazy"></span>

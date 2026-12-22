@@ -1,6 +1,8 @@
 """Turn the PDF of a further book (after "Mall për Durrësin", which has scripts/book-pages.py) into the pages of
-the online book reader. For now one book: "Njeriu i Urtë", set in A5 with WeasyPrint, in Albanian and in its
-English and German translations ("The Good Man", "Der brave Mensch"), each set page for page in the same design.
+the online book reader. "Njeriu i Urtë" is set in A5 with WeasyPrint, in Albanian and in its English and German
+translations ("The Good Man", "Der brave Mensch"), each set page for page in the same design. "Jeta në “ndërkohë”"
+is in Albanian only for now; its source is scripts/library-book/jeta-ne-nderkohe.html, set with
+    python3 -m weasyprint scripts/library-book/jeta-ne-nderkohe.html src/media/books/jeta-ne-nderkohe/jeta-ne-nderkohe.pdf
 
     pip install pymupdf pillow
     python3 scripts/library-pages.py path/to/njeriu-i-urte.pdf njeriu-i-urte          # the Albanian original
@@ -40,6 +42,24 @@ DATA = ROOT / "src" / "_data" / "library"
 
 # What the PDF does not say about itself, and the lines the site shows about the book in each language.
 BOOKS = {
+    "jeta-ne-nderkohe": {
+        "title": "Jeta në “ndërkohë”",
+        "subtitle": "Për punën, veten dhe vitet që kalojnë duke pritur",
+        "author": "Stiven Janaqi",
+        "language": "sq",
+        "edition": "2026",
+        "editions": {},
+        "lede": {
+            "sq": "Një libër i shkurtër për njerëzit që punojnë, i mbajnë premtimet dhe prapë kanë ndjesinë se jeta e vërtetë do të nisë pak më vonë. Për karrierën, titullin që mbajmë në xhep, trupin, familjen dhe vendimin për të qëndruar ose për të ikur.",
+            "en": "A short book, in Albanian, for people who work, keep their promises and still feel that their real life will begin a little later. On career, the title we carry in our pocket, the body, the family, and the decision to stay or to go.",
+            "de": "Ein kurzes Buch auf Albanisch für Menschen, die arbeiten, ihre Versprechen halten und trotzdem das Gefühl haben, dass ihr eigentliches Leben erst etwas später beginnt. Über Beruf, den Titel in der Tasche, den Körper, die Familie und die Entscheidung, zu bleiben oder zu gehen.",
+        },
+        "line": {
+            "sq": "Gjashtë kapituj për punën, veten dhe vitet që kalojnë duke pritur, me ushtrime dhjetëminutëshe dhe një fletë-dorëzimi për veten. Falas, faqe pas faqeje.",
+            "en": "Six chapters, in Albanian, on work, being yourself and the years spent waiting, with ten-minute exercises and a handover sheet to yourself. Free, page by page.",
+            "de": "Sechs Kapitel auf Albanisch über die Arbeit, das eigene Ich und die Jahre des Wartens, mit Zehn-Minuten-Übungen und einem Übergabeblatt an sich selbst. Kostenlos, Seite für Seite.",
+        },
+    },
     "njeriu-i-urte": {
         "title": "Njeriu i Urtë",
         "subtitle": "Anatomia e thyerjes së përditshme",
