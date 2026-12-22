@@ -1,4 +1,4 @@
-// The books in the search (lib/search-index.js, bookEntries): in English, German and Albanian a reader finds each
+// The two books in the search (lib/search-index.js, bookEntries): in English, German and Albanian a reader finds each
 // book by its title in that language, by its Albanian name, and without the accents; the result names its kind in the
 // reader's language and opens the page of the book in that language.
 import { test, expect, expectTheme } from "./fixtures.mjs";
@@ -6,8 +6,6 @@ import { test, expect, expectTheme } from "./fixtures.mjs";
 const BOOKS = {
   durres: { slug: "mall-per-durresin", titles: { en: "Longing for Durrës", de: "Sehnsucht nach Durrës", sq: "Mall për Durrësin" } },
   urte: { slug: "njeriu-i-urte", titles: { en: "The Good Man", de: "Der brave Mensch", sq: "Njeriu i Urtë" } },
-  // In Albanian only: the same title in every language.
-  nderkohe: { slug: "jeta-ne-nderkohe", titles: { en: "Jeta në “ndërkohë”", de: "Jeta në “ndërkohë”", sq: "Jeta në “ndërkohë”" } },
 };
 const LOCALES = [
   { lang: "en", prefix: "", kind: "Book" },
@@ -21,7 +19,6 @@ const QUERIES = [
   ["mall per durresin", "durres"],
   ["Njeriu i Urtë", "urte"],
   ["njeriu i urte", "urte"],
-  ["jeta ne nderkohe", "nderkohe"], // without the accents and the quotes
 ];
 
 // One test per book and language (A-019): the searches of both books in one test ran close to the 30 s budget on a

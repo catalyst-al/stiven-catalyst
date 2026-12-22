@@ -381,13 +381,14 @@ Përshkrimi i shkurtër i librit në tri gjuhë (ai që del te faqja dhe te Boti
 
 ---
 
-## Libri “Jeta në ‘ndërkohë’”
+## Coaching: “Jeta në ‘ndërkohë’”
 
-Libri i parë i serisë për jetën dhe punën: gjashtë kapituj me ushtrime dhjetëminutëshe, falas. Për momentin është
-vetëm në shqip; faqet angleze dhe gjermane tregojnë origjinalin shqip:
+Libri i parë i punës i zërit **Coaching**: gjashtë kapituj me ushtrime dhjetëminutëshe, falas. Nuk del te librat e
+autorit: te Biblioteka, Botime, Shkarkime dhe kërkimi ka vendin e vet, “Coaching”. Këtë e vendos rreshti
+`"collection": "coaching"` te `BOOKS` në krye të `scripts/library-pages.py`. Për momentin është vetëm në shqip; faqet angleze dhe gjermane tregojnë origjinalin shqip:
 
-- `/sq/books/jeta-ne-nderkohe.html`
-- `/books/jeta-ne-nderkohe.html` dhe `/de/books/jeta-ne-nderkohe.html`
+- `/sq/coaching/jeta-ne-nderkohe.html`
+- `/coaching/jeta-ne-nderkohe.html` dhe `/de/coaching/jeta-ne-nderkohe.html`
 
 Teksti dhe dizajni janë te `scripts/library-book/jeta-ne-nderkohe.html`. Kur e ndryshon një fjali atje, PDF-ja dhe
 faqet bëhen përsëri kështu:

@@ -36,9 +36,9 @@
     ["treatise", "/magazine/operational-treatise.html" | local(lang), "{n} volumes" | t(lang) | replace("{n}", treatise.volumes | length), treatise[ml].archive.eyebrow, treatise[ml].short, treatise[ml].archive.lede, magazinePages[treatise.latest.slug][ml].pages[0]],
     ["floor", "/magazine/from-the-floor.html" | local(lang), "{n} issues" | t(lang) | replace("{n}", magazine.issues | length), magazine.archive[ml].eyebrow, magazine.names[ml].name, magazine.names[ml].tagline, magazinePages[magazine.latest.slug][ml].pages[0]],
     ["books", "/books/mall-per-durresin.html" | local(lang), "{n} pages" | t(lang) | replace("{n}", hubBook.pageCount), ("The book · in Albanian" if hubBook.language == "sq" else "The book · translated from the Albanian") | t(lang), hubBook.title, "Seven chapters about growing up in Durrës: friends, the leaving and the coming back. Leaf through it page by page, like a real book." | t(lang), hubBook.pages[0]],
-    ["books", "/books/jeta-ne-nderkohe.html" | local(lang), "{n} pages" | t(lang) | replace("{n}", nderkohe.pageCount), ("The book · in Albanian" if nderkohe.language == "sq" else "The book · translated from the Albanian") | t(lang), nderkohe.title, nderkohe.line[ml], nderkohe.pages[0]],
     ["books", "/books/njeriu-i-urte.html" | local(lang), "{n} pages" | t(lang) | replace("{n}", urte.pageCount), ("The book · in Albanian" if urte.language == "sq" else "The book · translated from the Albanian") | t(lang), urte.title, urte.line[ml], urte.pages[0]],
     ["books", "/guides/tools-guide.html" | local(lang), "{n} pages" | t(lang) | replace("{n}", toolsGuidePages[ml].pageCount), "The guide · Edition {n}" | t(lang) | replace("{n}", toolsGuide.edition), toolsGuide[ml].title, "Why the tools are a solar system, what each family is for, and how to use every tool, step by step. Leaf through it page by page, or download the PDF." | t(lang), toolsGuidePages[ml].pages[0]],
+    ["coaching", "/coaching/jeta-ne-nderkohe.html" | local(lang), "{n} pages" | t(lang) | replace("{n}", nderkohe.pageCount), ("Coaching · in Albanian" if nderkohe.language == "sq" else "Coaching · translated from the Albanian") | t(lang), nderkohe.title, nderkohe.line[ml], nderkohe.pages[0]],
     ["downloads", "/downloads.html" | local(lang), "PDF · MP3", D.eyebrow, D.heading, D.lede, null]
   ] %}
     <div class="pub-hub-item" data-series="{{ key }}">
@@ -104,8 +104,8 @@
 <div data-pub data-block="books">
 {{- row("/guides/tools-guide.html" | local(lang), toolsGuidePages[ml].pages[0], "", "The guide · Edition {n}" | t(lang) | replace("{n}", toolsGuide.edition), toolsGuide[ml].title, "Why the tools are a solar system, what each family is for, and how to use every tool, step by step. Leaf through it page by page, or download the PDF." | t(lang)) }}
 </div>
-<div data-pub data-block="books">
-{{- row("/books/jeta-ne-nderkohe.html" | local(lang), nderkohe.pages[0], "", ("The book · in Albanian" if nderkohe.language == "sq" else "The book · translated from the Albanian") | t(lang), nderkohe.title, nderkohe.line[ml], (' lang="' + nderkohe.language + '"') if nderkohe.language != ml else "") }}
+<div data-pub data-block="coaching">
+{{- row("/coaching/jeta-ne-nderkohe.html" | local(lang), nderkohe.pages[0], "", ("Coaching · in Albanian" if nderkohe.language == "sq" else "Coaching · translated from the Albanian") | t(lang), nderkohe.title, nderkohe.line[ml], (' lang="' + nderkohe.language + '"') if nderkohe.language != ml else "") }}
 </div>
 <div data-pub data-block="books">
 {{- row("/books/njeriu-i-urte.html" | local(lang), urte.pages[0], "", ("The book · in Albanian" if urte.language == "sq" else "The book · translated from the Albanian") | t(lang), urte.title, urte.line[ml], (' lang="' + urte.language + '"') if urte.language != ml else "") }}

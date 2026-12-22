@@ -4,6 +4,8 @@
     A further book sets bookSlug in its front matter and reads src/_data/library/<slug>.json (the Albanian original)
     or <slug>-<lang>.json (its translation, where there is one) instead, made by scripts/library-pages.py. -#}
 {%- set book = (library[bookSlug + "-" + (lang or "en")] or library[bookSlug]) if bookSlug else (books[lang or "en"] or books.sq) -%}
+{#- A coaching workbook ("collection": "coaching" in its data) is read the same way, on a page under /coaching/. -#}
+{%- set isCoaching = book.collection == "coaching" -%}
 {%- set bookLang = (' lang="' + book.language + '"') if book.language != (lang or "en") else "" -%}
 {%- set chapterWord = {"sq": "Kapitulli", "en": "Chapter", "de": "Kapitel"}[book.language] -%}
 {%- set editions = [["en", "English"], ["de", "Deutsch"], ["sq", "Shqip"]] -%}
@@ -29,7 +31,7 @@
 {%- include "partials/top-pager.njk" %}
   <section class="shell book-hero">
     <div class="book-hero-copy">
-      <p class="eyebrow">{{ ("A book by Stiven Janaqi · in Albanian" if book.language == "sq" else "A book by Stiven Janaqi · translated from the Albanian") | t(lang) }}</p>
+      <p class="eyebrow">{% if isCoaching %}{{ ("Coaching · in Albanian" if book.language == "sq" else "Coaching · translated from the Albanian") | t(lang) }}{% else %}{{ ("A book by Stiven Janaqi · in Albanian" if book.language == "sq" else "A book by Stiven Janaqi · translated from the Albanian") | t(lang) }}{% endif %}</p>
       <h1{{ bookLang | safe }}{{ book.title | longTitle | safe }}>{{ book.title }}</h1>
       <p class="book-subtitle"{{ bookLang | safe }}>{{ book.subtitle }}</p>
       <p class="lede">{% if bookSlug %}{{ book.lede[lang or "en"] }}{% else %}{{ "A short book about growing up in Durrës: the streets before we had watches, the friends, the leaving and the coming back. Not to find the city untouched, but to see what of it is still there." | t(lang) }}{% endif %}</p>
@@ -54,7 +56,7 @@
       {%- set others = [] %}
       {%- for edition in editions %}{% if edition[0] != book.language and ((library[bookSlug + ("" if edition[0] == "sq" else "-" + edition[0])]) if bookSlug else books[edition[0]]) %}{% set _ = others.push(edition) %}{% endif %}{% endfor %}
       {%- if others.length %}
-      <p class="book-languages">{{ "Also in:" | t(lang) }} {% for edition in others %}<a href="{{ ('/books/' + book.slug + '.html') | local(edition[0]) }}" hreflang="{{ edition[0] }}" lang="{{ edition[0] }}">{{ edition[1] }}</a>{% if edition[0] == "sq" %} <span>{{ "(the original)" | t(lang) }}</span>{% endif %}{% if not loop.last %}<span aria-hidden="true"> · </span>{% endif %}{% endfor %}</p>
+      <p class="book-languages">{{ "Also in:" | t(lang) }} {% for edition in others %}<a href="{{ (('/coaching/' if isCoaching else '/books/') + book.slug + '.html') | local(edition[0]) }}" hreflang="{{ edition[0] }}" lang="{{ edition[0] }}">{{ edition[1] }}</a>{% if edition[0] == "sq" %} <span>{{ "(the original)" | t(lang) }}</span>{% endif %}{% if not loop.last %}<span aria-hidden="true"> · </span>{% endif %}{% endfor %}</p>
       {%- endif %}
     </div>
     <a class="book-object" href="#reader" data-book-open aria-label="{{ 'Open the book' | t(lang) }}">

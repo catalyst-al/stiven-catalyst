@@ -1,5 +1,5 @@
 {#- The Library, shared by the three languages: everything published to read, as one catalogue (lib/catalogue.js,
-    lib/library.js). The books and the publications come first, each numbered publication as one collection that
+    lib/library.js). The books, the coaching workbooks and the publications come first, each numbered publication as one collection that
     holds its issues; then the essays, series by series; then the reflections, the newest first. The field notes are
     one collection, not 342 rows. Every row is in the page, so it reads whole without scripts; js/library.js adds the
     field, the formats, the narrower filters of the essays, the order and "show more", and keeps them in the address. -#}
@@ -17,8 +17,8 @@
 {%- set hubBook = books[code] or books.sq %}
 {%- set urte = library["njeriu-i-urte-" + code] or library["njeriu-i-urte"] %}
 {%- set nderkohe = library["jeta-ne-nderkohe-" + code] or library["jeta-ne-nderkohe"] %}
-{%- set covers = { "book:mall-per-durresin": hubBook.pages[0], "book:jeta-ne-nderkohe": nderkohe.pages[0], "book:njeriu-i-urte": urte.pages[0], "guide:tools-guide": toolsGuidePages[code].pages[0] } %}
-{%- set pageCounts = { "book:mall-per-durresin": hubBook.pageCount, "book:jeta-ne-nderkohe": nderkohe.pageCount, "book:njeriu-i-urte": urte.pageCount, "guide:tools-guide": toolsGuidePages[code].pageCount } %}
+{%- set covers = { "book:mall-per-durresin": hubBook.pages[0], "coaching:jeta-ne-nderkohe": nderkohe.pages[0], "book:njeriu-i-urte": urte.pages[0], "guide:tools-guide": toolsGuidePages[code].pages[0] } %}
+{%- set pageCounts = { "book:mall-per-durresin": hubBook.pageCount, "coaching:jeta-ne-nderkohe": nderkohe.pageCount, "book:njeriu-i-urte": urte.pageCount, "guide:tools-guide": toolsGuidePages[code].pageCount } %}
 {%- set kindNames = { book: "Book" | t(lang), guide: "Guide to the tools" | t(lang), podcast: "Podcast", essay: "Essay" | t(lang), reflection: "Reflection" | t(lang) } %}
 {%- macro cover(image, size) -%}
 <span class="library-cover" aria-hidden="true"><img src="{{ image.image }}" srcset="{{ image.image | srcsetFor }}" sizes="{{ size }}px" width="{{ image.width }}" height="{{ image.height }}" alt="" loading="lazy"></span>
@@ -42,7 +42,7 @@
     </div>
     <div class="filter-chips library-formats" role="group" aria-label="{{ 'Format' | t(lang) }}">
       <button type="button" class="chip" aria-pressed="true" data-format="">{{ "All" | t(lang) }}</button>
-      {%- for id, name in [["book", "Books"], ["publication", "Publications"], ["essay", "Essays"], ["reflection", "Reflections"], ["notes", "Field Notes"]] %}
+      {%- for id, name in [["book", "Books"], ["coaching", "Coaching"], ["publication", "Publications"], ["essay", "Essays"], ["reflection", "Reflections"], ["notes", "Field Notes"]] %}
       {%- if view.counts[id] %}
       <button type="button" class="chip" aria-pressed="false" data-format="{{ id }}">{{ name | t(lang) }}{% if id != "notes" %}<span class="weekly-n">{{ view.counts[id] }}</span>{% endif %}</button>
       {%- endif %}
@@ -87,6 +87,17 @@
       <span class="library-meta">{{ "{n} pages" | t(lang) | replace("{n}", pageCounts[item.id]) }}</span>
     </a>
     {%- endfor %}
+    {#- Coaching: workbooks for the reader, with exercises to fill in; not among the author's books. -#}
+    {%- if view.coaching.length %}
+    <h2 class="library-group" data-library-heading data-group="coaching">Coaching</h2>
+    {%- for item in view.coaching %}
+    <a class="library-row has-cover is-book" href="{{ item.url }}" data-library-item data-id="{{ item.id }}" data-group="coaching" data-kind="coaching" data-series="" data-situations="" data-date="{{ item.date }}">
+      {{ cover(covers[item.id], 112) }}
+      <span class="library-text"><span class="library-kind">Coaching</span><h3>{{ item.title }}</h3><p>{{ item.summary }}</p></span>
+      <span class="library-meta">{{ "{n} pages" | t(lang) | replace("{n}", pageCounts[item.id]) }}</span>
+    </a>
+    {%- endfor %}
+    {%- endif %}
     {#- The publications: each numbered one as a collection that holds its issues, then the guide and the podcast. -#}
     <h2 class="library-group" data-library-heading data-group="publication">{{ "Publications" | t(lang) }}</h2>
     {%- for collection in view.collections %}

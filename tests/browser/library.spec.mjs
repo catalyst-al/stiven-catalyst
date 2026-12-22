@@ -41,7 +41,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
       expect(box.y + box.height, "on the first screen").toBeLessThan(viewport.height);
     }
     await expect(page.locator("[data-library-situation]")).toBeHidden();
-    expect(await page.locator("[data-format]").count()).toBeLessThanOrEqual(6);
+    expect(await page.locator("[data-format]").count()).toBeLessThanOrEqual(7);
     // Nothing is wider than the screen, and the page passes the accessibility check.
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
     await expectAccessible(page);
@@ -56,9 +56,14 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     const all = await total(page);
     // A format: only its rows, counted against all.
     await page.locator('[data-format="book"]').click();
-    await expect(rows(page)).toHaveCount(3);
-    expect(await numbers(count(page))).toEqual([3, all]);
+    await expect(rows(page)).toHaveCount(2);
+    expect(await numbers(count(page))).toEqual([2, all]);
     await expect(page).toHaveURL(/\?format=book$/);
+    // Coaching: the workbook, apart from the books, on a page of its own.
+    await page.locator('[data-format="coaching"]').click();
+    await expect(rows(page)).toHaveCount(1);
+    await expect(rows(page).first()).toHaveAttribute("href", `${prefix}/coaching/jeta-ne-nderkohe.html`);
+    await expect(page).toHaveURL(/\?format=coaching$/);
     await page.locator('[data-format="reflection"]').click();
     expect(await rows(page).evaluateAll((list) => list.every((row) => row.dataset.kind === "reflection"))).toBe(true);
     await page.locator('[data-format=""]').click();
@@ -151,7 +156,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     await page.locator("[data-library-series]").selectOption("ten-years");
     await page.locator("[data-library-situation]").selectOption("handover");
     // Another format: its rows show, the filters of the essays are let go and put away, the address says so.
-    for (const [format, least] of [["book", 3], ["publication", 5], ["reflection", 24], ["notes", 1]]) {
+    for (const [format, least] of [["book", 2], ["coaching", 1], ["publication", 5], ["reflection", 24], ["notes", 1]]) {
       await page.locator(`[data-format="${format}"]`).click();
       await expect(rows(page), format).toHaveCount(least);
       await expect(page.locator("[data-library-narrow]")).toBeHidden();
@@ -165,7 +170,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     expect(await rows(page).count()).toBe(24);
     // An address that names a format and the filters of the essays: the format wins and the address is put right.
     await page.goto(`${prefix}/library.html?format=book&series=ten-years&situation=handover`);
-    await expect(rows(page)).toHaveCount(3);
+    await expect(rows(page)).toHaveCount(2);
     await expect(page.locator("[data-library-empty]")).toBeHidden();
     await expect(page).toHaveURL(/library\.html\?format=book$/);
     // With every format, the filters narrow to the essays that match, and say how many.
@@ -224,9 +229,9 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
       await page.setViewportSize({ width, height });
       await page.goto(`${prefix}/library.html`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), `${width}px: no sideways scroll`).toBeLessThanOrEqual(0);
-      // All six formats are on the screen at once, whole, without scrolling sideways.
+      // All seven formats are on the screen at once, whole, without scrolling sideways.
       const chips = await page.locator("[data-format]").evaluateAll((list) => list.map((chip) => chip.getBoundingClientRect().toJSON()));
-      expect(chips).toHaveLength(6);
+      expect(chips).toHaveLength(7);
       for (const box of chips) {
         expect(box.left, `${width}px: chip inside the screen`).toBeGreaterThanOrEqual(0);
         expect(box.right).toBeLessThanOrEqual(width);

@@ -31,6 +31,7 @@ const kinds = [
   { id: "treatise", ...Object.fromEntries(langs.map((lang) => [lang, treatise[lang].short])) },
   { id: "floor", ...Object.fromEntries(langs.map((lang) => [lang, magazine.names[lang].name])) },
   { id: "books", ...x("Books and guides", "Libra dhe udhëzues", "Bücher und Leitfäden") },
+  { id: "coaching", ...x("Coaching", "Coaching", "Coaching") },
 ];
 
 const labels = {
@@ -46,7 +47,7 @@ export default {
   ...picks,
   special,
   // The months with at least one dated publication, the newest first, each with how many the page shows in it:
-  // its own and the four that stay in every month (the guide and the three books).
+  // its own and the four that stay in every month (the guide, the two books and the coaching workbook).
   months: monthsOf([...picks.review, ...picks.treatise, ...picks.floor, special]).map((month) => ({ ...month, count: month.count + 4 })),
   kinds,
   ...Object.fromEntries(langs.map((lang) => [lang, resolve(labels, lang)])),

@@ -48,11 +48,13 @@ BOOKS = {
         "author": "Stiven Janaqi",
         "language": "sq",
         "edition": "2026",
+        # Not one of the author's books: listed as Coaching, on a page under /coaching/.
+        "collection": "coaching",
         "editions": {},
         "lede": {
-            "sq": "Një libër i shkurtër për njerëzit që punojnë, i mbajnë premtimet dhe prapë kanë ndjesinë se jeta e vërtetë do të nisë pak më vonë. Për karrierën, titullin që mbajmë në xhep, trupin, familjen dhe vendimin për të qëndruar ose për të ikur.",
-            "en": "A short book, in Albanian, for people who work, keep their promises and still feel that their real life will begin a little later. On career, the title we carry in our pocket, the body, the family, and the decision to stay or to go.",
-            "de": "Ein kurzes Buch auf Albanisch für Menschen, die arbeiten, ihre Versprechen halten und trotzdem das Gefühl haben, dass ihr eigentliches Leben erst etwas später beginnt. Über Beruf, den Titel in der Tasche, den Körper, die Familie und die Entscheidung, zu bleiben oder zu gehen.",
+            "sq": "Një libër pune i shkurtër për njerëzit që punojnë, i mbajnë premtimet dhe prapë kanë ndjesinë se jeta e vërtetë do të nisë pak më vonë. Për karrierën, titullin që mbajmë në xhep, trupin, familjen dhe vendimin për të qëndruar ose për të ikur.",
+            "en": "A short workbook, in Albanian, for people who work, keep their promises and still feel that their real life will begin a little later. On career, the title we carry in our pocket, the body, the family, and the decision to stay or to go.",
+            "de": "Ein kurzes Arbeitsbuch auf Albanisch für Menschen, die arbeiten, ihre Versprechen halten und trotzdem das Gefühl haben, dass ihr eigentliches Leben erst etwas später beginnt. Über Beruf, den Titel in der Tasche, den Körper, die Familie und die Entscheidung, zu bleiben oder zu gehen.",
         },
         "line": {
             "sq": "Gjashtë kapituj për punën, veten dhe vitet që kalojnë duke pritur, me ushtrime dhjetëminutëshe dhe një fletë-dorëzimi për veten. Falas, faqe pas faqeje.",
@@ -282,6 +284,7 @@ def main(pdf_path, slug, lang="sq", text_only=False):
         "subtitle": meta["subtitle"],
         "author": meta["author"],
         "edition": meta["edition"],
+        **({"collection": meta["collection"]} if "collection" in meta else {}),
         "pdf": f"{url}/{pdf_name}",
         "social": f"{url}/social.jpg",
         "pageCount": len(pages),
