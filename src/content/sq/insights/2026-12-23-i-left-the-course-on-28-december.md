@@ -1,6 +1,6 @@
 ---
 title: "Më 28 dhjetor e lashë kursin"
-date: 2026-12-22T10:00:00Z
+date: 2026-12-23T10:00:00Z
 category: Njerëz
 series: the-work-a-cv-leaves-out
 status: published

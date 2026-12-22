@@ -1,6 +1,6 @@
 ---
 title: "I left the course on 28 December"
-date: 2026-12-22T10:00:00Z
+date: 2026-12-23T10:00:00Z
 category: People
 series: the-work-a-cv-leaves-out
 status: published

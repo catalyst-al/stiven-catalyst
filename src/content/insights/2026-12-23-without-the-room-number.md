@@ -1,6 +1,6 @@
 ---
 title: "Without the room number"
-date: 2026-12-22T15:00:00Z
+date: 2026-12-23T15:00:00Z
 category: Operations
 series: the-work-a-cv-leaves-out
 status: published

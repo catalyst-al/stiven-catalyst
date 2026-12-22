@@ -1,6 +1,6 @@
 ---
 title: "Nichts zu verkaufen"
-date: 2026-12-22T13:00:00Z
+date: 2026-12-23T13:00:00Z
 category: Führung
 series: the-work-a-cv-leaves-out
 status: published

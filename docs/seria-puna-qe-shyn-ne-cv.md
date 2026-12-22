@@ -8,8 +8,7 @@ Seria `the-work-a-cv-leaves-out`, 10 ese në shqip, anglisht dhe gjermanisht.
   Stiveni i pranoi vërejtjet më 22 dhjetor 2026, pa iu përgjigjur katër pyetjeve të hapura; ku mungon përgjigjja,
   teksti qëndron në formën më të kujdesshme. Versionet EN dhe DE janë shkruar nga teksti shqip i miratuar.
 - Esetë 1 dhe 10 rrëfejnë të njëjtën ditë, 17 nëntor 2026, nga dy anët e banakut.
-- Data e punës në skedarë: `2026-12-22`. Data e vërtetë e botimit caktohet me Stivenin para merge-it; nëse ndryshon,
-  ndryshohen emrat e skedarëve, `date` dhe `src/_data/edited.json`.
+- Data e botimit: 23 dhjetor 2026, e caktuar nga Stiveni më 22 dhjetor 2026.
 
 ## Rregullat e serisë
 

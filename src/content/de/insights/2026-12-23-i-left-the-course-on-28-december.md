@@ -1,6 +1,6 @@
 ---
 title: "Am 28. Dezember brach ich den Kurs ab"
-date: 2026-12-22T10:00:00Z
+date: 2026-12-23T10:00:00Z
 category: Menschen
 series: the-work-a-cv-leaves-out
 status: published

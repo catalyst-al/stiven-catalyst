@@ -1,6 +1,6 @@
 ---
 title: "Durrës eingeben"
-date: 2026-12-22T14:00:00Z
+date: 2026-12-23T14:00:00Z
 category: Betrieb
 series: the-work-a-cv-leaves-out
 status: published

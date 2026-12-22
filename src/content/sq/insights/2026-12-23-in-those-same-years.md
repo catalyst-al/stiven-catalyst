@@ -1,6 +1,6 @@
 ---
 title: "Në të njëjtat vite"
-date: 2026-12-22T07:00:00Z
+date: 2026-12-23T07:00:00Z
 category: Njerëz
 series: the-work-a-cv-leaves-out
 status: published

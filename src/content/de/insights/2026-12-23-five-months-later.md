@@ -1,6 +1,6 @@
 ---
 title: "Fünf Monate später"
-date: 2026-12-22T11:00:00Z
+date: 2026-12-23T11:00:00Z
 category: Führung
 series: the-work-a-cv-leaves-out
 status: published

@@ -1,6 +1,6 @@
 ---
 title: "Faqja e parë dhe ekipi i parë"
-date: 2026-12-22T08:00:00Z
+date: 2026-12-23T08:00:00Z
 category: Njerëz
 series: the-work-a-cv-leaves-out
 status: published
