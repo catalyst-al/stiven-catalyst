@@ -56,8 +56,8 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     const all = await total(page);
     // A format: only its rows, counted against all.
     await page.locator('[data-format="book"]').click();
-    await expect(rows(page)).toHaveCount(2);
-    expect(await numbers(count(page))).toEqual([2, all]);
+    await expect(rows(page)).toHaveCount(3);
+    expect(await numbers(count(page))).toEqual([3, all]);
     await expect(page).toHaveURL(/\?format=book$/);
     await page.locator('[data-format="reflection"]').click();
     expect(await rows(page).evaluateAll((list) => list.every((row) => row.dataset.kind === "reflection"))).toBe(true);
