@@ -4,10 +4,12 @@ import { test, expect } from "./fixtures.mjs";
 
 for (const [lang, prefix] of [["en", ""], ["de", "/de"], ["sq", "/sq"]]) {
   test(`Downloads: every title has room beside its files, and nothing is wider than the screen (${lang})`, async ({ page }) => {
-    // The width of the project, and the widths between the phone and the desktop layout.
-    for (const width of [page.viewportSize().width, 900, 1024, 1280]) {
+    // The width of the project, and the widths between the phone and the desktop layout. The page is long, so it is
+    // opened once and only its width changes: opened four times, it took a slow machine over the limit of a test.
+    const own = page.viewportSize().width;
+    await page.goto(`${prefix}/downloads.html`);
+    for (const width of [own, 900, 1024, 1280]) {
       await page.setViewportSize({ width, height: 900 });
-      await page.goto(`${prefix}/downloads.html`);
       const rows = await page.locator(".downloads-row:visible").evaluateAll((list) => list.map((row) => ({
         title: row.querySelector(".downloads-title").textContent,
         room: row.querySelector(".downloads-copy").getBoundingClientRect().width,
