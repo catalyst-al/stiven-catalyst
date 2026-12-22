@@ -38,5 +38,10 @@
     "id": "what-goes-unsaid",
     "name": { "en": "What goes unsaid", "de": "Was unausgesprochen bleibt", "sq": "Ajo që nuk thuhet" },
     "planned": 10
+  },
+  {
+    "id": "the-work-a-cv-leaves-out",
+    "name": { "en": "The work a CV leaves out", "de": "Was im Lebenslauf fehlt", "sq": "Puna që s’hyn në CV" },
+    "planned": 10
   }
 ]
