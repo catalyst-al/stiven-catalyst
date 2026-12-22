@@ -151,7 +151,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     await page.locator("[data-library-series]").selectOption("ten-years");
     await page.locator("[data-library-situation]").selectOption("handover");
     // Another format: its rows show, the filters of the essays are let go and put away, the address says so.
-    for (const [format, least] of [["book", 2], ["publication", 5], ["reflection", 24], ["notes", 1]]) {
+    for (const [format, least] of [["book", 3], ["publication", 5], ["reflection", 24], ["notes", 1]]) {
       await page.locator(`[data-format="${format}"]`).click();
       await expect(rows(page), format).toHaveCount(least);
       await expect(page.locator("[data-library-narrow]")).toBeHidden();
@@ -165,7 +165,7 @@ for (const { lang, prefix, name, durres, word } of LOCALES) {
     expect(await rows(page).count()).toBe(24);
     // An address that names a format and the filters of the essays: the format wins and the address is put right.
     await page.goto(`${prefix}/library.html?format=book&series=ten-years&situation=handover`);
-    await expect(rows(page)).toHaveCount(2);
+    await expect(rows(page)).toHaveCount(3);
     await expect(page.locator("[data-library-empty]")).toBeHidden();
     await expect(page).toHaveURL(/library\.html\?format=book$/);
     // With every format, the filters narrow to the essays that match, and say how many.
