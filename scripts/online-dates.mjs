@@ -2,9 +2,10 @@
 // --first-parent, so a branch counts from the day it was merged). Writes src/_data/online.json, which the
 // publication pages show ("Online since") and give to search engines (datePublished, dateModified in
 // partials/structured-data.njk). The essays and reflections get the day their text last changed the same way, in
-// src/_data/edited.json, for their byline, their dateModified, the feed and the sitemap. The site is built from a
-// shallow clone, without this history, so both files are kept in the repository: run this again after a publication,
-// an essay or a reflection is added or changed, with main fetched in full.
+// src/_data/edited.json, for their byline, their dateModified, the feed and the sitemap. The books and the coaching
+// workbooks are dated by the PDF of each language, in src/_data/bookDates.json, for the same data and the sitemap. The
+// site is built from a shallow clone, without this history, so the three files are kept in the repository: run this
+// again after a publication, a book, an essay or a reflection is added or changed, with main fetched in full.
 //
 //   node scripts/online-dates.mjs            from origin/main
 //   node scripts/online-dates.mjs HEAD       from the branch checked out
@@ -52,3 +53,17 @@ for (const prefix of ["", "de/", "sq/"]) {
 }
 fs.writeFileSync(path.join(ROOT, "src/_data/edited.json"), JSON.stringify(edited, null, 1) + "\n");
 console.log(`${Object.keys(edited).length} essays and reflections written to src/_data/edited.json from ${ref}.`);
+
+// The books and the coaching workbooks: each edition (one per language) by the address of its PDF, which is made again
+// whenever its text changes.
+const bookDates = {};
+for (const folder of ["books", "library"]) {
+  const dir = path.join(ROOT, "src/_data", folder);
+  for (const name of fs.readdirSync(dir).filter((name) => name.endsWith(".json")).sort()) {
+    const { pdf } = JSON.parse(fs.readFileSync(path.join(dir, name), "utf8"));
+    const seen = days(`src${pdf}`);
+    if (seen.length) bookDates[pdf] = { published: seen.at(-1), modified: seen[0] };
+  }
+}
+fs.writeFileSync(path.join(ROOT, "src/_data/bookDates.json"), JSON.stringify(bookDates, null, 1) + "\n");
+console.log(`${Object.keys(bookDates).length} book editions written to src/_data/bookDates.json from ${ref}.`);

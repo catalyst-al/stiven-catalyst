@@ -12,7 +12,14 @@ eleventyExcludeFromCollections: true
 {#- A publication (an issue, the special edition, a treatise volume, in any language) says when its text last changed
     on main (online.json, from scripts/online-dates.mjs), by the slug of its address. -#}
 {%- set slug = item.url.split("/").pop() | replace(".html", "") %}
-  <url><loc>{{ item.url | absoluteUrl }}</loc>{% if online[slug] and "/magazine/" in item.url %}<lastmod>{{ online[slug].modified }}</lastmod>{% elif item.data.date or "/content/" in item.inputPath %}{% set editedDay = edited[item.inputPath | replace("./", "")] %}<lastmod>{{ editedDay if (editedDay and editedDay > (item.date | isoDate)) else (item.date | isoDate) }}</lastmod>{% endif %}</url>
+{#- A book or a coaching workbook says when the PDF of its language last changed (bookDates.json, same script). -#}
+{%- set editionDates = null %}
+{%- if "/books/" in item.url or "/coaching/" in item.url %}
+{%- set itemLang = item.data.lang or "en" %}
+{%- set bookData = (library[item.data.bookSlug + "-" + itemLang] or library[item.data.bookSlug]) if item.data.bookSlug else (books[itemLang] or books.sq) %}
+{%- set editionDates = bookDates[bookData.pdf] %}
+{%- endif %}
+  <url><loc>{{ item.url | absoluteUrl }}</loc>{% if online[slug] and "/magazine/" in item.url %}<lastmod>{{ online[slug].modified }}</lastmod>{% elif editionDates %}<lastmod>{{ editionDates.modified }}</lastmod>{% elif item.data.date or "/content/" in item.inputPath %}{% set editedDay = edited[item.inputPath | replace("./", "")] %}<lastmod>{{ editedDay if (editedDay and editedDay > (item.date | isoDate)) else (item.date | isoDate) }}</lastmod>{% endif %}</url>
 {%- endif %}
 {%- endfor %}
 </urlset>
