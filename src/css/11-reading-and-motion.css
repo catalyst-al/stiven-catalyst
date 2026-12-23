@@ -1294,7 +1294,8 @@ a.essay-series-next:hover em { translate: 5px 0; }
 .downloads-head h2 { margin: 0; font-family: var(--serif); font-size: clamp(28px, 3.4vw, 42px); font-weight: 400; line-height: 1.05; }
 .downloads-head span { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
 .downloads-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
-.downloads-row { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+/* The title keeps at least 16rem: a publication with many files (the Tools Guide) wraps them instead of taking the row. */
+.downloads-row { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(16rem, 1fr) auto; align-items: center; gap: 12px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .downloads-row::before { content: ""; position: absolute; inset: 4px -16px; z-index: -1; border-radius: 16px; background: radial-gradient(460px circle at var(--mx, 30%) var(--my, 50%), color-mix(in srgb, var(--blue) 10%, transparent), transparent 65%), color-mix(in srgb, var(--ink) 3%, transparent); opacity: 0; transition: opacity .35s ease; pointer-events: none; }
 .downloads-row:hover::before { opacity: 1; }
 .downloads-copy { display: grid; gap: 4px; min-width: 0; }
