@@ -81,8 +81,7 @@ test('a book is indexed by its title in this language and in the others, its lin
 test('a coaching workbook is found as coaching, not as one of the books, at its own address', { skip: !hasSite }, () => {
   for (const [lang, prefix] of [['en', ''], ['de', 'de/'], ['sq', 'sq/']]) {
     const found = JSON.parse(built(`${prefix}search-index.json`)).filter((item) => item.k === 'coaching');
-    // In Albanian only, and shown so in every language.
-    assert.deepEqual(found.map((item) => [item.t, item.u]), [['Jeta në “ndërkohë”', `/${prefix}coaching/jeta-ne-nderkohe.html`]], lang);
+    assert.deepEqual(found.map((item) => [item.t, item.u]), [[{ en: 'Life in the “Meantime”', de: 'Leben im „Vorerst“', sq: 'Jeta në “ndërkohë”' }[lang], `/${prefix}coaching/jeta-ne-nderkohe.html`]], lang);
     assert.ok(exists(found[0].u), `${lang}: the page exists`);
     assert.ok(!exists(`/${prefix}books/jeta-ne-nderkohe.html`), `${lang}: and none among the books`);
     assert.match(built(`${prefix}search.html`), /coaching(&quot;|"):(&quot;|")Coaching/, `${lang}: the kind has a name`);

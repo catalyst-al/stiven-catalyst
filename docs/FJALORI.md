@@ -21,6 +21,7 @@ ndërfaqja. Kolona e fundit thotë kur termi anglisht mbetet.
 | onboarding | hyrja në punë | Einarbeitung | |
 | burnout | rraskapitja | Burnout | |
 | forecast | parashikimi | Prognose | |
+| the “meantime” (Coaching) | “ndërkohë” | „Vorerst“ | Si emër, në thonjëza: jeta që presim të nisë. |
 | ramp-up | faza e përshtatjes | Einarbeitungsphase | |
 | peak (season) | kulmi (i sezonit) | Spitzenzeit | |
 | lead time | koha e plotë e kalimit | Durchlaufzeit | |

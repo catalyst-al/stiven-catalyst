@@ -385,18 +385,24 @@ Përshkrimi i shkurtër i librit në tri gjuhë (ai që del te faqja dhe te Boti
 
 Libri i parë i punës i zërit **Coaching**: gjashtë kapituj me ushtrime dhjetëminutëshe, falas. Nuk del te librat e
 autorit: te Biblioteka, Botime, Shkarkime dhe kërkimi ka vendin e vet, “Coaching”. Këtë e vendos rreshti
-`"collection": "coaching"` te `BOOKS` në krye të `scripts/library-pages.py`. Për momentin është vetëm në shqip; faqet angleze dhe gjermane tregojnë origjinalin shqip:
+`"collection": "coaching"` te `BOOKS` në krye të `scripts/library-pages.py`. Origjinali është shqip; përkthimet janë
+“Life in the “Meantime”” dhe “Leben im „Vorerst“”:
 
 - `/sq/coaching/jeta-ne-nderkohe.html`
 - `/coaching/jeta-ne-nderkohe.html` dhe `/de/coaching/jeta-ne-nderkohe.html`
 
-Teksti dhe dizajni janë te `scripts/library-book/jeta-ne-nderkohe.html`. Kur e ndryshon një fjali atje, PDF-ja dhe
-faqet bëhen përsëri kështu:
+Teksti dhe dizajni janë te `scripts/library-book/`: `jeta-ne-nderkohe.html`, `life-in-the-meantime.html` dhe
+`leben-im-vorerst.html`. Kur e ndryshon një fjali në shqip, ndryshoje edhe te dy përkthimet; pastaj PDF-të dhe faqet
+bëhen përsëri kështu:
 
 ```
 pip install weasyprint pymupdf pillow
 python3 -m weasyprint scripts/library-book/jeta-ne-nderkohe.html src/media/books/jeta-ne-nderkohe/jeta-ne-nderkohe.pdf
 python3 scripts/library-pages.py src/media/books/jeta-ne-nderkohe/jeta-ne-nderkohe.pdf jeta-ne-nderkohe
+python3 -m weasyprint scripts/library-book/life-in-the-meantime.html src/media/books/jeta-ne-nderkohe/en/life-in-the-meantime.pdf
+python3 scripts/library-pages.py src/media/books/jeta-ne-nderkohe/en/life-in-the-meantime.pdf jeta-ne-nderkohe en
+python3 -m weasyprint scripts/library-book/leben-im-vorerst.html src/media/books/jeta-ne-nderkohe/de/leben-im-vorerst.pdf
+python3 scripts/library-pages.py src/media/books/jeta-ne-nderkohe/de/leben-im-vorerst.pdf jeta-ne-nderkohe de
 node scripts/thumbnails.mjs
 ```
 
