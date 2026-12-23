@@ -37,7 +37,7 @@
 <section class="shell downloads-section" id="{{ s.id }}" aria-labelledby="{{ s.id }}-title">
   <header class="downloads-head">
     <h2 id="{{ s.id }}-title">{{ s.name }}</h2>
-    <span>{{ D.files | replace("{n}", s.count) }}</span>
+    <span>{{ D.oneFile if s.count == 1 else (D.files | replace("{n}", s.count)) }}</span>
     {%- if s.count > 1 %}
     {%- set daSection = s.id %}{% set daLabel = D.allSection | replace("{n}", s.count) %}{% set daClass = "button-secondary" %}{% set daSize = s.size %}
     {% include "partials/download-all.njk" %}
