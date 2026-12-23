@@ -101,6 +101,12 @@ test('a numbered publication keeps its number, its month and its series; the boo
   const books = publicationEntries({ bookSources: [{ sq: durres }, { a: en, b: sq }] }, 'en');
   assert.deepEqual(books.map((item) => [item.id, item.title, item.url]), [['book:mall-per-durresin', 'Mall për Durrësin', '/books/mall-per-durresin.html'], ['book:njeriu-i-urte', 'The Good Man', '/books/njeriu-i-urte.html']]);
   assert.match(books[1].body, /Njeriu i Urtë/, 'the name of the original finds the translation');
+  // A workbook of the coaching collection is a kind of its own, with its page under /coaching/; so is its translation.
+  const work = { slug: 'jeta', language: 'sq', title: 'Jeta', collection: 'coaching' };
+  for (const editions of [{ a: work }, { a: work, b: { slug: 'jeta', language: 'en', title: 'Life' } }]) {
+    const [item] = publicationEntries({ bookSources: [editions] }, 'en');
+    assert.deepEqual([item.id, item.kind, item.url], ['coaching:jeta', 'coaching', '/coaching/jeta.html']);
+  }
   // The catalogue gives a publication its address in the language.
   const all = catalogue({ publications: { weekly }, local: (url) => `/de${url}` }, 'de');
   assert.deepEqual(all.map((item) => item.url), ['/de/magazine/management-review-nr-14.html']);
@@ -110,7 +116,8 @@ test('the catalogue holds every piece of its sources once, under the same ids in
   const { lists, publications } = await fromSources();
   const series = new Set(json('src/_data/essaySeries.json').map((entry) => entry.id));
   const situations = new Set(json('src/_data/challenges.json').map((entry) => entry.id));
-  const bookSlugs = new Set(publications.bookSources.flatMap((source) => Object.values(source)).filter((book) => book.slug && book.language).map((book) => book.slug));
+  const slugsOf = (coaching) => new Set(publications.bookSources.flatMap((source) => Object.values(source)).filter((book) => book.slug && book.language && (book.collection === 'coaching') === coaching).map((book) => book.slug));
+  const [bookSlugs, workbookSlugs] = [slugsOf(false), slugsOf(true)];
   const ids = {};
   for (const [lang, , content] of LANGS) {
     const list = lists[lang];
@@ -124,8 +131,9 @@ test('the catalogue holds every piece of its sources once, under the same ids in
     assert.equal(count('treatise'), publications.treatise.volumes.length, `${lang}: volumes`);
     assert.equal(count('floor'), publications.magazine.issues.length, `${lang}: from the floor`);
     assert.equal(count('book'), bookSlugs.size, `${lang}: books`);
+    assert.equal(count('coaching'), workbookSlugs.size, `${lang}: coaching workbooks`);
     assert.equal(count('guide') + count('podcast'), 2, `${lang}: the guide and the podcast`);
-    assert.equal(list.length, ['essay', 'reflection', 'note', 'issue', 'treatise', 'floor', 'book', 'guide', 'podcast'].reduce((sum, kind) => sum + count(kind), 0), `${lang}: no other kind`);
+    assert.equal(list.length, ['essay', 'reflection', 'note', 'issue', 'treatise', 'floor', 'book', 'coaching', 'guide', 'podcast'].reduce((sum, kind) => sum + count(kind), 0), `${lang}: no other kind`);
     ids[lang] = list.map((item) => item.id);
     assert.equal(new Set(ids[lang]).size, list.length, `${lang}: no id twice`);
     assert.equal(new Set(list.map((item) => item.url).filter(Boolean)).size, list.filter((item) => item.url).length, `${lang}: no address twice`);
@@ -158,13 +166,13 @@ test('the catalogue holds every piece of its sources once, under the same ids in
 
 test('the search index is the catalogue with the tools and the pages, in the order and the form the search reads', { skip: !hasSite }, async () => {
   const { lists } = await fromSources();
-  const publications = new Set(['issue', 'treatise', 'floor', 'guide', 'podcast', 'book']);
+  const publications = new Set(['issue', 'treatise', 'floor', 'guide', 'podcast', 'book', 'coaching']);
   for (const [lang, prefix] of LANGS) {
     const index = JSON.parse(built(`${prefix}search-index.json`));
     for (const item of index) assert.deepEqual(Object.keys(item), ['k', 't', 's', 'b', 'u'], `${lang}: ${item.u}`);
     // The writing, the tools, the pages, then the publications: each kind in one run, in this order.
     const runs = index.map((item) => item.k).filter((kind, i, kinds) => kind !== kinds[i - 1]);
-    assert.deepEqual(runs, ['essay', 'reflection', 'note', 'tool', 'page', 'issue', 'treatise', 'floor', 'guide', 'podcast', 'book'], `${lang}: order`);
+    assert.deepEqual(runs, ['essay', 'reflection', 'note', 'tool', 'page', 'issue', 'treatise', 'floor', 'guide', 'podcast', 'book', 'coaching'], `${lang}: order`);
     // Every entry of the catalogue is in the index once, with its kind and title, and nothing else is but tools and pages.
     const read = index.filter((item) => item.k !== 'tool' && item.k !== 'page');
     assert.equal(read.length, lists[lang].length, `${lang}: as many as the catalogue`);

@@ -16,7 +16,7 @@
 {%- set kinds = {
   essay: "Essay" | t(lang), reflection: "Reflection" | t(lang), note: "Field note" | t(lang), tool: "Tool" | t(lang), page: "Page" | t(lang),
   issue: (weekly[ln] or weekly.en).name, treatise: (treatise.volumes[0][ln] or treatise.volumes[0].en).edition,
-  floor: (magazine.names[ln] or magazine.names.en).name, guide: (toolsGuide[ln] or toolsGuide.en).title, podcast: "Podcast", book: "Book" | t(lang)
+  floor: (magazine.names[ln] or magazine.names.en).name, guide: (toolsGuide[ln] or toolsGuide.en).title, podcast: "Podcast", book: "Book" | t(lang), coaching: "Coaching"
 } -%}
 <section class="shell section search-page" data-search data-index="{{ indexUrl }}"
   data-kinds='{{ kinds | dump }}'
@@ -28,7 +28,7 @@
   </form>
   {#- The formats of what was found, each with how many; shown once there is something to narrow (js/search.js). -#}
   <div class="filter-chips search-formats" role="group" aria-label="{{ 'Format' | t(lang) }}" data-search-formats hidden>
-    {%- for id, name in [["", "All"], ["essay", "Essays"], ["reflection", "Reflections"], ["note", "Field notes"], ["publication", "Publications"], ["book", "Books"], ["tool", "Tools"], ["page", "Pages"]] %}
+    {%- for id, name in [["", "All"], ["essay", "Essays"], ["reflection", "Reflections"], ["note", "Field notes"], ["publication", "Publications"], ["book", "Books"], ["coaching", "Coaching"], ["tool", "Tools"], ["page", "Pages"]] %}
     <button type="button" class="chip" aria-pressed="{{ 'true' if not id else 'false' }}" data-format="{{ id }}">{{ name | t(lang) }}<span class="weekly-n" data-chip-count></span></button>
     {%- endfor %}
   </div>

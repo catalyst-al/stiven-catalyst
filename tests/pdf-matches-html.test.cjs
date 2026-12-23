@@ -232,7 +232,7 @@ const KNOWN_MISMATCHES = [
 const relative = (file) => path.relative(ROOT, file).split(path.sep).join('/');
 const readers = [];
 for (const lang of ['', 'de', 'sq']) {
-  for (const dir of ['magazine', 'books', 'guides']) {
+  for (const dir of ['magazine', 'books', 'coaching', 'guides']) {
     const folder = path.join(SITE, lang, dir);
     if (!fs.existsSync(folder)) continue;
     for (const name of fs.readdirSync(folder).filter((file) => file.endsWith('.html'))) {
