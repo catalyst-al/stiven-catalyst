@@ -70,11 +70,12 @@ for (const { lang, prefix, word, book } of LOCALES) {
     await other.goto(page.url());
     await expect(results(other)).toHaveCount(30);
     expect(await results(other).locator("a").evaluateAll((list) => list.map((a) => a.getAttribute("href")))).toEqual(links);
+    // The book is among the first results, not necessarily the first: an essay may carry the word in its title too.
     await other.goto(`${prefix}/search.html?q=durres&format=tool`);
-    await expect(results(other).first()).toContainText(book);
+    await expect(results(other).filter({ hasText: book }).first()).toBeVisible();
     await expect(other).toHaveURL(/search\.html\?q=durres$/);
     await other.goto(`${prefix}/search.html?q=durres&format=nothing`);
-    await expect(results(other).first()).toContainText(book);
+    await expect(results(other).filter({ hasText: book }).first()).toBeVisible();
     await other.close();
     // Further down the list, a result opened, and back: the list as long, the format chosen, the result where it was.
     await showMore(page);
