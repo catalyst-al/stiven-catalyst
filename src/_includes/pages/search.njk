@@ -19,7 +19,7 @@
   floor: (magazine.names[ln] or magazine.names.en).name, guide: (toolsGuide[ln] or toolsGuide.en).title, podcast: "Podcast", book: "Book" | t(lang), coaching: "Coaching"
 } -%}
 <section class="shell section search-page" data-search data-index="{{ indexUrl }}"
-  data-kinds='{{ kinds | dump }}'
+  data-kinds='{{ kinds | dump }}' data-publications='{{ publicationNames | dump }}'
   data-count-label="{{ '{n} results' | t(lang) }}" data-some-label="{{ 'The first {shown} of {n} results' | t(lang) }}" data-one-label="{{ '1 result' | t(lang) }}" data-none-label="{{ 'Nothing found for that yet. Try another word, or browse the essays.' | t(lang) }}">
   <form class="search-form" action="" method="get" role="search">
     <label class="visually-hidden" for="search-input">{{ "Search" | t(lang) }}</label>
@@ -45,4 +45,5 @@
     <a href="{{ '/tools.html' | local(lang) }}">{{ "Tools" | t(lang) }}</a>
   </p>
 </section>
+<script src="{{ '/js/publication-number.js' | assetUrl }}" defer></script>
 <script src="{{ '/js/search.js' | assetUrl }}" defer></script>
