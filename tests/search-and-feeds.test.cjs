@@ -78,6 +78,17 @@ test('a book is indexed by its title in this language and in the others, its lin
   assert.deepEqual(publicationEntries({}, 'en'), []);
 });
 
+test('a coaching workbook is found as coaching, not as one of the books, at its own address', { skip: !hasSite }, () => {
+  for (const [lang, prefix] of [['en', ''], ['de', 'de/'], ['sq', 'sq/']]) {
+    const found = JSON.parse(built(`${prefix}search-index.json`)).filter((item) => item.k === 'coaching');
+    assert.deepEqual(found.map((item) => [item.t, item.u]), [[{ en: 'Life in the “Meantime”', de: 'Leben im „Vorerst“', sq: 'Jeta në “ndërkohë”' }[lang], `/${prefix}coaching/jeta-ne-nderkohe.html`]], lang);
+    assert.ok(exists(found[0].u), `${lang}: the page exists`);
+    assert.ok(!exists(`/${prefix}books/jeta-ne-nderkohe.html`), `${lang}: and none among the books`);
+    assert.match(built(`${prefix}search.html`), /coaching(&quot;|"):(&quot;|")Coaching/, `${lang}: the kind has a name`);
+    assert.match(built(`${prefix}coaching/jeta-ne-nderkohe.html`), /<p class="eyebrow">Coaching/, `${lang}: the page says what it is`);
+  }
+});
+
 test('both books are found in every language, once each, at the address of their page', { skip: !hasSite }, () => {
   const fold = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const titles = {

@@ -17,10 +17,11 @@ ndërfaqja. Kolona e fundit thotë kur termi anglisht mbetet.
 | ownership / owner | marrja përsipër / përgjegjësi | Verantwortung / Verantwortliche(r) | Pa "pronar". |
 | authority (to decide) | autoriteti për të vendosur | Befugnis | Ndryshe nga "initiative": nisma / Initiative. |
 | feedback | reagimi, komentet | Rückmeldung | |
-| coaching | mentorimi | Coaching (emri i seksionit), Anleitung | Seksioni i faqes quhet "coaching". |
+| coaching | mentorimi | Coaching (emri i seksionit), Anleitung | Seksioni i faqes quhet "coaching"; edhe zëri te Biblioteka, për librat e punës. |
 | onboarding | hyrja në punë | Einarbeitung | |
 | burnout | rraskapitja | Burnout | |
 | forecast | parashikimi | Prognose | |
+| the “meantime” (Coaching) | “ndërkohë” | „Vorerst“ | Si emër, në thonjëza: jeta që presim të nisë. |
 | ramp-up | faza e përshtatjes | Einarbeitungsphase | |
 | peak (season) | kulmi (i sezonit) | Spitzenzeit | |
 | lead time | koha e plotë e kalimit | Durchlaufzeit | |

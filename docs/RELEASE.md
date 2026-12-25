@@ -10,8 +10,9 @@ of this release: it has its own plan, `docs/SYNC-WORKER-MIGRATION.md`.
   `npm run build`, `npm test` (must end with `# fail 0` and `# skipped 0`), `scripts/check-coaching-build.mjs`, the
   browser journeys (`npm run test:browser`), then GitHub Pages deploys `_site`.
 - The build runs in a shallow clone, so the dates of the publications and essays are not computed there: they are
-  kept in `src/_data/online.json` and `src/_data/edited.json`, written by `scripts/online-dates.mjs` from the
-  **first-parent history of `main`** (a branch counts from the day it is merged). These two files must therefore be
+  kept in `src/_data/online.json`, `src/_data/edited.json` and `src/_data/bookDates.json` (the books and the coaching
+  workbooks, by the PDF of each language), written by `scripts/online-dates.mjs` from the
+  **first-parent history of `main`** (a branch counts from the day it is merged). These files must therefore be
   written again **after** the work branch is merged, from `main`'s full history.
 
 ## 1. Before the merge
@@ -60,7 +61,7 @@ git fetch origin main
 git checkout -B release-dates origin/main
 node scripts/online-dates.mjs
 npm run build && npm test
-git add src/_data/online.json src/_data/edited.json
+git add src/_data/online.json src/_data/edited.json src/_data/bookDates.json
 git commit -m "Online dates after the merge of the audit work"
 git push origin release-dates:main      # or as a small pull request, if main is protected
 ```

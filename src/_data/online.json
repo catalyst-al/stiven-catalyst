@@ -127,6 +127,10 @@
   "published": "2026-12-06",
   "modified": "2026-12-06"
  },
+ "management-review-nr-12": {
+  "published": "2026-10-08",
+  "modified": "2026-10-28"
+ },
  "management-review-nr-120": {
   "published": "2026-12-06",
   "modified": "2026-12-06"
@@ -166,6 +170,10 @@
  "management-review-nr-129": {
   "published": "2026-12-07",
   "modified": "2026-12-07"
+ },
+ "management-review-nr-13": {
+  "published": "2026-10-08",
+  "modified": "2026-10-17"
  },
  "management-review-nr-130": {
   "published": "2026-12-07",
@@ -207,6 +215,10 @@
   "published": "2026-12-17",
   "modified": "2026-12-17"
  },
+ "management-review-nr-14": {
+  "published": "2026-10-09",
+  "modified": "2026-10-28"
+ },
  "management-review-nr-140": {
   "published": "2026-12-17",
   "modified": "2026-12-17"
@@ -246,6 +258,10 @@
  "management-review-nr-149": {
   "published": "2026-12-18",
   "modified": "2026-12-18"
+ },
+ "management-review-nr-15": {
+  "published": "2026-10-09",
+  "modified": "2026-10-17"
  },
  "management-review-nr-150": {
   "published": "2026-12-18",
@@ -287,6 +303,10 @@
   "published": "2026-12-18",
   "modified": "2026-12-18"
  },
+ "management-review-nr-16": {
+  "published": "2026-10-09",
+  "modified": "2026-10-17"
+ },
  "management-review-nr-160": {
   "published": "2026-12-18",
   "modified": "2026-12-18"
@@ -309,7 +329,7 @@
  },
  "management-review-nr-165": {
   "published": "2026-12-21",
-  "modified": "2026-12-21"
+  "modified": "2026-12-23"
  },
  "management-review-nr-166": {
   "published": "2026-12-21",
@@ -327,41 +347,101 @@
   "published": "2026-12-21",
   "modified": "2026-12-21"
  },
+ "management-review-nr-17": {
+  "published": "2026-10-09",
+  "modified": "2026-10-17"
+ },
  "management-review-nr-170": {
   "published": "2026-12-21",
   "modified": "2026-12-21"
  },
- "management-review-nr-12": {
-  "published": "2026-10-08",
-  "modified": "2026-10-28"
+ "management-review-nr-171": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
- "management-review-nr-13": {
-  "published": "2026-10-08",
-  "modified": "2026-10-17"
+ "management-review-nr-172": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
- "management-review-nr-14": {
-  "published": "2026-10-09",
-  "modified": "2026-10-28"
+ "management-review-nr-173": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
- "management-review-nr-15": {
-  "published": "2026-10-09",
-  "modified": "2026-10-17"
+ "management-review-nr-174": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
- "management-review-nr-16": {
-  "published": "2026-10-09",
-  "modified": "2026-10-17"
+ "management-review-nr-175": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
- "management-review-nr-17": {
-  "published": "2026-10-09",
-  "modified": "2026-10-17"
+ "management-review-nr-176": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-177": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-178": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-179": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
  "management-review-nr-18": {
   "published": "2026-10-09",
   "modified": "2026-10-17"
  },
+ "management-review-nr-180": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-181": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-182": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-183": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-184": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-185": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-186": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-187": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-188": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
+ "management-review-nr-189": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
+ },
  "management-review-nr-19": {
   "published": "2026-10-09",
   "modified": "2026-10-17"
+ },
+ "management-review-nr-190": {
+  "published": "2026-12-22",
+  "modified": "2026-12-22"
  },
  "management-review-nr-20": {
   "published": "2026-10-09",
@@ -776,12 +856,12 @@
   "modified": "2026-12-06"
  },
  "operational-treatise-vol-16": {
-  "published": "2026-12-06",
-  "modified": "2026-12-06"
+  "published": "2026-12-07",
+  "modified": "2026-12-07"
  },
  "operational-treatise-vol-17": {
-  "published": "2026-12-06",
-  "modified": "2026-12-06"
+  "published": "2026-12-07",
+  "modified": "2026-12-07"
  },
  "operational-treatise-vol-18": {
   "published": "2026-12-16",
@@ -796,6 +876,14 @@
   "modified": "2026-12-21"
  },
  "operational-treatise-vol-21": {
+  "published": "2026-12-21",
+  "modified": "2026-12-21"
+ },
+ "operational-treatise-vol-22": {
+  "published": "2026-12-21",
+  "modified": "2026-12-21"
+ },
+ "operational-treatise-vol-23": {
   "published": "2026-12-21",
   "modified": "2026-12-21"
  }

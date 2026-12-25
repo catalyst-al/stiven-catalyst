@@ -74,8 +74,35 @@ test('the publications say when they went online, and tell search engines the sa
     assert.match(published, /^20\d\d-\d\d-\d\d$/, slug);
     assert.ok(modified >= published, slug);
   }
-  assert.equal(Object.keys(online).filter((slug) => slug.startsWith('management-review-nr-')).length, 170);
+  assert.equal(Object.keys(online).filter((slug) => slug.startsWith('management-review-nr-')).length, 190);
   for (const [, prefix] of LANGS) assert.doesNotMatch(read(`${prefix}magazine/management-review.html`), /every month brings|çdo muaj vjen|jeden Monat kommt/);
+});
+
+// The books and the coaching workbooks: each language gives the dates of its own PDF (src/_data/bookDates.json, same
+// script), to search engines and in the sitemap. An edition not on main yet has none.
+test('the books and the coaching workbooks give search engines the dates of their edition', { skip: !hasSite }, () => {
+  const bookDates = JSON.parse(fs.readFileSync('src/_data/bookDates.json', 'utf8'));
+  const sitemap = read('sitemap.xml');
+  let checked = 0;
+  for (const folder of ['books', 'library']) {
+    for (const name of fs.readdirSync(`src/_data/${folder}`).filter((name) => name.endsWith('.json'))) {
+      const book = JSON.parse(fs.readFileSync(`src/_data/${folder}/${name}`, 'utf8'));
+      const page = `${book.language === 'en' ? '' : `${book.language}/`}${book.collection === 'coaching' ? 'coaching' : 'books'}/${book.slug}.html`;
+      const html = read(page);
+      const dates = bookDates[book.pdf];
+      if (!dates) {
+        assert.doesNotMatch(html, /"datePublished"/, page);
+        continue;
+      }
+      assert.match(dates.published, /^20\d\d-\d\d-\d\d$/, page);
+      assert.ok(dates.modified >= dates.published, page);
+      assert.equal(html.match(/"datePublished":"([^"]+)"/)?.[1], dates.published, page);
+      assert.equal(html.match(/"dateModified":"([^"]+)"/)?.[1], dates.modified, page);
+      assert.ok(sitemap.includes(`<loc>https://stivencatalyst.com/${page}</loc><lastmod>${dates.modified}</lastmod>`), `${page}: sitemap`);
+      checked += 1;
+    }
+  }
+  assert.ok(checked >= 9, `${checked} editions dated`);
 });
 
 // The essays and reflections: the day their text last changed (src/_data/edited.json, scripts/online-dates.mjs) is the

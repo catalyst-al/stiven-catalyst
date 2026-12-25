@@ -217,8 +217,11 @@ test("a damaged link, a foreign fragment and a file: refused or opened, by keybo
   await unlock.locator("button[type=submit]").click();
   await expect(box.locator("[data-incoming-error]")).toContainText(/Wrong code, or the handover was changed/, { timeout: 20_000 });
   // Bytes that are not a sealed handover: the code is asked for, then the page says what this is not.
+  // Only the part after "#" changes, so the box of the damaged link is still open: the page has read the new address
+  // once it has emptied the code. Typed before that, the code and the answer would be cleared again.
   await B.page.goto("/tools/shift-handover/#h2=notvalid");
   await expect(box).toBeVisible();
+  await expect(unlock.locator("[name=code]")).toHaveValue("");
   await unlock.locator("[name=code]").fill(code);
   await unlock.locator("button[type=submit]").click();
   await expect(box.locator("[data-incoming-error]")).toContainText("not a handover that this page can open", { timeout: 20_000 });
