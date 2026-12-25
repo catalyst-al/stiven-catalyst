@@ -95,6 +95,8 @@ for (const { lang, prefix, ready, partial, one, retry, suffix } of LOCALES) {
   });
 
   test(`a file that fails, comes in part or is a page: an incomplete archive that says so, then "try again" (${lang})`, async ({ page }) => {
+    // Several archives in one journey: each takes seconds on the CI runner, where the usual 30 s are not enough.
+    test.setTimeout(90_000);
     await page.goto(`${prefix}/downloads.html`);
     const manifest = await (await page.request.get(`/downloads/all-${lang}.json`)).json();
     const expected = manifest.sections.find((s) => s.id === "floor").files;

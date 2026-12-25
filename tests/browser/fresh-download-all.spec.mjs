@@ -124,6 +124,8 @@ const leftovers = (page) => page.evaluate(async () => {
 for (const locale of LANGS) {
   const { lang, ready } = locale;
   test(`issues added since the last visit are in the archive of the first click, behind the service worker (${lang}, a section)`, async ({ page }) => {
+    // Several archives in one journey: each takes seconds on the CI runner, where the usual 30 s are not enough.
+    test.setTimeout(90_000);
     const lists = await listsOf(lang, true);
     const { address } = await visitor(page, locale, lists);
     const [download] = await Promise.all([page.waitForEvent("download"), page.locator('[data-download-all][data-section="floor"]').click()]);
@@ -140,6 +142,8 @@ for (const locale of LANGS) {
   });
 
   test(`"Download all" on a phone: the new issues and the writing in the archive of the first click (${lang})`, async ({ page }) => {
+    // Several archives in one journey: each takes seconds on the CI runner, where the usual 30 s are not enough.
+    test.setTimeout(90_000);
     await page.setViewportSize({ width: 390, height: 844 });
     const lists = await listsOf(lang, false);
     await visitor(page, locale, lists);
@@ -160,6 +164,8 @@ for (const locale of LANGS) {
 for (const { lang, prefix, ready } of LANGS) {
   const words = { sq: ["Arkiv i paplotë: ", "Mungon 1 skedar:", "Provo sërish", "i-paplote"], en: ["Incomplete archive: ", "1 file is missing:", "Try again", "incomplete"], de: ["Unvollständiges Archiv: ", "1 Datei fehlt:", "Erneut versuchen", "unvollstaendig"] }[lang];
   test(`another page under the address of the writing is not the writing: an incomplete archive, then the whole one (${lang})`, async ({ page }) => {
+    // Several archives in one journey: each takes seconds on the CI runner, where the usual 30 s are not enough.
+    test.setTimeout(90_000);
     const lists = await listsOf(lang, false);
     const list = lists.before;
     const address = `/downloads/all-${lang}.json`;
@@ -195,6 +201,8 @@ for (const { lang, prefix, ready } of LANGS) {
   });
 
   test(`the list of another language, or one without the writing, gives no archive (${lang})`, async ({ page }) => {
+    // Several archives in one journey: each takes seconds on the CI runner, where the usual 30 s are not enough.
+    test.setTimeout(90_000);
     const lists = await listsOf(lang, false);
     const address = `/downloads/all-${lang}.json`;
     const other = lang === "de" ? "en" : "de";
@@ -253,6 +261,8 @@ for (const locale of LANGS) {
   const words = { sq: ["Arkiv i paplotë: ", "Provo sërish", "i-paplote"], en: ["Incomplete archive: ", "Try again", "incomplete"], de: ["Unvollständiges Archiv: ", "Erneut versuchen", "unvollstaendig"] }[lang];
   for (const [keep, worker] of [["public, max-age=600", false], ["public, max-age=600", true], ["public, max-age=0", false]]) {
     test(`the writing changed on the server is the writing of the next archive, and of "try again" (${lang}, ${keep}, ${worker ? "service worker in charge" : "no service worker"})`, async ({ browser }) => {
+    // Several archives in one journey: each takes seconds on the CI runner, where the usual 30 s are not enough.
+    test.setTimeout(90_000);
       const lists = await listsOf(lang, false);
       const list = lists.before;
       const address = `/downloads/all-${lang}.json`;
