@@ -30,7 +30,7 @@
 </section>
 <section class="shell library" data-library data-page="24" data-search-url="{{ '/search.html' | local(lang) }}"
   data-count-label="{{ '{a} of {b} entries' | t(lang) }}" data-all-label="{{ '{b} entries · a collection counts as one' | t(lang) }}" data-shown-label="{{ 'Showing {a} of {b}' | t(lang) }}"
-  data-issues-label="{{ '{n} matching' | t(lang) }}">
+  data-issues-label="{{ '{n} matching' | t(lang) }}" data-issue-label="{{ '1 matching' | t(lang) }}" data-publications='{{ publicationNames | dump }}'>
   <div class="library-controls" data-library-controls>
     <div class="library-find">
       <div class="filter-search">
@@ -112,7 +112,7 @@
         <summary><span data-library-issues-label data-all="{{ 'All' | t(lang) }} · {{ countText }}">{{ "All" | t(lang) }} · {{ countText }}</span></summary>
         <div class="library-issue-list">
           {%- for issue in collection.issues %}
-          <a class="library-issue" href="{{ issue.url }}" data-library-issue data-id="{{ issue.id }}"{% if issue.summary %} data-summary="{{ issue.summary }}"{% endif %}>
+          <a class="library-issue" href="{{ issue.url }}" data-library-issue data-id="{{ issue.id }}"{% if issue.number %} data-number="{{ issue.number }}"{% endif %}{% if issue.summary %} data-summary="{{ issue.summary }}"{% endif %}>
             <span class="library-issue-no">{{ (issue.number | pad) if issue.number else "·" }}</span>
             <span class="library-issue-title">{{ issue.title }}</span>
             <span class="library-issue-date">{{ issue.date | monthLabel(lang) }}</span>
@@ -170,4 +170,5 @@
     <button type="button" class="button-secondary">{{ "Show more" | t(lang) }}</button>
   </div>
 </section>
+<script src="{{ '/js/publication-number.js' | assetUrl }}" defer></script>
 <script src="{{ '/js/library.js' | assetUrl }}" defer></script>
