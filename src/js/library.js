@@ -31,9 +31,15 @@
   // What a word is looked for in: the words of the row itself (its kind, title, line, category and date); for a
   // collection only its own row, not the issues folded under it; for an issue its title and its summary, which the
   // page carries without showing it.
-  const textOf = (node) => (node.libraryText ??= fold((node.matches("[data-library-issue]") ? `${node.textContent} ${node.dataset.summary || ""}` : (node.querySelector(".library-row") || node).textContent)));
+  // How many issues a collection holds is not among its words: "191" is not an issue because there are 191 of them.
+  const textOf = (node) => (node.libraryText ??= fold((node.matches("[data-library-issue]") ? `${node.textContent} ${node.dataset.summary || ""}`
+    : node.querySelector("[data-library-issues]") ? node.querySelector(".library-text").textContent : (node.querySelector(".library-row") || node).textContent)));
   const titleOf = (row) => (row.libraryTitle ??= row.querySelector("h3").textContent);
   const issuesOf = (row) => (row.libraryIssues ??= [...row.querySelectorAll("[data-library-issue]")]);
+  // A question that asks for an issue or a volume by its number (js/publication-number.js), as the Search page reads it.
+  let publications = [];
+  try { publications = JSON.parse(root.dataset.publications || "[]"); } catch { /* an ordinary search */ }
+  const numbers = window.publicationNumber;
   const has = (select, value) => !!value && [...select.options].some((option) => option.value === value);
 
   // What the address asks for; a value the page does not know is left out.
@@ -71,22 +77,35 @@
   const apply = () => {
     const words = fold(state.q.trim()).split(/\s+/).filter(Boolean);
     const found = (node) => words.every((word) => textOf(node).includes(word));
+    const number = numbers && words.length ? numbers.parse(state.q, publications) : null;
+    const askedIn = (row) => (number ? issuesOf(row).filter((issue) => numbers.is(number, row.dataset.series, issue.dataset.number)) : []);
+    // A question that names its publication and finds the number there is answered by that collection alone.
+    const only = number?.series && rows.some((row) => askedIn(row).length) ? number.series : "";
     const matches = rows.filter((row) => {
       // A collection is found by its own name or by one of its issues; with a word typed, only those issues show.
+      // The issue or the volume asked for by its number is found whatever its words, and stands first in its collection.
       const issues = issuesOf(row);
-      const inside = words.length ? issues.filter(found) : [];
+      const asked = askedIn(row);
+      const apart = !!only && issues.length > 0 && row.dataset.series !== only;
+      const inside = words.length && !apart ? [...asked, ...issues.filter((issue) => !asked.includes(issue) && found(issue))] : [];
       if (issues.length) {
         const box = row.querySelector("[data-library-issues]");
         const text = row.querySelector("[data-library-issues-label]");
+        // The issues stand in the order of the page; the one asked for is moved to the front, and back when it is not.
+        const lead = asked.map((issue) => issue.dataset.id).join(" ");
+        if ((row.libraryLead || "") !== lead) {
+          issues[0].parentNode.append(...asked, ...issues.filter((issue) => !asked.includes(issue)));
+          row.libraryLead = lead;
+        }
         issues.forEach((issue) => { issue.hidden = inside.length > 0 && !inside.includes(issue); });
-        text.textContent = inside.length ? label(root.dataset.issuesLabel, { n: inside.length }) : text.dataset.all;
+        text.textContent = inside.length === 1 && root.dataset.issueLabel ? root.dataset.issueLabel : inside.length ? label(root.dataset.issuesLabel, { n: inside.length }) : text.dataset.all;
         if (inside.length && !box.open) { box.open = true; box.libraryOpened = true; }
         if (!inside.length && box.libraryOpened) { box.open = false; box.libraryOpened = false; }
       }
       return (!state.format || row.dataset.kind === state.format)
         && (!state.series || row.dataset.series === state.series)
         && (!state.situation || row.dataset.situations.split(" ").includes(state.situation))
-        && (found(row) || inside.length > 0);
+        && ((found(row) && !apart) || inside.length > 0);
     });
     // The order: as the page arranges it (with its headings), or one list by date or by title.
     if (arranged !== state.sort) {

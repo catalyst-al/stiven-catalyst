@@ -169,7 +169,15 @@ test('the search index is the catalogue with the tools and the pages, in the ord
   const publications = new Set(['issue', 'treatise', 'floor', 'guide', 'podcast', 'book', 'coaching']);
   for (const [lang, prefix] of LANGS) {
     const index = JSON.parse(built(`${prefix}search-index.json`));
-    for (const item of index) assert.deepEqual(Object.keys(item), ['k', 't', 's', 'b', 'u'], `${lang}: ${item.u}`);
+    // An issue or a volume of a numbered publication also carries its number and its publication, as the catalogue
+    // has them (js/publication-number.js); every other entry has the five fields and no more.
+    const numbered = new Map(lists[lang].filter((item) => ['issue', 'treatise', 'floor'].includes(item.kind) && Number.isInteger(item.number)).map((item) => [item.url, item]));
+    assert.ok(numbered.size > 200, `${lang}: the numbered pieces of the catalogue`);
+    for (const item of index) {
+      const piece = numbered.get(item.u);
+      assert.deepEqual(Object.keys(item), piece ? ['k', 't', 's', 'b', 'u', 'n', 'c'] : ['k', 't', 's', 'b', 'u'], `${lang}: ${item.u}`);
+      if (piece) assert.deepEqual([item.n, item.c], [piece.number, piece.series], `${lang}: ${item.u}`);
+    }
     // The writing, the tools, the pages, then the publications: each kind in one run, in this order.
     const runs = index.map((item) => item.k).filter((kind, i, kinds) => kind !== kinds[i - 1]);
     assert.deepEqual(runs, ['essay', 'reflection', 'note', 'tool', 'page', 'issue', 'treatise', 'floor', 'guide', 'podcast', 'book', 'coaching'], `${lang}: order`);
