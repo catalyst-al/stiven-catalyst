@@ -3,7 +3,8 @@
 // "ä", "ö", "ü" as the ATS CV matcher reads them: "fuehrung" and "fuhrung" both find "Führung". Every word must
 // appear, and titles count more than summaries, summaries more than the text. A word of one letter, or one written
 // with signs ("C#", "C++"), is looked for as a whole word, as written. The count says how many pages were found; the
-// first 30 are listed and "show more" lists the next 30, to the last one. Above them the formats of what was found,
+// first 30 are listed and "show more" lists the next 30, to the last one. A question that asks for an issue or a
+// volume by its number ("Management Review 23", "Nr. 23", "Volume 23") gets that one first (js/publication-number.js). Above them the formats of what was found,
 // each with how many, narrow the list. The question and the format are kept in the address (?q=, &format=), so a
 // search can be shared or reloaded; how far the list was opened and where the reader was are kept with the history
 // entry, for the way back from a result. Nothing is sent anywhere and nothing is stored.
@@ -26,6 +27,10 @@
   let format = chips.some((chip) => chip.dataset.format === asked.get("format")) ? asked.get("format") : "";
   let limit = SHOWN;
   let found = [];
+  // A question that asks for an issue or a volume by its number (js/publication-number.js): that one comes first.
+  let publications = [];
+  try { publications = JSON.parse(root.dataset.publications || "[]"); } catch { /* an ordinary search */ }
+  const numbers = window.publicationNumber;
 
   // Lower case without accents, character by character, with where each character came from in the original,
   // so a match in the folded text can be marked in the original one. Two ways, as people write German without its
@@ -203,10 +208,13 @@
     if (!terms.length) { say(0); return; }
     const items = await load();
     if (input.value.trim() !== query) return;
+    // The issue or the volume asked for by its number leads, whatever words it holds, in the order of the catalogue
+    // when the number is one of several publications; the rest is ordered as ever.
+    const number = numbers ? numbers.parse(query, publications) : null;
     found = items
-      .map((item) => ({ item, points: score(item, terms) }))
-      .filter((hit) => hit.points > 0)
-      .sort((a, b) => b.points - a.points)
+      .map((item) => ({ item, points: score(item, terms), asked: !!number && numbers.is(number, item.c, item.n) }))
+      .filter((hit) => hit.asked || hit.points > 0)
+      .sort((a, b) => b.asked - a.asked || (a.asked ? 0 : b.points - a.points))
       .map((hit) => hit.item);
     // A format the question has nothing in is let go, so a shared address never shows an empty list for it.
     if (format && !found.some((item) => formatOf(item) === format)) { format = ""; address(query); }

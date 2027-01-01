@@ -8044,6 +8044,7 @@
   "{a} of {b} entries": "{a} von {b} Einträgen",
   "Showing {a} of {b}": "{a} von {b} angezeigt",
   "{n} matching": "{n} Treffer",
+  "1 matching": "1 Treffer",
   "Search the Library by title": "Bibliothek durchsuchen",
   "This looks at titles and summaries.": "Durchsucht werden Titel und Kurzbeschreibungen.",
   "Search inside the texts": "In den Texten suchen",
