@@ -65,7 +65,7 @@ const listsOf = async (lang, whole) => {
   const built = JSON.parse(await readFile(join(SITE, "downloads", `all-${lang}.json`), "utf8"));
   const floor = built.sections.find((s) => s.id === "floor");
   const donors = built.sections.find((s) => s.id === "treatise").files.slice(0, 2);
-  const added = donors.map((donor, i) => ({ href: `/media/magazine/test-new-issue-${i + 7}.pdf`, name: `${floor.name}/test-new-issue-${i + 7}.pdf`, bytes: donor.bytes, from: donor.href }));
+  const added = donors.map((donor, i) => ({ href: `/media/magazine/test-new-issue-${i + 7}.pdf`, name: `${floor.name}/test-new-issue-${i + 7}.pdf`, bytes: donor.bytes, sha256: donor.sha256, from: donor.href }));
   // "Download all" over the whole list of the build is some 200 MB a language; here the list holds one section and
   // the writing, which is every kind of entry the whole one has.
   const sections = (files) => (whole ? built.sections.map((s) => (s.id === "floor" ? { ...s, files } : s)) : [{ ...floor, files }]);

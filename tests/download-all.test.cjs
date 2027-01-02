@@ -34,7 +34,7 @@ const site = (version = 'v1', lang = 'en') => {
   };
   const entry = (href, name) => ({ href, name, bytes: files[href].length });
   const list = {
-    lang, archive: `stiven-catalyst-${lang}`,
+    format: 2, lang, archive: `stiven-catalyst-${lang}`,
     sections: [
       { id: 'floor', name: 'From the Floor', files: [entry('/media/floor-1.pdf', 'From the Floor/floor-1.pdf'), entry('/media/floor-2.pdf', 'From the Floor/floor-2.pdf'), entry('/media/floor-3.pdf', 'From the Floor/floor-3.pdf')] },
       { id: 'review', name: 'Review', files: [entry('/media/talk-1.mp3', 'Review/talk-1.mp3')] },

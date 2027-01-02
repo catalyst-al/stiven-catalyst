@@ -5,8 +5,9 @@
 // archive needs no library and the phone does no compressing. A button with data-section takes one section only.
 // Nothing is sent anywhere. The list is read from the server at every click, never from a copy, and has to be the
 // list of this page's language in the form the site writes it; otherwise there is no archive. Every answer is checked before it goes in: a whole answer (200), not empty, the kind of
-// file its name says, and as long as the list says where the list gives a length. A file that fails is left out; the
-// archive is then named and announced as incomplete, with the names of what is missing and a way to try again.
+// file its name says, as long as the list says where the list gives a length, and the very bytes where the list gives
+// their fingerprint (SHA-256), which it has to give for every PDF of the publications. A file that fails is left
+// out; the archive is then named and announced as incomplete, with the names of what is missing and a way to try again.
 (() => {
   // The partial that draws a button also names this script, so a page with several buttons loads it more than once.
   if (window.scDownloadAll) return;
@@ -26,6 +27,48 @@
     let c = 0xffffffff;
     for (let i = 0; i < bytes.length; i++) c = table[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
     return (c ^ 0xffffffff) >>> 0;
+  };
+
+  // SHA-256 of the bytes, in hex: by the browser where it can (Web Crypto, on a page served over HTTPS), otherwise
+  // worked out here, so a file whose fingerprint the list gives is checked in every browser.
+  const K = new Uint32Array([
+    0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+    0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+    0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+    0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,
+  ]);
+  const sha256Here = (bytes) => {
+    const h = new Uint32Array([0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19]);
+    const padded = new Uint8Array(Math.ceil((bytes.length + 9) / 64) * 64);
+    padded.set(bytes);
+    padded[bytes.length] = 0x80;
+    const view = new DataView(padded.buffer);
+    view.setUint32(padded.length - 8, Math.floor(bytes.length / 0x20000000));
+    view.setUint32(padded.length - 4, (bytes.length * 8) >>> 0);
+    const w = new Uint32Array(64);
+    for (let at = 0; at < padded.length; at += 64) {
+      for (let i = 0; i < 16; i++) w[i] = view.getUint32(at + i * 4);
+      for (let i = 16; i < 64; i++) {
+        const x = w[i - 15];
+        const y = w[i - 2];
+        w[i] = w[i - 16] + (((x >>> 7) | (x << 25)) ^ ((x >>> 18) | (x << 14)) ^ (x >>> 3)) + w[i - 7] + (((y >>> 17) | (y << 15)) ^ ((y >>> 19) | (y << 13)) ^ (y >>> 10));
+      }
+      let [a, b, c, d, e, f, g, k] = h;
+      for (let i = 0; i < 64; i++) {
+        const t1 = (k + (((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7))) + ((e & f) ^ (~e & g)) + K[i] + w[i]) | 0;
+        const t2 = ((((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10))) + ((a & b) ^ (a & c) ^ (b & c))) | 0;
+        k = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      h[0] += a; h[1] += b; h[2] += c; h[3] += d; h[4] += e; h[5] += f; h[6] += g; h[7] += k;
+    }
+    return [...h].map((n) => n.toString(16).padStart(8, "0")).join("");
+  };
+  const sha256 = async (bytes) => {
+    try {
+      return [...new Uint8Array(await window.crypto.subtle.digest("SHA-256", bytes))].map((b) => b.toString(16).padStart(2, "0")).join("");
+    } catch {
+      return sha256Here(bytes);
+    }
   };
 
   // The ZIP itself: for each file a local header and its bytes, then the central directory and its end. Names in
@@ -111,16 +154,23 @@
   };
 
   // The list of the archive, as src/downloads-manifest.njk writes it:
-  // { lang, archive, sections: [{ id, files: [{ href, name, bytes }] }], writing: { href, name } }.
+  // { format: 2, lang, archive, sections: [{ id, files: [{ href, name, bytes, sha256 }] }], writing: { href, name } }.
   // A list that is not that is no list: the language and the folder are those of the page, every section has an id
   // of its own and files, every file an address on this site, a name of its own inside the archive and its length;
   // the writing is a page and has no length. Nothing is asked of the number of sections or files, and no section is
   // asked for but the one of the button.
+  // Format 2: every PDF of the publications (/media/magazine) names its fingerprint, and a fingerprint, wherever one
+  // is given, is a SHA-256 in lower-case hex. A list of another format or of none (an older list), or one in which
+  // such a PDF has no fingerprint (a damaged list), is no list either: by it any bytes of the right length would
+  // pass for the file. There is no archive then, and the files stay one by one on the page.
+  const FORMAT = 2;
+  const PRINT = /^[0-9a-f]{64}$/;
+  const printed = (href) => /^\/media\/magazine\/.+\.pdf$/i.test(href.split(/[?#]/)[0]);
   const pathIn = (name) => typeof name === "string" && !!name && !/[\\\u0000-\u001f]/.test(name) && name.split("/").every((part) => part && part !== "." && part !== "..");
   const onSite = (href) => typeof href === "string" && /^\/(?![\/\\])/.test(href) && !/[\\\u0000-\u001f]/.test(href);
   const listed = (file) => !!file && onSite(file.href) && pathIn(file.name);
   const sound = (list, button) => {
-    if (!list || typeof list !== "object" || list.lang !== button.dataset.lang || list.archive !== button.dataset.archive || !/^[\w.-]+$/.test(list.archive)) return false;
+    if (!list || typeof list !== "object" || list.format !== FORMAT || list.lang !== button.dataset.lang || list.archive !== button.dataset.archive || !/^[\w.-]+$/.test(list.archive)) return false;
     if (!Array.isArray(list.sections) || !list.sections.length) return false;
     const ids = new Set();
     const names = new Set();
@@ -130,6 +180,7 @@
       if (!Array.isArray(section.files) || !section.files.length) return false;
       for (const file of section.files) {
         if (!listed(file) || !Number.isInteger(file.bytes) || file.bytes <= 0 || !once(names, file.name.toLowerCase())) return false;
+        if ("sha256" in file ? !(typeof file.sha256 === "string" && PRINT.test(file.sha256)) : printed(file.href)) return false;
         const kind = kindOf(file);
         if (!kind || PAGE.has(kind) || kind !== kindOf({ name: file.href.split(/[?#]/)[0] })) return false;
       }
@@ -166,17 +217,21 @@
       await forget(address);
     }
   };
-  // One whole file: a complete answer (200, not a part of it as 206 would be) whose bytes are the file.
+  // One whole file: a complete answer (200, not a part of it as 206 would be) whose bytes are the file. "content":
+  // the bytes are a file of the right kind and length, but not the ones the list names by their fingerprint.
   const take = async (file, fresh, writing) => {
     try {
       const response = await fetch(file.href, fresh ? { cache: "reload" } : undefined);
       if (response.status !== 200) return { problem: "status" };
       const bytes = new Uint8Array(await response.arrayBuffer());
-      return { bytes, problem: wrong(file, bytes, writing) };
+      const problem = wrong(file, bytes, writing);
+      return { bytes, problem: problem || (file.sha256 && (await sha256(bytes)) !== file.sha256 ? "content" : "") };
     } catch {
       return { problem: "network" };
     }
   };
+  // An older copy, in the browser or of the list: the file answered, but it is not the one the list means.
+  const stale = (got) => got.problem === "size" || got.problem === "content";
 
   buttons.forEach((button) => button.addEventListener("click", async () => {
     if (busy) return;
@@ -193,9 +248,9 @@
       let entries = [];
       let missing = [];
       let renewed = false;
-      // At most two passes: the second only when a file was not as long as the list said and the list had changed
-      // on the server since the click (a deploy meanwhile). Then everything is taken again by the newer list, so one
-      // archive never holds files of two lists.
+      // At most two passes: the second only when a file was not the one the list said (its length, or its
+      // fingerprint) and the list had changed on the server since the click (a deploy meanwhile). Then everything is
+      // taken again by the newer list, so one archive never holds files of two lists.
       for (let pass = 0; pass < 2; pass++) {
         const sections = button.dataset.section ? list.sections.filter((s) => s.id === button.dataset.section) : list.sections;
         const files = sections.flatMap((s) => s.files);
@@ -210,13 +265,14 @@
           const writing = file === list.writing ? list.lang : "";
           // The writing keeps its address when its text changes and has no length in the list, so a copy the browser
           // kept would pass for it (an older text, or the page of an error kept while the writing was away): it is
-          // asked of the server every time. The media are taken as the browser has them, and checked by their length.
+          // asked of the server every time. The media are taken as the browser has them, and checked by their length
+          // and, where the list gives it, by their fingerprint.
           let got = await take(file, !!writing, writing);
-          if (got.problem === "size") {
-            // The browser may have kept an older file: once more past its copy. Still not as the list says: the list
-            // itself may have changed since it was read, so it is read anew, once.
+          if (stale(got)) {
+            // The browser may have kept an older file: once more past its copy, and only once. Still not as the list
+            // says: the list itself may have changed since it was read, so it is read anew, once.
             got = await take(file, true, writing);
-            if (got.problem === "size" && !renewed) {
+            if (stale(got) && !renewed) {
               renewed = true;
               const next = await readList(button).catch(() => null);
               if (next && next.text !== version) { ({ list, text: version } = next); again = true; break; }

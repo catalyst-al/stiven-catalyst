@@ -4,6 +4,7 @@
 // From the Floor. Each file is listed only when it is on the site (src/media), with its size, so a link never leads
 // nowhere; the list grows by itself as the publications do.
 import fs from "node:fs";
+import crypto from "node:crypto";
 import weekly from "./weekly.js";
 import treatise from "./treatise.js";
 import magazine from "./magazine.js";
@@ -32,9 +33,21 @@ const sizeIn = (bytes, lang) => {
   const n = mb < 10 ? mb.toFixed(1) : String(Math.round(mb));
   return `${lang === "en" ? n : n.replace(".", ",")} MB`;
 };
+// The fingerprint (SHA-256) of a PDF of the publications (src/media/magazine), worked out once per file in a build.
+// The list of "Download all" names it (src/downloads-manifest.njk, format 2) and the browser checks the bytes it
+// fetched against it (js/download-all.js), so an older copy of a file that kept its length does not pass for the file.
+const PRINTED = /^\/media\/magazine\/.+\.pdf$/i;
+const prints = new Map();
+const printOf = (href) => {
+  if (!PRINTED.test(href)) return null;
+  if (!prints.has(href)) prints.set(href, crypto.createHash("sha256").update(fs.readFileSync(new URL(`..${href}`, import.meta.url))).digest("hex"));
+  return prints.get(href);
+};
 const file = (kind, href, lang, label) => {
   const bytes = bytesOf(href);
-  return bytes === null ? null : { kind, href, name: href.split("/").pop(), bytes, size: sizeIn(bytes, lang), ...(label ? { label } : {}) };
+  if (bytes === null) return null;
+  const sha256 = printOf(href);
+  return { kind, href, name: href.split("/").pop(), bytes, ...(sha256 ? { sha256 } : {}), size: sizeIn(bytes, lang), ...(label ? { label } : {}) };
 };
 const pdfOf = (slug, lang) => `/media/magazine/${slug}/${slug}-${lang}.pdf`;
 const issueFiles = (slug, lang) => [file("PDF", pdfOf(slug, lang), lang), audio[slug]?.[lang] ? file("MP3", audio[slug][lang].src, lang) : null].filter(Boolean);
