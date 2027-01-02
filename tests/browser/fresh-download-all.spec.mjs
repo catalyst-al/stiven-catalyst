@@ -281,7 +281,7 @@ for (const locale of LANGS) {
         let reader = await profile(browser, locale, worker);
         const first = await counted(async () => (await Promise.all([reader.page.waitForEvent("download"), reader.button.click()]))[0]);
         expect(writingOf(await unzip(first.result)), "the first archive holds version A").toBe(versionA);
-        expect(first.asked).toEqual({ list: 1, writing: 1, media: 6 });
+        expect(first.asked).toEqual({ list: 1, writing: 1, media: media.length });
         state.pages[list.writing.href] = versionB;
         const second = await counted(async () => (await Promise.all([reader.page.waitForEvent("download"), reader.button.click()]))[0]);
         const files = await unzip(second.result);
@@ -292,7 +292,7 @@ for (const locale of LANGS) {
         await expect(reader.status).toHaveText(`${ready}${second.result.suggestedFilename()}`);
         // The list and the writing were asked of the server; the media, which did not change, came from the browser's
         // cache while it may keep them (so the cache was at work), and were asked about again when it may not.
-        expect.soft(second.asked, "what reached the server at the second click").toEqual({ list: 1, writing: 1, media: keep.endsWith("=600") ? 0 : 6 });
+        expect.soft(second.asked, "what reached the server at the second click").toEqual({ list: 1, writing: 1, media: keep.endsWith("=600") ? 0 : media.length });
         await reader.context.close();
 
         // B · the page of an error is kept in place of the writing; the writing comes back; "try again".
@@ -313,7 +313,7 @@ for (const locale of LANGS) {
         await expect(reader.status).toHaveText(`${ready}${retried.result.suggestedFilename()}`);
         expect(retried.asked.list).toBe(1);
         expect(retried.asked.writing).toBeGreaterThanOrEqual(1);
-        expect(retried.asked.media).toBe(keep.endsWith("=600") ? 0 : 6);
+        expect(retried.asked.media).toBe(keep.endsWith("=600") ? 0 : media.length);
         await reader.context.close();
       } finally {
         state.keep = "";
