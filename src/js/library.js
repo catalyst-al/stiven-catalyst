@@ -79,8 +79,9 @@
     const found = (node) => words.every((word) => textOf(node).includes(word));
     const number = numbers && words.length ? numbers.parse(state.q, publications) : null;
     const askedIn = (row) => (number ? issuesOf(row).filter((issue) => numbers.is(number, row.dataset.series, issue.dataset.number)) : []);
-    // A question that names its publication and finds the number there is answered by that collection alone.
-    const only = number?.series && rows.some((row) => askedIn(row).length) ? number.series : "";
+    // A question that names its publication and a number is answered by that collection alone: a number it has not
+    // published yet finds nothing, not an issue of another publication with the same digits among its words.
+    const only = number?.series || "";
     const matches = rows.filter((row) => {
       // A collection is found by its own name or by one of its issues; with a word typed, only those issues show.
       // The issue or the volume asked for by its number is found whatever its words, and stands first in its collection.
